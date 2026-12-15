@@ -1,0 +1,352 @@
+[
+ {
+  "name": "test000",
+  "src": "test/Cristina Vane - So Easy.stem.mp4",
+  "src_sha": "88fb67fce628c1146d7fb8873c147ac19c3a435f9fabd7c6fc26b8ae192eb65d",
+  "pcm_sha": "118412d0858578fa932a17a5bc6a61180e4e6b31f88e8c12b6fc863a6522cb06",
+  "frames": 326400
+ },
+ {
+  "name": "test001",
+  "src": "test/Louis Cressy Band - Good Time.stem.mp4",
+  "src_sha": "0611a9d35d112f42c04b18d620f5e358363ffb03303dd5e64795617e43f24e6f",
+  "pcm_sha": "dd4541745c738b5f796ae2f7e379af8c881f59f5f4847b60841cff5ec8fc4ccd",
+  "frames": 326400
+ },
+ {
+  "name": "test002",
+  "src": "test/Secretariat - Borderline.stem.mp4",
+  "src_sha": "bd797eb91e39bdb35e3110981d564d2174647c5345977d78fb1ebf533ad7b0eb",
+  "pcm_sha": "aa2a7f0c3c375a18e6dcd984d34118eda8c5199df89190c5fadfb409077c105b",
+  "frames": 326400
+ },
+ {
+  "name": "test003",
+  "src": "test/James Elder & Mark M Thompson - The English Actor.stem.mp4",
+  "src_sha": "b15e42ac3a7bcb58973754d323a83c55454de58d3870abac983401166e66108d",
+  "pcm_sha": "a215f4bca5e22be987e7a0712afd0fb923e5cdd2e5e9630dc91f91090b355751",
+  "frames": 326400
+ },
+ {
+  "name": "test004",
+  "src": "test/Georgia Wonder - Siren.stem.mp4",
+  "src_sha": "982be83505619468c9b251d9616d77ed680fc23f5f591e18c682ead9bc1b233a",
+  "pcm_sha": "cc2b75ef040b097e8997fd26df6b54ed5c3a2b09a6362fbb5eb60cf56d0f52e3",
+  "frames": 326400
+ },
+ {
+  "name": "test005",
+  "src": "test/Girls Under Glass - We Feel Alright.stem.mp4",
+  "src_sha": "7f1571dd66019db0afe2a44ecded0c8c8217c8ad06d7752a1c7256a8f22f727d",
+  "pcm_sha": "8d389104f190a346d04df2525937dc6e5130ad4ebe9107e523bbd9667de80343",
+  "frames": 326400
+ },
+ {
+  "name": "test006",
+  "src": "test/Arise - Run Run Run.stem.mp4",
+  "src_sha": "2717258e43d6feb260bcbd7f60ab0ff65818dc6c65f5eedc5291084d553fe75d",
+  "pcm_sha": "883d5fbeac6bfefd6e274504d3a7dbaedae47b1f8a2ba6c38a3c5b578f3cee87",
+  "frames": 326400
+ },
+ {
+  "name": "test007",
+  "src": "test/M.E.R.C. Music - Knockout.stem.mp4",
+  "src_sha": "cb20cc12cafc97272b0609818a89064960ba4da259e6118d65a2c0a592e02b5a",
+  "pcm_sha": "c2f4c6922ade35ecdb5603f88c1effeabcfda7b24ff633e9f820f054b7ad5f47",
+  "frames": 326400
+ },
+ {
+  "name": "test008",
+  "src": "test/Nerve 9 - Pray For The Rain.stem.mp4",
+  "src_sha": "670cf558cc811df2fd7bc9d3cc638ce85f83e58100d90b20f0faca14df514840",
+  "pcm_sha": "c9891f670fdf0d5ebb37223b89d0a08a5a422d98f5b67c94c5eaf234d40169dd",
+  "frames": 326400
+ },
+ {
+  "name": "test009",
+  "src": "test/The Doppler Shift - Atrophy.stem.mp4",
+  "src_sha": "272fbc449640783a6ca5113d896474fae974dbdbd96cf421fd310a21d8f1afc8",
+  "pcm_sha": "9bfce1c3e4c3bf860dc8c8595b1d5e52b08f0a023281c299723d505f2feb0352",
+  "frames": 326400
+ },
+ {
+  "name": "test010",
+  "src": "test/Mu - Too Bright.stem.mp4",
+  "src_sha": "7c21d13c4a7962cc848cfd1f8977f9a3f45d249e20aa6e3e3d167de7c6bf5584",
+  "pcm_sha": "345b33d88e69e573f988334e371165d3504f2d0206cbe4501a8152cf1e3ddfa6",
+  "frames": 326400
+ },
+ {
+  "name": "test011",
+  "src": "test/The Long Wait - Dark Horses.stem.mp4",
+  "src_sha": "1cc5ffaaf31ee1d4506e956cc2eeb101245d8a09f962b6b4c35c97b1417e095f",
+  "pcm_sha": "c16a4e2cbb82719559dbb046498173d5f09301f0154f40de39ce87234883f2c8",
+  "frames": 326400
+ },
+ {
+  "name": "test012",
+  "src": "test/The Easton Ellises (Baumi) - SDRNR.stem.mp4",
+  "src_sha": "04d349ad1f50d54d9433250cc1a099669e02af850cc5fc00435d756b41531d84",
+  "pcm_sha": "59380771ec6525bbdbe023132fdc49c9686d4b2a45d995fd997499d7825ee8e2",
+  "frames": 326400
+ },
+ {
+  "name": "test013",
+  "src": "test/AM Contra - Heart Peripheral.stem.mp4",
+  "src_sha": "5e0f133467dd04a2de18f994aec8f0bca419de6e7ba6f963bf37c46198444cb8",
+  "pcm_sha": "9b848b12231978f91e49c1057f0d0bfe7a1f6b0e00471f3422aff9bb4169b704",
+  "frames": 326400
+ },
+ {
+  "name": "test014",
+  "src": "test/Little Chicago's Finest - My Own.stem.mp4",
+  "src_sha": "54df87eac76dd29abfba33b8dda72c16a8fac2d0b51a558ee8f37761cecb2529",
+  "pcm_sha": "f35e42f4b74ae0dfae95968658fa2128140c7aeb8942766957318e40fefb4d73",
+  "frames": 326400
+ },
+ {
+  "name": "test015",
+  "src": "test/We Fell From The Sky - Not You.stem.mp4",
+  "src_sha": "01f97821e9985e0469244b37f28294b2d9074084f4bcbff422c7fa52b726ef2d",
+  "pcm_sha": "b42c5b02ab030e12c6c1ad1cea35764a2882bfea0472625c1ddeddfaa7280ba0",
+  "frames": 326400
+ },
+ {
+  "name": "test016",
+  "src": "test/Hollow Ground - Ill Fate.stem.mp4",
+  "src_sha": "5268e71634ec309353b6381b41633366e38d3424cdc12d52ab6a2ff177572df6",
+  "pcm_sha": "5aad96ca7b8ec29d6d4cffeefd8cf41271d4635c76a6d49b1f1c108f2c6c5929",
+  "frames": 326400
+ },
+ {
+  "name": "test017",
+  "src": "test/PR - Happy Daze.stem.mp4",
+  "src_sha": "5e9621667b2f58d7c3f6603d41bfce15793ab24a7b6e2f933c71f25549def316",
+  "pcm_sha": "f5cad88fb2373ffec48b22b94927ff44a5d28ec7d6db18c85b4d5fb36b22c0c7",
+  "frames": 326400
+ },
+ {
+  "name": "test018",
+  "src": "test/BKS - Bulldozer.stem.mp4",
+  "src_sha": "f85f9fb2e8fc18f9a40fa65488daf11520da805c39e58334abf38f202a622fd4",
+  "pcm_sha": "f95f48c2f64ead9b7da3194362dde9985c956f98a117887952d5f76d6e6c6e64",
+  "frames": 326400
+ },
+ {
+  "name": "test019",
+  "src": "test/Ben Carrigan - We'll Talk About It All Tonight.stem.mp4",
+  "src_sha": "deb8eca8fd5ae0f4873270d7bc283d7aae7af69e1f3684c8f85432c05abf3bd2",
+  "pcm_sha": "745bbefc46c345232a0e002ec65e4f9f01a6db38179b5b5fedac541def56fff1",
+  "frames": 326400
+ },
+ {
+  "name": "test020",
+  "src": "test/PR - Oh No.stem.mp4",
+  "src_sha": "c03cd537bac995acb22e96479ea2fcb09d11b4eafb516dd837b064884bd67096",
+  "pcm_sha": "575b7bfefef986f74363ddd8f84f5be3f4686835cd9b1bcbc4c2260374b4568d",
+  "frames": 326400
+ },
+ {
+  "name": "test021",
+  "src": "test/BKS - Too Much.stem.mp4",
+  "src_sha": "4d3fa29abd5076dd763938509e4c9c4e4425de9bed6b2a0d188dc5397e53a811",
+  "pcm_sha": "e7d860bb9ebc17bacb34345bb4001fc12e37d83bbe7ad364afd21ebab9b8d7b1",
+  "frames": 326400
+ },
+ {
+  "name": "test022",
+  "src": "test/Carlos Gonzalez - A Place For Us.stem.mp4",
+  "src_sha": "7a382ef403fe164a0cb37c5cf820a32045d2a2d09b101ff445da15cc7ec9c4ef",
+  "pcm_sha": "7c16ec6fd9016383f59cfe9b341ed6853986d0219fd1222e64e9dc925fd52500",
+  "frames": 326400
+ },
+ {
+  "name": "test023",
+  "src": "test/The Mountaineering Club - Mallory.stem.mp4",
+  "src_sha": "c087c9f1f042cb3c4e0faa5925cc5bad2a9290327ca749351541e7c6538cf8d4",
+  "pcm_sha": "b0cf3b2ea5fae8fbfb0af758349defa0f2377fa3f2b7349527b4b28cf7eff308",
+  "frames": 326400
+ },
+ {
+  "name": "test024",
+  "src": "test/Speak Softly - Like Horses.stem.mp4",
+  "src_sha": "4bb975483b01d5850756b34278cbe4d338c5440061d7124e36b818da3197fb05",
+  "pcm_sha": "faa844dc4e138a74418fe5c3f79a592aae54f3bc41b29f76beb935ed7b282510",
+  "frames": 326400
+ },
+ {
+  "name": "test025",
+  "src": "test/The Sunshine Garcia Band - For I Am The Moon.stem.mp4",
+  "src_sha": "4e7db986460e3809fcb9aac7c07c90104005f728c2587a4c43a15fc9dfa19424",
+  "pcm_sha": "8771be1950ae24cb4f5cd7a21c92873730461293ff2f7e10a5d8baaf5716dfc1",
+  "frames": 326400
+ },
+ {
+  "name": "test026",
+  "src": "test/Moosmusic - Big Dummy Shake.stem.mp4",
+  "src_sha": "5ad47d9b0874cdf67fb40c66b8cdcea60caa6dec5e9b2b2b989cf75de01343cd",
+  "pcm_sha": "362f5621545185370ee31c08e7bd8542719e25b67b676da6cae244a41a488354",
+  "frames": 326400
+ },
+ {
+  "name": "test027",
+  "src": "test/Enda Reilly - Cur An Long Ag Seol.stem.mp4",
+  "src_sha": "ad54e04e7080285b2057e80eb976fbbd94a2ffcdebcc91c8c4453585485d386b",
+  "pcm_sha": "f92339378f5ed648ecba07a9101701f96a9af07dea57089e649582c175f27def",
+  "frames": 326400
+ },
+ {
+  "name": "test028",
+  "src": "test/Juliet's Rescue - Heartbeats.stem.mp4",
+  "src_sha": "e9ceaf535408f7cd03da56216bfd872862bcd4f358689a0b2706db306b47cfb9",
+  "pcm_sha": "753d33b25fb86c30993c96b30f4a4a38bac39a9b7bf2bc1d3fac9a5967348f6b",
+  "frames": 326400
+ },
+ {
+  "name": "test029",
+  "src": "test/Al James - Schoolboy Facination.stem.mp4",
+  "src_sha": "67a7f1353855648eae075fa28c7cb050bb57a78633a1f24e293b7b12ec21291d",
+  "pcm_sha": "562559824f092eff14bea38cf7ccb979ce992987806f9303b3812f76d40f2b60",
+  "frames": 326400
+ },
+ {
+  "name": "test030",
+  "src": "test/Signe Jakobsen - What Have You Done To Me.stem.mp4",
+  "src_sha": "c24454b2a8b6b6cad397ad390e1bfbcc0b51dee698c6342aacb68b662731bc07",
+  "pcm_sha": "7667cd80fb4a7abc971308a0c0d7ad0de5dceb85c14905864e5898bf996024ca",
+  "frames": 326400
+ },
+ {
+  "name": "test031",
+  "src": "test/Skelpolu - Resurrection.stem.mp4",
+  "src_sha": "fab54a62faa234e462cb1f5b40a72b4bdb1eb2c2d08acd74db18d7488bec15f0",
+  "pcm_sha": "a8014d697dc0511a6b9f0039e2b797ac37e0365d175678d6697af3ec868a02ab",
+  "frames": 326400
+ },
+ {
+  "name": "test032",
+  "src": "test/Detsky Sad - Walkie Talkie.stem.mp4",
+  "src_sha": "6ec70e068d9277ed4ca705ac1a1a44dfb3e71d1d21687447a43a0b635f5340d5",
+  "pcm_sha": "2b0abca18263d45c40aa86c1d58d0438b62b1f4fdd18d6b1bb188d145dc4b223",
+  "frames": 326400
+ },
+ {
+  "name": "test033",
+  "src": "test/Bobby Nobody - Stitch Up.stem.mp4",
+  "src_sha": "da6ed372da956e95ade386e709164af105fcb5fc21a0d955ceb87ed33d43349d",
+  "pcm_sha": "7edd708af931078edba3bff88a07c526fe50b0f223fcdb7b5981b9527877ee34",
+  "frames": 326400
+ },
+ {
+  "name": "test034",
+  "src": "test/Buitraker - Revo X.stem.mp4",
+  "src_sha": "07fdc9291e2846104193e115fc8b2c180c562cd28eadd6485a16e29ee4398763",
+  "pcm_sha": "3e1cc8ac27caf36b4e18f8bed95ba879ed5d76e84925e6e0a3c9d0b4dfd64fa9",
+  "frames": 326400
+ },
+ {
+  "name": "test035",
+  "src": "test/Forkupines - Semantics.stem.mp4",
+  "src_sha": "19c438b18e5ae5d5a0ba72416a5edbed7e364f5934fefb7e54adf37429414a1d",
+  "pcm_sha": "2bf97f48f6e60c6828cc5ceb3603ce9fb82c4d8fbfc8a95b838010fc5273e256",
+  "frames": 326400
+ },
+ {
+  "name": "test036",
+  "src": "test/Timboz - Pony.stem.mp4",
+  "src_sha": "c3bc57421eda428e3af454bca08083d4e15b0e58f3a347e07d41f5997bc18ba1",
+  "pcm_sha": "47cb24841af1e83a98fef73b379ad349c297056ecc4fd4d72176340392906771",
+  "frames": 326400
+ },
+ {
+  "name": "test037",
+  "src": "test/Secretariat - Over The Top.stem.mp4",
+  "src_sha": "8172463bd768a4cc77880039cbe670d2a765c413cc151998cf89742ffc7be6a3",
+  "pcm_sha": "ccdccf8bebb99302487b3c5fda80818a0db5831ddd993518c5e1e21f15331097",
+  "frames": 326400
+ },
+ {
+  "name": "test038",
+  "src": "test/Punkdisco - Oral Hygiene.stem.mp4",
+  "src_sha": "14eac3ba1346106e6183126faedd0de4299984597f07fa786a79456ab1e9272d",
+  "pcm_sha": "72794663b16a8d84bba867cc6673e0480c60c213907d122b764d1df2f7b266cf",
+  "frames": 326400
+ },
+ {
+  "name": "test039",
+  "src": "test/Raft Monk - Tiring.stem.mp4",
+  "src_sha": "b17ec9873ca4a0c86299dec07d362d109e3cc0927720c793aa5132728a5b2fec",
+  "pcm_sha": "0ae140aab85c492c4c68c6f648b973a81470097ad975189359341cb426e6547c",
+  "frames": 326400
+ },
+ {
+  "name": "test040",
+  "src": "test/Sambasevam Shanmugam - Kaathaadi.stem.mp4",
+  "src_sha": "8f9b032aee148df90fce597184c59868bff4a921af8aa7b5e4746449ca4163c0",
+  "pcm_sha": "56ad34c593046316dfa3dc5c5249a956a77259cb6f045116b26f74ccee3d4b2a",
+  "frames": 326400
+ },
+ {
+  "name": "test041",
+  "src": "test/Zeno - Signs.stem.mp4",
+  "src_sha": "79a99d8012c5cb83b78486968a0be7583fa5b8332a526cbd8d15f5717e274977",
+  "pcm_sha": "b7ece2a895f388fbc42e871687330f4c6266b0830e4c4bc4027db06c6e6d9fab",
+  "frames": 326400
+ },
+ {
+  "name": "test042",
+  "src": "test/Speak Softly - Broken Man.stem.mp4",
+  "src_sha": "a61ad83a4ed35dcecce57cfc12b22689228769f37d5b56ed27d5b131a6a40b73",
+  "pcm_sha": "ebe75f7935d68e98696b23b263f7e9a5d3c086a45d7295c81142d1ea8eef6515",
+  "frames": 326400
+ },
+ {
+  "name": "test043",
+  "src": "test/The Easton Ellises - Falcon 69.stem.mp4",
+  "src_sha": "1edfa8b5abac9a7b962b33d9b3f65c9e0f4e6490567fd5bc51af313fedecc0b5",
+  "pcm_sha": "b3df5dd77957dd0afb6945291a00a806bca12730d5ce0daee85bc13277d62639",
+  "frames": 326400
+ },
+ {
+  "name": "test044",
+  "src": "test/Triviul feat. The Fiend - Widow.stem.mp4",
+  "src_sha": "f756518bb14a32208a7087f2fd2f80896af39e25ddd27443bbc093183e2eb74f",
+  "pcm_sha": "15a730b74d33f3d0a230b4c66be28213a219128d1a5538be781e95122503224b",
+  "frames": 326400
+ },
+ {
+  "name": "test045",
+  "src": "test/Lyndsey Ollard - Catching Up.stem.mp4",
+  "src_sha": "a6b8b2300a962d5729a758d0e5d9c23dcf066cc35d2d3d301471d4e2deb6c2f9",
+  "pcm_sha": "2a0dec288f912c3e80dba6f29cc7981d3720cf52de04a289a66271fad9524e37",
+  "frames": 326400
+ },
+ {
+  "name": "test046",
+  "src": "test/Side Effects Project - Sing With Me.stem.mp4",
+  "src_sha": "555f64c9f4c49fe22823d19d3ab0b502813d8dfa3a74a0984511478c6f3811a1",
+  "pcm_sha": "f73ae2061a94577fddf689b648383a4a7c681e5a0ef94b292875372de4fe4fe7",
+  "frames": 326400
+ },
+ {
+  "name": "test047",
+  "src": "test/Angels In Amplifiers - I'm Alright.stem.mp4",
+  "src_sha": "16b132c663550ca0d7b20c43c556628bdf95a4bb5a191a1f9ec9e7364ee93187",
+  "pcm_sha": "83eadad39ba4a0e83875e720f4f91135d321929b1879b7571839339d1c83a41e",
+  "frames": 326400
+ },
+ {
+  "name": "test048",
+  "src": "test/Motor Tapes - Shore.stem.mp4",
+  "src_sha": "663574b258b096bd7da580435a4b4e9171eb225fe739884f39bc04c3160fab6c",
+  "pcm_sha": "6d0f08eddebd6964930c72c6c709e2393852d7e03558e806b366ba5bcff231ca",
+  "frames": 326400
+ },
+ {
+  "name": "test049",
+  "src": "test/Tom McKenzie - Directions.stem.mp4",
+  "src_sha": "033576fbdf176936b52b81b74d4d1a01fac7f13bb1b718163739389fbe34a30a",
+  "pcm_sha": "3684a64cad6865f01bdb6d426dd9bf9bf33ab5d7a3e23110c1f36d41bc64d1a8",
+  "frames": 326400
+ }
+]

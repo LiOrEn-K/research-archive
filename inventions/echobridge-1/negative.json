@@ -1,0 +1,42 @@
+{
+  "L3_Archive.dd.bz2.bin": {
+    "sha256": "119b469042d7b71ad1b21dc5a4b6fadd94a111126835c29b7655c7d52018b36a",
+    "rows": [
+      {
+        "footer": 10996382,
+        "repairs": [],
+        "error": "no order-preserving header",
+        "rotation_error": "missing anchor"
+      }
+    ]
+  },
+  "L3_Documents.dd.bz2.bin": {
+    "sha256": "031b082f2ae9c212040e569224399b235ce37a1c746b05a5a4d810529096428e",
+    "rows": [
+      {
+        "footer": 19176387,
+        "repairs": [],
+        "error": "no order-preserving header",
+        "rotation_error": "missing anchor"
+      },
+      {
+        "footer": 24303594,
+        "repairs": [],
+        "error": "no order-preserving header",
+        "rotation_error": "missing anchor"
+      },
+      {
+        "footer": 34548622,
+        "repairs": [],
+        "error": "no order-preserving header",
+        "rotation_error": "missing anchor"
+      },
+      {
+        "footer": 39970271,
+        "repairs": [],
+        "error": "no order-preserving header",
+        "rotation_error": "missing anchor"
+      }
+    ]
+  }
+}

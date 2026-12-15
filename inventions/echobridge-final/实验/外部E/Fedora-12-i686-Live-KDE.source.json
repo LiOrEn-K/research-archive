@@ -1,0 +1,13 @@
+{
+ "image": "Fedora-12-i686-Live-KDE.img",
+ "image_sha256": "ad39e312a513944dc835974b506e1aa5600547f84858d41d794cbf27c1555193",
+ "size": 3221225472,
+ "source": "https://mirror.math.princeton.edu/pub/fedora-archive/fedora/linux/releases/12/Live/i686/Fedora-12-i686-Live-KDE.iso",
+ "official": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/12/Live/i686/Fedora-12-i686-Live-KDE.iso",
+ "archive_sha256": "1bb64a4eedecf4730b47fcbb6c17b49d6deaccf7b00b17dd7b1091af57cf1c1e",
+ "archive_bytes": 714080256,
+ "archive_manifest": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/12/Live/i686/Fedora-12-i686-Live-KDE-CHECKSUM",
+ "squash_path": "LiveOS/squashfs.img",
+ "inner_path": "LiveOS/ext3fs.img",
+ "squash_sha256": "248da38f92aea7d4907e77dec2c65855663f85a85bb8f57260ff22271ad6d47c"
+}

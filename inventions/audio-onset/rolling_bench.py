@@ -1,0 +1,35 @@
+from rolling import *
+def run(f,x,w=4800):
+ y=truth(x,w); n=len(x)+11
+ # Interleave kernels and measure medians, including memory setup, not convolution reference or file decoding.
+ modes=[(str(i),i,128,1) for i in range(23)]+[(str(i)+'s',i,64,1)for i in [1,2,10]]+[(str(i)+'g',i,128,8)for i in [5,6]]
+ z={}
+ for name,m,b,g in modes:
+  a,v=rolling(f,x,m,w,b,g)
+  if not np.array_equal(a,y):raise RuntimeError('mismatch: '+name)
+  z[name]=dict(counts=v.tolist(),ns=[])
+ assert z['0']['counts'][0]==4*n
+ for j in range(5):
+  h=(11*j)%len(modes);order=modes[h:]+modes[:h]
+  for name,m,b,g in (order if j%2==0 else order[::-1]):
+   t=time.perf_counter_ns()
+   a,v=rolling(f,x,m,w,b,g)
+   z[name]['ns'].append(time.perf_counter_ns()-t)
+   if v.tolist()!=z[name]['counts']or not np.array_equal(a,y):raise RuntimeError(name)
+ for k in z:z[k]['median']=statistics.median(z[k]['ns'])
+ return dict(samples=len(x),pcm=hashb(x.tobytes()),windows=4*max(0,n-w)+1,runs=len(y),result=digest(y),modes=z)
+def main():
+ if not __debug__:raise RuntimeError('no -O')
+ cfg=read(D/'freeze.json')
+ for name,dig in cfg['pins'].items():assert hashb((D/name).read_bytes())==dig,name
+ f=loadflow()
+ with Path(sys.argv[2]).open('x',encoding='utf8')as out:
+  for group in ['滑窗留出','节目留出','音频留出']:
+   for r in read(D/(group+'.json')):
+    p=Path(sys.argv[1])/group/r['name']
+    assert hashb(p.read_bytes())==r['sha256']
+    x=mono(p)
+    ans=run(f,x)
+    print(json.dumps(dict(group=group,name=p.name,**ans),ensure_ascii=False),file=out,flush=True)
+    print(group,p.name,ans['windows'],ans['runs'],flush=True)
+if __name__=='__main__':main()

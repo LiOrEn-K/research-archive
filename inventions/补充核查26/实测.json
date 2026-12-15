@@ -1,0 +1,156 @@
+[
+ {
+  "image": "install76.img",
+  "header": 651870208,
+  "last_unavailable": 660119040,
+  "reference_name": "man76.tgz",
+  "same": 1,
+  "exact": 1,
+  "geometry": 16384,
+  "attempted": 16384,
+  "complete": 723,
+  "crc": 1,
+  "hits": [
+   {
+    "cut": 196608,
+    "gap": 16384,
+    "start": 652083200,
+    "missing": 2,
+    "sha": "8084391a6b111038f08ad0bfb81cf91b947ba203bd5fae08bf2215b989486e4b",
+    "decoded": "a50eaddc38e7ce4991af21db49f1c55a9d46c5d384086a95beb1e64f607d9caa"
+   }
+  ]
+ },
+ {
+  "image": "Fedora-11-x86_64-Live-KDE.img",
+  "header": 1987043328,
+  "last_unavailable": 1987763200,
+  "reference_name": "Hash::Util::FieldHash.3pm.gz",
+  "same": 1,
+  "exact": 1,
+  "geometry": 9120,
+  "attempted": 347,
+  "complete": 1,
+  "crc": 1,
+  "hits": [
+   {
+    "cut": 8192,
+    "gap": 708608,
+    "start": 1987760128,
+    "missing": 1,
+    "sha": "723926fccc2b9eff30b30e021a6213aa102ee4f8a8e83c308b2c27a2959a6dcb",
+    "decoded": "8cbd310ac84f54e1d57f8978b2c54f4dd43d614f0e0e6c90a34e5a2f3ea400c1"
+   }
+  ]
+ },
+ {
+  "image": "openSUSE-11.4-KDE-LiveCD-x86_64.img",
+  "header": 1539411968,
+  "last_unavailable": 1540146688,
+  "reference_name": "20x20ko.pcf.gz",
+  "same": 1,
+  "exact": 1,
+  "geometry": 9376,
+  "attempted": 9376,
+  "complete": 387,
+  "crc": 1,
+  "hits": [
+   {
+    "cut": 49152,
+    "gap": 4096,
+    "start": 1539465216,
+    "missing": 3,
+    "sha": "ae4f9b8807bee100ad02830e07eed83f6520fe266f470a9f68a529712193de69",
+    "decoded": "21365f9fff1f44263244db4b482e748b5d57c98368e2877dbe86b16cf2f486fc"
+   }
+  ]
+ },
+ {
+  "image": "openSUSE-12.2-KDE-LiveCD-x86_64.img",
+  "header": 579264512,
+  "last_unavailable": 580082688,
+  "reference_name": "unifont.pcf.gz",
+  "same": 1,
+  "exact": 1,
+  "geometry": 10656,
+  "attempted": 10656,
+  "complete": 467,
+  "crc": 1,
+  "hits": [
+   {
+    "cut": 49152,
+    "gap": 4096,
+    "start": 579317760,
+    "missing": 1,
+    "sha": "c73b0b26c507f864ed1fcaaca53209a4496e2885199bc0dbbf73142ad41b3eb2",
+    "decoded": "f8699ed2a2f4bb036461e739bf9ef391db0e3294e18c75f38760d3ec615bb599"
+   }
+  ]
+ },
+ {
+  "image": "openSUSE-12.2-KDE-LiveCD-x86_64.img",
+  "header": 552701952,
+  "last_unavailable": 553436672,
+  "reference_name": "20x20ko.pcf.gz",
+  "same": 1,
+  "exact": 1,
+  "geometry": 9376,
+  "attempted": 9376,
+  "complete": 387,
+  "crc": 1,
+  "hits": [
+   {
+    "cut": 49152,
+    "gap": 4096,
+    "start": 552755200,
+    "missing": 3,
+    "sha": "6ff7e4ad5dda9b25039743a3a9900db03cd19b1df5b04bc69806642790100627",
+    "decoded": "21365f9fff1f44263244db4b482e748b5d57c98368e2877dbe86b16cf2f486fc"
+   }
+  ]
+ },
+ {
+  "image": "Fedora-11-i686-Live-KDE.img",
+  "header": 2086531072,
+  "last_unavailable": 2086604800,
+  "reference_name": "Infotec-IS_2018D_PXL.ppd.gz",
+  "same": 1,
+  "exact": 1,
+  "geometry": 153,
+  "attempted": 17,
+  "complete": 1,
+  "crc": 1,
+  "hits": [
+   {
+    "cut": 4096,
+    "gap": 69632,
+    "start": 2086604800,
+    "missing": 1,
+    "sha": "1d9657302033a21d2939903385922f9facc2cdb969dafb4e14b3f862f7343f57",
+    "decoded": "fb5f3a09acf628800aca2817e61753bbdbdf47b1d60f14adf1faf8823750cd60"
+   }
+  ]
+ },
+ {
+  "image": "Fedora-11-i686-Live-KDE.img",
+  "header": 2084691968,
+  "last_unavailable": 2084808192,
+  "reference_name": "Infotec-MP_2550_PS.ppd.gz",
+  "same": 1,
+  "exact": 1,
+  "geometry": 378,
+  "attempted": 378,
+  "complete": 377,
+  "crc": 1,
+  "hits": [
+   {
+    "cut": 8192,
+    "gap": 102400,
+    "start": 2084802560,
+    "missing": 1,
+    "sha": "0c7f14ad78b3c082cb8cc8dff9a63a7185c5c05321aec73005869c81385df117",
+    "decoded": "5764b997546f29994586a8843060bcc414d2e5964d52189bcf9014c185b27dab"
+   }
+  ]
+ }
+]

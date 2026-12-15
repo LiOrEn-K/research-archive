@@ -1,0 +1,151 @@
+{
+ "image": "seed.dat",
+ "method": "pool",
+ "mode": 3,
+ "sec": 0.09765319991856813,
+ "anchor_sec": 0.00021929992362856865,
+ "found": [
+  {
+   "footer": 421250716,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "start": 421240832,
+   "n": 3,
+   "sha": "3319cd7198df75731a71ea6b3063bbbbd3ff7bdac3986df037ea4c6cd746dc05",
+   "size": 9906,
+   "runs": [
+    [
+     421240832,
+     9906
+    ]
+   ]
+  },
+  {
+   "footer": 1846012624,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "start": 1846009856,
+   "n": 3,
+   "sha": "250d494ee63e3dcb0b52d58728ac444c3295c63aba8bc4a071fd3999562d0791",
+   "size": 2790,
+   "runs": [
+    [
+     1846009856,
+     2790
+    ]
+   ]
+  },
+  {
+   "footer": 2101812761,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "start": 2101809152,
+   "n": 3,
+   "sha": "ed517ba21db3da486286da4621d3e212e77c6197639540e15d5dc52eba289331",
+   "size": 3631,
+   "runs": [
+    [
+     2101809152,
+     3631
+    ]
+   ]
+  },
+  {
+   "footer": 2211887761,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "start": 2211885056,
+   "n": 3,
+   "sha": "3cac419e76f1637612553404ca1e81c52617a69d2a2663d78c7dff706838059c",
+   "size": 2727,
+   "runs": [
+    [
+     2211885056,
+     2727
+    ]
+   ]
+  },
+  {
+   "footer": 2839476896,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "start": 2839474176,
+   "n": 3,
+   "sha": "06fde3f7fced392e4abbaac2061c2c1c948c4bb5f88036f05cf97216ad49b346",
+   "size": 2742,
+   "runs": [
+    [
+     2839474176,
+     2742
+    ]
+   ]
+  },
+  {
+   "footer": 15269645013,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "start": 15269642240,
+   "n": 3,
+   "sha": "ece3f02b4bab8a27fe880964a4a67ef68d3259ac3e89bc4decafd325c21ddabf",
+   "size": 2795,
+   "runs": [
+    [
+     15269642240,
+     2795
+    ]
+   ]
+  },
+  {
+   "footer": 1296557250,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unanchored header"
+  },
+  {
+   "footer": 13003511253,
+   "changes": 1,
+   "adjusted": [],
+   "dup_keys": 0,
+   "start": 1866731520,
+   "n": 3,
+   "at": [
+    917,
+    1866732437,
+    55,
+    8,
+    65848,
+    70872,
+    1298222230,
+    11136712704
+   ],
+   "error": "pool budget"
+  },
+  {
+   "footer": 16831665622,
+   "changes": 1,
+   "adjusted": [],
+   "dup_keys": 0,
+   "start": 2172211200,
+   "n": 3,
+   "at": [
+    918,
+    2172212118,
+    55,
+    8,
+    65848,
+    70872,
+    1438793494,
+    14659387392
+   ],
+   "error": "pool budget"
+  }
+ ],
+ "graph": []
+}

@@ -1,0 +1,7 @@
+{
+  "image": "install79.img",
+  "sha256": "210b4a4ef8966960b0dc2a08eb3c7d1fc20088902968d3e9b5fe7d17a18634f5",
+  "base": "https://cdn.openbsd.org/pub/OpenBSD/7.9/amd64/",
+  "arch": "amd64",
+  "version": "7.9"
+}

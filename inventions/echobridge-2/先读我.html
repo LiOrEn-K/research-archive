@@ -1,0 +1,249 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>回声桥二期 · 实验与专利分析</title><style>
+*{box-sizing:border-box}
+body{background:#eef3f4;color:#172f41;font:16px/1.84 "Microsoft YaHei UI",sans-serif;margin:0}
+main{max-width:1030px;background:white;margin:30px auto;padding:5% 6%;border-top:7px solid #086c6d}
+header,nav{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;font-weight:600;color:#126361;font-size:.88rem;letter-spacing:.05em}
+nav{justify-content:flex-start;font-size:.97rem;margin:24px 0 16px;border-block:1px solid #d8e4e7;padding:10px 0}
+h1{font-size:clamp(1.5rem,3.6vw,2rem);margin-top:1.1em;line-height:1.45}
+h2{font-size:1.3rem;margin-top:2em;padding-top:14px;border-top:1px solid #c4d4d8}h3{font-size:1.12rem;color:#0f625e}
+a{color:#046d6e;text-underline-offset:3px}p,li,td{overflow-wrap:anywhere}
+li{padding-bottom:8px}strong{color:#102f43}
+table{font-size:.94rem;width:100%;border-collapse:collapse;line-height:1.7}
+th{text-align:left;background:#def0ec;color:#13534e}td,th{border-bottom:1px solid #cfdadd;padding:10px 12px;vertical-align:top}
+tr:nth-child(even){background:#f7fafb}tr{break-inside:avoid}
+code,pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf3f6;border-radius:4px;font:.93rem/1.65 Consolas,monospace}
+pre{padding:14px}code{padding:2px 5px}
+h1+p{background:#fff7e7;border-left:3px solid #c68131;padding:12px 18px}
+section+section{margin-top:66px;padding-top:28px;border-top:3px solid #0b716a}
+@media(max-width:600px){main{margin:0;padding:6%}table{font-size:.78rem}td,th{padding:5px}}
+@media print{body{font-size:10pt;background:white}main{margin:0;padding:0;border:none}section+section{break-before:page;margin:0;border:none}table,code,pre{font-size:9pt}h1,h2,h3{break-after:avoid} @page{size:A4;margin:16mm}}
+</style></head><body><main><header><span>回声桥　/　数据恢复研究</span><span>2026.12.14</span></header><nav><a href="#result">二期研究报告</a><a href="#patent">专利要点与反证</a><a href="#test">复现实验</a></nav><section id="result"><h1>回声桥二期：两处断口之间没有块头时，怎样恢复压缩文件？</h1>
+<p><strong>研究决定：保留同块断口求解器和跨码表修复，收窄专利主张。</strong> 本轮最可靠的进展是少做了大量完整解压，并修复了第二处断口切开编码表时的一类漏解。广义的“双断口修复”已有公开实现。现有比较也不支持把整套程序的进步都归给新算法。</p>
+<h2>一、实际多恢复了多少文件？</h2>
+<p>把一份 ZIP 格式的文件分三次写入 FAT16 镜像。每次暂停时先写别的文件，再继续写原文件。这样，读取首尾之间的连续空间会多读两段数据。恢复程序只得到镜像字节，不读取原件或簇链作为答案。成功要求只有一个完整归档返回，而且与写入前的文件逐字节相同。</p>
+<table>
+<thead>
+<tr>
+  <th>对照条件</th>
+  <th style="text-align:right">旧版</th>
+  <th style="text-align:right">二期</th>
+  <th>怎样理解</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>开发组，12 个文件各两种布局</td>
+  <td style="text-align:right">6/24</td>
+  <td style="text-align:right">24/24</td>
+  <td>开发中看过结果，用于改错</td>
+</tr>
+<tr>
+  <td>预留组，6 个文件各两种布局</td>
+  <td style="text-align:right">7/12</td>
+  <td style="text-align:right">12/12</td>
+  <td>首次运行前已确定样本、布局和当时的程序版本</td>
+</tr>
+<tr>
+  <td>整张镜像，共 18 个发行包</td>
+  <td style="text-align:right">13/36</td>
+  <td style="text-align:right">36/36</td>
+  <td>包含文件系统参数识别、格式适配、搜索与回退</td>
+</tr>
+<tr>
+  <td>同成员双断口，固定 512 字节网格</td>
+  <td style="text-align:right">11/34</td>
+  <td style="text-align:right">32/34</td>
+  <td>已给出压缩成员边界、总多余长度、校验值和原输出长度</td>
+</tr>
+<tr>
+  <td>同成员双断口，固定 2,048 字节簇网格</td>
+  <td style="text-align:right">33/34</td>
+  <td style="text-align:right">34/34</td>
+  <td>使用相同的存储布局信息，二期多恢复 1 个</td>
+</tr>
+</tbody>
+</table>
+<p><strong>上表各行不能相加。</strong> 两个 platformdirs 布局中，写入暂停发生在同一个成员内，但操作系统实际分配的簇跳转跨到了下一成员。这两次用两个单断口修复解决。因此，同成员双断口比较只有 34 个。旧版按固定扇区搜索；二期从引导扇区识别每簇 2,048 字节及数据区起点，缩小了搜索范围。相同簇网格下，新增的一个成功案例是 Pygments 开发组，不是预留组。</p>
+<p>实验使用 <a href="https://pypi.org/">PyPI 发布包</a>和 <a href="https://pypi.org/project/pyfatfs/1.1.0/">PyFatFS</a> 写成的 32 MiB 文件系统镜像。两种布局分别在最大合格压缩成员的 16% / 63%、32% / 76% 附近暂停。第一轮用该成员字节循环填充杂入文件，可能使内容过于相似。复验改用另一份 botocore 发布包的真实字节，旧版恢复 15/36，二期 36/36。清空数据区之前的引导区、分配表和根目录后，二期仍恢复 36/36；此时保留了物理对齐，并允许程序尝试 2,048 字节对齐假设。这些是同一批布局的复测，不代表更多事故。</p>
+<h2>二、这次解决了两个具体难点</h2>
+<h3>两个断口落在同一个编码块里</h3>
+<p>旧版主要靠中间完整的块头来对齐。两处断口太近时，中间根本没有块头。二期沿扇区或簇的边界追踪解压进度，把“下一条指令从哪个比特开始”和“此前产生的内容是什么”分开处理。</p>
+<p>两个候选接法走到同一条指令时，可以共用后续指令的解析，却不能随便丢弃其中一种接法。因为后面的复制指令可能读到不同的历史数据。程序给每条可能的历史保留来源位置和输出长度；走过一格后，统一调整长度，排除历史不足或已经超长的候选。第二个断口确定后，从右侧推回所需长度，再查找所有符合条件的来源。</p>
+<p><strong>反例可以在家重现。</strong> 三种接法的第一切点分别为 64、128、192，第二切点同为 256。它们走到相同的比特位置，已输出长度也都是 255 字节，最终 CRC 却分别为 a3649437、45a6f9af、963c0497。只有中间一条正确。单凭“汇合了”就保留最早或最晚一条都会丢掉答案。这是构造的算法反例，见 demo.py。</p>
+<h3>第二个断口切开了下一块的编码表</h3>
+<p>Pygments 的失败样本中，第二切点为第 27,502 字节，恰好落在约第 27,437 至 27,521 字节之间的动态码表头内。旧版要求先看见完整表头，因而没有生成正确候选。</p>
+<p>二期只临时拼回表头涉及的短字节段，验证该表能否解释后面的指令，并倒推左侧需要多少输出。匹配后才解压整个候选。程序最终找到切点 7,022 和 27,502，首段多余长度为 276,480 字节。另一个 pypdf 案例属于搜索预算耗尽，改用簇网格后恢复，不是码表修复的成果。</p>
+<h2>三、速度收益来自哪里？</h2>
+<p>在 34 个同成员实例中，22 个适合同一编码块内部搜索，另 12 个由跨块模块找回。旧版对前 22 个都能穷举成功，所以这组只比较工作量与时间。</p>
+<table>
+<thead>
+<tr>
+  <th>同一批 22 个实例，2,048 字节网格</th>
+  <th style="text-align:right">旧版全网格</th>
+  <th style="text-align:right">二期同块分支</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>完整解压调用合计</td>
+  <td style="text-align:right">280,917</td>
+  <td style="text-align:right">34</td>
+</tr>
+<tr>
+  <td>每例三次，先取各例中位数，再跨例取中位数</td>
+  <td style="text-align:right">50.691 毫秒</td>
+  <td style="text-align:right">9.106 毫秒</td>
+</tr>
+<tr>
+  <td>换用另一发行包字节填充，每例一次，中位数</td>
+  <td style="text-align:right">43.686 毫秒</td>
+  <td style="text-align:right">9.109 毫秒</td>
+</tr>
+</tbody>
+</table>
+<p>前一轮配对中二期 22/22 更快，换填充后为 20/22。这里记录 C++ 内核时间，排除了 Python 调用与整张镜像扫描。<strong>新版只查同块路径，旧版枚举完整网格，两者对其他可能解的覆盖并不相同。</strong> 速度不能外推到所有文件，更不能据此声称优于商业恢复产品。</p>
+<p>还做了两个拆分试验。对这些同块样本使用 512 字节网格时，复用格内解析把解码操作从 294,784,400 次减至 92,004,855 次；22 例中启用缓存均更快。合并同位置来源把右侧查询从 4,466,621 次降到 420,866 次，但只在 8/22 例中更快。维护索引本身要花时间，查询少不等于总耗时一定短。</p>
+<p>独立编写的另一个基准按解压失败位置优先尝试接缝，只寻找第一个正确候选，单例预算 500 毫秒。512 字节网格上 15/34 找回正确内容，其余 19 例超时。两个例子中它恢复了正确字节，却没有找回原先的物理切点。这说明恢复原件与证明原始位置是两个问题。</p>
+<h2>四、第三方镜像与独立复验</h2>
+<table>
+<thead>
+<tr>
+  <th>证据</th>
+  <th>验证结果</th>
+  <th>不能据此推断的内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://github.com/dfrws/dfrws2006-challenge">DFRWS 2006 官方挑战</a></td>
+  <td>从 49,999,872 字节原始镜像扫描，旧版 0/3，二期 3/3，与另一份公开答案包逐字节一致</td>
+  <td>1 个连续、2 个单断口。改进来自支持 12 个后置数据描述符，不是三次双断口成功</td>
+</tr>
+<tr>
+  <td><a href="https://cfreds-archive.nist.gov/FileCarving/index.html">NIST CFReDS</a></td>
+  <td>原 8 张镜像的 27 个 ZIP 类实例仍与 6 份原件一致；L3 缺片镜像的 5 个目录尾没有产生完整候选</td>
+  <td>属于旧样本回归，不能算新增盲测</td>
+</tr>
+<tr>
+  <td>独立同块穷举</td>
+  <td>349 例，154,400 组三元组。普通模式核对位置集合，归并模式核对内容与位置数量</td>
+  <td>人工构造的边界检验，不是用户故障率</td>
+</tr>
+<tr>
+  <td>独立跨表头穷举</td>
+  <td>230 例动态头和 90 例含固定中间块的测试，共 401,664 组，按相应分支核对通过</td>
+  <td>不是所有复杂块序列都受支持</td>
+</tr>
+</tbody>
+</table>
+<p>重复数据曾让旧实现因验证量过大而中止。修订版先用实际字节确认相邻位置的等价性。一份压力样本有 305,371 种等价接法，只需完整解压一次。另一份样本有 23 个通过校验的位置，却对应两种数据。程序按字节比较不同代表，不以代表个数判断内容是否唯一。</p>
+<h2>五、专利判断</h2>
+<p><strong>不宜主张“首创 ZIP 双断口修复”。</strong> <a href="https://github.com/nolaforensix/scalpel3-release/blob/a49adf848c9fea723db0d46492a49c57e18dddea/src/zip.h#L10799-L10843">Scalpel3 3.58.0 的双段恢复代码</a>已经用解压进展挑选双段候选。本轮对照了源代码，未实测该产品的速度。</p>
+<p>更值得研究的是：在没有完整中间块头时，如何让多个接法共用压缩指令的计算，同时保留可能产生不同输出的历史，最后借第二个切口反查来源。更近的前案、组合风险和可撰写的技术特征见《专利要点与反证》。公开材料仍有组合解释空间，本轮结论是具备进一步论证价值，而非已经确认专利创造性。</p>
+<h2>六、家庭复验与边界</h2>
+<p>整个压缩包解压后双击“双击复验.cmd”。默认离线复验三份从受控镜像截取的完整跨度，写出三个与官方摘要一致的 ZIP 格式发布包副本。无需安装这些发布包。运行环境、逐项结果和原始数据获取命令见《复现实验》。</p>
+<p>当前不覆盖已经丢失、被覆盖的字节，也不承诺支持任意乱序、加密或 ZIP64。两个断点都打断码表、目录本身破碎和预算超限仍可能无结果。固定 512 字节网格下，pypdf 和 python-dateutil 各有一例超过支点预算。程序在某个分支找到一种通过校验的内容后即可返回，不证明全局唯一。自选输入默认只列候选，另存须匹配独立提供的原件 SHA-256。</p>
+</section><section id="patent"><h1>专利要点与反证</h1>
+<p><strong>技术交底工作稿｜2026 年 12 月 14 日</strong></p>
+<p>拟定名称：一种基于解码历史分离的压缩数据双断口恢复方法。</p>
+<h2>可实施的技术方案</h2>
+<p>输入为包含两段外来字节的 DEFLATE 成员 A，已知预期压缩长度 L、解压长度 N、校验值、网格间距及相位。观察跨度 M 给出总外来量 G=M−L。切点 a、b 以原始压缩流为坐标，0≤a&lt;b≤L；首段外来长度为 x，0&lt;x&lt;G。要找的字节串为：</p>
+<p><code>A[:a] + A[a+x:b+x] + A[b+G:]</code></p>
+<ol>
+<li>在固定或动态 Huffman 码表有效的数据区中，读取第一接缝左右的位串，重建可能跨缝的压缩指令。用已解析前缀的输出长度检查复制距离是否合法。</li>
+<li>在当前码表及网格不变时，按物理起始位缓存至下一网格线的转移。记录跨线指令已占的位数 r、格内新增输出量 Δ 和入口所需的最小历史长度 H。H 取各复制指令的距离减去其前面已经产生的格内字节数的最大值，下限为零。单条长度距离指令最多占 48 位，支持的网格间距至少 64 字节，故同一网格线至多穿过一条指令。见 seam.cpp:63。</li>
+<li>在同一首段长度假设 x 下，把到达同一网格线且 r 一致的候选放入同一组。按已输出长度 k 建立索引，<strong>每个 k 保存全部仍可能成立的首切点 a</strong>。通过筛选 H≤k≤N−Δ 后，将组偏移整体增加 Δ，而非逐个改写字典。合并不同组时校正偏移。保留的是回放来源，不是完整的解压字典副本。见 seam.cpp:8、seam.cpp:114。</li>
+<li>第二接缝物理位置为 y=b+x。将右侧跳过剩余外来量 G−x 后的位置映射到去掉总偏移的尾流，位置为 y−x。重建跨第二缝的指令，倒推相接时要求的输出长度 K。按 K 与组偏移的差值查询全部首切点；不能仅按码位或长度任取一个来源。</li>
+<li>对命中的来源重新拼接，使用独立解压器检查流结束、压缩输入恰好耗尽、输出长度和 CRC。对疑似相同的结果核对恢复字节。程序只输出归档副本，不修改源镜像。见 seam.cpp:47、recover.py:37。</li>
+</ol>
+<p><strong>为什么保留来源是必要的？</strong> 在复验包的固定码反例中，三个前缀到达相同物理位点、相同 r 和相同 k。符号解析状态相同，历史内容却不同，只有第二条通过最终校验。不同前缀的内容还可能被后续回溯指令多次复制。只保留一个前缀会漏掉唯一正确的文件。</p>
+<h2>建议讨论的权利要求</h2>
+<p><strong>独立方法权利要求草案。</strong> 一种压缩成员碎片恢复方法，其特征在于：根据存储镜像中的成员物理跨度与目录中记载的压缩长度确定两段外来数据的总长度；针对所述总长度的候选分配，在第一接缝与第二接缝位于同一有效前缀码表的数据区时，重建第一接缝处的跨缝指令；按物理位位置获取至下一存储网格边界的解码转移信息，所述信息包括跨界位数、输出增量和入口历史长度下界；对到达同一网格边界且跨界位数相同的候选共享所述转移，并在以输出长度为键的多值索引内保留各第一接缝来源；依据所述历史长度下界、预期解压长度和输出增量裁剪所述索引并更新组偏移；根据第二接缝左右位串重建第二接缝指令，由剩余压缩序列的输出长度反推所需的接入输出坐标，据此在所述多值索引内反查第一接缝来源；对反查得到的接缝组合重建压缩成员并执行流结束、输入长度、解压长度及校验值验证。</p>
+<p><strong>从属要点。</strong> 可进一步限定多种首段长度之间按码表及物理位位置共用转移；按相邻区间实际字节相等建立左右位置等价类；在等价类内保存通过位置数量，仅对代表位置解压。两种等价类也可能恢复出同一内容，仍需按字节核对。存储块矩形分解及跨动态码表头修复属于不同执行条件，不宜把互斥前提一并塞进主权项。</p>
+<h2>最强反驳与检索记录</h2>
+<table>
+<thead>
+<tr>
+  <th>公开资料</th>
+  <th>审查员可能引用的内容</th>
+  <th>尚需解释的区别</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://patents.google.com/patent/CN110175087B/zh">CN110175087B</a>、<a href="https://patents.google.com/patent/CN122309215B/zh">CN122309215B</a></td>
+  <td>簇边界试拼、CRC、解压状态及位级衔接</td>
+  <td>同一码表内两个未知切口的来源保留及长度查询</td>
+</tr>
+<tr>
+  <td><a href="https://github.com/nolaforensix/scalpel3-release/blob/a49adf848c9fea723db0d46492a49c57e18dddea/src/zip.h#L10799-L10843">Scalpel3 的双段搜索</a></td>
+  <td>按解压进展选择双段候选并完整验证</td>
+  <td>不以解压进展排名代替全部仍可行的前缀来源</td>
+</tr>
+<tr>
+  <td><a href="https://patents.google.com/patent/US20230403028A1/en">US20230403028A1</a>、<a href="https://patents.google.com/patent/US20260202964A1/en">US20260202964A1</a></td>
+  <td>定长分格、残位传递、多解码路径汇合</td>
+  <td>汇合后保留具有不同字典的前缀及其重放地址</td>
+</tr>
+<tr>
+  <td><a href="https://github.com/Crazykimwipe/deflate-exact-recovery/blob/8ea6330e0050fa19d2a184c784d7adc74f685380/erasure/recover.py#L55-L89">deflate-exact-recovery</a>、<a href="https://github.com/Crazykimwipe/zipcert/blob/d11a20de732683c6262758f4781e726ff333186b/src/zipcert/exhaustive.py#L3-L16">zipcert</a></td>
+  <td>相位复用、剩余长度、最低历史及仿射 CRC</td>
+  <td>在两段未知外来长度分配下，跨物理网格传递带来源的长度索引</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/1901.00718">Mergeable Dictionaries With Shifts</a></td>
+  <td>按键合并和整批位移</td>
+  <td>通用数据结构不是独立创新点，需证明与位流恢复的技术关联</td>
+</tr>
+</tbody>
+</table>
+<p>主要检索词包括“压缩碎片重组、双断口、位级衔接、码表恢复”、DEFLATE reassembly、ZIP two runs、Huffman convergence、CRC meet in the middle、mergeable dictionaries with shifts。范围为可访问的中外专利公开文本、论文、公开代码及其引用，不是完整商业数据库查新。</p>
+<p><strong>把自己放在审查员的位置。</strong> 已知双段搜索提供了任务动机；已知多相位解码和剩余长度递推提供了筛选手段；已知索引合并提供了实现方式。审查员可能认为，本领域技术人员有动机直接组合这些技术。三路径反例证明不能直接丢失来源，但没有证明只有当前做法才能避免漏解。缓存降低了格内解码工作量，索引合并未稳定缩短时间。主张应聚焦具体压缩数据恢复过程中如何保留候选完整性，不能只写“速度更快”。</p>
+<p>判断依据为<a href="https://www.cnipa.gov.cn/art/2020/11/23/art_524_171347.html">中国专利法第二十二条</a>及<a href="https://www.cnipa.gov.cn/art/2025/11/14/art_99_202568.html">国家知识产权局第 84 号令关于创造性整体评价的修改</a>。当前证据适合作为技术交底和反证清单，不足以断言授权。尚未提交申请。</p>
+</section><section id="test"><h1>回声桥二期复现实验</h1>
+<h2>家庭版：离线</h2>
+<p>解压整个压缩包，在 Windows x64 上双击“双击复验.cmd”。本机已用 Python 3.12.10 验证。默认演示只用标准库和包内程序，无需联网、安装软件包或改动磁盘分区。三个案例是从 FAT16 写入实验中完整截取的损坏跨度，不含原件和分配表。程序从 ZIP 目录推算多余长度，完成搜索后才加载 demo_scores.json 比对。</p>
+<ul>
+<li>click 与 pytz 测同一编码块内的两处断口；pygments 测第二处断口切入码表头。</li>
+<li>“复验结果”中的三个 ZIP 是恢复出的 Python 发行包原字节副本，便于核对，无需安装或运行。原发行包地址、摘要见 sources.json；相应许可见 samples。</li>
+<li>另演示同位不同来源、重复数据归并、CRC 碰撞和固定码中间块。遇到复验输出同名且内容不同的文件，程序停止而不覆盖。</li>
+</ul>
+<h2>复查自己的镜像副本</h2>
+<p>在解压后的目录打开 PowerShell。第一条运行演示，第二条只读列出候选。将第二条命令中的相对路径换成自己的镜像文件路径即可检测。输入长度上限 100,000,000 字节，含解压后的 .bz2 镜像；成员原压缩长度限 2,000,000 字节，解压长度限 5,000,000 字节。</p>
+<pre><code class="language-powershell">py -3.12 -I -B -X utf8 demo.py
+py -3.12 -B recover.py samples/click.part
+py -3.12 -B statistics_report.py
+</code></pre>
+<p>只有提供独立的原件摘要才会写出用户指定案例的恢复副本。验证内置样本可用以下命令：</p>
+<pre><code class="language-powershell">$hash = (Get-Content -Raw demo_scores.json | ConvertFrom-Json | Where-Object file -eq 'click.part').exact_hash
+py -3.12 -B recover.py samples/click.part --sha256 $hash
+</code></pre>
+<p>报告中的切口从压缩成员第 0 字节开始。scope 表示搜索范围，hits 是 [第一切点、第一段外来长度、第二切点]。模式 3 可以用一个位置代表一组字节相同的接法；placements 是该分支核对通过的位置总数，代表数量不一定等于文件种数。预算耗尽不等于无解。</p>
+<h2>从公开来源重跑</h2>
+<p>以下步骤可选。使用新的输出文件名，脚本拒绝覆盖已有结果。下载的文件只按字节读取。DFRWS 镜像与答案包合计约 79 MB，发布包另计。</p>
+<pre><code class="language-powershell">py -3.12 -B dfrws.py dfrws_data my_field.json --download
+py -3.12 -B fetch.py wheels
+py -3.12 -m venv .fatlab
+.\.fatlab\Scripts\python.exe -m pip install pyfatfs==1.1.0 &quot;setuptools&lt;81&quot;
+.\.fatlab\Scripts\python.exe -B replay.py wheels study my_study.json --full
+.\.fatlab\Scripts\python.exe -B replay.py wheels reserved my_reserved.json --full
+.\.fatlab\Scripts\python.exe -B robust.py wheels my_robust.json
+</code></pre>
+<p>fetch.py 从 PyPI 读取指定版本元数据，检查所选发布件 SHA-256。replay.py 另按包内原始来源索引验证。若上游发行状态或文件改变，以原始索引记录为准，不能把下载失败记为算法失败。robust.py 对照包内 study.json 和 reserved.json 的输入记录与簇链，为换填充实验另下载已固定摘要的 botocore 文件。镜像写入时间戳会改变，核对恢复结果与簇跳转，不要求重建整张镜像的摘要不变。</p>
+<p>DFRWS 脚本可直接使用本机的 dfrws06test.bin 和 dfrws06answers.bin，放入 dfrws_data 后去掉 --download 即可。前者包含原始镜像，后者仅在预测后验证。外部下载地址可用性随时间变化。来源：<a href="https://github.com/dfrws/dfrws2006-challenge">DFRWS 官方仓库</a>。</p>
+<h2>数据口径和文件</h2>
+<ul>
+<li>protocol.json：首次测评前确定的 18 个项目、两个布局和评分方法。study.json 记录开发组定版复测，reserved.json 记录预留组首测，二者均包含新旧程序和不同粒度对照。项目版本未参加本轮新求解器的早期开发不代表历史上从未接触过该项目。</li>
+<li>controls 中 old 为旧版双断口内核，new 为同块分支模式 3，joined 为跨块分支，system 为同一网格的组合程序，baseline 为独立编写的首命中对照。merged 为同块模式 0；nomerge 取消合并，nocache 只取消格间转移缓存，保留尾部缓存。单独分支不适用于其他类型时，不把空结果当作完整程序失败。</li>
+<li>robust.json：定稿回归、不同填充、清空文件系统前缀和配对计时。field.json：新增外部镜像。validation 目录：独立的人工边界检验明细、NIST 回归和首次预留测评前的摘要。冻结版本与定稿之间，恢复程序增加 fixed 后备分支，复验脚本增加外部填充参数；对 36 个原布局均已重新运行。</li>
+<li>全网格、按预算中止的首命中算法和受限搜索具有不同停止条件。含超时的工作量不能用来推算完整穷举速度。每个项目重复两个布局，不能按 36 起独立事故估计成功概率。</li>
+</ul>
+<h2>从源码编译</h2>
+<p>已附 Windows x64 二进制。可在工作副本内用 MSYS2 MinGW-w64 GCC 16.1.0、C++17 与静态 zlib 重建。bridge.cpp 为底层解析模块，duo.cpp 加入编译保护以便 seam.cpp 复用，旧版对照采用原版二进制。</p>
+<pre><code class="language-powershell">foreach ($n in 'checkpoint','duo','seam','joined','fixed','baseline') {
+    g++ -std=c++17 -O3 -static -Wall -Wextra &quot;$n.cpp&quot; -o &quot;$n.exe&quot; -lz
+    if ($LASTEXITCODE -ne 0) { throw $n }
+}
+py -3.12 -I -B -X utf8 demo.py
+</code></pre>
+</section></main></body></html>

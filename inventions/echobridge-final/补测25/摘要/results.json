@@ -1,0 +1,291 @@
+{
+ "groups": [
+  {
+   "slot": "fed2212",
+   "size_matches": [
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "crc_matches": []
+  },
+  {
+   "slot": "fed2234",
+   "size_matches": [
+    6,
+    0,
+    0,
+    0,
+    0
+   ],
+   "crc_matches": []
+  },
+  {
+   "slot": "fed2265",
+   "size_matches": [
+    98,
+    0,
+    0,
+    0,
+    0
+   ],
+   "crc_matches": []
+  },
+  {
+   "slot": "fed2267",
+   "size_matches": [
+    42,
+    1,
+    0,
+    0,
+    0
+   ],
+   "crc_matches": []
+  },
+  {
+   "slot": "fed2277",
+   "size_matches": [
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "crc_matches": []
+  },
+  {
+   "slot": "fed2285",
+   "size_matches": [
+    22,
+    0,
+    0,
+    0,
+    0
+   ],
+   "crc_matches": []
+  },
+  {
+   "slot": "fed2295",
+   "size_matches": [
+    117,
+    0,
+    0,
+    0,
+    0
+   ],
+   "crc_matches": []
+  },
+  {
+   "slot": "fed2350",
+   "size_matches": [
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "crc_matches": []
+  },
+  {
+   "slot": "fed2367",
+   "size_matches": [
+    36,
+    1,
+    1,
+    1,
+    1
+   ],
+   "crc_matches": [
+    34
+   ]
+  },
+  {
+   "slot": "fed2430",
+   "size_matches": [
+    44,
+    0,
+    0,
+    0,
+    0
+   ],
+   "crc_matches": []
+  },
+  {
+   "slot": "f120",
+   "size_matches": [
+    14237,
+    46,
+    1,
+    1,
+    1
+   ],
+   "crc_matches": [
+    2028
+   ]
+  },
+  {
+   "slot": "f1212",
+   "size_matches": [
+    185,
+    1,
+    0,
+    0,
+    0
+   ],
+   "crc_matches": []
+  },
+  {
+   "slot": "f1220",
+   "size_matches": [
+    20,
+    0,
+    0,
+    0,
+    0
+   ],
+   "crc_matches": []
+  },
+  {
+   "slot": "f1253",
+   "size_matches": [
+    36,
+    0,
+    0,
+    0,
+    0
+   ],
+   "crc_matches": []
+  },
+  {
+   "slot": "f1267",
+   "size_matches": [
+    30,
+    0,
+    0,
+    0,
+    0
+   ],
+   "crc_matches": []
+  },
+  {
+   "slot": "f1271",
+   "size_matches": [
+    128,
+    1,
+    0,
+    0,
+    0
+   ],
+   "crc_matches": []
+  },
+  {
+   "slot": "deb77",
+   "size_matches": [
+    165191,
+    1465,
+    366,
+    2,
+    1
+   ],
+   "crc_matches": [
+    1348
+   ]
+  }
+ ],
+ "total": {
+  "fed": {
+   "after_size": [
+    375,
+    2,
+    1,
+    1,
+    1
+   ],
+   "after_crc": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "suffix_bytes": [
+    606258649,
+    3163159,
+    2814236,
+    2814236,
+    2814236
+   ]
+  },
+  "all": {
+   "after_size": [
+    180202,
+    1515,
+    368,
+    4,
+    3
+   ],
+   "after_crc": [
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "suffix_bytes": [
+    635760871561,
+    5077683134,
+    1196399593,
+    16163809,
+    12921403
+   ]
+  },
+  "f12": {
+   "after_size": [
+    14636,
+    48,
+    1,
+    1,
+    1
+   ],
+   "after_crc": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "suffix_bytes": [
+    99538323366,
+    324395185,
+    6864761,
+    6864761,
+    6864761
+   ]
+  },
+  "deb": {
+   "after_size": [
+    165191,
+    1465,
+    366,
+    2,
+    1
+   ],
+   "after_crc": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "suffix_bytes": [
+    535616289546,
+    4750124790,
+    1186720596,
+    6484812,
+    3242406
+   ]
+  }
+ }
+}

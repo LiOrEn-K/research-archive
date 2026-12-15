@@ -1,0 +1,1496 @@
+[
+ {
+  "file": "arc7.zip.bin",
+  "schedule": [
+   14,
+   61,
+   93003,
+   171035
+  ],
+  "member": "100_0221.JPG",
+  "image_sha256": "cb9dc06f04645515dfa07e142dfb1e842d08f550bedf62c7e47f40c5965046a8",
+  "cluster": 2048,
+  "jumps": [
+   [
+    45,
+    46,
+    93
+   ],
+   [
+    192,
+    239,
+    324
+   ]
+  ],
+  "ms": 177.71129996981472,
+  "exact": true,
+  "candidates": [
+   {
+    "footer": 630385,
+    "repairs": [],
+    "error": "no order-preserving header",
+    "rotation_error": "alignment"
+   },
+   {
+    "footer": 992414,
+    "repairs": [
+     {
+      "start": 82474,
+      "stop": 992320,
+      "observed": 909846,
+      "gap": 266240,
+      "phase": 470,
+      "size": 650447,
+      "crc": "f88fcebf",
+      "one": {
+       "ms": 1.4281,
+       "tries": 184,
+       "eligible": 1257,
+       "pruned": 1073,
+       "clones": 184,
+       "hits": []
+      },
+      "two": {
+       "triples": 409696524,
+       "left_trials": 94458,
+       "middle_ops": 6207975,
+       "reuse": 91697,
+       "groups": 5358,
+       "splits": 7029,
+       "right_trials": 159211,
+       "matched": 1,
+       "passes": 42,
+       "decodes": 4559163,
+       "zlib": 1,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_only",
+       "ms": 83.6707,
+       "hits": [
+        [
+         92118,
+         94208,
+         393174
+        ]
+       ]
+      },
+      "raw_sha256": "431a1b00c80e3d27ca063bcba10305ef622cbda49dbf7b185742d506f5d5bd7f"
+     }
+    ],
+    "first": 82432,
+    "end": 992436,
+    "members": 1,
+    "file_size": 643764,
+    "sha256": "1b61339346e0d7de4426aadbd92331fe98f9ff5a22c9e1e165aa2fc964339c7a"
+   }
+  ],
+  "thirds": {
+   "ms": 0.2672,
+   "hits": []
+  },
+  "member_thirds": {
+   "ms": 0.2688,
+   "hits": []
+  },
+  "unshared": {
+   "triples": 409696524,
+   "left_trials": 94458,
+   "middle_ops": 6207975,
+   "reuse": 91697,
+   "groups": 5358,
+   "splits": 7029,
+   "right_trials": 159211,
+   "matched": 1,
+   "passes": 7589,
+   "decodes": 91144275,
+   "zlib": 1,
+   "prefix_crc": 0,
+   "suffix_crc": 0,
+   "joined": 0,
+   "scope": "pivot_only",
+   "ms": 854.57,
+   "hits": [
+    [
+     92118,
+     94208,
+     393174
+    ]
+   ]
+  }
+ },
+ {
+  "file": "arc7.zip.bin",
+  "schedule": [
+   27,
+   80,
+   140612,
+   68071
+  ],
+  "member": "100_0221.JPG",
+  "image_sha256": "c4a0e9d8fde4e4fb8781428fba88a160dc8bba29435d4ed68feeec06f1a46398",
+  "cluster": 2048,
+  "jumps": [
+   [
+    85,
+    86,
+    156
+   ],
+   [
+    252,
+    322,
+    357
+   ]
+  ],
+  "ms": 164.1574000241235,
+  "exact": true,
+  "candidates": [
+   {
+    "footer": 752760,
+    "repairs": [],
+    "error": "no order-preserving header",
+    "rotation_error": "alignment"
+   },
+   {
+    "footer": 937118,
+    "repairs": [
+     {
+      "start": 82474,
+      "stop": 937024,
+      "observed": 854550,
+      "gap": 210944,
+      "phase": 470,
+      "size": 650447,
+      "crc": "f88fcebf",
+      "one": {
+       "ms": 2.4585,
+       "tries": 343,
+       "eligible": 1257,
+       "pruned": 914,
+       "clones": 343,
+       "hits": []
+      },
+      "two": {
+       "triples": 324441756,
+       "left_trials": 140151,
+       "middle_ops": 8835361,
+       "reuse": 136219,
+       "groups": 8295,
+       "splits": 10859,
+       "right_trials": 106102,
+       "matched": 1,
+       "passes": 55,
+       "decodes": 3949800,
+       "zlib": 1,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_only",
+       "ms": 91.7458,
+       "hits": [
+        [
+         174038,
+         141312,
+         516054
+        ]
+       ]
+      },
+      "raw_sha256": "431a1b00c80e3d27ca063bcba10305ef622cbda49dbf7b185742d506f5d5bd7f"
+     }
+    ],
+    "first": 82432,
+    "end": 937140,
+    "members": 1,
+    "file_size": 643764,
+    "sha256": "1b61339346e0d7de4426aadbd92331fe98f9ff5a22c9e1e165aa2fc964339c7a"
+   }
+  ],
+  "thirds": {
+   "ms": 0.4654,
+   "hits": []
+  },
+  "member_thirds": {
+   "ms": 0.4625,
+   "hits": []
+  },
+  "unshared": {
+   "triples": 324441756,
+   "left_trials": 140151,
+   "middle_ops": 8835361,
+   "reuse": 136219,
+   "groups": 8295,
+   "splits": 10859,
+   "right_trials": 106102,
+   "matched": 1,
+   "passes": 5343,
+   "decodes": 62620304,
+   "zlib": 1,
+   "prefix_crc": 0,
+   "suffix_crc": 0,
+   "joined": 0,
+   "scope": "pivot_only",
+   "ms": 634.639,
+   "hits": [
+    [
+     174038,
+     141312,
+     516054
+    ]
+   ]
+  }
+ },
+ {
+  "file": "arc7.zip.bin",
+  "schedule": [
+   41,
+   58,
+   221691,
+   113003
+  ],
+  "member": "100_0221.JPG",
+  "image_sha256": "686c6fe674cd529461eda537524530c3faaad7839f6da5edcdea7ebbc0a87f6f",
+  "cluster": 2048,
+  "jumps": [
+   [
+    129,
+    130,
+    240
+   ],
+   [
+    183,
+    293,
+    350
+   ]
+  ],
+  "ms": 263.2998999906704,
+  "exact": true,
+  "candidates": [
+   {
+    "footer": 500156,
+    "repairs": [],
+    "error": "no order-preserving header",
+    "rotation_error": "missing anchor"
+   },
+   {
+    "footer": 765843,
+    "repairs": [],
+    "error": "no order-preserving header",
+    "rotation_error": "alignment"
+   },
+   {
+    "footer": 1064094,
+    "repairs": [
+     {
+      "start": 82474,
+      "stop": 1064000,
+      "observed": 981526,
+      "gap": 337920,
+      "phase": 470,
+      "size": 650447,
+      "crc": "f88fcebf",
+      "one": {
+       "ms": 4.6488,
+       "tries": 521,
+       "eligible": 1257,
+       "pruned": 736,
+       "clones": 521,
+       "hits": []
+      },
+      "two": {
+       "triples": 520211964,
+       "left_trials": 342021,
+       "middle_ops": 20263019,
+       "reuse": 333196,
+       "groups": 14800,
+       "splits": 19273,
+       "right_trials": 147821,
+       "matched": 3,
+       "passes": 48,
+       "decodes": 5304996,
+       "zlib": 4,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_only",
+       "ms": 162.682,
+       "hits": [
+        [
+         264150,
+         223232,
+         374742
+        ]
+       ]
+      },
+      "raw_sha256": "431a1b00c80e3d27ca063bcba10305ef622cbda49dbf7b185742d506f5d5bd7f"
+     }
+    ],
+    "first": 82432,
+    "end": 1064116,
+    "members": 1,
+    "file_size": 643764,
+    "sha256": "1b61339346e0d7de4426aadbd92331fe98f9ff5a22c9e1e165aa2fc964339c7a"
+   }
+  ],
+  "thirds": {
+   "ms": 7.8779,
+   "hits": []
+  },
+  "member_thirds": {
+   "ms": 7.699,
+   "hits": []
+  },
+  "unshared": {
+   "triples": 520211964,
+   "left_trials": 342021,
+   "middle_ops": 20263019,
+   "reuse": 333196,
+   "groups": 14800,
+   "splits": 19273,
+   "right_trials": 147821,
+   "matched": 3,
+   "passes": 7297,
+   "decodes": 93140463,
+   "zlib": 4,
+   "prefix_crc": 0,
+   "suffix_crc": 0,
+   "joined": 0,
+   "scope": "pivot_only",
+   "ms": 950.556,
+   "hits": [
+    [
+     264150,
+     223232,
+     374742
+    ]
+   ]
+  }
+ },
+ {
+  "file": "D7.pptx.bin",
+  "schedule": [
+   14,
+   61,
+   93003,
+   171035
+  ],
+  "member": "ppt/media/media8.wav",
+  "image_sha256": "98d5b0cad2099b30a479b9701908b60a1755e9d8902ab1c7ca5c58cc4b551e2c",
+  "cluster": 2048,
+  "jumps": [
+   [
+    110,
+    111,
+    158
+   ],
+   [
+    142,
+    189,
+    274
+   ]
+  ],
+  "ms": 110.32290000002831,
+  "exact": true,
+  "candidates": [
+   {
+    "footer": 1251295,
+    "repairs": [
+     {
+      "start": 288123,
+      "stop": 692861,
+      "observed": 404738,
+      "gap": 266240,
+      "phase": 133,
+      "size": 308744,
+      "crc": "a0012284",
+      "one": {
+       "ms": 2.4811,
+       "tries": 66,
+       "eligible": 271,
+       "pruned": 205,
+       "clones": 66,
+       "hits": []
+      },
+      "two": {
+       "triples": 18987615,
+       "left_trials": 34254,
+       "middle_ops": 1502823,
+       "reuse": 33762,
+       "groups": 1415,
+       "splits": 1428,
+       "right_trials": 14459,
+       "matched": 6,
+       "passes": 8,
+       "decodes": 234146,
+       "zlib": 6,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_only",
+       "ms": 29.4385,
+       "hits": [
+        [
+         19589,
+         94208,
+         85125
+        ]
+       ]
+      },
+      "raw_sha256": "88b7fc412adfa370ef99dad24714721a6f28026055ec251095c05c26adb12415"
+     }
+    ],
+    "first": 82432,
+    "end": 1251317,
+    "members": 64,
+    "file_size": 902645,
+    "sha256": "9cafda72f2e53ebbeb09076189e7a92224f4ca3e131ccc87ad9544a5d7957ded"
+   }
+  ],
+  "thirds": null,
+  "member_thirds": {
+   "ms": 0.2251,
+   "hits": []
+  },
+  "unshared": {
+   "triples": 18987615,
+   "left_trials": 34254,
+   "middle_ops": 1502823,
+   "reuse": 33762,
+   "groups": 1415,
+   "splits": 1428,
+   "right_trials": 14459,
+   "matched": 6,
+   "passes": 462,
+   "decodes": 6379610,
+   "zlib": 6,
+   "prefix_crc": 0,
+   "suffix_crc": 0,
+   "joined": 0,
+   "scope": "pivot_only",
+   "ms": 138.706,
+   "hits": [
+    [
+     19589,
+     94208,
+     85125
+    ]
+   ]
+  }
+ },
+ {
+  "file": "D7.pptx.bin",
+  "schedule": [
+   27,
+   80,
+   140612,
+   68071
+  ],
+  "member": "ppt/media/media8.wav",
+  "image_sha256": "20b78351228ccbadd8f5827b71df721248113f064e85e511f1baa2f74c2ef6c6",
+  "cluster": 2048,
+  "jumps": [
+   [
+    119,
+    120,
+    190
+   ],
+   [
+    155,
+    225,
+    260
+   ]
+  ],
+  "ms": 113.96670003887266,
+  "exact": true,
+  "candidates": [
+   {
+    "footer": 1195999,
+    "repairs": [
+     {
+      "start": 288123,
+      "stop": 637565,
+      "observed": 349442,
+      "gap": 210944,
+      "phase": 133,
+      "size": 308744,
+      "crc": "a0012284",
+      "one": {
+       "ms": 8.44,
+       "tries": 130,
+       "eligible": 271,
+       "pruned": 141,
+       "clones": 130,
+       "hits": []
+      },
+      "two": {
+       "triples": 15036435,
+       "left_trials": 53019,
+       "middle_ops": 2126162,
+       "reuse": 52498,
+       "groups": 744,
+       "splits": 746,
+       "right_trials": 15214,
+       "matched": 2,
+       "passes": 10,
+       "decodes": 338584,
+       "zlib": 2,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_only",
+       "ms": 30.6627,
+       "hits": [
+        [
+         38021,
+         141312,
+         111749
+        ]
+       ]
+      },
+      "raw_sha256": "88b7fc412adfa370ef99dad24714721a6f28026055ec251095c05c26adb12415"
+     }
+    ],
+    "first": 82432,
+    "end": 1196021,
+    "members": 64,
+    "file_size": 902645,
+    "sha256": "9cafda72f2e53ebbeb09076189e7a92224f4ca3e131ccc87ad9544a5d7957ded"
+   }
+  ],
+  "thirds": null,
+  "member_thirds": {
+   "ms": 29.8714,
+   "hits": []
+  },
+  "unshared": {
+   "triples": 15036435,
+   "left_trials": 53019,
+   "middle_ops": 2126162,
+   "reuse": 52498,
+   "groups": 744,
+   "splits": 746,
+   "right_trials": 15214,
+   "matched": 2,
+   "passes": 642,
+   "decodes": 9269038,
+   "zlib": 2,
+   "prefix_crc": 0,
+   "suffix_crc": 0,
+   "joined": 0,
+   "scope": "pivot_only",
+   "ms": 171.804,
+   "hits": [
+    [
+     38021,
+     141312,
+     111749
+    ]
+   ]
+  }
+ },
+ {
+  "file": "D7.pptx.bin",
+  "schedule": [
+   41,
+   58,
+   221691,
+   113003
+  ],
+  "member": "ppt/media/media8.wav",
+  "image_sha256": "b9b926472e76b4412401e5e5a89a833db4f4391a427118bb15646f7f867909e4",
+  "cluster": 2048,
+  "jumps": [
+   [
+    129,
+    130,
+    240
+   ],
+   [
+    140,
+    250,
+    307
+   ]
+  ],
+  "ms": 131.60730001982301,
+  "exact": true,
+  "candidates": [
+   {
+    "footer": 1322975,
+    "repairs": [
+     {
+      "start": 288123,
+      "stop": 764541,
+      "observed": 476418,
+      "gap": 337920,
+      "phase": 133,
+      "size": 308744,
+      "crc": "a0012284",
+      "one": {
+       "ms": 5.2707,
+       "tries": 118,
+       "eligible": 271,
+       "pruned": 153,
+       "clones": 118,
+       "hits": []
+      },
+      "two": {
+       "triples": 24109515,
+       "left_trials": 77103,
+       "middle_ops": 3683350,
+       "reuse": 76362,
+       "groups": 2044,
+       "splits": 2050,
+       "right_trials": 7856,
+       "matched": 2,
+       "passes": 16,
+       "decodes": 343278,
+       "zlib": 2,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_only",
+       "ms": 47.8661,
+       "hits": [
+        [
+         58501,
+         223232,
+         81029
+        ]
+       ]
+      },
+      "raw_sha256": "88b7fc412adfa370ef99dad24714721a6f28026055ec251095c05c26adb12415"
+     }
+    ],
+    "first": 82432,
+    "end": 1322997,
+    "members": 64,
+    "file_size": 902645,
+    "sha256": "9cafda72f2e53ebbeb09076189e7a92224f4ca3e131ccc87ad9544a5d7957ded"
+   }
+  ],
+  "thirds": null,
+  "member_thirds": {
+   "ms": 71.0377,
+   "hits": []
+  },
+  "unshared": {
+   "triples": 24109515,
+   "left_trials": 77103,
+   "middle_ops": 3683350,
+   "reuse": 76362,
+   "groups": 2044,
+   "splits": 2050,
+   "right_trials": 7856,
+   "matched": 2,
+   "passes": 451,
+   "decodes": 4862095,
+   "zlib": 2,
+   "prefix_crc": 0,
+   "suffix_crc": 0,
+   "joined": 0,
+   "scope": "pivot_only",
+   "ms": 105.034,
+   "hits": [
+    [
+     58501,
+     223232,
+     81029
+    ]
+   ]
+  }
+ },
+ {
+  "file": "certifi-2025.6.15-py3-none-any.whl",
+  "schedule": [
+   14,
+   61,
+   93003,
+   171035
+  ],
+  "member": "certifi/cacert.pem",
+  "image_sha256": "fc7321951bbadfb7a495b71cf023825188676d22ce88ce0e5c7a1d1aedef1e44",
+  "cluster": 2048,
+  "jumps": [
+   [
+    11,
+    12,
+    59
+   ],
+   [
+    46,
+    93,
+    178
+   ]
+  ],
+  "ms": 95.63310001976788,
+  "exact": true,
+  "candidates": [
+   {
+    "footer": 506300,
+    "repairs": [
+     {
+      "start": 82808,
+      "stop": 502088,
+      "observed": 419280,
+      "gap": 266240,
+      "phase": 136,
+      "size": 281225,
+      "crc": "19676eb2",
+      "one": {
+       "ms": 0.6594,
+       "tries": 58,
+       "eligible": 299,
+       "pruned": 241,
+       "clones": 58,
+       "hits": []
+      },
+      "two": {
+       "triples": 23121969,
+       "left_trials": 30102,
+       "middle_ops": 1443830,
+       "reuse": 29730,
+       "groups": 1134,
+       "splits": 1146,
+       "right_trials": 17659,
+       "matched": 15,
+       "passes": 20,
+       "decodes": 717602,
+       "zlib": 15,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_only",
+       "ms": 29.3242,
+       "hits": [
+        [
+         22152,
+         94208,
+         93832
+        ]
+       ]
+      },
+      "raw_sha256": "8a56b497e46f611ac1011b0c5e323e1e5e9c7bed6164d92ff776562789bb17f7"
+     }
+    ],
+    "first": 82432,
+    "end": 506322,
+    "members": 10,
+    "file_size": 157650,
+    "sha256": "2e0c7ce7cb5d8f8634ca55d2ba7e6ec2689a2fd6537d8dec1296a477a4910057"
+   }
+  ],
+  "thirds": {
+   "ms": 0.1446,
+   "hits": []
+  },
+  "member_thirds": {
+   "ms": 0.1448,
+   "hits": []
+  },
+  "unshared": {
+   "triples": 23121969,
+   "left_trials": 30102,
+   "middle_ops": 1443830,
+   "reuse": 29730,
+   "groups": 1134,
+   "splits": 1146,
+   "right_trials": 17659,
+   "matched": 15,
+   "passes": 932,
+   "decodes": 12989253,
+   "zlib": 15,
+   "prefix_crc": 0,
+   "suffix_crc": 0,
+   "joined": 0,
+   "scope": "pivot_only",
+   "ms": 149.526,
+   "hits": [
+    [
+     22152,
+     94208,
+     93832
+    ]
+   ]
+  }
+ },
+ {
+  "file": "certifi-2025.6.15-py3-none-any.whl",
+  "schedule": [
+   27,
+   80,
+   140612,
+   68071
+  ],
+  "member": "certifi/cacert.pem",
+  "image_sha256": "88e60d807e79bcd879caf682483d697954c997d3bd7d3dddffc91e0166eb2fe2",
+  "cluster": 2048,
+  "jumps": [
+   [
+    21,
+    22,
+    92
+   ],
+   [
+    60,
+    130,
+    165
+   ]
+  ],
+  "ms": 93.28889998141676,
+  "exact": true,
+  "candidates": [
+   {
+    "footer": 451004,
+    "repairs": [
+     {
+      "start": 82808,
+      "stop": 446792,
+      "observed": 363984,
+      "gap": 210944,
+      "phase": 136,
+      "size": 281225,
+      "crc": "19676eb2",
+      "one": {
+       "ms": 2.6926,
+       "tries": 90,
+       "eligible": 299,
+       "pruned": 209,
+       "clones": 90,
+       "hits": []
+      },
+      "two": {
+       "triples": 18310461,
+       "left_trials": 36579,
+       "middle_ops": 1809721,
+       "reuse": 36253,
+       "groups": 752,
+       "splits": 755,
+       "right_trials": 8859,
+       "matched": 2,
+       "passes": 9,
+       "decodes": 388915,
+       "zlib": 2,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_only",
+       "ms": 17.9284,
+       "hits": [
+        [
+         42632,
+         141312,
+         122504
+        ]
+       ]
+      },
+      "raw_sha256": "8a56b497e46f611ac1011b0c5e323e1e5e9c7bed6164d92ff776562789bb17f7"
+     }
+    ],
+    "first": 82432,
+    "end": 451026,
+    "members": 10,
+    "file_size": 157650,
+    "sha256": "2e0c7ce7cb5d8f8634ca55d2ba7e6ec2689a2fd6537d8dec1296a477a4910057"
+   }
+  ],
+  "thirds": {
+   "ms": 0.2077,
+   "hits": []
+  },
+  "member_thirds": {
+   "ms": 0.207,
+   "hits": []
+  },
+  "unshared": {
+   "triples": 18310461,
+   "left_trials": 36579,
+   "middle_ops": 1809721,
+   "reuse": 36253,
+   "groups": 752,
+   "splits": 755,
+   "right_trials": 8859,
+   "matched": 2,
+   "passes": 312,
+   "decodes": 7873566,
+   "zlib": 2,
+   "prefix_crc": 0,
+   "suffix_crc": 0,
+   "joined": 0,
+   "scope": "pivot_only",
+   "ms": 86.0636,
+   "hits": [
+    [
+     42632,
+     141312,
+     122504
+    ]
+   ]
+  }
+ },
+ {
+  "file": "certifi-2025.6.15-py3-none-any.whl",
+  "schedule": [
+   41,
+   58,
+   221691,
+   113003
+  ],
+  "member": "certifi/cacert.pem",
+  "image_sha256": "608c2778820cb108c3c5c5614d88d3443d7724536e58a9bc29209b8f72ff897c",
+  "cluster": 2048,
+  "jumps": [
+   [
+    31,
+    32,
+    142
+   ],
+   [
+    44,
+    154,
+    211
+   ]
+  ],
+  "ms": 111.66639998555183,
+  "exact": true,
+  "candidates": [
+   {
+    "footer": 577980,
+    "repairs": [
+     {
+      "start": 82808,
+      "stop": 573768,
+      "observed": 490960,
+      "gap": 337920,
+      "phase": 136,
+      "size": 281225,
+      "crc": "19676eb2",
+      "one": {
+       "ms": 2.3138,
+       "tries": 130,
+       "eligible": 299,
+       "pruned": 169,
+       "clones": 130,
+       "hits": []
+      },
+      "two": {
+       "triples": 29359109,
+       "left_trials": 85011,
+       "middle_ops": 4492205,
+       "reuse": 84333,
+       "groups": 2065,
+       "splits": 2080,
+       "right_trials": 9272,
+       "matched": 3,
+       "passes": 14,
+       "decodes": 451571,
+       "zlib": 3,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_only",
+       "ms": 34.7085,
+       "hits": [
+        [
+         63112,
+         223232,
+         89736
+        ]
+       ]
+      },
+      "raw_sha256": "8a56b497e46f611ac1011b0c5e323e1e5e9c7bed6164d92ff776562789bb17f7"
+     }
+    ],
+    "first": 82432,
+    "end": 578002,
+    "members": 10,
+    "file_size": 157650,
+    "sha256": "2e0c7ce7cb5d8f8634ca55d2ba7e6ec2689a2fd6537d8dec1296a477a4910057"
+   }
+  ],
+  "thirds": {
+   "ms": 14.7292,
+   "hits": []
+  },
+  "member_thirds": {
+   "ms": 14.5411,
+   "hits": []
+  },
+  "unshared": {
+   "triples": 29359109,
+   "left_trials": 85011,
+   "middle_ops": 4492205,
+   "reuse": 84333,
+   "groups": 2065,
+   "splits": 2080,
+   "right_trials": 9272,
+   "matched": 3,
+   "passes": 622,
+   "decodes": 6808729,
+   "zlib": 3,
+   "prefix_crc": 0,
+   "suffix_crc": 0,
+   "joined": 0,
+   "scope": "pivot_only",
+   "ms": 95.9127,
+   "hits": [
+    [
+     63112,
+     223232,
+     89736
+    ]
+   ]
+  }
+ },
+ {
+  "file": "pip-25.1.1-py3-none-any.whl",
+  "schedule": [
+   14,
+   61,
+   93003,
+   171035
+  ],
+  "member": "pip/_vendor/certifi/cacert.pem",
+  "image_sha256": "cb6975be16b9e70114d32bc33fa4cedfe02ae7315eba1133f60f93869d4bcbf2",
+  "cluster": 2048,
+  "jumps": [
+   [
+    209,
+    210,
+    257
+   ],
+   [
+    246,
+    293,
+    378
+   ]
+  ],
+  "ms": 132.3171000694856,
+  "exact": true,
+  "candidates": [
+   {
+    "footer": 2173877,
+    "repairs": [
+     {
+      "start": 487629,
+      "stop": 915308,
+      "observed": 427679,
+      "gap": 266240,
+      "phase": 307,
+      "size": 297255,
+      "crc": "c201d80a",
+      "one": {
+       "ms": 3.3966,
+       "tries": 51,
+       "eligible": 315,
+       "pruned": 264,
+       "clones": 51,
+       "hits": []
+      },
+      "two": {
+       "triples": 25667145,
+       "left_trials": 26469,
+       "middle_ops": 1430692,
+       "reuse": 26069,
+       "groups": 1499,
+       "splits": 1520,
+       "right_trials": 18811,
+       "matched": 15,
+       "passes": 8,
+       "decodes": 559971,
+       "zlib": 15,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_only",
+       "ms": 28.6089,
+       "hits": [
+        [
+         22835,
+         94208,
+         98611
+        ]
+       ]
+      },
+      "raw_sha256": "6da1803a5608d896f0fd7180bb42e0dc8ee7feebff0b6123658a41a92184e8a8"
+     }
+    ],
+    "first": 82432,
+    "end": 2173899,
+    "members": 440,
+    "file_size": 1825227,
+    "sha256": "2913a38a2abf4ea6b64ab507bd9e967f3b53dc1ede74b01b0931e1ce548751af"
+   }
+  ],
+  "thirds": null,
+  "member_thirds": {
+   "ms": 0.1308,
+   "hits": []
+  },
+  "unshared": {
+   "triples": 25667145,
+   "left_trials": 26469,
+   "middle_ops": 1430692,
+   "reuse": 26069,
+   "groups": 1499,
+   "splits": 1520,
+   "right_trials": 18811,
+   "matched": 15,
+   "passes": 660,
+   "decodes": 16612129,
+   "zlib": 15,
+   "prefix_crc": 0,
+   "suffix_crc": 0,
+   "joined": 0,
+   "scope": "pivot_only",
+   "ms": 171.857,
+   "hits": [
+    [
+     22835,
+     94208,
+     98611
+    ]
+   ]
+  }
+ },
+ {
+  "file": "pip-25.1.1-py3-none-any.whl",
+  "schedule": [
+   27,
+   80,
+   140612,
+   68071
+  ],
+  "member": "pip/_vendor/certifi/cacert.pem",
+  "image_sha256": "641e8c7a81a957d23b9a30b2e3c302310449c2ff05ba5655be8d81746278347e",
+  "cluster": 2048,
+  "jumps": [
+   [
+    220,
+    221,
+    291
+   ],
+   [
+    261,
+    331,
+    366
+   ]
+  ],
+  "ms": 122.897700057365,
+  "exact": true,
+  "candidates": [
+   {
+    "footer": 2118581,
+    "repairs": [
+     {
+      "start": 487629,
+      "stop": 860012,
+      "observed": 372383,
+      "gap": 210944,
+      "phase": 307,
+      "size": 297255,
+      "crc": "c201d80a",
+      "one": {
+       "ms": 3.7317,
+       "tries": 110,
+       "eligible": 315,
+       "pruned": 205,
+       "clones": 110,
+       "hits": []
+      },
+      "two": {
+       "triples": 20326005,
+       "left_trials": 45210,
+       "middle_ops": 2191922,
+       "reuse": 44798,
+       "groups": 609,
+       "splits": 614,
+       "right_trials": 10891,
+       "matched": 3,
+       "passes": 10,
+       "decodes": 502742,
+       "zlib": 3,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_only",
+       "ms": 21.5217,
+       "hits": [
+        [
+         45363,
+         141312,
+         129331
+        ]
+       ]
+      },
+      "raw_sha256": "6da1803a5608d896f0fd7180bb42e0dc8ee7feebff0b6123658a41a92184e8a8"
+     }
+    ],
+    "first": 82432,
+    "end": 2118603,
+    "members": 440,
+    "file_size": 1825227,
+    "sha256": "2913a38a2abf4ea6b64ab507bd9e967f3b53dc1ede74b01b0931e1ce548751af"
+   }
+  ],
+  "thirds": null,
+  "member_thirds": {
+   "ms": 9.6513,
+   "hits": []
+  },
+  "unshared": {
+   "triples": 20326005,
+   "left_trials": 45210,
+   "middle_ops": 2191922,
+   "reuse": 44798,
+   "groups": 609,
+   "splits": 614,
+   "right_trials": 10891,
+   "matched": 3,
+   "passes": 434,
+   "decodes": 10227512,
+   "zlib": 3,
+   "prefix_crc": 0,
+   "suffix_crc": 0,
+   "joined": 0,
+   "scope": "pivot_only",
+   "ms": 107.339,
+   "hits": [
+    [
+     45363,
+     141312,
+     129331
+    ]
+   ]
+  }
+ },
+ {
+  "file": "pip-25.1.1-py3-none-any.whl",
+  "schedule": [
+   41,
+   58,
+   221691,
+   113003
+  ],
+  "member": "pip/_vendor/certifi/cacert.pem",
+  "image_sha256": "77a553c9686b78ad30fbf0234d2bd6ad7d62877a0626f35d541832ffd5024f89",
+  "cluster": 2048,
+  "jumps": [
+   [
+    231,
+    232,
+    342
+   ],
+   [
+    244,
+    354,
+    411
+   ]
+  ],
+  "ms": 146.77270001266152,
+  "exact": true,
+  "candidates": [
+   {
+    "footer": 2245557,
+    "repairs": [
+     {
+      "start": 487629,
+      "stop": 986988,
+      "observed": 499359,
+      "gap": 337920,
+      "phase": 307,
+      "size": 297255,
+      "crc": "c201d80a",
+      "one": {
+       "ms": 2.6176,
+       "tries": 156,
+       "eligible": 315,
+       "pruned": 159,
+       "clones": 156,
+       "hits": []
+      },
+      "two": {
+       "triples": 32590845,
+       "left_trials": 102145,
+       "middle_ops": 5112171,
+       "reuse": 101302,
+       "groups": 2486,
+       "splits": 2515,
+       "right_trials": 7585,
+       "matched": 9,
+       "passes": 8,
+       "decodes": 308110,
+       "zlib": 9,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_only",
+       "ms": 43.1965,
+       "hits": [
+        [
+         67891,
+         223232,
+         94515
+        ]
+       ]
+      },
+      "raw_sha256": "6da1803a5608d896f0fd7180bb42e0dc8ee7feebff0b6123658a41a92184e8a8"
+     }
+    ],
+    "first": 82432,
+    "end": 2245579,
+    "members": 440,
+    "file_size": 1825227,
+    "sha256": "2913a38a2abf4ea6b64ab507bd9e967f3b53dc1ede74b01b0931e1ce548751af"
+   }
+  ],
+  "thirds": null,
+  "member_thirds": {
+   "ms": 31.1876,
+   "hits": []
+  },
+  "unshared": {
+   "triples": 32590845,
+   "left_trials": 102145,
+   "middle_ops": 5112171,
+   "reuse": 101302,
+   "groups": 2486,
+   "splits": 2515,
+   "right_trials": 7585,
+   "matched": 9,
+   "passes": 342,
+   "decodes": 5999482,
+   "zlib": 9,
+   "prefix_crc": 0,
+   "suffix_crc": 0,
+   "joined": 0,
+   "scope": "pivot_only",
+   "ms": 92.5524,
+   "hits": [
+    [
+     67891,
+     223232,
+     94515
+    ]
+   ]
+  }
+ },
+ {
+  "file": "botocore-1.37.14-py3-none-any.whl",
+  "schedule": [
+   14,
+   61,
+   93003,
+   171035
+  ],
+  "member": "botocore/data/ec2/2016-11-15/service-2.json.gz",
+  "image_sha256": "c95e79b11cea36ac416fbfebd41edc359c2de6ff1bec8802420270b40190c0b4",
+  "cluster": 2048,
+  "jumps": [
+   [
+    2382,
+    2383,
+    2430
+   ],
+   [
+    2477,
+    2524,
+    2609
+   ]
+  ],
+  "ms": 83.97730009164661,
+  "exact": false,
+  "candidates": [
+   {
+    "footer": 13763024,
+    "repairs": [
+     {
+      "start": 4901561,
+      "stop": 5581621,
+      "observed": 680060
+     }
+    ],
+    "error": "no unique byte string in searched class",
+    "rotation_error": "alignment"
+   }
+  ]
+ },
+ {
+  "file": "botocore-1.37.14-py3-none-any.whl",
+  "schedule": [
+   27,
+   80,
+   140612,
+   68071
+  ],
+  "member": "botocore/data/ec2/2016-11-15/service-2.json.gz",
+  "image_sha256": "4e2e991a4b506c97aa802f438c914bd72b3597e70afaef20625299182ee3056a",
+  "cluster": 2048,
+  "jumps": [
+   [
+    2408,
+    2409,
+    2479
+   ],
+   [
+    2515,
+    2585,
+    2620
+   ]
+  ],
+  "ms": 84.36350000556558,
+  "exact": false,
+  "candidates": [
+   {
+    "footer": 13707728,
+    "repairs": [
+     {
+      "start": 4901561,
+      "stop": 5526325,
+      "observed": 624764
+     }
+    ],
+    "error": "no unique byte string in searched class",
+    "rotation_error": "alignment"
+   }
+  ]
+ },
+ {
+  "file": "botocore-1.37.14-py3-none-any.whl",
+  "schedule": [
+   41,
+   58,
+   221691,
+   113003
+  ],
+  "member": "botocore/data/ec2/2016-11-15/service-2.json.gz",
+  "image_sha256": "a61d4404dc5961000159ce0fec9775350f1d39f6d9f18d087c33a2907d6f121d",
+  "cluster": 2048,
+  "jumps": [
+   [
+    2436,
+    2437,
+    2547
+   ],
+   [
+    2471,
+    2581,
+    2638
+   ]
+  ],
+  "ms": 87.6460000872612,
+  "exact": false,
+  "candidates": [
+   {
+    "footer": 13834704,
+    "repairs": [
+     {
+      "start": 4901561,
+      "stop": 5653301,
+      "observed": 751740
+     }
+    ],
+    "error": "no unique byte string in searched class",
+    "rotation_error": "alignment"
+   }
+  ]
+ }
+]

@@ -1,0 +1,9 @@
+{
+  "url": "https://cloud.debian.org/images/cloud/trixie/20261209-2687/debian-13-genericcloud-amd64-20261209-2687.tar.xz",
+  "checksums": "https://cloud.debian.org/images/cloud/trixie/20261209-2687/SHA512SUMS",
+  "raw_sha512": "c2adfd723fd8f3ef74107dc4b791bd325ef64d03b4f9fd4ffd0ae641e8595edc4ea23fa5fbdfd50cedad0031eeec58d3f4bbef4a3c416269dedae20108a54141",
+  "tar_sha512": "241ebb6ed49df07ea170c385ffe28ccc0f1a0e383bf53ce9ebbfdd95bf996c07a7c45cb1704cd9144438ffae01be766da05eb6c8595b9da1a8922d021cab16e5",
+  "start": 134217728,
+  "end": 3220176896,
+  "partition_sha256": "6c2a3638ca114fb60fbff5ce771d7f4615d8fd63ad386c376d22f473d6f4e737"
+}

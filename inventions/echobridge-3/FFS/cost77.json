@@ -1,0 +1,29 @@
+[
+ {
+  "start": 186867712,
+  "sector": 9,
+  "offset": 186970624,
+  "rebuild": 2.998263999936171,
+  "reuse": 0.350256499950774,
+  "sha256": "5a7be15327a0822feef12eced65c149c37d39f897b8dd9335a777a2c715c811e",
+  "tested": 32
+ },
+ {
+  "start": 312827904,
+  "sector": 14,
+  "offset": 312933376,
+  "reuse": 0.5582421999424696,
+  "rebuild": 1.2737793999258429,
+  "sha256": "aa2ef8f52db77214ffe5cd0984ab5f066a926e551be47b22ccdf13d5f10dfaba",
+  "tested": 10
+ },
+ {
+  "start": 385744896,
+  "sector": 6,
+  "offset": 385846272,
+  "rebuild": 8.980655599967577,
+  "reuse": 0.11288239993155003,
+  "sha256": "49f1d75ba77768e22fe6e8162a772f4b981757da612fe9d2adbb04bd9cc715da",
+  "tested": 129
+ }
+]

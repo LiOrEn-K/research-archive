@@ -1,0 +1,44 @@
+[
+ {
+  "name": "fed",
+  "row": 2367,
+  "n": 2814236,
+  "all": 36,
+  "used": 2184,
+  "full": 19,
+  "subset": 17,
+  "baseline": 2423270,
+  "bounds": "518b79f233aa79364ef40957562742bab426fa26533c707e9e84cf0d3f43d1bc",
+  "adler_sha": "85c0de817505239784e2512c7e8f707e3d4430409a58474a156b6226fbf0309f",
+  "new_bytes": 31,
+  "new_bits": 974507
+ },
+ {
+  "name": "f12",
+  "row": 0,
+  "n": 6864761,
+  "all": 14237,
+  "used": 3916,
+  "full": 14170,
+  "subset": 14090,
+  "baseline": 6718391,
+  "bounds": "11f4ca0434f3ecdc4ff2d9a40dfafff3a30ad4d1dadbe142f6c6ff5cac7a0714",
+  "adler_sha": "11f4ca0434f3ecdc4ff2d9a40dfafff3a30ad4d1dadbe142f6c6ff5cac7a0714",
+  "new_bytes": 0,
+  "new_bits": 0
+ },
+ {
+  "name": "deb",
+  "row": 77,
+  "n": 3242406,
+  "all": 165191,
+  "used": 3503,
+  "full": 3465,
+  "subset": 3266,
+  "baseline": 3193293,
+  "bounds": "73742921880bd2541fd0eab9d1aa2a9f1411ba4e4c09702362153e1da3b78f27",
+  "adler_sha": "73742921880bd2541fd0eab9d1aa2a9f1411ba4e4c09702362153e1da3b78f27",
+  "new_bytes": 0,
+  "new_bits": 0
+ }
+]

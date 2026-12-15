@@ -1,0 +1,53 @@
+[
+  {
+    "name": "woodward_bags_of_water.mp3",
+    "url": "https://archive.org/download/jamendo-130638/01-1095701-Josh%20Woodward-Bags%20of%20Water.mp3",
+    "sha256": "99fdee84ae4e630bd7d91db56bc9f1e26963cf59b6178b395d359cbc96560970",
+    "source": "Jamendo via Internet Archive",
+    "title": "Bags of Water",
+    "artist": "Josh Woodward",
+    "attribution": "Josh Woodward - Bags of Water",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "license_source": "https://archive.org/download/jamendo-130638/License.txt",
+    "reference_page": "https://www.youtube.com/watch?v=hYptvK41Bi4",
+    "archive_metadata": "https://archive.org/metadata/jamendo-130638",
+    "archive_sha1": "f9f5e4a3fc1beb24695cc98705b5f029e85852ba",
+    "duration_s": 200.41,
+    "bytes": 4064924
+  },
+  {
+    "name": "woodward_release.mp3",
+    "url": "https://archive.org/download/jamendo-158415/01-1341625-Josh%20Woodward-Release.mp3",
+    "sha256": "b948c45101a7b71d32dbb5db6a87f2af36dce6be7ba53998ee3b57969877bc1d",
+    "source": "Jamendo via Internet Archive",
+    "title": "Release",
+    "artist": "Josh Woodward",
+    "attribution": "Josh Woodward - Release",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "license_source": "https://archive.org/download/jamendo-158415/License.txt",
+    "reference_page": "https://freemusicarchive.org/music/Josh_Woodward/Addressed_to_the_Stars_1995/JoshWoodward-AttS-01-Release_1841/",
+    "archive_metadata": "https://archive.org/metadata/jamendo-158415",
+    "archive_sha1": "39552dd8fb0837ee0a483e252dc46d660e25f17b",
+    "duration_s": 230.56,
+    "bytes": 5267328
+  },
+  {
+    "name": "mozart_figaro_overture.flac",
+    "url": "https://archive.org/download/MusopenCollectionAsFlac/Mozart_MarriageOfFigaro/WolfgangAmadeusMozart-MarriageOfFigaro.flac",
+    "sha256": "484cb77a1a5ba764c17128e385058baefc0cf2076c542bc07cb91b05450d121d",
+    "source": "Musopen via Internet Archive",
+    "title": "W. A. Mozart: The Marriage of Figaro, K.492, Overture",
+    "artist": "Czech National Symphony Orchestra (Internet Archive tag; Commons credits Musopen Symphony)",
+    "attribution": "Czech National Symphony Orchestra (Internet Archive tag; Commons credits Musopen Symphony) - W. A. Mozart: The Marriage of Figaro, K.492, Overture",
+    "license": "Public Domain Mark 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "license_source": "https://archive.org/details/MusopenCollectionAsFlac",
+    "reference_page": "https://commons.wikimedia.org/wiki/File:Mozart_-_Le_nozze_di_Figaro,_K492_-_Overture_(Musopen_Symphony).flac",
+    "archive_metadata": "https://archive.org/metadata/MusopenCollectionAsFlac",
+    "archive_sha1": "a2ba0ae7e7a7751b1c82263f9a4817d8c1bf7309",
+    "duration_s": 240.99,
+    "bytes": 44098215
+  }
+]

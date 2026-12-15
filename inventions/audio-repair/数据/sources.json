@@ -1,0 +1,1241 @@
+{
+  "version": 1,
+  "created_at_utc": "2026-12-15T03:21:21+00:00",
+  "source": "Internet Archive",
+  "audio_version": "逐一下载 Internet Archive 元数据标为 original 的 WAV 和 FLAC 文件，仅更改本地文件名。每个文件的 SHA-1 与档案记录一致，SHA-256 按本地文件字节计算。",
+  "selection": "按公开署名、题材、许可、音频格式、时长和容量选取，每个署名及档案条目只取一条。题材依据发布页标题、描述和标签。保留原声道，不按波形、频谱、响度或算法效果选样。",
+  "verification": "对照旧 76 份记录，未见相同的署名或原文件 SHA-256。署名不同不等于核实了作者身份。位深和声道数取自 ffprobe，未检验采集设备、有效位数、声道间差异或早期有损转码。许可取自各条目公开元数据。",
+  "baseline_sha256": {
+    "manifest.json": "ed3771e7fe56d13b601b8eb74c7c93cfe137b271a4a0e6fc583645708e8eea73",
+    "fresh_sources.json": "e1f4079870723826c7544cdc4bfc5e757067c10642f1239904ba92c34ca42dd7",
+    "other.json": "e24e23257574bff6e3e653a0b72cced0a7ac73acbf0d4ac1243a2d53c7e22bda",
+    "music.json": "be22eaaeab836bb62f9753f59481933405d975d1e3fb872ed1af16be9d3d7720"
+  },
+  "ffprobe_version": "ffprobe version 9.0.1-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+  "file_count": 24,
+  "total_bytes": 177362815,
+  "group_counts": {
+    "field": 8,
+    "speech_vocal": 6,
+    "music": 10
+  },
+  "license_counts": {
+    "CC BY 4.0": 6,
+    "CC0 1.0": 14,
+    "CC BY 3.0": 4
+  },
+  "channel_counts": {
+    "2": 20,
+    "1": 4
+  },
+  "format_counts": {
+    "pcm_s24le 24": 5,
+    "flac 16": 3,
+    "pcm_s16le 16": 12,
+    "flac 24": 2,
+    "pcm_f32le 32": 2
+  },
+  "sample_rate_counts": {
+    "48000": 6,
+    "44100": 17,
+    "96000": 1
+  },
+  "duration_s_range": [
+    11.735238,
+    135.558707
+  ],
+  "files": [
+    {
+      "id": "C01_supermarket",
+      "filename": "C01_supermarket.wav",
+      "source_id": "son-zoom0007-naivas_supermarket_donholm-2019",
+      "source_filename": "ZOOM0007_sounds-like-pandemic-recordings_alacoque.WAV",
+      "category": "内罗毕超市",
+      "artist": "Sound of Nairobi Project",
+      "title": "Naivas Supermarket Donholm",
+      "source_url": "https://archive.org/details/son-zoom0007-naivas_supermarket_donholm-2019",
+      "url": "https://archive.org/download/son-zoom0007-naivas_supermarket_donholm-2019/ZOOM0007_sounds-like-pandemic-recordings_alacoque.WAV",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/",
+      "archive_metadata": "https://archive.org/metadata/son-zoom0007-naivas_supermarket_donholm-2019",
+      "archive_sha1": "a2d0e98e61d7468815bbde265279f6bfe8007cad",
+      "sha256": "6f4ec18d841fb9cdd72bcd8f47f4b76c2a1fb24ac81c4e5078d2e11a525b5d71",
+      "bytes": 9751424,
+      "duration_s": 33.745333,
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "codec": "pcm_s24le",
+      "bits_per_sample": 24,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s24le",
+            "sample_fmt": "s32",
+            "sample_rate": "48000",
+            "channels": 2,
+            "bits_per_sample": 24,
+            "duration": "33.745333",
+            "bits_per_raw_sample": "24"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "33.745333",
+          "size": "9751424"
+        }
+      },
+      "group": "field",
+      "source_duration_s": 33.75,
+      "sample_rate": 48000,
+      "channel_layout": null,
+      "source_channels": "Stereo",
+      "container_duration_s": 33.745333,
+      "retrieved_at_utc": "2026-12-15T03:18:10+00:00",
+      "attribution": "Naivas Supermarket Donholm — Sound of Nairobi Project. https://archive.org/details/son-zoom0007-naivas_supermarket_donholm-2019 (CC BY 4.0, http://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "C02_fountain",
+      "filename": "C02_fountain.wav",
+      "source_id": "AlsaceFountain",
+      "source_filename": "0006AlsaceFountain01ThannFrance2013-Sonospace.wav",
+      "category": "法国喷泉",
+      "artist": "harry sumner",
+      "title": "Alsace Fountain",
+      "source_url": "https://archive.org/details/AlsaceFountain",
+      "url": "https://archive.org/download/AlsaceFountain/0006AlsaceFountain01ThannFrance2013-Sonospace.wav",
+      "license": "CC0 1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "archive_metadata": "https://archive.org/metadata/AlsaceFountain",
+      "archive_sha1": "1bc7f64ed2fb01c9266299eb6b80dce4daf02f9e",
+      "sha256": "d5688a7fbc41f5da23b8e17e6299641a4b39f6b3a58e6c2750b831625e580782",
+      "bytes": 4585004,
+      "duration_s": 15.92,
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "codec": "pcm_s24le",
+      "bits_per_sample": 24,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s24le",
+            "sample_fmt": "s32",
+            "sample_rate": "48000",
+            "channels": 2,
+            "bits_per_sample": 24,
+            "duration": "15.920000",
+            "bits_per_raw_sample": "24"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "15.920000",
+          "size": "4585004"
+        }
+      },
+      "group": "field",
+      "source_duration_s": 15.92,
+      "sample_rate": 48000,
+      "channel_layout": null,
+      "source_channels": "Stereo",
+      "container_duration_s": 15.92,
+      "retrieved_at_utc": "2026-12-15T03:17:39+00:00",
+      "attribution": "Alsace Fountain — harry sumner. https://archive.org/details/AlsaceFountain (CC0 1.0, http://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "id": "C03_train",
+      "filename": "C03_train.flac",
+      "source_id": "hitachi-train-at-flagstaff-station",
+      "source_filename": "Hitachi Train at Flagstaff Station.flac",
+      "category": "墨尔本车站列车",
+      "artist": "onlyapaprmoon",
+      "title": "Hitachi Train at Flagstaff Station, September 2000",
+      "source_url": "https://archive.org/details/hitachi-train-at-flagstaff-station",
+      "url": "https://archive.org/download/hitachi-train-at-flagstaff-station/Hitachi%20Train%20at%20Flagstaff%20Station.flac",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "archive_metadata": "https://archive.org/metadata/hitachi-train-at-flagstaff-station",
+      "archive_sha1": "909773f1134420864b705ead616462d38e35ddcc",
+      "sha256": "65cab48124207edf31c7f6c288db9a09d648a318fad42b2d81c5b36569ba2e1a",
+      "bytes": 8929962,
+      "duration_s": 93.146667,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "flac",
+      "bits_per_sample": 16,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "flac",
+            "sample_fmt": "s16",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "93.146667",
+            "bits_per_raw_sample": "16"
+          }
+        ],
+        "format": {
+          "format_name": "flac",
+          "duration": "93.146667",
+          "size": "8929962"
+        }
+      },
+      "group": "field",
+      "source_duration_s": 93.15,
+      "sample_rate": 44100,
+      "channel_layout": "stereo",
+      "source_channels": "Stereo",
+      "container_duration_s": 93.146667,
+      "retrieved_at_utc": "2026-12-15T03:18:03+00:00",
+      "attribution": "Hitachi Train at Flagstaff Station, September 2000 — onlyapaprmoon. https://archive.org/details/hitachi-train-at-flagstaff-station (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "C04_rain",
+      "filename": "C04_rain.wav",
+      "source_id": "summer2019-001",
+      "source_filename": "raininthestudio.wav",
+      "category": "工作室窗外夏雨",
+      "artist": "escht",
+      "title": "Summer Rain From The Studio Window",
+      "source_url": "https://archive.org/details/summer2019-001",
+      "url": "https://archive.org/download/summer2019-001/raininthestudio.wav",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "archive_metadata": "https://archive.org/metadata/summer2019-001",
+      "archive_sha1": "3e5cedff8b582649484fe8b7e63bc002068ad713",
+      "sha256": "81eff423b773529405e205280e7c01f96aac28465caafa73207db64d1633f9e7",
+      "bytes": 11164972,
+      "duration_s": 63.293243,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bits_per_sample": 16,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_fmt": "s16",
+            "sample_rate": "44100",
+            "channels": 2,
+            "bits_per_sample": 16,
+            "duration": "63.293243"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "63.293243",
+          "size": "11164972"
+        }
+      },
+      "group": "field",
+      "source_duration_s": 63.29,
+      "sample_rate": 44100,
+      "channel_layout": null,
+      "source_channels": "Stereo",
+      "container_duration_s": 63.293243,
+      "retrieved_at_utc": "2026-12-15T03:18:30+00:00",
+      "attribution": "Summer Rain From The Studio Window — escht. https://archive.org/details/summer2019-001 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "C05_mechanical",
+      "filename": "C05_mechanical.wav",
+      "source_id": "pioneer-plaza-mech-closet",
+      "source_filename": "PioneerPlaza-MechCloset.wav",
+      "category": "机械间",
+      "artist": "msx.gay",
+      "title": "Pioneer Plaza Mechanical Closet",
+      "source_url": "https://archive.org/details/pioneer-plaza-mech-closet",
+      "url": "https://archive.org/download/pioneer-plaza-mech-closet/PioneerPlaza-MechCloset.wav",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "archive_metadata": "https://archive.org/metadata/pioneer-plaza-mech-closet",
+      "archive_sha1": "855126ff4c8c41ef095c0dd20ae892f01462b5bb",
+      "sha256": "ed2f95c02e9436921ca9842999ba9f810624650af95c20b217eb36557bf6dcf5",
+      "bytes": 10245960,
+      "duration_s": 17.78699,
+      "sample_rate_hz": 96000,
+      "channels": 2,
+      "codec": "pcm_s24le",
+      "bits_per_sample": 24,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s24le",
+            "sample_fmt": "s32",
+            "sample_rate": "96000",
+            "channels": 2,
+            "bits_per_sample": 24,
+            "duration": "17.786990",
+            "bits_per_raw_sample": "24"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "17.786990",
+          "size": "10245960"
+        }
+      },
+      "group": "field",
+      "source_duration_s": 17.79,
+      "sample_rate": 96000,
+      "channel_layout": null,
+      "source_channels": "Stereo",
+      "container_duration_s": 17.78699,
+      "retrieved_at_utc": "2026-12-15T03:18:15+00:00",
+      "attribution": "Pioneer Plaza Mechanical Closet — msx.gay. https://archive.org/details/pioneer-plaza-mech-closet (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "C06_directory",
+      "filename": "C06_directory.wav",
+      "source_id": "1930-bk-phonebook",
+      "source_filename": "AAA_test.wav",
+      "category": "朗读旧电话簿",
+      "artist": "Sean Nelson Taylor",
+      "title": "Reading from the 1930 Brooklyn Telephone Directory",
+      "source_url": "https://archive.org/details/1930-bk-phonebook",
+      "url": "https://archive.org/download/1930-bk-phonebook/AAA_test.wav",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive_metadata": "https://archive.org/metadata/1930-bk-phonebook",
+      "archive_sha1": "24d8dac34f217c8121a182917d090d2dd06bb5a6",
+      "sha256": "59d8a43c6c362f9ad8a4000fc6948a42292571341117a431eaca48df508b9072",
+      "bytes": 3409588,
+      "duration_s": 17.75,
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bits_per_sample": 16,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_fmt": "s16",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 16,
+            "duration": "17.750000"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "17.750000",
+          "size": "3409588"
+        }
+      },
+      "group": "speech_vocal",
+      "source_duration_s": 17.75,
+      "sample_rate": 48000,
+      "channel_layout": "stereo",
+      "source_channels": "Stereo",
+      "container_duration_s": 17.75,
+      "retrieved_at_utc": "2026-12-15T03:18:48+00:00",
+      "attribution": "Reading from the 1930 Brooklyn Telephone Directory — Sean Nelson Taylor. https://archive.org/details/1930-bk-phonebook (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "id": "C07_english",
+      "filename": "C07_english.wav",
+      "source_id": "ArePoemsGoodForLearningEnglish",
+      "source_filename": "PoemsAreGood.wav",
+      "category": "英语学习问答",
+      "artist": "Cassie Brenn",
+      "title": "Are Poems good for learning English?",
+      "source_url": "https://archive.org/details/ArePoemsGoodForLearningEnglish",
+      "url": "https://archive.org/download/ArePoemsGoodForLearningEnglish/PoemsAreGood.wav",
+      "license": "CC0 1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "archive_metadata": "https://archive.org/metadata/ArePoemsGoodForLearningEnglish",
+      "archive_sha1": "32c9e2f724945ce3ba6abf7848e34201cde4c166",
+      "sha256": "0384e8897f5a19aa385a127274bb4b748fdcac0f996ec7d841dcd432c6ca09f6",
+      "bytes": 9695276,
+      "duration_s": 54.961633,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bits_per_sample": 16,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_fmt": "s16",
+            "sample_rate": "44100",
+            "channels": 2,
+            "bits_per_sample": 16,
+            "duration": "54.961633"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "54.961633",
+          "size": "9695276"
+        }
+      },
+      "group": "speech_vocal",
+      "source_duration_s": 54.96,
+      "sample_rate": 44100,
+      "channel_layout": null,
+      "source_channels": "Stereo",
+      "container_duration_s": 54.961633,
+      "retrieved_at_utc": "2026-12-15T03:18:29+00:00",
+      "attribution": "Are Poems good for learning English? — Cassie Brenn. https://archive.org/details/ArePoemsGoodForLearningEnglish (CC0 1.0, http://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "id": "C08_reading",
+      "filename": "C08_reading.wav",
+      "source_id": "LawrenceWalkerIII_BuryMeATranny",
+      "source_filename": "Lawrence Walker III - Bury Me a Tranny.wav",
+      "category": "诗歌",
+      "artist": "Lawrence Walker III",
+      "title": "Lawrence Walker III — Bury Me A Tranny",
+      "source_url": "https://archive.org/details/LawrenceWalkerIII_BuryMeATranny",
+      "url": "https://archive.org/download/LawrenceWalkerIII_BuryMeATranny/Lawrence%20Walker%20III%20-%20Bury%20Me%20a%20Tranny.wav",
+      "license": "CC0 1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "archive_metadata": "https://archive.org/metadata/LawrenceWalkerIII_BuryMeATranny",
+      "archive_sha1": "26e5cccf752a79951235050bb25879a59d1927d1",
+      "sha256": "a9433a69d64015f774249fb44b1106e142a09e440be46bd586b0f1e827ae2439",
+      "bytes": 10320754,
+      "duration_s": 107.419438,
+      "sample_rate_hz": 48000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "bits_per_sample": 16,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_fmt": "s16",
+            "sample_rate": "48000",
+            "channels": 1,
+            "bits_per_sample": 16,
+            "duration": "107.419438"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "107.419438",
+          "size": "10320754"
+        }
+      },
+      "group": "speech_vocal",
+      "source_duration_s": 107.42,
+      "sample_rate": 48000,
+      "channel_layout": null,
+      "source_channels": "Mono",
+      "container_duration_s": 107.419438,
+      "retrieved_at_utc": "2026-12-15T03:18:30+00:00",
+      "attribution": "Lawrence Walker III — Bury Me A Tranny — Lawrence Walker III. https://archive.org/details/LawrenceWalkerIII_BuryMeATranny (CC0 1.0, http://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "id": "C09_poem",
+      "filename": "C09_poem.wav",
+      "source_id": "OdeToMarijuana",
+      "source_filename": "PotPoem.wav",
+      "category": "诗歌",
+      "artist": "Amy Lohrman Hall",
+      "title": "Ode to Marijuana",
+      "source_url": "https://archive.org/details/OdeToMarijuana",
+      "url": "https://archive.org/download/OdeToMarijuana/PotPoem.wav",
+      "license": "CC0 1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "archive_metadata": "https://archive.org/metadata/OdeToMarijuana",
+      "archive_sha1": "02566a7cd9306a89b04bc28006f67d92e7503b24",
+      "sha256": "03e7dee7377c29887a97d286e56783ed2dbfe22ff83bec69281b196a7118b6e8",
+      "bytes": 8163408,
+      "duration_s": 46.27737,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bits_per_sample": 16,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_fmt": "s16",
+            "sample_rate": "44100",
+            "channels": 2,
+            "bits_per_sample": 16,
+            "duration": "46.277370"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "46.277370",
+          "size": "8163408"
+        }
+      },
+      "group": "speech_vocal",
+      "source_duration_s": 46.28,
+      "sample_rate": 44100,
+      "channel_layout": null,
+      "source_channels": "Stereo",
+      "container_duration_s": 46.27737,
+      "retrieved_at_utc": "2026-12-15T03:18:43+00:00",
+      "attribution": "Ode to Marijuana — Amy Lohrman Hall. https://archive.org/details/OdeToMarijuana (CC0 1.0, http://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "id": "C10_speech",
+      "filename": "C10_speech.flac",
+      "source_id": "FreeSoftwarePromo",
+      "source_filename": "FreeSoftwarePromo.flac",
+      "category": "自由软件演说",
+      "artist": "Pokey",
+      "title": "Free Software Promo",
+      "source_url": "https://archive.org/details/FreeSoftwarePromo",
+      "url": "https://archive.org/download/FreeSoftwarePromo/FreeSoftwarePromo.flac",
+      "license": "CC0 1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "archive_metadata": "https://archive.org/metadata/FreeSoftwarePromo",
+      "archive_sha1": "9aaf3816bd17c1c4e89f436ec05de8c60f4e4ca1",
+      "sha256": "b7b61468871a9e034a0f11c51ccd924501084f503265b306b81828fda629f39f",
+      "bytes": 7997862,
+      "duration_s": 93.743039,
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "codec": "flac",
+      "bits_per_sample": 24,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "flac",
+            "sample_fmt": "s32",
+            "sample_rate": "44100",
+            "channels": 1,
+            "channel_layout": "mono",
+            "bits_per_sample": 0,
+            "duration": "93.743039",
+            "bits_per_raw_sample": "24"
+          }
+        ],
+        "format": {
+          "format_name": "flac",
+          "duration": "93.743039",
+          "size": "7997862"
+        }
+      },
+      "group": "speech_vocal",
+      "source_duration_s": 93.74,
+      "sample_rate": 44100,
+      "channel_layout": "mono",
+      "source_channels": "Mono",
+      "container_duration_s": 93.743039,
+      "retrieved_at_utc": "2026-12-15T03:19:31+00:00",
+      "attribution": "Free Software Promo — Pokey. https://archive.org/details/FreeSoftwarePromo (CC0 1.0, http://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "id": "C11_solo",
+      "filename": "C11_solo.wav",
+      "source_id": "01NorbertLenzPianoSolo",
+      "source_filename": "01_Norbert_Lenz_PianoSolo.wav",
+      "category": "钢琴独奏",
+      "artist": "Norbert R. Lenz",
+      "title": "01 Norbert Lenz Piano Solo",
+      "source_url": "https://archive.org/details/01NorbertLenzPianoSolo",
+      "url": "https://archive.org/download/01NorbertLenzPianoSolo/01_Norbert_Lenz_PianoSolo.wav",
+      "license": "CC0 1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "archive_metadata": "https://archive.org/metadata/01NorbertLenzPianoSolo",
+      "archive_sha1": "df07f85015f08d4db796376edad60b265e35df88",
+      "sha256": "a58713e481f8611ec3821af597bbe32eb7ebb3aa78699532aaaeb7aa5611ac28",
+      "bytes": 15346990,
+      "duration_s": 87.0,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bits_per_sample": 16,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_fmt": "s16",
+            "sample_rate": "44100",
+            "channels": 2,
+            "bits_per_sample": 16,
+            "duration": "87.000000"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "87.000000",
+          "size": "15346990"
+        }
+      },
+      "group": "music",
+      "source_duration_s": 87.0,
+      "sample_rate": 44100,
+      "channel_layout": null,
+      "source_channels": "Stereo",
+      "container_duration_s": 87.0,
+      "retrieved_at_utc": "2026-12-15T03:21:08+00:00",
+      "attribution": "01 Norbert Lenz Piano Solo — Norbert R. Lenz. https://archive.org/details/01NorbertLenzPianoSolo (CC0 1.0, http://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "id": "C12_oldpiano",
+      "filename": "C12_oldpiano.flac",
+      "source_id": "baffled-king",
+      "source_filename": "the-baffled-king.flac",
+      "category": "钢琴曲",
+      "artist": "neil foster",
+      "title": "the baffled king",
+      "source_url": "https://archive.org/details/baffled-king",
+      "url": "https://archive.org/download/baffled-king/the-baffled-king.flac",
+      "license": "CC0 1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "archive_metadata": "https://archive.org/metadata/baffled-king",
+      "archive_sha1": "a08aa2c4c68b3f5da9c6e0c6bc26265fa192d31a",
+      "sha256": "64cf229989a30fd784ef87af5deed04bb6d443c3f93eb03ea322667637b34cfb",
+      "bytes": 6840196,
+      "duration_s": 84.741333,
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "codec": "flac",
+      "bits_per_sample": 16,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "flac",
+            "sample_fmt": "s16",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "84.741333",
+            "bits_per_raw_sample": "16"
+          }
+        ],
+        "format": {
+          "format_name": "flac",
+          "duration": "84.741333",
+          "size": "6840196"
+        }
+      },
+      "group": "music",
+      "source_duration_s": 84.74,
+      "sample_rate": 48000,
+      "channel_layout": "stereo",
+      "source_channels": "Stereo",
+      "container_duration_s": 84.741333,
+      "retrieved_at_utc": "2026-12-15T03:19:57+00:00",
+      "attribution": "the baffled king — neil foster. https://archive.org/details/baffled-king (CC0 1.0, http://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "id": "C13_drums",
+      "filename": "C13_drums.wav",
+      "source_id": "drums-140-bpm",
+      "source_filename": "Drums 140 bpm.wav",
+      "category": "鼓乐",
+      "artist": "Flavio Concini",
+      "title": "Drums 140 Bpm",
+      "source_url": "https://archive.org/details/drums-140-bpm",
+      "url": "https://archive.org/download/drums-140-bpm/Drums%20140%20bpm.wav",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive_metadata": "https://archive.org/metadata/drums-140-bpm",
+      "archive_sha1": "51ee9c0690fa41df37fdeb42267357d00d291bf3",
+      "sha256": "bce3bc2483ba5db9f552ca0f5ada77ab8658fe59a47549f9b5cae360b5558b27",
+      "bytes": 3631342,
+      "duration_s": 20.58483,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bits_per_sample": 16,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_fmt": "s16",
+            "sample_rate": "44100",
+            "channels": 2,
+            "bits_per_sample": 16,
+            "duration": "20.584830"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "20.584830",
+          "size": "3631342"
+        }
+      },
+      "group": "music",
+      "source_duration_s": 20.58,
+      "sample_rate": 44100,
+      "channel_layout": null,
+      "source_channels": "Stereo",
+      "container_duration_s": 20.58483,
+      "retrieved_at_utc": "2026-12-15T03:19:27+00:00",
+      "attribution": "Drums 140 Bpm — Flavio Concini. https://archive.org/details/drums-140-bpm (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "id": "C14_piano",
+      "filename": "C14_piano.wav",
+      "source_id": "Piano_172",
+      "source_filename": "piano.wav",
+      "category": "钢琴",
+      "artist": "Incompetentia",
+      "title": "Piano",
+      "source_url": "https://archive.org/details/Piano_172",
+      "url": "https://archive.org/download/Piano_172/piano.wav",
+      "license": "CC0 1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "archive_metadata": "https://archive.org/metadata/Piano_172",
+      "archive_sha1": "ca9bd2d3e33ab2d96b0a0390489bbc31e672e682",
+      "sha256": "99cd290c7a015efebbeaf1c7cdfc53783a975ecff9122050eb0c5aa80c823ef5",
+      "bytes": 3576472,
+      "duration_s": 13.512154,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "pcm_s24le",
+      "bits_per_sample": 24,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s24le",
+            "sample_fmt": "s32",
+            "sample_rate": "44100",
+            "channels": 2,
+            "bits_per_sample": 24,
+            "duration": "13.512154",
+            "bits_per_raw_sample": "24"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "13.512154",
+          "size": "3576472"
+        }
+      },
+      "group": "music",
+      "source_duration_s": 13.51,
+      "sample_rate": 44100,
+      "channel_layout": null,
+      "source_channels": "Stereo",
+      "container_duration_s": 13.512154,
+      "retrieved_at_utc": "2026-12-15T03:19:36+00:00",
+      "attribution": "Piano — Incompetentia. https://archive.org/details/Piano_172 (CC0 1.0, http://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "id": "C15_andean",
+      "filename": "C15_andean.wav",
+      "source_id": "bloody-barrocotl",
+      "source_filename": "Bloody Barrocotl.wav",
+      "category": "安第斯笛",
+      "artist": "Christian Reyes Ortiz",
+      "title": "Bloody Barrocotl",
+      "source_url": "https://archive.org/details/bloody-barrocotl",
+      "url": "https://archive.org/download/bloody-barrocotl/Bloody%20Barrocotl.wav",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "archive_metadata": "https://archive.org/metadata/bloody-barrocotl",
+      "archive_sha1": "09ef630c3c43ddadb3c9b89cb4161179d7e9d0e4",
+      "sha256": "676085fea27958e2f88704c6225b983724f8b19918a74ac11c47ed6468f3cf9d",
+      "bytes": 10019188,
+      "duration_s": 25.955104,
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "codec": "pcm_f32le",
+      "bits_per_sample": 32,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_f32le",
+            "sample_fmt": "flt",
+            "sample_rate": "48000",
+            "channels": 2,
+            "bits_per_sample": 32,
+            "duration": "25.955104"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "25.955104",
+          "size": "10019188"
+        }
+      },
+      "group": "music",
+      "source_duration_s": 25.96,
+      "sample_rate": 48000,
+      "channel_layout": null,
+      "source_channels": "Stereo",
+      "container_duration_s": 25.955104,
+      "retrieved_at_utc": "2026-12-15T03:19:54+00:00",
+      "attribution": "Bloody Barrocotl — Christian Reyes Ortiz. https://archive.org/details/bloody-barrocotl (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "C16_song",
+      "filename": "C16_song.flac",
+      "source_id": "late-march-b",
+      "source_filename": "late march B.flac",
+      "category": "人声与吉他",
+      "artist": "John Yorks",
+      "title": "Late March B",
+      "source_url": "https://archive.org/details/late-march-b",
+      "url": "https://archive.org/download/late-march-b/late%20march%20B.flac",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "archive_metadata": "https://archive.org/metadata/late-march-b",
+      "archive_sha1": "f8c37b95e8b2ae90262f00e83a5e34badc891015",
+      "sha256": "15420d59a85079e9f2f6b8efae7466d7e8e2a8c7382023210a785f5ef06bd6a0",
+      "bytes": 12353322,
+      "duration_s": 66.925714,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "flac",
+      "bits_per_sample": 24,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "flac",
+            "sample_fmt": "s32",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "66.925714",
+            "bits_per_raw_sample": "24"
+          }
+        ],
+        "format": {
+          "format_name": "flac",
+          "duration": "66.925714",
+          "size": "12353322"
+        }
+      },
+      "group": "music",
+      "source_duration_s": 66.93,
+      "sample_rate": 44100,
+      "channel_layout": "stereo",
+      "source_channels": "Stereo",
+      "container_duration_s": 66.925714,
+      "retrieved_at_utc": "2026-12-15T03:19:58+00:00",
+      "attribution": "Late March B — John Yorks. https://archive.org/details/late-march-b (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "C17_nylon",
+      "filename": "C17_nylon.flac",
+      "source_id": "BrylieChristopherOxleyGuitar20180506",
+      "source_filename": "BrylieChristopherOxley-guitar-2018-05-06.flac",
+      "category": "尼龙弦吉他",
+      "artist": "Brylie Christopher Oxley",
+      "title": "Brylie Christopher Oxley - guitar - 2018-05-06",
+      "source_url": "https://archive.org/details/BrylieChristopherOxleyGuitar20180506",
+      "url": "https://archive.org/download/BrylieChristopherOxleyGuitar20180506/BrylieChristopherOxley-guitar-2018-05-06.flac",
+      "license": "CC0 1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "archive_metadata": "https://archive.org/metadata/BrylieChristopherOxleyGuitar20180506",
+      "archive_sha1": "f7ee07f006f90ca4c1acf12a083a8ac3301aa4bf",
+      "sha256": "bc53aa124bbbf0204da21f9cda81c28e3c3b7e01ffdb1e07fe342ddacfed0833",
+      "bytes": 5280699,
+      "duration_s": 135.558707,
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "codec": "flac",
+      "bits_per_sample": 16,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "flac",
+            "sample_fmt": "s16",
+            "sample_rate": "44100",
+            "channels": 1,
+            "channel_layout": "mono",
+            "bits_per_sample": 0,
+            "duration": "135.558707",
+            "bits_per_raw_sample": "16"
+          }
+        ],
+        "format": {
+          "format_name": "flac",
+          "duration": "135.558707",
+          "size": "5280699"
+        }
+      },
+      "group": "music",
+      "source_duration_s": 135.56,
+      "sample_rate": 44100,
+      "channel_layout": "mono",
+      "source_channels": "Mono",
+      "container_duration_s": 135.558707,
+      "retrieved_at_utc": "2026-12-15T03:19:49+00:00",
+      "attribution": "Brylie Christopher Oxley - guitar - 2018-05-06 — Brylie Christopher Oxley. https://archive.org/details/BrylieChristopherOxleyGuitar20180506 (CC0 1.0, http://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "id": "C18_mandolin",
+      "filename": "C18_mandolin.wav",
+      "source_id": "OLittleTownOfBethlehemSample",
+      "source_filename": "OLittleTownOfBethelehem.wav",
+      "category": "曼陀林",
+      "artist": "Will Taylor",
+      "title": "O Little Town of Bethlehem Sample",
+      "source_url": "https://archive.org/details/OLittleTownOfBethlehemSample",
+      "url": "https://archive.org/download/OLittleTownOfBethlehemSample/OLittleTownOfBethelehem.wav",
+      "license": "CC0 1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "archive_metadata": "https://archive.org/metadata/OLittleTownOfBethlehemSample",
+      "archive_sha1": "f13a7f5e5543c5b9a4c52affa0a419eb062e4066",
+      "sha256": "513bffe2ede8d8f0f0b054e8ea6f07a667ad1eb65eecd62dc0b98537b4c1ddae",
+      "bytes": 8235664,
+      "duration_s": 46.683265,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bits_per_sample": 16,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_fmt": "s16",
+            "sample_rate": "44100",
+            "channels": 2,
+            "bits_per_sample": 16,
+            "duration": "46.683265"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "46.683265",
+          "size": "8235664"
+        }
+      },
+      "group": "music",
+      "source_duration_s": 46.68,
+      "sample_rate": 44100,
+      "channel_layout": null,
+      "source_channels": "Stereo",
+      "container_duration_s": 46.683265,
+      "retrieved_at_utc": "2026-12-15T03:21:08+00:00",
+      "attribution": "O Little Town of Bethlehem Sample — Will Taylor. https://archive.org/details/OLittleTownOfBethlehemSample (CC0 1.0, http://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "id": "C19_blues",
+      "filename": "C19_blues.wav",
+      "source_id": "BluesFunkGroove",
+      "source_filename": "BluesFunkGroove.wav",
+      "category": "布鲁斯原声吉他",
+      "artist": "luckysand",
+      "title": "blues funk groove",
+      "source_url": "https://archive.org/details/BluesFunkGroove",
+      "url": "https://archive.org/download/BluesFunkGroove/BluesFunkGroove.wav",
+      "license": "CC0 1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "archive_metadata": "https://archive.org/metadata/BluesFunkGroove",
+      "archive_sha1": "8dc31e9330bf66dc0dabe2d44ef6fb587ca9fc41",
+      "sha256": "998d78afb4c314ff4ac011b949625ba8c52e2778015d7e477d5a10475068d9a9",
+      "bytes": 9120142,
+      "duration_s": 51.696327,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bits_per_sample": 16,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_fmt": "s16",
+            "sample_rate": "44100",
+            "channels": 2,
+            "bits_per_sample": 16,
+            "duration": "51.696327"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "51.696327",
+          "size": "9120142"
+        }
+      },
+      "group": "music",
+      "source_duration_s": 51.7,
+      "sample_rate": 44100,
+      "channel_layout": null,
+      "source_channels": "Stereo",
+      "container_duration_s": 51.696327,
+      "retrieved_at_utc": "2026-12-15T03:20:09+00:00",
+      "attribution": "blues funk groove — luckysand. https://archive.org/details/BluesFunkGroove (CC0 1.0, http://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "id": "C20_kantele",
+      "filename": "C20_kantele.wav",
+      "source_id": "5-string-kantele-loop-143-5-bpmfx",
+      "source_filename": "5-string kantele loop 143,5 bpm+fx.wav",
+      "category": "芬兰筝循环片段",
+      "artist": "Aanimaisema-tiimi",
+      "title": "5-String Kantele loop 143,5 bpm+fx",
+      "source_url": "https://archive.org/details/5-string-kantele-loop-143-5-bpmfx",
+      "url": "https://archive.org/download/5-string-kantele-loop-143-5-bpmfx/5-string%20kantele%20loop%20143%2C5%20bpm%2Bfx.wav",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archive_metadata": "https://archive.org/metadata/5-string-kantele-loop-143-5-bpmfx",
+      "archive_sha1": "5982b9b61590f4e542da1028b2277eb13ccdf707",
+      "sha256": "fb8f29b2f18443a1f7441cdceda8d919a847912db6f997a3c151078d99783354",
+      "bytes": 5664956,
+      "duration_s": 32.114014,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bits_per_sample": 16,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_fmt": "s16",
+            "sample_rate": "44100",
+            "channels": 2,
+            "bits_per_sample": 16,
+            "duration": "32.114014"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "32.114014",
+          "size": "5664956"
+        }
+      },
+      "group": "music",
+      "source_duration_s": 32.11,
+      "sample_rate": 44100,
+      "channel_layout": null,
+      "source_channels": "Stereo",
+      "container_duration_s": 32.114014,
+      "retrieved_at_utc": "2026-12-15T03:21:01+00:00",
+      "attribution": "5-String Kantele loop 143,5 bpm+fx — Aanimaisema-tiimi. https://archive.org/details/5-string-kantele-loop-143-5-bpmfx (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "id": "C21_birds",
+      "filename": "C21_birds.wav",
+      "source_id": "aporee_17209_20045",
+      "source_filename": "No1.wav",
+      "category": "步道鸟鸣",
+      "artist": "yhchang7578",
+      "title": "272台灣宜蘭縣南澳鄉金洋村 - 翠峰湖步道-鳥1",
+      "source_url": "https://archive.org/details/aporee_17209_20045",
+      "url": "https://archive.org/download/aporee_17209_20045/No1.wav",
+      "license": "CC BY 3.0",
+      "license_url": "http://creativecommons.org/licenses/by/3.0/",
+      "archive_metadata": "https://archive.org/metadata/aporee_17209_20045",
+      "archive_sha1": "8f2faea6cd2c4b21ca1e71175d022770ffd16a66",
+      "sha256": "18ced23ccd32c995fa555ccb2775562ee6d27d0b75863d2146c1bae58a13d8ed",
+      "bytes": 2075066,
+      "duration_s": 11.735238,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bits_per_sample": 16,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_fmt": "s16",
+            "sample_rate": "44100",
+            "channels": 2,
+            "bits_per_sample": 16,
+            "duration": "11.735238"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "11.735238",
+          "size": "2075066"
+        }
+      },
+      "group": "field",
+      "source_duration_s": 11.74,
+      "sample_rate": 44100,
+      "channel_layout": null,
+      "source_channels": "Stereo",
+      "container_duration_s": 11.735238,
+      "retrieved_at_utc": "2026-12-15T03:18:26+00:00",
+      "attribution": "272台灣宜蘭縣南澳鄉金洋村 - 翠峰湖步道-鳥1 — yhchang7578. https://archive.org/details/aporee_17209_20045 (CC BY 3.0, http://creativecommons.org/licenses/by/3.0/)."
+    },
+    {
+      "id": "C22_dialtone",
+      "filename": "C22_dialtone.wav",
+      "source_id": "aporee_12994_15220",
+      "source_filename": "dialtonephonebooth.wav",
+      "category": "电话亭拨号音",
+      "artist": "Dario Giustarini",
+      "title": "Binckhorst, Laak, The Netherlands - Dialtone",
+      "source_url": "https://archive.org/details/aporee_12994_15220",
+      "url": "https://archive.org/download/aporee_12994_15220/dialtonephonebooth.wav",
+      "license": "CC BY 3.0",
+      "license_url": "http://creativecommons.org/licenses/by/3.0/",
+      "archive_metadata": "https://archive.org/metadata/aporee_12994_15220",
+      "archive_sha1": "3f0c1df03458a470cf554bd355822a3928c8c924",
+      "sha256": "6eef1e2259f86d7ef64b94c42198c4bf6dd7c703be649c9691cb6165a590567e",
+      "bytes": 4101344,
+      "duration_s": 15.5,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "pcm_s24le",
+      "bits_per_sample": 24,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s24le",
+            "sample_fmt": "s32",
+            "sample_rate": "44100",
+            "channels": 2,
+            "bits_per_sample": 24,
+            "duration": "15.500000",
+            "bits_per_raw_sample": "24"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "15.500000",
+          "size": "4101344"
+        }
+      },
+      "group": "field",
+      "source_duration_s": 15.5,
+      "sample_rate": 44100,
+      "channel_layout": null,
+      "source_channels": "Stereo",
+      "container_duration_s": 15.5,
+      "retrieved_at_utc": "2026-12-15T03:18:40+00:00",
+      "attribution": "Binckhorst, Laak, The Netherlands - Dialtone — Dario Giustarini. https://archive.org/details/aporee_12994_15220 (CC BY 3.0, http://creativecommons.org/licenses/by/3.0/)."
+    },
+    {
+      "id": "C23_rap",
+      "filename": "C23_rap.wav",
+      "source_id": "OurTimeIsNow156BPM8barsGminDry",
+      "source_filename": "Our Time Is Now 156BPM 8bars Gmin Dry.wav",
+      "category": "无伴奏说唱",
+      "artist": "Donnie Ozone",
+      "title": "Our Time Is Now 156 BPM 8bars Gmin Dry",
+      "source_url": "https://archive.org/details/OurTimeIsNow156BPM8barsGminDry",
+      "url": "https://archive.org/download/OurTimeIsNow156BPM8barsGminDry/Our%20Time%20Is%20Now%20156BPM%208bars%20Gmin%20Dry.wav",
+      "license": "CC BY 3.0",
+      "license_url": "http://creativecommons.org/licenses/by/3.0/",
+      "archive_metadata": "https://archive.org/metadata/OurTimeIsNow156BPM8barsGminDry",
+      "archive_sha1": "89caf1442a1bb30654e273a6cdcc39a38a3d5059",
+      "sha256": "acf2ea5d33fa39853280c73510b4a106441e8142038c17111ac5368f3dd2f3c4",
+      "bytes": 2171218,
+      "duration_s": 12.307687,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bits_per_sample": 16,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_fmt": "s16",
+            "sample_rate": "44100",
+            "channels": 2,
+            "bits_per_sample": 16,
+            "duration": "12.307687"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "12.307687",
+          "size": "2171218"
+        }
+      },
+      "group": "speech_vocal",
+      "source_duration_s": 12.31,
+      "sample_rate": 44100,
+      "channel_layout": null,
+      "source_channels": "Stereo",
+      "container_duration_s": 12.307687,
+      "retrieved_at_utc": "2026-12-15T03:18:30+00:00",
+      "attribution": "Our Time Is Now 156 BPM 8bars Gmin Dry — Donnie Ozone. https://archive.org/details/OurTimeIsNow156BPM8barsGminDry (CC BY 3.0, http://creativecommons.org/licenses/by/3.0/)."
+    },
+    {
+      "id": "C24_toad",
+      "filename": "C24_toad.wav",
+      "source_id": "caneToad",
+      "source_filename": "caneToad.wav",
+      "category": "庭院蟾蜍鸣声",
+      "artist": "Cole Nelson",
+      "title": "Cane Toad, Maui",
+      "source_url": "https://archive.org/details/caneToad",
+      "url": "https://archive.org/download/caneToad/caneToad.wav",
+      "license": "CC BY 3.0",
+      "license_url": "http://creativecommons.org/licenses/by/3.0/",
+      "archive_metadata": "https://archive.org/metadata/caneToad",
+      "archive_sha1": "61008bbe4e20b24de71a19f6d791ce36189eddb1",
+      "sha256": "24001f1a5764b0a195c783cc5326a4217d470e66598894aed8d4162d1005ede5",
+      "bytes": 4682006,
+      "duration_s": 26.540408,
+      "sample_rate_hz": 44100,
+      "channels": 1,
+      "codec": "pcm_f32le",
+      "bits_per_sample": 32,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_f32le",
+            "sample_fmt": "flt",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bits_per_sample": 32,
+            "duration": "26.540408"
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "26.540408",
+          "size": "4682006"
+        }
+      },
+      "group": "field",
+      "source_duration_s": 26.54,
+      "sample_rate": 44100,
+      "channel_layout": null,
+      "source_channels": "Mono",
+      "container_duration_s": 26.540408,
+      "retrieved_at_utc": "2026-12-15T03:18:36+00:00",
+      "attribution": "Cane Toad, Maui — Cole Nelson. https://archive.org/details/caneToad (CC BY 3.0, http://creativecommons.org/licenses/by/3.0/)."
+    }
+  ]
+}

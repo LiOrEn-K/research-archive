@@ -1,0 +1,9 @@
+{
+  "url": "https://cloud.debian.org/images/cloud/bookworm/20261209-2687/debian-12-genericcloud-amd64-20261209-2687.tar.xz",
+  "checksums": "https://cloud.debian.org/images/cloud/bookworm/20261209-2687/SHA512SUMS",
+  "raw_sha512": "4029dfda3c996b9fe7a0b0718d5f243440229de6c7fd72d3bdcba96355760ce15d7ef88e7726d04428199d705a92a3b25c621a6545b02826ecbc232f3eece13b",
+  "tar_sha512": "33047711160eb96bdd8c2bc3e10ff7c516df7fbf67811f72ff30eeacdc8e48f36232afc63854539862cd299ce7b15812a62a81fcb0bfa7e7644d79e8bac282b6",
+  "start": 134217728,
+  "end": 3220176896,
+  "partition_sha256": "7f8fe3099d31987252a88cdfc10bb989f6dc0371532343a7e606e7d5130ef7d7"
+}

@@ -1,0 +1,23 @@
+{
+ "image": "ubuntu-10.10-server-cloudimg-amd64.img",
+ "image_sha256": "49ba4f7c99aa55315587a562c56c7f91a80c4be54e97b6910c04301267c72481",
+ "size": 1476395008,
+ "source": "https://cloud-images.ubuntu.com/releases/10.10/release/ubuntu-10.10-server-cloudimg-amd64.tar.gz",
+ "archive_sha256": "51169b54132e9e80b1242c78f26c546deeefb287bad6f41ceae95b6cdfd90659",
+ "archive_bytes": 192700071,
+ "archive_manifest": "https://cloud-images.ubuntu.com/releases/10.10/release/SHA256SUMS",
+ "published": {
+  "sha256": "51169b54132e9e80b1242c78f26c546deeefb287bad6f41ceae95b6cdfd90659"
+ },
+ "disk_bytes": 1476395008,
+ "member": "maverick-server-cloudimg-amd64.img",
+ "start_byte": 0,
+ "fs": "ext4",
+ "partition": 0,
+ "fragment": 4096,
+ "entries": [],
+ "skipped": [],
+ "candidates": 967,
+ "missing_roots": [],
+ "scope": "active regular files in /boot, /usr, /lib, /opt; size>4096; gzip magic; inode deduplication; fragmented; single gzip members"
+}

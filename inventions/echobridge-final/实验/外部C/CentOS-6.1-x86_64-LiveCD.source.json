@@ -1,0 +1,13 @@
+{
+ "image": "CentOS-6.1-x86_64-LiveCD.img",
+ "image_sha256": "5f0a69cad7bf7024f720dcab859cd877a3bd7125b282e4cde96a53ed23f3024f",
+ "size": 4294967296,
+ "source": "https://archive.kernel.org/centos-vault/6.1/isos/x86_64/CentOS-6.1-x86_64-LiveCD.iso",
+ "official": "https://vault.centos.org/6.1/isos/x86_64/CentOS-6.1-x86_64-LiveCD.iso",
+ "archive_sha256": "12a5bfbc0e4cfa1ebf9733c71c3e541a75b74db457f261ed46039b5714b2fee3",
+ "archive_bytes": 723517440,
+ "archive_manifest": "https://vault.centos.org/6.1/isos/x86_64/sha256sum.txt",
+ "squash_path": "LiveOS/squashfs.img",
+ "inner_path": "LiveOS/ext3fs.img",
+ "squash_sha256": "5357dcdcb67f2d422e6d5beb45d9b0f84a2c00e6cae031c58786ae797d9cfce9"
+}

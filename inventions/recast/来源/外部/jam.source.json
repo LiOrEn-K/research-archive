@@ -1,0 +1,23 @@
+{
+ "image": "jam.ext4",
+ "volume_sha256": "148d6aae66ebdcdd9ad9b4c6dd6705e86feb2bb27781aebb8b930634e8c26930",
+ "volume_bytes": 2244984320,
+ "raw_start": 116391936,
+ "raw_end": 2361376256,
+ "raw_sha256": "24ec960cac7197abea273053369a7efd60bf2252c7b4b60dcb99bd993b583006",
+ "raw_bytes": 2361393152,
+ "metadata_csum": true,
+ "inodes": 274176,
+ "block_size": 4096,
+ "features": [
+  "0x3c",
+  "0x2c2",
+  "0x46b"
+ ],
+ "blocks": 548091,
+ "uuid": "7f97486b7d8d4a298b1bede8f19d7707",
+ "archive": "https://cloud-images.ubuntu.com/minimal/releases/jammy/release-20261210/ubuntu-22.04-minimal-cloudimg-amd64.img",
+ "archive_bytes": 292793856,
+ "manifest": "https://cloud-images.ubuntu.com/minimal/releases/jammy/release-20261210/SHA256SUMS",
+ "publisher_digest": "9ebc86e0fd1269ffd26c3317d4542bbee32d7cf5cf0cd5a51c98d2e1f9cd200c"
+}

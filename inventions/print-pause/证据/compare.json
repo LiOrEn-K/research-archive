@@ -1,0 +1,52 @@
+{
+ "same_Z": {
+  "order": "ABC",
+  "stops": 3,
+  "segments": 20340,
+  "feed_mm": 2642.02211,
+  "travelXY_mm": 8500.05,
+  "travelZ_mm": 354.8,
+  "extrudeXY_mm": 76887.81,
+  "idealMotionSeconds": 3025.52
+ },
+ "M1": {
+  "order": "ABC",
+  "stops": 1,
+  "segments": 20340,
+  "feed_mm": 2642.02211,
+  "travelXY_mm": 8218.39,
+  "travelZ_mm": 297.6,
+  "extrudeXY_mm": 76887.81,
+  "idealMotionSeconds": 3015.41
+ },
+ "tight": {
+  "order": "ACB",
+  "stops": 2,
+  "segments": 20340,
+  "feed_mm": 2642.02211,
+  "travelXY_mm": 8396.92,
+  "travelZ_mm": 318.4,
+  "extrudeXY_mm": 76887.81,
+  "idealMotionSeconds": 3019.89
+ },
+ "tool": {
+  "order": "ABC",
+  "stops": 3,
+  "segments": 20340,
+  "feed_mm": 2642.02211,
+  "travelXY_mm": 8259.7,
+  "travelZ_mm": 310.0,
+  "extrudeXY_mm": 76887.81,
+  "idealMotionSeconds": 3017.39
+ },
+ "middle": {
+  "order": "ADC",
+  "stops": 2,
+  "segments": 16423,
+  "feed_mm": 2562.22761,
+  "travelXY_mm": 7711.99,
+  "travelZ_mm": 312.4,
+  "extrudeXY_mm": 74784.1,
+  "idealMotionSeconds": 2847.95
+ }
+}

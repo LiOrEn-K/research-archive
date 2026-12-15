@@ -1,0 +1,52 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'"><title>换向拼缝尺 · 复核版读数表</title>
+<style>*{box-sizing:border-box}body{margin:0;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;color:#193341;background:#f1f5f5}main{max-width:860px;margin:auto;padding:26px 16px}h1{font-size:26px;margin:0}small{color:#547181}section{margin:16px 0;background:#fff;border:1px solid #d6e0e2;border-radius:14px;padding:18px}p{margin:6px 0 12px}h2{font-size:17px;margin:0 0 5px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+input{font:17px ui-monospace,monospace;width:43%;margin:3px 0;padding:10px 2px;text-align:center;border:1px solid #a8bec4;border-radius:6px;background:#fcfdfd;color:#0b3843}button{padding:10px 14px;background:#0d5c68;color:#fff;border:0;border-radius:6px;font-size:14px;cursor:pointer;margin:2px 4px 2px 0}button:disabled{background:#a1adae;cursor:default}button.alt{background:#e4ecee;color:#27505e}#result{font-size:21px;color:#075f4f;font-weight:700}.bad #result{color:#9c4214}#box{border-left:5px solid #12806d}#box.bad{border-color:#c36428}#meta{color:#415863}b{font-weight:650}.demo{display:block;margin-top:5px;color:#98440a;font-weight:700}summary{cursor:pointer}svg{display:block;width:100%;max-height:121px}#rows{margin:12px 0}.entry{border-top:1px solid #dce4e5;padding:10px 0}label{display:block} @media(max-width:500px){section{padding:12px}main{padding:16px 10px}input{width:46%}body{font-size:14px}}</style>
+<main><small>台架 01　 /　 M6 × 1.00　 /　 20 格</small><h1>换向拼缝尺 · 读数表</h1><p>先从尺身长边插叉复位，抽出后再测。固定“左板”和“右板”的名称，量尺调头时不交换名称。每次读数都从复位叉确定的起点开始。</p>
+<section><svg viewBox="0 0 680 123" aria-label="左板支承和右板支承两种方向"><g fill="#dfeaec"><path d="M5 70H162V99H5ZM168 63H325V99H168ZM355 70H512V99H355ZM518 63H675V99H518Z"/></g><g fill="#126577"><path d="M19 24H259V43H19ZM42 40H51V70H42ZM96 40H105V70H96ZM421 24H661V43H421ZM629 40H638V63H629ZM575 40H584V63H575Z"/></g><g fill="#c46c28"><path d="M220 8H253V19H220ZM232 16H241V63H232ZM427 8H460V19H427ZM439 16H448V70H439Z"/></g><g font-size="16" fill="#203b47" text-anchor="middle"><text x="82" y="90">左支承</text><text x="246" y="90">右探测</text><text x="432" y="90">左探测</text><text x="595" y="90">右支承</text></g></svg>
+<div class=grid><b>左板放三脚</b><b>右板放三脚</b></div>
+<small>每格输入“整圈数”和“剩余格数”。行程限 1–9 毫米，剩余格数为 0–19，例如 4 圈 6 格对应 4.30 毫米。</small>
+<div id=rows></div>
+<button class=alt id=demo>载入演示读数</button><button id=clear class=alt>全部清空</button><button id=save disabled>保存本次结果</button> <span id=label class=demo></span></section>
+<section id=box><div id=result role=status></div><p id=meta></p><small>主结果是缝中心的外推高差，不代表缺口或毛刺的最高点。绝对值小于 0.10 毫米时先复测。显示到 0.01 毫米不是仪器精度。若同一侧三档都记错一圈，算法仍可能通过；请用实测叉厚减去轮下间隙核对行程。</small></section>
+<details><summary>怎样判断该不该相信这个数？</summary><p>先在同一块平直硬板上复测，确认零值。每次压住后部圆孔，不压悬臂；同一纸条刚有轻微拖滞即停。始终顺时针逼近，过头则回到复位叉重做。一手压尾，另一手轮流转轮和轻拉纸，不要边压轮边拉纸。单档平均行程 S 为左右之和除以 2。均值残差 T = S66 − (11 × S16 + 50 × S77) / 61。行程限 1–9 毫米，|R|、|T| 各不超过 0.15，且两者绝对值之和不超过 0.18 毫米。这是原型复测提示，不是计量标准。</p>
+<p>按螺杆到缝的距离列出 66、77、16 三档。各档 H 为右支承行程减去左支承行程后除以 2。主值为 H66 和 H77 的平均；半差残差 R 为 H66 − (1573 × H16 + 4100 × H77) / 5673。按原尺寸设计，不用于缩放打印件。</p></details></main>
+<script>'use strict';
+function evaluate(reads){
+ const D={},P={},rows={};
+ for(const d of [66,77,16]){
+   const [l,r]=reads[d];
+   if(![l,r].every(x=>Number.isSafeInteger(x)&&x>=20&&x<=180))return {ok:false,why:d+' 毫米档超出试验行程（1–9 毫米），请查整圈数'};
+   D[d]=r-l;P[d]=r+l;
+   rows[d]={左支承:l/20,右支承:r/20,半差:(r-l)/40,均值:(r+l)/40};
+ }
+ const h=D[66]+D[77],x=5673*D[66]-1573*D[16]-4100*D[77],y=61*P[66]-11*P[16]-50*P[77];
+ const e=x/(40*5673),t=y/(40*61);
+ const obj={rows,e,t,h};
+ if(Math.abs(x)>6*5673||Math.abs(y)>6*61||5*(61*Math.abs(x)+5673*Math.abs(y))>36*5673*61)
+  return {...obj,ok:false,why:'三档不一致，请核对整圈、复位与对缝后重测'};
+ if(Math.abs(h)>120)return {...obj,ok:false,why:'超出本版 ±1.50 毫米模拟区间，请独立核对'};
+ return {...obj,ok:true,near:Math.abs(h)<8,value:h/80}
+}
+const $=id=>document.getElementById(id);const ds=[66,77,16];let data=null,demo=false;
+for(let d of ds){let s='<div class="entry"><b>'+d+' 毫米　'+(d===16?'近端核验槽':d===66?'主槽 A':'主槽 B')+'</b><div class="grid">';
+ for(let side of ['L','R']){s+='<div>';for(let k of ['n','t'])s+='<input type="number" inputmode="numeric" min=0 max='+(k==='n'?9:19)+' step=1 id="'+side+d+k+'" placeholder="'+(k==='n'?'整圈':'余格')+'" aria-label="'+d+'毫米'+(side==='L'?'左支承':'右支承')+(k==='n'?'整圈':'余格')+'"> ';s+='</div>'}
+ $('rows').insertAdjacentHTML('beforeend',s+'</div></div>')}
+const ins=[...document.querySelectorAll('input')];function show(){
+ $('save').disabled=true;data=null;$('box').className='';$('label').textContent=demo?'演示模式；实测前先全部清空':'';$('meta').textContent='';
+ if(ins.some(x=>x.value==='')){$('result').textContent='还需填写 '+ins.filter(x=>x.value==='').length+' 个数';return;}
+ function err(t){$('box').className='bad';$('result').textContent=t}
+ if(ins.some(x=>!x.checkValidity()||!Number.isInteger(+x.value)))return err('请核对整圈数和余格数，均须为整数');
+ const reads={};
+ for(const d of ds){const get=s=>20*Number($(s+d+'n').value)+Number($(s+d+'t').value);reads[d]=[get('L'),get('R')]}
+ const z=evaluate(reads);
+ if(z.rows)$('meta').textContent=ds.map(d=>'H'+d+' = '+z.rows[d].半差.toFixed(3)).join('　')+'　半差残差 R = '+z.e.toFixed(4)+'，均值残差 T = '+z.t.toFixed(4)+' 毫米。';
+ if(!z.ok)return err(z.why);
+ const mag=((Math.floor((Math.abs(z.h)*100+40)/80))/100).toFixed(2);
+ $('result').textContent=(z.near?'接近零，先复测':z.h>0?'右板较高':'左板较高')+'　'+(z.h===0?'':z.h>0?'+':'−')+mag+' 毫米';
+ data={版本:2,来源:demo?'演示或基于演示修改':'手工输入',单位:'mm',三档:z.rows,右高为正:z.value,半差残差:z.e,均值残差:z.t,提示:'计算通过不表示实物合格，须独立核对圈数与零位。'};$('save').disabled=false}
+ins.forEach(i=>i.oninput=show);
+$('clear').onclick=()=>{demo=false;ins.forEach(i=>i.value='');show()};
+$('demo').onclick=()=>{if(!demo&&ins.some(i=>i.value!=='')){if(!confirm('演示将覆盖已输入的读数，确定继续？'))return}demo=true;ins.forEach((i,j)=>i.value=[4,6,6,6,4,6,6,6,4,6,6,6][j]);show()};
+$('save').onclick=()=>{if(!data)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download=demo?'演示.json':'拼缝尺记录.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+show()
+</script></html>

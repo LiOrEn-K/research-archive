@@ -1,0 +1,1539 @@
+{
+  "meta": {
+    "license": "CC0",
+    "readme": "https://github.com/jlerouge/relic-dataset/tree/cb7de624fb3c50f73e9a78e40111e3ca8a555a5c",
+    "image": "https://github.com/jlerouge/relic-dataset/releases/download/v1.0/ntfs-deleted.vhd.tar.zst",
+    "table": "https://raw.githubusercontent.com/jlerouge/relic-dataset/cb7de624fb3c50f73e9a78e40111e3ca8a555a5c/truth/ntfs-deleted.tsv",
+    "sha256sums": "https://raw.githubusercontent.com/jlerouge/relic-dataset/cb7de624fb3c50f73e9a78e40111e3ca8a555a5c/SHA256SUMS",
+    "archive_sha256": "dd817bdd0f84a9e5430802b53ad051f97dd295ad60e8db991eacad6ebc39ac33",
+    "vhd_sha256": "eb5fde2bbb57c958b88fc897d73633e4a70449b32dbb8cff57aeca243d60fb9e",
+    "table_sha256": "db60cc93a08178c53342a30a8fb6754a35d3699a3a5c1e7e353b26d2a15e70ed"
+  },
+  "archives": [
+    {
+      "name": "Documents\\Projets\\86841_1255b9258a9e11ff.zip",
+      "file_id": "86841",
+      "sha256": "7f486ea36286dfc90f49882da56ab7bf4f93fd47e3d47fa27a2b105dde7a6e53",
+      "actual_sha256": "bc4b1917fbc05408a9b7295edd42889081beb852e3e550c091daf04f74c2e91d",
+      "size": 2316624,
+      "pieces": 1,
+      "extents": [
+        [
+          949010432,
+          2318336
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 949010432,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Downloads\\33232_slides-003.pptx",
+      "file_id": "33232",
+      "sha256": "01ffe203097d194cd43ef24da196d61af5d58d07f97df549ebb5a857d5e90758",
+      "actual_sha256": "23ac81001cdfc7e9b3bf44159e1187f34051d95db0c99267b10be2ddeae423f0",
+      "size": 1771740,
+      "pieces": 1,
+      "extents": [
+        [
+          375263232,
+          1773568
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 375263232,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Downloads\\63569_table-002.xlsx",
+      "file_id": "63569",
+      "sha256": "623177933c8efa53edd9450106c2d8f473d5b2e46ca0d7f57ae40ebbeeb3cacb",
+      "actual_sha256": "f520bd7cfb8ea323a3d13644a7c7f4531093f191f165cf62e847fe38145a6b61",
+      "size": 125535,
+      "pieces": 1,
+      "extents": [
+        [
+          1154211840,
+          126976
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 1154211840,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Archives\\2024\\77427_report-002.docx",
+      "file_id": "77427",
+      "sha256": "ef29d81265f49c868ac16ff29f8a10c675b8c22a54af1b7c527f842bfd3738bd",
+      "actual_sha256": "cb49b70752ee78bbabddddfd5a20a79e7aebcaec2083d8036331ee07782020fd",
+      "size": 1294501,
+      "pieces": 1,
+      "extents": [
+        [
+          426889216,
+          1298432
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 426889216,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Archives\\2024\\51062_table-001.xlsx",
+      "file_id": "51062",
+      "sha256": "22ac7606a98db41fc9a5f8a5a7b8005e1d29ecf0c81359aa834c6a0b04a259c2",
+      "actual_sha256": "32e43528a62fd1830668e2c91d6070e42125799056040c8c6927930b7e6ffa0b",
+      "size": 112512,
+      "pieces": 1,
+      "extents": [
+        [
+          998842368,
+          114688
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 998842368,
+      "increasing": true,
+      "footer_present": true,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Documents\\Projets\\19229_table-003.xlsx",
+      "file_id": "19229",
+      "sha256": "0619a2c2d1db377c3054ba26e53edec89998988f251a4738617c0ce3b5b8565d",
+      "actual_sha256": "7393b5deb04d6eb177f6864d0e992ef4d05bb591395942ac909c95307a83632a",
+      "size": 61364,
+      "pieces": 1,
+      "extents": [
+        [
+          271077376,
+          61440
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 271077376,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Musique\\30586_report-000.docx",
+      "file_id": "30586",
+      "sha256": "e8cc7cfd825a71a6895fba9a003dcae8c87eb5974e92bc2596548b1d447d18b0",
+      "actual_sha256": "05c6f1099886651a44c9714d72e072dc3ff4d7cb5bd700bfa19234b1fd3e4967",
+      "size": 445380,
+      "pieces": 1,
+      "extents": [
+        [
+          338354176,
+          446464
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 338354176,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Musique\\72311_table-003.ods",
+      "file_id": "72311",
+      "sha256": "5881534c32c2521e7bba89dde7fa818bbaa8d000505fa7b64c0dcfa895d73518",
+      "actual_sha256": "fa7d5c4be0afe2f2607d7576e879216571693773a9e693eca5c524160590663c",
+      "size": 59238,
+      "pieces": 1,
+      "extents": [
+        [
+          377733120,
+          61440
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 377733120,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Videos\\54086_table-003.ods",
+      "file_id": "54086",
+      "sha256": "5881534c32c2521e7bba89dde7fa818bbaa8d000505fa7b64c0dcfa895d73518",
+      "actual_sha256": "b504294c109c3ba9a8910d152b5de8dcf847118934e7b45a84710e756df9b8d2",
+      "size": 59238,
+      "pieces": 1,
+      "extents": [
+        [
+          78913536,
+          61440
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 78913536,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Documents\\Projets\\38209_slides-001.odp",
+      "file_id": "38209",
+      "sha256": "a1983657019795976e3076030ac07d83a6b192ddbc3bcb73b0620ab8672bfb7b",
+      "actual_sha256": "b251ba09b582e0c1c77f8e35e38da6e8cc73419b17d425541dcd480fb43e7591",
+      "size": 3727534,
+      "pieces": 1,
+      "extents": [
+        [
+          1615556608,
+          3731456
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 1615556608,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Archives\\2024\\08620_report-002.docx",
+      "file_id": "08620",
+      "sha256": "ef29d81265f49c868ac16ff29f8a10c675b8c22a54af1b7c527f842bfd3738bd",
+      "actual_sha256": "84bced9feb502353e221d998dab80bc55d0df6ad7f2e8db0000756692a526d5d",
+      "size": 1294501,
+      "pieces": 1,
+      "extents": [
+        [
+          976257024,
+          1298432
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 976257024,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "DCIM\\100CAMERA\\96425_table-000.ods",
+      "file_id": "96425",
+      "sha256": "6baffd13670904216515750793bb43cfb6ee9dd6680dd0d3b765a573d89e23d4",
+      "actual_sha256": "f548f43268823292ddba39dc17cdb58192edb363f1eb1c85aefffa58bd5c10ff",
+      "size": 41993,
+      "pieces": 1,
+      "extents": [
+        [
+          1706864640,
+          45056
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 1706864640,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Downloads\\84015_slides-001.pptx",
+      "file_id": "84015",
+      "sha256": "f2db6c27024a1002979de183e92be0c484a888ef270c07bd7aa6c6dda3f88e33",
+      "actual_sha256": "1d1c2f3092b7e7f9eb139d548763df531c9a52a001f70a9e6d87ecff5665d75d",
+      "size": 3738015,
+      "pieces": 1,
+      "extents": [
+        [
+          401514496,
+          3739648
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 401514496,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Videos\\74193_slides-003.odp",
+      "file_id": "74193",
+      "sha256": "f07910b15a0119f93a6cb9bc7625f0113a2d97a6366cce9d74607a21c6216f5f",
+      "actual_sha256": "8bfe9628220864e606489bd6e8618c88b142208d4f7e42484a5914035c7c8131",
+      "size": 1764164,
+      "pieces": 1,
+      "extents": [
+        [
+          160731136,
+          1765376
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 160731136,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Musique\\67507_table-003.xlsx",
+      "file_id": "67507",
+      "sha256": "0619a2c2d1db377c3054ba26e53edec89998988f251a4738617c0ce3b5b8565d",
+      "actual_sha256": "c61c4dc31a5bbbbbcfc836c375f7db72d27b519c72303e7d02ef2138114ff2bf",
+      "size": 61364,
+      "pieces": 1,
+      "extents": [
+        [
+          1079992320,
+          61440
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 1079992320,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Archives\\2024\\78177_slides-000.pptx",
+      "file_id": "78177",
+      "sha256": "f89f060846b4e0e81f353fe3aa6c81425f67cd762347f4d7b7a4c40aa8074465",
+      "actual_sha256": "c649b4d185ae8749f754fc4c4e1b8ec24f9b5eb5e48a27fadb7dc739c7a962a5",
+      "size": 946231,
+      "pieces": 1,
+      "extents": [
+        [
+          211021824,
+          950272
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 211021824,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "DCIM\\100CAMERA\\45707_slides-000.pptx",
+      "file_id": "45707",
+      "sha256": "f89f060846b4e0e81f353fe3aa6c81425f67cd762347f4d7b7a4c40aa8074465",
+      "actual_sha256": "28757bbfb5538d8ce7ecb2bb7bbf73b598ce52f2cd8fa1fabf5c02e2084004db",
+      "size": 946231,
+      "pieces": 1,
+      "extents": [
+        [
+          1378246656,
+          950272
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 1378246656,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Documents\\78465_table-002.xlsx",
+      "file_id": "78465",
+      "sha256": "623177933c8efa53edd9450106c2d8f473d5b2e46ca0d7f57ae40ebbeeb3cacb",
+      "actual_sha256": "42f4dda5390a74614dc8dd5b507fd9d2d3b5a03339fc4a6bfc32565fc761fdb7",
+      "size": 125535,
+      "pieces": 1,
+      "extents": [
+        [
+          271613952,
+          126976
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 271613952,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Documents\\Projets\\54718_0ace07b0d501feba.zip",
+      "file_id": "54718",
+      "sha256": "508c8eda13d86d3389cc4898cefbbb731cc050109a68ac65396f9b595229df60",
+      "actual_sha256": "d409b64c7efb818c93e0ac4c94432866c4fb9fd769df6c2a4e2cb3ae82b407ba",
+      "size": 3980016,
+      "pieces": 1,
+      "extents": [
+        [
+          1271459840,
+          3981312
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 1271459840,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Documents\\Projets\\74124_slides-002.odp",
+      "file_id": "74124",
+      "sha256": "2751eb93d4602df787578196d07d983256bdc2649f195d14907c3ac9ce1c10e0",
+      "actual_sha256": "46cb2fa263bd5c2a2f9aab49aaab69d853911feb71eab815d1b9c34ba547ccc8",
+      "size": 586762,
+      "pieces": 2,
+      "extents": [
+        [
+          452685824,
+          557056
+        ],
+        [
+          502394880,
+          32768
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 452685824,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "DCIM\\100CAMERA\\16279_slides-000.pptx",
+      "file_id": "16279",
+      "sha256": "f89f060846b4e0e81f353fe3aa6c81425f67cd762347f4d7b7a4c40aa8074465",
+      "actual_sha256": "ff9a7100ac5aff2323af6f3ea766c53174af505e764f8def7508e84eeebcdfcf",
+      "size": 946231,
+      "pieces": 1,
+      "extents": [
+        [
+          1455529984,
+          950272
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 1455529984,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Documents\\Projets\\52811_slides-001.pptx",
+      "file_id": "52811",
+      "sha256": "f2db6c27024a1002979de183e92be0c484a888ef270c07bd7aa6c6dda3f88e33",
+      "actual_sha256": "74c26f533bb3d67541b1e2b8ce303f1427265c03807f2830c65166b81fb49b00",
+      "size": 3738015,
+      "pieces": 1,
+      "extents": [
+        [
+          1343303680,
+          3739648
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 1343303680,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Downloads\\23414_report-003.docx",
+      "file_id": "23414",
+      "sha256": "4f1fa4cb957417d4e97148e8b4705d51678ffc6de4a1f70ec3114d6eef20b307",
+      "actual_sha256": "94cb5e8c82eb93ff1fac87d4166476cdc6e2f9f4d1615911c283e4cd333ab478",
+      "size": 2538468,
+      "pieces": 1,
+      "extents": [
+        [
+          1372913664,
+          2539520
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 1372913664,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Videos\\27617_01c0a2931c58eb4b.zip",
+      "file_id": "27617",
+      "sha256": "bac2bbd289281e3731ef8528122343925731cc6767fee43ca0dad2b3f3d9c296",
+      "actual_sha256": "d8bfc7fc550d252e6bb381fa44b0c497b05064631417c603a6c0c5dc722d2954",
+      "size": 2019555,
+      "pieces": 1,
+      "extents": [
+        [
+          1655685120,
+          2023424
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 1655685120,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "Musique\\01200_01c0a2931c58eb4b.zip",
+      "file_id": "01200",
+      "sha256": "bac2bbd289281e3731ef8528122343925731cc6767fee43ca0dad2b3f3d9c296",
+      "actual_sha256": "f8e228be5d11197e050206a9a1fdbfb9d29329b4ceea8946dc001022f398a987",
+      "size": 2019555,
+      "pieces": 1,
+      "extents": [
+        [
+          1607929856,
+          2023424
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 1607929856,
+      "increasing": true,
+      "footer_present": false,
+      "intact": false,
+      "head_ok": false
+    },
+    {
+      "name": "DCIM\\100CAMERA\\40096_table-000.ods",
+      "file_id": "40096",
+      "sha256": "6baffd13670904216515750793bb43cfb6ee9dd6680dd0d3b765a573d89e23d4",
+      "actual_sha256": "6baffd13670904216515750793bb43cfb6ee9dd6680dd0d3b765a573d89e23d4",
+      "size": 41993,
+      "pieces": 1,
+      "extents": [
+        [
+          462749696,
+          45056
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 462749696,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 7,
+      "cuts": []
+    },
+    {
+      "name": "Documents\\24920_slides-002.odp",
+      "file_id": "24920",
+      "sha256": "2751eb93d4602df787578196d07d983256bdc2649f195d14907c3ac9ce1c10e0",
+      "actual_sha256": "2751eb93d4602df787578196d07d983256bdc2649f195d14907c3ac9ce1c10e0",
+      "size": 586762,
+      "pieces": 1,
+      "extents": [
+        [
+          516186112,
+          589824
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 516186112,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 9,
+      "cuts": []
+    },
+    {
+      "name": "Documents\\28369_slides-003.odp",
+      "file_id": "28369",
+      "sha256": "f07910b15a0119f93a6cb9bc7625f0113a2d97a6366cce9d74607a21c6216f5f",
+      "actual_sha256": "f07910b15a0119f93a6cb9bc7625f0113a2d97a6366cce9d74607a21c6216f5f",
+      "size": 1764164,
+      "pieces": 1,
+      "extents": [
+        [
+          122359808,
+          1765376
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 122359808,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 10,
+      "cuts": []
+    },
+    {
+      "name": "Downloads\\20100_slides-002.pptx",
+      "file_id": "20100",
+      "sha256": "bc5dfb7e0647ed734401408cecc8c39adfec16ac3eee0f67e64b8582708f868f",
+      "actual_sha256": "bc5dfb7e0647ed734401408cecc8c39adfec16ac3eee0f67e64b8582708f868f",
+      "size": 596418,
+      "pieces": 1,
+      "extents": [
+        [
+          192528384,
+          598016
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 192528384,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 41,
+      "cuts": []
+    },
+    {
+      "name": "Downloads\\78700_report-003.docx",
+      "file_id": "78700",
+      "sha256": "4f1fa4cb957417d4e97148e8b4705d51678ffc6de4a1f70ec3114d6eef20b307",
+      "actual_sha256": "4f1fa4cb957417d4e97148e8b4705d51678ffc6de4a1f70ec3114d6eef20b307",
+      "size": 2538468,
+      "pieces": 1,
+      "extents": [
+        [
+          307671040,
+          2539520
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 307671040,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 14,
+      "cuts": []
+    },
+    {
+      "name": "Downloads\\79300_report-003.odt",
+      "file_id": "79300",
+      "sha256": "686f57ec4bab749168c3bf130e8359da6206e4985e9c064ef77eacae97b8e9d5",
+      "actual_sha256": "686f57ec4bab749168c3bf130e8359da6206e4985e9c064ef77eacae97b8e9d5",
+      "size": 2530710,
+      "pieces": 1,
+      "extents": [
+        [
+          298049536,
+          2531328
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 298049536,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 9,
+      "cuts": []
+    },
+    {
+      "name": "Archives\\2024\\50768_table-003.ods",
+      "file_id": "50768",
+      "sha256": "5881534c32c2521e7bba89dde7fa818bbaa8d000505fa7b64c0dcfa895d73518",
+      "actual_sha256": "5881534c32c2521e7bba89dde7fa818bbaa8d000505fa7b64c0dcfa895d73518",
+      "size": 59238,
+      "pieces": 1,
+      "extents": [
+        [
+          502321152,
+          61440
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 502321152,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 7,
+      "cuts": []
+    },
+    {
+      "name": "Videos\\79523_1255b9258a9e11ff.zip",
+      "file_id": "79523",
+      "sha256": "7f486ea36286dfc90f49882da56ab7bf4f93fd47e3d47fa27a2b105dde7a6e53",
+      "actual_sha256": "7f486ea36286dfc90f49882da56ab7bf4f93fd47e3d47fa27a2b105dde7a6e53",
+      "size": 2316624,
+      "pieces": 1,
+      "extents": [
+        [
+          559312896,
+          2318336
+        ]
+      ],
+      "state": "deleted",
+      "first_physical": 559312896,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 3,
+      "cuts": []
+    },
+    {
+      "name": "Archives\\2024\\17621_6cabad6afc9963d5.zip",
+      "file_id": "17621",
+      "sha256": "d24af00b0e9d8eb389ccf36e769e984d9a333d82ca7de46191b352acfa744c72",
+      "actual_sha256": "d24af00b0e9d8eb389ccf36e769e984d9a333d82ca7de46191b352acfa744c72",
+      "size": 1152822,
+      "pieces": 1,
+      "extents": [
+        [
+          23310336,
+          1155072
+        ]
+      ],
+      "state": "live",
+      "first_physical": 23310336,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 4,
+      "cuts": []
+    },
+    {
+      "name": "Archives\\2024\\63644_table-002.xlsx",
+      "file_id": "63644",
+      "sha256": "623177933c8efa53edd9450106c2d8f473d5b2e46ca0d7f57ae40ebbeeb3cacb",
+      "actual_sha256": "623177933c8efa53edd9450106c2d8f473d5b2e46ca0d7f57ae40ebbeeb3cacb",
+      "size": 125535,
+      "pieces": 1,
+      "extents": [
+        [
+          1976606720,
+          126976
+        ]
+      ],
+      "state": "live",
+      "first_physical": 1976606720,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 17,
+      "cuts": []
+    },
+    {
+      "name": "DCIM\\100CAMERA\\82742_1255b9258a9e11ff.zip",
+      "file_id": "82742",
+      "sha256": "7f486ea36286dfc90f49882da56ab7bf4f93fd47e3d47fa27a2b105dde7a6e53",
+      "actual_sha256": "7f486ea36286dfc90f49882da56ab7bf4f93fd47e3d47fa27a2b105dde7a6e53",
+      "size": 2316624,
+      "pieces": 1,
+      "extents": [
+        [
+          36601856,
+          2318336
+        ]
+      ],
+      "state": "live",
+      "first_physical": 36601856,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 3,
+      "cuts": []
+    },
+    {
+      "name": "Documents\\05186_slides-003.pptx",
+      "file_id": "05186",
+      "sha256": "01ffe203097d194cd43ef24da196d61af5d58d07f97df549ebb5a857d5e90758",
+      "actual_sha256": "01ffe203097d194cd43ef24da196d61af5d58d07f97df549ebb5a857d5e90758",
+      "size": 1771740,
+      "pieces": 1,
+      "extents": [
+        [
+          312217600,
+          1773568
+        ]
+      ],
+      "state": "live",
+      "first_physical": 312217600,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 44,
+      "cuts": []
+    },
+    {
+      "name": "Documents\\05413_report-002.odt",
+      "file_id": "05413",
+      "sha256": "6339128e22f74d5371bdb252e6ff949ff1ba74d515a51258b8a4672d66321a20",
+      "actual_sha256": "6339128e22f74d5371bdb252e6ff949ff1ba74d515a51258b8a4672d66321a20",
+      "size": 1286573,
+      "pieces": 1,
+      "extents": [
+        [
+          822792192,
+          1290240
+        ]
+      ],
+      "state": "live",
+      "first_physical": 822792192,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 9,
+      "cuts": []
+    },
+    {
+      "name": "Documents\\Projets\\77821_report-002.docx",
+      "file_id": "77821",
+      "sha256": "ef29d81265f49c868ac16ff29f8a10c675b8c22a54af1b7c527f842bfd3738bd",
+      "actual_sha256": "ef29d81265f49c868ac16ff29f8a10c675b8c22a54af1b7c527f842bfd3738bd",
+      "size": 1294501,
+      "pieces": 1,
+      "extents": [
+        [
+          955596800,
+          1298432
+        ]
+      ],
+      "state": "live",
+      "first_physical": 955596800,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 14,
+      "cuts": []
+    },
+    {
+      "name": "Musique\\17228_table-001.xlsx",
+      "file_id": "17228",
+      "sha256": "22ac7606a98db41fc9a5f8a5a7b8005e1d29ecf0c81359aa834c6a0b04a259c2",
+      "actual_sha256": "22ac7606a98db41fc9a5f8a5a7b8005e1d29ecf0c81359aa834c6a0b04a259c2",
+      "size": 112512,
+      "pieces": 1,
+      "extents": [
+        [
+          1367519232,
+          114688
+        ]
+      ],
+      "state": "live",
+      "first_physical": 1367519232,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 17,
+      "cuts": []
+    },
+    {
+      "name": "Musique\\87092_slides-000.pptx",
+      "file_id": "87092",
+      "sha256": "f89f060846b4e0e81f353fe3aa6c81425f67cd762347f4d7b7a4c40aa8074465",
+      "actual_sha256": "f89f060846b4e0e81f353fe3aa6c81425f67cd762347f4d7b7a4c40aa8074465",
+      "size": 946231,
+      "pieces": 44,
+      "extents": [
+        [
+          1365696512,
+          20480
+        ],
+        [
+          389115904,
+          20480
+        ],
+        [
+          239755264,
+          20480
+        ],
+        [
+          214044672,
+          20480
+        ],
+        [
+          165208064,
+          20480
+        ],
+        [
+          426872832,
+          16384
+        ],
+        [
+          405299200,
+          16384
+        ],
+        [
+          191721472,
+          16384
+        ],
+        [
+          166936576,
+          16384
+        ],
+        [
+          1732841472,
+          12288
+        ],
+        [
+          709033984,
+          12288
+        ],
+        [
+          320450560,
+          12288
+        ],
+        [
+          239394816,
+          12288
+        ],
+        [
+          20197376,
+          12288
+        ],
+        [
+          1683943424,
+          8192
+        ],
+        [
+          680660992,
+          8192
+        ],
+        [
+          556789760,
+          8192
+        ],
+        [
+          453267456,
+          8192
+        ],
+        [
+          408596480,
+          8192
+        ],
+        [
+          377630720,
+          8192
+        ],
+        [
+          376061952,
+          8192
+        ],
+        [
+          319934464,
+          8192
+        ],
+        [
+          281845760,
+          8192
+        ],
+        [
+          239996928,
+          8192
+        ],
+        [
+          214564864,
+          8192
+        ],
+        [
+          105750528,
+          8192
+        ],
+        [
+          103219200,
+          8192
+        ],
+        [
+          84373504,
+          8192
+        ],
+        [
+          1593929728,
+          4096
+        ],
+        [
+          1210433536,
+          4096
+        ],
+        [
+          1140649984,
+          4096
+        ],
+        [
+          953544704,
+          4096
+        ],
+        [
+          376709120,
+          4096
+        ],
+        [
+          353878016,
+          4096
+        ],
+        [
+          330829824,
+          4096
+        ],
+        [
+          320413696,
+          4096
+        ],
+        [
+          274976768,
+          4096
+        ],
+        [
+          270688256,
+          4096
+        ],
+        [
+          239185920,
+          4096
+        ],
+        [
+          212766720,
+          4096
+        ],
+        [
+          165523456,
+          4096
+        ],
+        [
+          164315136,
+          4096
+        ],
+        [
+          124428288,
+          4096
+        ],
+        [
+          658255872,
+          544768
+        ]
+      ],
+      "state": "live",
+      "first_physical": 1365696512,
+      "increasing": false,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 44,
+      "cuts": [
+        {
+          "end": 20480,
+          "member": "ppt/slideLayouts/slideLayout11.xml",
+          "method": 8,
+          "start": 20159,
+          "stop": 21391,
+          "size": 4288,
+          "crc": "d9e6064f",
+          "cut": 321
+        },
+        {
+          "end": 40960,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 14712
+        },
+        {
+          "end": 61440,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 35192
+        },
+        {
+          "end": 81920,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 55672
+        },
+        {
+          "end": 102400,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 76152
+        },
+        {
+          "end": 118784,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 92536
+        },
+        {
+          "end": 135168,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 108920
+        },
+        {
+          "end": 151552,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 125304
+        },
+        {
+          "end": 167936,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 141688
+        },
+        {
+          "end": 180224,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 153976
+        },
+        {
+          "end": 192512,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 166264
+        },
+        {
+          "end": 204800,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 178552
+        },
+        {
+          "end": 217088,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 190840
+        },
+        {
+          "end": 229376,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 203128
+        },
+        {
+          "end": 237568,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 211320
+        },
+        {
+          "end": 245760,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 219512
+        },
+        {
+          "end": 253952,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 227704
+        },
+        {
+          "end": 262144,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 235896
+        },
+        {
+          "end": 270336,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 244088
+        },
+        {
+          "end": 278528,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 252280
+        },
+        {
+          "end": 286720,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 260472
+        },
+        {
+          "end": 294912,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 268664
+        },
+        {
+          "end": 303104,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 276856
+        },
+        {
+          "end": 311296,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 285048
+        },
+        {
+          "end": 319488,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 293240
+        },
+        {
+          "end": 327680,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 301432
+        },
+        {
+          "end": 335872,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 309624
+        },
+        {
+          "end": 344064,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 317816
+        },
+        {
+          "end": 348160,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 321912
+        },
+        {
+          "end": 352256,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 326008
+        },
+        {
+          "end": 356352,
+          "member": "ppt/media/image2.png",
+          "method": 0,
+          "start": 26248,
+          "stop": 359555,
+          "size": 333307,
+          "crc": "e4f4b1d5",
+          "cut": 330104
+        },
+        {
+          "end": 360448,
+          "member": "ppt/media/image1.png",
+          "method": 0,
+          "start": 359605,
+          "stop": 896440,
+          "size": 536835,
+          "crc": "f2a22ca5",
+          "cut": 843
+        },
+        {
+          "end": 364544,
+          "member": "ppt/media/image1.png",
+          "method": 0,
+          "start": 359605,
+          "stop": 896440,
+          "size": 536835,
+          "crc": "f2a22ca5",
+          "cut": 4939
+        },
+        {
+          "end": 368640,
+          "member": "ppt/media/image1.png",
+          "method": 0,
+          "start": 359605,
+          "stop": 896440,
+          "size": 536835,
+          "crc": "f2a22ca5",
+          "cut": 9035
+        },
+        {
+          "end": 372736,
+          "member": "ppt/media/image1.png",
+          "method": 0,
+          "start": 359605,
+          "stop": 896440,
+          "size": 536835,
+          "crc": "f2a22ca5",
+          "cut": 13131
+        },
+        {
+          "end": 376832,
+          "member": "ppt/media/image1.png",
+          "method": 0,
+          "start": 359605,
+          "stop": 896440,
+          "size": 536835,
+          "crc": "f2a22ca5",
+          "cut": 17227
+        },
+        {
+          "end": 380928,
+          "member": "ppt/media/image1.png",
+          "method": 0,
+          "start": 359605,
+          "stop": 896440,
+          "size": 536835,
+          "crc": "f2a22ca5",
+          "cut": 21323
+        },
+        {
+          "end": 385024,
+          "member": "ppt/media/image1.png",
+          "method": 0,
+          "start": 359605,
+          "stop": 896440,
+          "size": 536835,
+          "crc": "f2a22ca5",
+          "cut": 25419
+        },
+        {
+          "end": 389120,
+          "member": "ppt/media/image1.png",
+          "method": 0,
+          "start": 359605,
+          "stop": 896440,
+          "size": 536835,
+          "crc": "f2a22ca5",
+          "cut": 29515
+        },
+        {
+          "end": 393216,
+          "member": "ppt/media/image1.png",
+          "method": 0,
+          "start": 359605,
+          "stop": 896440,
+          "size": 536835,
+          "crc": "f2a22ca5",
+          "cut": 33611
+        },
+        {
+          "end": 397312,
+          "member": "ppt/media/image1.png",
+          "method": 0,
+          "start": 359605,
+          "stop": 896440,
+          "size": 536835,
+          "crc": "f2a22ca5",
+          "cut": 37707
+        },
+        {
+          "end": 401408,
+          "member": "ppt/media/image1.png",
+          "method": 0,
+          "start": 359605,
+          "stop": 896440,
+          "size": 536835,
+          "crc": "f2a22ca5",
+          "cut": 41803
+        },
+        {
+          "end": 405504,
+          "member": "ppt/media/image1.png",
+          "method": 0,
+          "start": 359605,
+          "stop": 896440,
+          "size": 536835,
+          "crc": "f2a22ca5",
+          "cut": 45899
+        }
+      ]
+    },
+    {
+      "name": "Musique\\97306_report-002.docx",
+      "file_id": "97306",
+      "sha256": "ef29d81265f49c868ac16ff29f8a10c675b8c22a54af1b7c527f842bfd3738bd",
+      "actual_sha256": "ef29d81265f49c868ac16ff29f8a10c675b8c22a54af1b7c527f842bfd3738bd",
+      "size": 1294501,
+      "pieces": 1,
+      "extents": [
+        [
+          447426560,
+          1298432
+        ]
+      ],
+      "state": "live",
+      "first_physical": 447426560,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 14,
+      "cuts": []
+    },
+    {
+      "name": "Videos\\34548_table-000.xlsx",
+      "file_id": "34548",
+      "sha256": "e3ef7fa4ac8c8d850b96c3263577df442e990c95594af56f10af4e12ce19620a",
+      "actual_sha256": "e3ef7fa4ac8c8d850b96c3263577df442e990c95594af56f10af4e12ce19620a",
+      "size": 46153,
+      "pieces": 1,
+      "extents": [
+        [
+          271769600,
+          49152
+        ]
+      ],
+      "state": "live",
+      "first_physical": 271769600,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 17,
+      "cuts": []
+    },
+    {
+      "name": "Videos\\67575_table-001.xlsx",
+      "file_id": "67575",
+      "sha256": "22ac7606a98db41fc9a5f8a5a7b8005e1d29ecf0c81359aa834c6a0b04a259c2",
+      "actual_sha256": "22ac7606a98db41fc9a5f8a5a7b8005e1d29ecf0c81359aa834c6a0b04a259c2",
+      "size": 112512,
+      "pieces": 1,
+      "extents": [
+        [
+          707670016,
+          114688
+        ]
+      ],
+      "state": "live",
+      "first_physical": 707670016,
+      "increasing": true,
+      "footer_present": true,
+      "intact": true,
+      "head_ok": true,
+      "members": 17,
+      "cuts": []
+    }
+  ]
+}

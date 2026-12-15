@@ -1,0 +1,526 @@
+{
+ "image": "ntfs-fragmented.vhd",
+ "method": "graph",
+ "mode": 3,
+ "sec": 20.184366600005887,
+ "anchor_sec": 3.9496556000085548,
+ "found": [
+  {
+   "footer": 78132275,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 17,
+   "start": 78086144,
+   "n": 17,
+   "sha": "e3ef7fa4ac8c8d850b96c3263577df442e990c95594af56f10af4e12ce19620a",
+   "size": 46153,
+   "runs": [
+    [
+     78086144,
+     46153
+    ]
+   ]
+  },
+  {
+   "footer": 540501840,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 4,
+   "start": 540442624,
+   "n": 7,
+   "sha": "5881534c32c2521e7bba89dde7fa818bbaa8d000505fa7b64c0dcfa895d73518",
+   "size": 59238,
+   "runs": [
+    [
+     540442624,
+     59238
+    ]
+   ]
+  },
+  {
+   "footer": 1478186035,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 17,
+   "start": 1478139904,
+   "n": 17,
+   "sha": "e3ef7fa4ac8c8d850b96c3263577df442e990c95594af56f10af4e12ce19620a",
+   "size": 46153,
+   "runs": [
+    [
+     1478139904,
+     46153
+    ]
+   ]
+  },
+  {
+   "footer": 1511199795,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 17,
+   "start": 1511153664,
+   "n": 17,
+   "sha": "e3ef7fa4ac8c8d850b96c3263577df442e990c95594af56f10af4e12ce19620a",
+   "size": 46153,
+   "runs": [
+    [
+     1511153664,
+     46153
+    ]
+   ]
+  },
+  {
+   "footer": 1520214510,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 4,
+   "start": 1520082944,
+   "n": 7,
+   "sha": "d332f3dbe8e1767e7283a0c0325d0ff0d8693f9407ce8246349d81d3de47e54a",
+   "size": 131588,
+   "runs": [
+    [
+     1520082944,
+     131588
+    ]
+   ]
+  },
+  {
+   "footer": 329072513,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329074925,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329077834,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329080085,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329082450,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329084001,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329087457,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329089306,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329090768,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329092981,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329094814,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329095964,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329097250,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329099146,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329100685,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329102389,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329103825,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329105440,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 376796148,
+   "changes": 2,
+   "adjusted": [
+    [
+     23205,
+     [
+      46427
+     ]
+    ]
+   ],
+   "dup_keys": 1,
+   "start": 1605881856,
+   "n": 9,
+   "at": [
+    88743,
+    1467550375,
+    46,
+    0,
+    491820,
+    491820,
+    2228726759,
+    -1091252224
+   ],
+   "error": "no match"
+  },
+  {
+   "footer": 614336659,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 1299479258,
+   "changes": 5,
+   "adjusted": [
+    [
+     0,
+     [
+      [
+       [
+        1340424192,
+        1340735488
+       ],
+       [
+        1334566912,
+        1334870016
+       ],
+       [
+        1339092992,
+        1339387904
+       ],
+       [
+        1232023552,
+        1232318464
+       ],
+       [
+        1292201984,
+        1292492800
+       ],
+       [
+        1274339328,
+        1274630144
+       ],
+       [
+        1226149888,
+        1226427475
+       ]
+      ]
+     ]
+    ],
+    [
+     2063459,
+     [
+      [
+       [
+        1226427491,
+        1226440704
+       ],
+       [
+        1284472832,
+        1284759552
+       ],
+       [
+        1218527232,
+        1218813952
+       ],
+       [
+        1314570240,
+        1314811817
+       ]
+      ]
+     ]
+    ],
+    [
+     2891705,
+     [
+      [
+       [
+        1314811833,
+        1314852864
+       ],
+       [
+        1289015296,
+        1289297920
+       ],
+       [
+        1244053504,
+        1244117779
+       ]
+      ]
+     ]
+    ],
+    [
+     3279651,
+     [
+      218333
+     ]
+    ],
+    [
+     3539815,
+     [
+      236697
+     ]
+    ]
+   ],
+   "dup_keys": 0,
+   "start": 1340424192,
+   "n": 6,
+   "sha": "508c8eda13d86d3389cc4898cefbbb731cc050109a68ac65396f9b595229df60",
+   "size": 3980016,
+   "runs": [
+    [
+     1340424192,
+     311296
+    ],
+    [
+     1334566912,
+     303104
+    ],
+    [
+     1339092992,
+     294912
+    ],
+    [
+     1232023552,
+     294912
+    ],
+    [
+     1292201984,
+     290816
+    ],
+    [
+     1274339328,
+     290816
+    ],
+    [
+     1226149888,
+     290816
+    ],
+    [
+     1284472832,
+     286720
+    ],
+    [
+     1218527232,
+     286720
+    ],
+    [
+     1314570240,
+     282624
+    ],
+    [
+     1289015296,
+     282624
+    ],
+    [
+     1244053504,
+     282624
+    ],
+    [
+     1296699392,
+     278528
+    ],
+    [
+     1299275776,
+     203504
+    ]
+   ]
+  },
+  {
+   "footer": 1786460454,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 1890921586,
+   "changes": 1,
+   "adjusted": [
+    [
+     560129,
+     [
+      50175
+     ]
+    ]
+   ],
+   "dup_keys": 1,
+   "start": 1206218752,
+   "n": 10,
+   "sha": "231f7e4d6a4ea4e58dab889b77e2de7ff9380435ea54280e21d84f43fecf2174",
+   "size": 941192,
+   "runs": [
+    [
+     1206218752,
+     610304
+    ],
+    [
+     1890590720,
+     330888
+    ]
+   ]
+  }
+ ],
+ "graph": [
+  {
+   "start": 1340424192,
+   "compressed": 2063361,
+   "groups": 196,
+   "finals": 1,
+   "nodes": 24,
+   "edges": 591,
+   "paths": 106,
+   "wrong_length": 3,
+   "wrong_output": 0,
+   "checks": 1,
+   "valid": 1,
+   "joins": 958,
+   "half": 36456,
+   "full_pairs": 62208000,
+   "chains": 2,
+   "certified": 958,
+   "audit_ok": 958,
+   "patches": 671,
+   "probes": 150,
+   "classes": 764,
+   "windows": 915,
+   "part_calls": 243,
+   "compressed_only": 4332778,
+   "output_only": 958,
+   "dual": 958,
+   "part_bytes": 81630690
+  },
+  {
+   "start": 1226427491,
+   "compressed": 828148,
+   "groups": 196,
+   "finals": 1,
+   "nodes": 14,
+   "edges": 168,
+   "paths": 20,
+   "wrong_length": 0,
+   "wrong_output": 0,
+   "checks": 1,
+   "valid": 1,
+   "joins": 4,
+   "half": 32,
+   "full_pairs": 192,
+   "chains": 1,
+   "certified": 4,
+   "audit_ok": 4,
+   "patches": 0,
+   "probes": 0,
+   "classes": 6,
+   "windows": 6,
+   "part_calls": 6,
+   "compressed_only": 16,
+   "output_only": 4,
+   "dual": 4,
+   "part_bytes": 1668049
+  },
+  {
+   "start": 1314811833,
+   "compressed": 387848,
+   "groups": 190,
+   "finals": 1,
+   "nodes": 5,
+   "edges": 57,
+   "paths": 10,
+   "wrong_length": 0,
+   "wrong_output": 0,
+   "checks": 2,
+   "valid": 1,
+   "joins": 2,
+   "half": 23,
+   "full_pairs": 120,
+   "chains": 1,
+   "certified": 0,
+   "audit_ok": 0,
+   "patches": 0,
+   "probes": 0,
+   "classes": 0,
+   "windows": 0,
+   "part_calls": 0,
+   "compressed_only": 20,
+   "output_only": 2,
+   "dual": 2,
+   "part_bytes": 0
+  }
+ ]
+}

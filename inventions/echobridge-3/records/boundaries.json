@@ -1,0 +1,38 @@
+{
+ "ambiguity": [
+  {
+   "status": "checked",
+   "count": 3,
+   "locations": [
+    [
+     481,
+     512,
+     993
+    ],
+    [
+     993
+    ]
+   ],
+   "unpacked": 2,
+   "compressed": 2
+  },
+  {
+   "status": "checked",
+   "count": 3,
+   "locations": [
+    [
+     481,
+     512,
+     993
+    ],
+    [
+     993
+    ]
+   ],
+   "unpacked": 1,
+   "compressed": 2
+  }
+ ],
+ "history_checks": 256,
+ "partial_bits": "passed"
+}

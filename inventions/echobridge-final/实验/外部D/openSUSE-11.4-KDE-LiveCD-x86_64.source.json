@@ -1,0 +1,26 @@
+{
+ "image": "openSUSE-11.4-KDE-LiveCD-x86_64.img",
+ "image_sha256": "61518a75ff64956dbad5d873b3a3d770f6caf1b6b2295e67663a455e9e123254",
+ "size": 2539663360,
+ "source": "https://ftp.gwdg.de/pub/opensuse/discontinued/distribution/11.4/iso/openSUSE-11.4-KDE-LiveCD-x86_64.iso",
+ "archive_sha256": "907ed5f1ee67668f84d901df08375e35f49043f438c180d3e6ec65bee8765622",
+ "archive_bytes": 728760320,
+ "archive_manifest": "https://ftp.gwdg.de/pub/opensuse/discontinued/distribution/11.4/iso/openSUSE-11.4-KDE-LiveCD-x86_64.iso.sha1",
+ "published": {
+  "sha1": "8e54d74326387b82d89a6b74ad3cc715fbf3287e",
+  "md5": "5c51ee8f2a4640d841a432d74b195188"
+ },
+ "clic": {
+  "name": "fsdata.ext3",
+  "size": 695126037,
+  "start": 32421888,
+  "pages": 620035,
+  "page_offset": 32421933,
+  "unit": 4096,
+  "total": 19377,
+  "n": 16676,
+  "nlarge": 578,
+  "small": 32,
+  "large": 128
+ }
+}

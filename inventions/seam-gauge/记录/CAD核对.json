@@ -1,0 +1,24 @@
+{
+  "00_full_fit": {
+    "bounds_mm": [
+      44.0,
+      76.0,
+      17.2
+    ],
+    "solid_cm3": 33.954524
+  },
+  "01_bridge": {
+    "bounds_mm": [
+      142.0,
+      84.0,
+      15.0
+    ],
+    "solid_cm3": 117.298653
+  },
+  "assembly": {
+    "pairs": 28,
+    "max_interference_mm3": 0,
+    "standoff_mm": 17.242640687119284,
+    "ideal_tie_under_clearance_mm": 6.242640687119284
+  }
+}

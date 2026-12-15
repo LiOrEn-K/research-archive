@@ -1,0 +1,23 @@
+{
+ "image": "focal.ext4",
+ "volume_sha256": "386767de81bdd199e6c659ea0d3af9f935f6a1e2322a047e662e0c2c3ec410ed",
+ "volume_bytes": 2244984320,
+ "raw_start": 116391936,
+ "raw_end": 2361376256,
+ "raw_sha256": "2fb78b9fc2d7782d7cf2e461a94652a9d79cf2b3a9eaa470ea1de42df6cb6bf4",
+ "raw_bytes": 2361393152,
+ "metadata_csum": true,
+ "inodes": 274176,
+ "block_size": 4096,
+ "features": [
+  "0x3c",
+  "0x2c2",
+  "0x46b"
+ ],
+ "blocks": 548091,
+ "uuid": "0101c7fc3b92405d87d1ab167be30b9d",
+ "archive": "https://cloud-images.ubuntu.com/releases/focal/release-20250624/ubuntu-20.04-server-cloudimg-amd64-disk-kvm.img",
+ "archive_bytes": 625317376,
+ "manifest": "https://cloud-images.ubuntu.com/releases/focal/release-20250624/SHA256SUMS",
+ "publisher_digest": "32d6f5a1773c3c7e72b3c0dbbbac765e17befaf64f767712d1768406d643141d"
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "file": "/usr/share/kde4/apps/kreversi/pics/default_theme.svgz",
+  "image": "../回声桥四期/外部D/openSUSE-12.2-KDE-LiveCD-x86_64.img",
+  "runs": [
+   [
+    78069760,
+    49152
+   ],
+   [
+    78123008,
+    28310
+   ]
+  ],
+  "old_image": "../回声桥四期/外部D/openSUSE-11.4-KDE-LiveCD-x86_64.img",
+  "prev_runs": [
+   [
+    1228828672,
+    49152
+   ],
+   [
+    1228881920,
+    19111
+   ]
+  ],
+  "cut": 48128,
+  "expected_sha256": "390e8c0ca82aa78b96de283092dfeea6f008f076d452c48a696852110415d6c8",
+  "old_sha256": "87a92bcb6a89e7fa452d49d570c777a450deabd3799f9c283da48f248a4b3dca",
+  "candidate_sha256": "2d458eb943b7088e075013a520e29e5755b0256652ce29881dfb78f31fcbb410",
+  "equal_bytes": false,
+  "equal_plain": true,
+  "left": true,
+  "F1": {
+   "op": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "delta": 0,
+   "n": 1173,
+   "q": 0,
+   "src": 260879,
+   "after_bytes": 66775,
+   "references": 5008,
+   "track": [
+    [
+     0,
+     0,
+     false
+    ],
+    [
+     0,
+     0,
+     false
+    ]
+   ],
+   "unseen": false,
+   "unseen_patch": ""
+  }
+ },
+ {
+  "file": "/usr/share/info/wget.info.gz",
+  "image": "../回声桥四期/外部D/openSUSE-12.2-KDE-LiveCD-x86_64.img",
+  "runs": [
+   [
+    2406875136,
+    49152
+   ],
+   [
+    2406928384,
+    13622
+   ]
+  ],
+  "old_image": "../回声桥四期/外部D/openSUSE-11.4-KDE-LiveCD-x86_64.img",
+  "prev_runs": [
+   [
+    1084420096,
+    49152
+   ],
+   [
+    1084473344,
+    13260
+   ]
+  ],
+  "cut": 49152,
+  "expected_sha256": "4f35e918638cf9b01fb497a73645aa479c91fb61b73453361eb42f4714daca86",
+  "old_sha256": "974e36645c3242ae80218c92609d2d6b2a13121865a992b91643ae440395b4b6",
+  "candidate_sha256": "4f35e918638cf9b01fb497a73645aa479c91fb61b73453361eb42f4714daca86",
+  "equal_bytes": true,
+  "equal_plain": true,
+  "left": false,
+  "F1": {
+   "op": [
+    0,
+    191,
+    191,
+    0
+   ],
+   "delta": 66,
+   "n": 1333,
+   "q": 7,
+   "src": 148523,
+   "after_bytes": 49515,
+   "references": 6276,
+   "track": [
+    [
+     1051,
+     5244,
+     true
+    ],
+    [
+     187,
+     724,
+     true
+    ]
+   ],
+   "unseen": true,
+   "unseen_patch": ""
+  }
+ }
+]

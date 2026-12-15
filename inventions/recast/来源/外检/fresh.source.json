@@ -1,0 +1,12 @@
+{
+ "image": "外检/fresh.ext4",
+ "url": "https://cloud.debian.org/images/cloud/bullseye/20260821-2577/debian-11-genericcloud-amd64-20260821-2577.tar.xz",
+ "checksums": "https://cloud.debian.org/images/cloud/bullseye/20260821-2577/SHA512SUMS",
+ "archive_bytes": 178151888,
+ "tar_sha512": "a4e8c5aa1f3c4b482254f221834bf29ce38512a270183016c38e3464b19c60b808becafb241c950a4c2f37a3f3f5701a86f59bd4114371594d20bed95ac18223",
+ "raw_sha512": "bfd61a0dcebb31c74206904a72533f46f38e4d9c32f0d71078b4ec2309a8e3d9a31da23422fea2ac1d1d0c09859277a00776e5692f450c640a9870c25feedf83",
+ "raw_bytes": 3221225472,
+ "start": 134217728,
+ "end": 3220176896,
+ "partition_sha256": "364615cd45d442ec00ec31d5c1874ccffe824f1b65a64942b2d8e12bd66e1255"
+}

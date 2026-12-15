@@ -1,0 +1,46 @@
+{
+ "files": {
+  "arc7.zip.bin": {
+   "sha256": "1b61339346e0d7de4426aadbd92331fe98f9ff5a22c9e1e165aa2fc964339c7a",
+   "url": "https://cfreds-archive.nist.gov/FileCarving/TestFiles/Archive/arc7.zip",
+   "bytes": 643764
+  },
+  "D7.pptx.bin": {
+   "sha256": "9cafda72f2e53ebbeb09076189e7a92224f4ca3e131ccc87ad9544a5d7957ded",
+   "url": "https://cfreds-archive.nist.gov/FileCarving/TestFiles/Document/D7.pptx",
+   "bytes": 902645
+  },
+  "certifi-2025.6.15-py3-none-any.whl": {
+   "sha256": "2e0c7ce7cb5d8f8634ca55d2ba7e6ec2689a2fd6537d8dec1296a477a4910057",
+   "url": "https://files.pythonhosted.org/packages/84/ae/320161bd181fc06471eed047ecce67b693fd7515b16d495d8932db763426/certifi-2025.6.15-py3-none-any.whl"
+  },
+  "pip-25.1.1-py3-none-any.whl": {
+   "sha256": "2913a38a2abf4ea6b64ab507bd9e967f3b53dc1ede74b01b0931e1ce548751af",
+   "url": "https://files.pythonhosted.org/packages/29/a2/d40fb2460e883eca5199c62cfc2463fd261f760556ae6290f88488c362c0/pip-25.1.1-py3-none-any.whl"
+  },
+  "botocore-1.37.14-py3-none-any.whl": {
+   "sha256": "709a1796f436f8e378e52170e58501c1f3b5f2d1308238cf1d6a3bdba2e32851",
+   "url": "https://files.pythonhosted.org/packages/d3/5f/ed14337f24cbc1bb7f8433d1f286c386ca984b4a7ba9904e6cdd65085195/botocore-1.37.14-py3-none-any.whl"
+  }
+ },
+ "schedule": [
+  [
+   14,
+   61,
+   93003,
+   171035
+  ],
+  [
+   27,
+   80,
+   140612,
+   68071
+  ],
+  [
+   41,
+   58,
+   221691,
+   113003
+  ]
+ ]
+}

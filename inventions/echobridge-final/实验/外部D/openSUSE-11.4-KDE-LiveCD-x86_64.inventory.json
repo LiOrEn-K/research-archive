@@ -1,0 +1,3277 @@
+{
+ "image": "openSUSE-11.4-KDE-LiveCD-x86_64.img",
+ "image_sha256": "61518a75ff64956dbad5d873b3a3d770f6caf1b6b2295e67663a455e9e123254",
+ "size": 2539663360,
+ "source": "https://ftp.gwdg.de/pub/opensuse/discontinued/distribution/11.4/iso/openSUSE-11.4-KDE-LiveCD-x86_64.iso",
+ "archive_sha256": "907ed5f1ee67668f84d901df08375e35f49043f438c180d3e6ec65bee8765622",
+ "archive_bytes": 728760320,
+ "archive_manifest": "https://ftp.gwdg.de/pub/opensuse/discontinued/distribution/11.4/iso/openSUSE-11.4-KDE-LiveCD-x86_64.iso.sha1",
+ "published": {
+  "sha1": "8e54d74326387b82d89a6b74ad3cc715fbf3287e",
+  "md5": "5c51ee8f2a4640d841a432d74b195188"
+ },
+ "clic": {
+  "name": "fsdata.ext3",
+  "size": 695126037,
+  "start": 32421888,
+  "pages": 620035,
+  "page_offset": 32421933,
+  "unit": 4096,
+  "total": 19377,
+  "n": 16676,
+  "nlarge": 578,
+  "small": 32,
+  "large": 128
+ },
+ "fs": "ext4",
+ "partition": 0,
+ "fragment": 4096,
+ "entries": [
+  {
+   "logical_file": "/usr/share/fonts/misc/6x12.pcf.gz",
+   "name": "6x12.pcf.gz",
+   "inode": 58462,
+   "size": 76154,
+   "sha256": "76518935bf1029d2c6ed3c3dd2f9bbc5d5f2c51e311826141672911567f81549",
+   "runs": [
+    [
+     1533837312,
+     49152
+    ],
+    [
+     1533890560,
+     27002
+    ]
+   ],
+   "indirect": [
+    [
+     1533886464,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800e9585f4d0003ecddf75b57f5dfc0f163286ec5bd15f7020454dc0ac2",
+   "trailer": "53c05c0de46a0700",
+   "output_sha256": "b205a6242f7fbca05206666eacc92800502594e5851be12a3fcc2181110a1ee4",
+   "output_size": 486116
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/18x18ja.pcf.gz",
+   "name": "18x18ja.pcf.gz",
+   "inode": 58482,
+   "size": 612851,
+   "sha256": "fbd0a40c6bf478aa6edcad8424a13bd4b728edf5faf6626b64dddfd38b3372e7",
+   "runs": [
+    [
+     1534058496,
+     49152
+    ],
+    [
+     1534111744,
+     563699
+    ]
+   ],
+   "indirect": [
+    [
+     1534107648,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800ea585f4d0003ecd87774d7f5bdc7f16fb4431001413662149065306c",
+   "trailer": "97122bd150da1f00",
+   "output_sha256": "424ec0dc1dcbc5b401204cd4e58ab31cefc267f152afc4f39ed511d98e025235",
+   "output_size": 2087504
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/cu12.pcf.gz",
+   "name": "cu12.pcf.gz",
+   "inode": 58488,
+   "size": 194338,
+   "sha256": "8367e1a6366638af11022c59d2f9c196da3a7f1cb9f5789c8d025c8efa2c0ba6",
+   "runs": [
+    [
+     1534746624,
+     49152
+    ],
+    [
+     1534799872,
+     145186
+    ]
+   ],
+   "indirect": [
+    [
+     1534795776,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800ff585f4d0003ecfd79bc5653f8ff8faf28422842884e0332441142ea",
+   "trailer": "00bada2c487b0b00",
+   "output_sha256": "e59147eb89bae1286e6ed9a54d183baf0981e579408fef476c079eb9924fd144",
+   "output_size": 752456
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/jiskan16.pcf.gz",
+   "name": "jiskan16.pcf.gz",
+   "inode": 58502,
+   "size": 242042,
+   "sha256": "45241f3061b22d93990058576a41bcdc5b5f4bd96da3f45af01a050645a4194c",
+   "runs": [
+    [
+     1535041536,
+     49152
+    ],
+    [
+     1535094784,
+     192890
+    ]
+   ],
+   "indirect": [
+    [
+     1535090688,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800e8585f4d0003ecd86598d56580c6e1f3608085d8ad23768c828a8a3d",
+   "trailer": "be7303c728ce0900",
+   "output_sha256": "566ee98ba3de2ece2dff78a141c2b34b886a4ca3f1c2a44504aa3b6a5e7c39c3",
+   "output_size": 642600
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/k14.pcf.gz",
+   "name": "k14.pcf.gz",
+   "inode": 58527,
+   "size": 210587,
+   "sha256": "1b9c8dd3ece605f777e44850074c8b334ba1618e0d8b48bf6463a7ab40600f3d",
+   "runs": [
+    [
+     1535463424,
+     49152
+    ],
+    [
+     1535516672,
+     161435
+    ]
+   ],
+   "indirect": [
+    [
+     1535512576,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800eb585f4d0003ecd8657494e7a286e12fdd7b97e0ee165c03c15d421c",
+   "trailer": "3fe35fe03cf70800",
+   "output_sha256": "73d9a67d7d6e011151aed01c7b9e21ca52848d2ab523266ff95190b08b97d116",
+   "output_size": 587580
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/hanglg16.pcf.gz",
+   "name": "hanglg16.pcf.gz",
+   "inode": 58588,
+   "size": 237492,
+   "sha256": "9e9d232e180620def7560a8e6bf4a52186e5e6f519648e170736bae3c4bfc087",
+   "runs": [
+    [
+     1536167936,
+     49152
+    ],
+    [
+     1536221184,
+     188340
+    ]
+   ],
+   "indirect": [
+    [
+     1536217088,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800e7585f4d0003ecd8759455f5a3c6e1fd220658d8ad63178360b78e33",
+   "trailer": "fc0a2222c4d30b00",
+   "output_sha256": "9adcb09f52ed6c80e80988b426fbcdb19c7344a59182ec7cdaf4f0e64082162f",
+   "output_size": 775108
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/10x20.pcf.gz",
+   "name": "10x20.pcf.gz",
+   "inode": 58689,
+   "size": 101409,
+   "sha256": "a2358ba517b251236edcf0503193c278268cd2ae7a945a8b1556744349c1823c",
+   "runs": [
+    [
+     1538293760,
+     49152
+    ],
+    [
+     1538347008,
+     52257
+    ]
+   ],
+   "indirect": [
+    [
+     1538342912,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800ea585f4d0003ecddf99f8df5dfc0f16b645fc7be3345518cec149589",
+   "trailer": "f409a40858c30a00",
+   "output_sha256": "3bab1d661d2bf9d6150319c1e12be2ff569d639a1c9541971d0aee4902adc0f7",
+   "output_size": 705368
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/gb16fs.pcf.gz",
+   "name": "gb16fs.pcf.gz",
+   "inode": 58871,
+   "size": 256225,
+   "sha256": "4b12f8b2a67f828c6bd4652bdc94354550c5b4d20febd252ed0b7ddd3fc773e0",
+   "runs": [
+    [
+     1542590464,
+     49152
+    ],
+    [
+     1542643712,
+     207073
+    ]
+   ],
+   "indirect": [
+    [
+     1542639616,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800e7585f4d0003ecd8757cd5f5a3c7f1f3460c0c44b1159d5d0c010bdb",
+   "trailer": "378d9dbcf0110b00",
+   "output_sha256": "fd025cb854c3af56914443819c27c22850b6e07cbef1776fc4ed0aa0bd23ab44",
+   "output_size": 725488
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/18x18ko.pcf.gz",
+   "name": "18x18ko.pcf.gz",
+   "inode": 58658,
+   "size": 740887,
+   "sha256": "53d51f8a36075b235ef0033e815479fc35d9ee26505dd29bcedb8315cc816174",
+   "runs": [
+    [
+     1537310720,
+     49152
+    ],
+    [
+     1537363968,
+     691735
+    ]
+   ],
+   "indirect": [
+    [
+     1537359872,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800ea585f4d0003ecdc6594d5e5c3fffb8df593ee0e0149916e01a543ba",
+   "trailer": "3b3c323d50952d00",
+   "output_sha256": "352fea0751a97a3818b0afaab6612e257a1cbfce26c5c0e01f4bf8ea9a9e1a79",
+   "output_size": 2987344
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/12x13ja.pcf.gz",
+   "name": "12x13ja.pcf.gz",
+   "inode": 58763,
+   "size": 360337,
+   "sha256": "1db6793e9a5864b33ddd740892e3d859d02ce84059955350932188d08180c98b",
+   "runs": [
+    [
+     1540493312,
+     49152
+    ],
+    [
+     1540546560,
+     311185
+    ]
+   ],
+   "indirect": [
+    [
+     1540542464,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800ea585f4d0003ecd87b9cd5f3bec7f1df609f6defad9aeef79aee53cd",
+   "trailer": "dbd10fd8900e1a00",
+   "output_sha256": "8dd18597904d6335dc768dc9904e337aca16c98f68a3929eebe6a2573c4f3168",
+   "output_size": 1707664
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/9x15.pcf.gz",
+   "name": "9x15.pcf.gz",
+   "inode": 58764,
+   "size": 89397,
+   "sha256": "623dbea19371a0666ebf42affc300819df18d08c71cc3e392ae249f23e217e46",
+   "runs": [
+    [
+     1540857856,
+     49152
+    ],
+    [
+     1540911104,
+     40245
+    ]
+   ],
+   "indirect": [
+    [
+     1540907008,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800e9585f4d0003ecdd7578d675a3c7f1df8c477df491ee1a9d838d6e18",
+   "trailer": "ffe33ff02c960800",
+   "output_sha256": "6876b2ca92408b6029d395a013f9f29da64734c42b1ae646772a9dbf7fc1b69f",
+   "output_size": 562732
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/jiskan24.pcf.gz",
+   "name": "jiskan24.pcf.gz",
+   "inode": 58768,
+   "size": 376799,
+   "sha256": "d18844bd0c8406cafffab54ca598912041272298de145c962b221e662abfa3f2",
+   "runs": [
+    [
+     1540976640,
+     49152
+    ],
+    [
+     1541029888,
+     327647
+    ]
+   ],
+   "indirect": [
+    [
+     1541025792,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800e8585f4d0003ecd8657455579fc0e113dcdd35b80682bb8424402024",
+   "trailer": "d3c78055c8290d00",
+   "output_sha256": "60e6001cfe722de97c6def1c6d521db440c290abcfbaec27b57f90c0bf0f80d3",
+   "output_size": 862664
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/hanglm24.pcf.gz",
+   "name": "hanglm24.pcf.gz",
+   "inode": 58607,
+   "size": 353568,
+   "sha256": "11b0f3a859d4280ed639156a71de94ddad56deb4c90fee73434516c701e114ad",
+   "runs": [
+    [
+     1536552960,
+     49152
+    ],
+    [
+     1536606208,
+     304416
+    ]
+   ],
+   "indirect": [
+    [
+     1536602112,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800e7585f4d0003ecd8657415e7bbf0e109eeee1a5c03c15d4212201012",
+   "trailer": "67aff6dec4d70f00",
+   "output_sha256": "a2555c9b4adf6fd8a2370f8c7a07b17d0bde27d068d597812826fc9562f43a15",
+   "output_size": 1038276
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/8x13.pcf.gz",
+   "name": "8x13.pcf.gz",
+   "inode": 58709,
+   "size": 67864,
+   "sha256": "cc14da2e5828c76f6d60def7b4fc0d91876dbadf911a5ef676755ffdfcdba5d3",
+   "runs": [
+    [
+     1538531328,
+     49152
+    ],
+    [
+     1538584576,
+     18712
+    ]
+   ],
+   "indirect": [
+    [
+     1538580480,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800e9585f4d0003ecddf997d6f3c3c7f1cfd8b76adaf79a6ada67a6999a",
+   "trailer": "9ff9fe6f68a80600",
+   "output_sha256": "8a303daa9db9aadfa0f4fd6f520db33a6e2d2bf5b5515bf02c9045bb938e5076",
+   "output_size": 436328
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/20x20ja.pcf.gz",
+   "name": "20x20ja.pcf.gz",
+   "inode": 58734,
+   "size": 604553,
+   "sha256": "fa7e5821ce1bd3e3b43b86a617d1b1e3981dab7125e538af9e2e5e3a325a5d66",
+   "runs": [
+    [
+     1538801664,
+     49152
+    ],
+    [
+     1538854912,
+     555401
+    ]
+   ],
+   "indirect": [
+    [
+     1538850816,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08009d575f4d0203ecdb65941564c3efe14d77770fdddd9d030cdddddddd",
+   "trailer": "b5d9cf114c312200",
+   "output_sha256": "5b4fa9be8d50643b60c587c9ad918987b3d217787eeefcc747d0c1a5aab42cab",
+   "output_size": 2240844
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/20x20ko.pcf.gz",
+   "name": "20x20ko.pcf.gz",
+   "inode": 58735,
+   "size": 730627,
+   "sha256": "ae4f9b8807bee100ad02830e07eed83f6520fe266f470a9f68a529712193de69",
+   "runs": [
+    [
+     1539411968,
+     49152
+    ],
+    [
+     1539465216,
+     681475
+    ]
+   ],
+   "indirect": [
+    [
+     1539461120,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08009f575f4d0203ecdd65749407c0fee954707777777777777777777777",
+   "trailer": "afcdeed0fcff3000",
+   "output_sha256": "21365f9fff1f44263244db4b482e748b5d57c98368e2877dbe86b16cf2f486fc",
+   "output_size": 3211260
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/9x18.pcf.gz",
+   "name": "9x18.pcf.gz",
+   "inode": 58748,
+   "size": 89275,
+   "sha256": "2ddc204a70c46b5be29d8cc9142b2e76cf6b2d4344aa41c2ffec6d66120715b6",
+   "runs": [
+    [
+     1540280320,
+     49152
+    ],
+    [
+     1540333568,
+     40123
+    ]
+   ],
+   "indirect": [
+    [
+     1540329472,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800ea585f4d0003ecdd67745575be06e01d476710111044501123456a90",
+   "trailer": "9dbce70a38710900",
+   "output_sha256": "659198d09330c172db2d3047d9020ea9e3402acdaa15d5fa37b12d0d3003e7d9",
+   "output_size": 618808
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/7x13.pcf.gz",
+   "name": "7x13.pcf.gz",
+   "inode": 58794,
+   "size": 58911,
+   "sha256": "b9d2ec6a9000a0345bc5134a6bc7c3633d373c2f6c26445f4c95b4bd6932de7a",
+   "runs": [
+    [
+     1541533696,
+     49152
+    ],
+    [
+     1541586944,
+     9759
+    ]
+   ],
+   "indirect": [
+    [
+     1541582848,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800e9585f4d0003ecdc7b7cd6f3c3c7f1ef9c7fbf9f6a9dd7799d4fdbda",
+   "trailer": "a897288f880f0600",
+   "output_sha256": "2ff002c024f5152b60db6cd033de042bc17c8027f7322b77e81752079d10236d",
+   "output_size": 397192
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/gb16st.pcf.gz",
+   "name": "gb16st.pcf.gz",
+   "inode": 58828,
+   "size": 276033,
+   "sha256": "b17bc7aca8880daab1dbf74131518ae4fb2b0d4c99f8aae1ee1cfa63c4e8a292",
+   "runs": [
+    [
+     1541885952,
+     49152
+    ],
+    [
+     1541939200,
+     226881
+    ]
+   ],
+   "indirect": [
+    [
+     1541935104,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800e8585f4d0003ecd87598d4e5a3c6e1791015ecee581b63155011db05",
+   "trailer": "f81f47e3e8110b00",
+   "output_sha256": "fc924277160978828c235303591dd8d244b85e32dd8e4ccf9dcf17be5f7f47aa",
+   "output_size": 725480
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/6x13.pcf.gz",
+   "name": "6x13.pcf.gz",
+   "inode": 58831,
+   "size": 72390,
+   "sha256": "0550d4b97b327ae4ed477713463a6eba10ac74b0706b9f30fdfcade2e080ff10",
+   "runs": [
+    [
+     1542184960,
+     49152
+    ],
+    [
+     1542238208,
+     23238
+    ]
+   ],
+   "indirect": [
+    [
+     1542234112,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800e9585f4d0003ecddf99fd673a3c7f1efe076bbef5b35edd33eeddbcc",
+   "trailer": "cb96d118542e0700",
+   "output_sha256": "476766f5de0750121b4a0036daf3d0c0397b21ebf8776d76db6f0677c4d27dc3",
+   "output_size": 470612
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/gb24st.pcf.gz",
+   "name": "gb24st.pcf.gz",
+   "inode": 58881,
+   "size": 412865,
+   "sha256": "c133654b6df5b137aa504d2abddd80a05ed69f6a78f57b9292ea4b17a5cd1014",
+   "runs": [
+    [
+     1542918144,
+     49152
+    ],
+    [
+     1542971392,
+     363713
+    ]
+   ],
+   "indirect": [
+    [
+     1542967296,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800e8585f4d0003ecd8757454e79fc0e11bdcdd35b806770f2484404820",
+   "trailer": "e8f7107f24770e00",
+   "output_sha256": "4c80ef6416d0e098c170c24f480bcf18de70d3b422abe87871124af938d57168",
+   "output_size": 948004
+  },
+  {
+   "logical_file": "/usr/share/fonts/misc/hanglm16.pcf.gz",
+   "name": "hanglm16.pcf.gz",
+   "inode": 58894,
+   "size": 239529,
+   "sha256": "89c93a5e180925cb2464f43e75f458e27f1c4fafa1229ea82309067a5e8ff44e",
+   "runs": [
+    [
+     1543438336,
+     49152
+    ],
+    [
+     1543491584,
+     12288
+    ],
+    [
+     147873792,
+     178089
+    ]
+   ],
+   "indirect": [
+    [
+     1543487488,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096,
+    -1395630080
+   ],
+   "head": "1f8b0800e7585f4d0003ecd8759455f5a3c6e1fd626262b78e5d0c02763bce0c",
+   "trailer": "be344ca8c4d30b00",
+   "output_sha256": "590f30364afbdade4d6d21feb52af73f662101cc82f2baf7f1257b7acae4f879",
+   "output_size": 775108
+  },
+  {
+   "logical_file": "/usr/share/fonts/encodings/large/gbk-0.enc.gz",
+   "name": "gbk-0.enc.gz",
+   "inode": 58385,
+   "size": 59047,
+   "sha256": "5988554f69b94a8883aaba98629f451ed1051d030cf2dc06147f4ce1cc93a159",
+   "runs": [
+    [
+     1532841984,
+     49152
+    ],
+    [
+     1532895232,
+     9895
+    ]
+   ],
+   "indirect": [
+    [
+     1532891136,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08005c47ad4c000344bdc9ae04c192a6b5afa7a81740ca8c089f963e05ba",
+   "trailer": "60dcd212a3b00200",
+   "output_sha256": "fceeef4e1df87f59d22ce4a42e70058e07111ee151d6363a4b94af5d516119ba",
+   "output_size": 176291
+  },
+  {
+   "logical_file": "/usr/share/fonts/encodings/large/gb2312.1980-0.enc.gz",
+   "name": "gb2312.1980-0.enc.gz",
+   "inode": 58386,
+   "size": 70451,
+   "sha256": "656a6dd8f2351b7d3598f20f317d721d9c7cd8e300a1542442d5242d4f6bbdac",
+   "runs": [
+    [
+     1532907520,
+     49152
+    ],
+    [
+     1532960768,
+     21299
+    ]
+   ],
+   "indirect": [
+    [
+     1532956672,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08005c47ad4c000344fdcbceec30b06689cdeb29ce0bd8c814efc3bc488d",
+   "trailer": "87b319bd871f0300",
+   "output_sha256": "846074b041d6f0b7258a9c9738a51569f43ec58ee8cfde6c4564a388d179730f",
+   "output_size": 204679
+  },
+  {
+   "logical_file": "/usr/share/fonts/encodings/large/gb18030.2000-0.enc.gz",
+   "name": "gb18030.2000-0.enc.gz",
+   "inode": 58389,
+   "size": 65442,
+   "sha256": "79d755abd8d1a3b7f863a894dec2ba8dd5cee3973f00fc7ef56cf01c9e82fb6b",
+   "runs": [
+    [
+     1533014016,
+     49152
+    ],
+    [
+     1533067264,
+     16290
+    ]
+   ],
+   "indirect": [
+    [
+     1533063168,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08005c47ad4c00035cfd5bab0541b45e87bd9f5f7120cf116b7577ddc084",
+   "trailer": "6ef70f5a51200300",
+   "output_sha256": "cd5c9d5988897d3f552b5b647357e3cef6f26beca56a1a981f70d81beaad6e8b",
+   "output_size": 204881
+  },
+  {
+   "logical_file": "/usr/share/fonts/encodings/large/big5hkscs-0.enc.gz",
+   "name": "big5hkscs-0.enc.gz",
+   "inode": 58395,
+   "size": 85154,
+   "sha256": "8821884ac0a4f1fa6e6de244f76182d9d39d0cca7563a2ef8ab7f0ceca312a7d",
+   "runs": [
+    [
+     1533218816,
+     49152
+    ],
+    [
+     1533272064,
+     36002
+    ]
+   ],
+   "indirect": [
+    [
+     1533267968,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08005c47ad4c000354fd49cf3ecb939e87edfb53fc012f6c2f48d69043a5",
+   "trailer": "a9ae4dbd75eb0300",
+   "output_sha256": "da62fe2a56a85b776b2f1f0fb56e8584de302bb09e632f890a4fb64d725aed6c",
+   "output_size": 256885
+  },
+  {
+   "logical_file": "/usr/share/fonts/encodings/large/jisx0208.1990-0.enc.gz",
+   "name": "jisx0208.1990-0.enc.gz",
+   "inode": 58396,
+   "size": 72667,
+   "sha256": "5cfe136fae905e73e9f67dc2ce7098d3e1372976148668c46416d03db6c40b03",
+   "runs": [
+    [
+     1533308928,
+     49152
+    ],
+    [
+     1533362176,
+     23515
+    ]
+   ],
+   "indirect": [
+    [
+     1533358080,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08005c47ad4c00038cfd5bb37437769e895e5bbf8211bed93b62ab23e79c",
+   "trailer": "974a0ee74f7a0300",
+   "output_sha256": "70fb3a3f84b38c3bcd533019922db2d5c077bae8243e76721545c0e520810593",
+   "output_size": 227919
+  },
+  {
+   "logical_file": "/usr/share/fonts/encodings/large/big5.eten-0.enc.gz",
+   "name": "big5.eten-0.enc.gz",
+   "inode": 58397,
+   "size": 64280,
+   "sha256": "aa7bd07d9836213aa3d3e7f0c3371333f95d6fc4bd82b41d4d2149b4317f855a",
+   "runs": [
+    [
+     1533386752,
+     49152
+    ],
+    [
+     1533440000,
+     15128
+    ]
+   ],
+   "indirect": [
+    [
+     1533435904,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08005c47ad4c000354fd4bcf3631b35e87cdf52b3690b185bb0f249b431e",
+   "trailer": "bd5e01b16cfd0200",
+   "output_sha256": "002b789f3124529e979147f800b4a3d2900eb701f818a50d00325d1a185ffdd2",
+   "output_size": 195948
+  },
+  {
+   "logical_file": "/usr/share/xine/libxine1/fonts/serif-64.xinefont.gz",
+   "name": "serif-64.xinefont.gz",
+   "inode": 58236,
+   "size": 92466,
+   "sha256": "2a09f2d572fcc6b9aa56d7afc6aebf3ee9de8f0e9bf6bcdad9b647784fdd1914",
+   "runs": [
+    [
+     1530597376,
+     49152
+    ],
+    [
+     1530650624,
+     43314
+    ]
+   ],
+   "indirect": [
+    [
+     1530646528,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000003ecbd67b72dcb7618b4ba4287f5cdc342ba63d8d8e63e",
+   "trailer": "5d659dbaad1a0e00",
+   "output_sha256": "90d781c4867c8db560d74bc1dfbf58f677d5a8c6e2d5ba1724740787dc4cf45c",
+   "output_size": 924333
+  },
+  {
+   "logical_file": "/usr/share/xine/libxine1/fonts/sans-64.xinefont.gz",
+   "name": "sans-64.xinefont.gz",
+   "inode": 58240,
+   "size": 76169,
+   "sha256": "4efee23b37fea32a1f84203c6fdae34ddd7c2a4a6d09c1ce9479666ad68b2ccb",
+   "runs": [
+    [
+     1530740736,
+     49152
+    ],
+    [
+     1530793984,
+     27017
+    ]
+   ],
+   "indirect": [
+    [
+     1530789888,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000003ecbd67b725cd9216b677f9da1ff4418b91ee60d60281",
+   "trailer": "c7237206e9ab0e00",
+   "output_sha256": "5d0d986372d802044da7b1313e0734fab0ff1280995e3112066e50dbe5a7bdff",
+   "output_size": 961513
+  },
+  {
+   "logical_file": "/usr/share/xine/libxine1/fonts/mono-64.xinefont.gz",
+   "name": "mono-64.xinefont.gz",
+   "inode": 58247,
+   "size": 78689,
+   "sha256": "02a0dcef155853d1e32852b552f8e7f8bc01717e8bf53f7ae5fabb74ae9902d5",
+   "runs": [
+    [
+     1530953728,
+     49152
+    ],
+    [
+     1531006976,
+     29537
+    ]
+   ],
+   "indirect": [
+    [
+     1531002880,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000003ecbd579b2d4b931e7456f9ea1b6ed115203482310801",
+   "trailer": "67ebac5875380d00",
+   "output_sha256": "f49d5cac2c989f84a0561a4ee735a56e5d51d62fdd4f9b545ac1e432c580eadf",
+   "output_size": 866421
+  },
+  {
+   "logical_file": "/usr/share/xine/libxine1/fonts/serif-48.xinefont.gz",
+   "name": "serif-48.xinefont.gz",
+   "inode": 58248,
+   "size": 65243,
+   "sha256": "7dc910bd87331583090e7d8adb158fb27957cd34fb8ad0f4451f4aeff468a909",
+   "runs": [
+    [
+     1531039744,
+     49152
+    ],
+    [
+     1531092992,
+     16091
+    ]
+   ],
+   "indirect": [
+    [
+     1531088896,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000003ecbdf5b72cbd9618d62daceae5389eb1c7b3e60d2c67",
+   "trailer": "8e7c335756380800",
+   "output_sha256": "c4bd8c242964e7b66fc6ac7a2a8787ea3cde12b1cf74d460a641c5729227965f",
+   "output_size": 538710
+  },
+  {
+   "logical_file": "/usr/share/xine/libxine1/fonts/sans-48.xinefont.gz",
+   "name": "sans-48.xinefont.gz",
+   "inode": 58258,
+   "size": 53198,
+   "sha256": "f7fdafa612d895be78135cf52df75d2a2ea5319eda4cf0ad7cacdabe8eb18fa6",
+   "runs": [
+    [
+     1531301888,
+     49152
+    ],
+    [
+     1531355136,
+     4046
+    ]
+   ],
+   "indirect": [
+    [
+     1531351040,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000003ecbd85b72c4d921fd695c56d4bb3b367e42318f0eece",
+   "trailer": "157e5f3819020800",
+   "output_sha256": "cf5ce8d33f402d45bb1ed0f8489412479d8c9bd1003a0083f2b160584b810695",
+   "output_size": 524825
+  },
+  {
+   "logical_file": "/usr/share/xine/libxine1/fonts/mono-48.xinefont.gz",
+   "name": "mono-48.xinefont.gz",
+   "inode": 58259,
+   "size": 52949,
+   "sha256": "5616136edc2d83edb3cadeaa88245f0cd9652e518c33f00e25a20c057871a7bc",
+   "runs": [
+    [
+     1531359232,
+     49152
+    ],
+    [
+     1531412480,
+     3797
+    ]
+   ],
+   "indirect": [
+    [
+     1531408384,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000003ecbdf79b2dbd961ef45595a4aa6aa21fff0066fc30f7",
+   "trailer": "b3d0f007918f0700",
+   "output_sha256": "936c688c8867afe1e399de1477b25d7ebe649a1a817d47c517e289b8487a6cc5",
+   "output_size": 495505
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kgpg/icons/hicolor/scalable/actions/document-properties-key.svgz",
+   "name": "document-properties-key.svgz",
+   "inode": 21063,
+   "size": 66516,
+   "sha256": "88884b1aa75049a13ea22c5f3d71af1e3233a00631643c7c3fbbcca9819b5da4",
+   "runs": [
+    [
+     535703552,
+     49152
+    ],
+    [
+     535756800,
+     17364
+    ]
+   ],
+   "indirect": [
+    [
+     535752704,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec9d5b73db4896a0dfe75778d52fad58f2e8dc2faeae",
+   "trailer": "11938c06e1030a00",
+   "output_sha256": "15741bec9e6246245c9c66e8058ae948fdfc27ad75eb1fc2068a6ee6c330e7c6",
+   "output_size": 656353
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kgpg/icons/hicolor/scalable/status/key-group.svgz",
+   "name": "key-group.svgz",
+   "inode": 21059,
+   "size": 63827,
+   "sha256": "430082ab6668e1f27cf74f0b469979e784e7ef8fee29d923f41160a32e83f064",
+   "runs": [
+    [
+     535531520,
+     49152
+    ],
+    [
+     535584768,
+     14675
+    ]
+   ],
+   "indirect": [
+    [
+     535580672,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec9d6d73db4892a0bfefafd069be8ce2c854bebfb8a7",
+   "trailer": "7e53ba8dbc8a0a00",
+   "output_sha256": "22f33532d70f206cf90c8a200b36319d374771234d8d96f43078933af91a5cb1",
+   "output_size": 690876
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kgpg/icons/hicolor/scalable/status/key-pair.svgz",
+   "name": "key-pair.svgz",
+   "inode": 21060,
+   "size": 62891,
+   "sha256": "fb0d7e434a2a024d64814e8df997182b620ad64d8915ae6895cb4d7884d1faca",
+   "runs": [
+    [
+     535601152,
+     49152
+    ],
+    [
+     535654400,
+     13739
+    ]
+   ],
+   "indirect": [
+    [
+     535650304,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec9d6d73db4892a0bfefafd069be8ce2c854bebfb8a7",
+   "trailer": "0cbbc9a2fe060a00",
+   "output_sha256": "e17fe4ca7aae12d328deddf68b433a1c5ca4f41775edf9412f552132cafc23fa",
+   "output_size": 657150
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kmahjongglib/backgrounds/chinese_landscape.svgz",
+   "name": "chinese_landscape.svgz",
+   "inode": 21031,
+   "size": 327535,
+   "sha256": "98babaea53df4413aec973941372716f574fcd6255f80a373f2e860935f9e384",
+   "runs": [
+    [
+     534286336,
+     49152
+    ],
+    [
+     534339584,
+     278383
+    ]
+   ],
+   "indirect": [
+    [
+     534335488,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec7c5d935cc791ddfbfe8a31f422450c8a95df995c71",
+   "trailer": "d5c43071161b0e00",
+   "output_sha256": "462d9b3226dbc1173769aa0105b2128d73e4f00c36ebb1a9ab6fd5317ba3baef",
+   "output_size": 924438
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kmahjongglib/backgrounds/egyptian.svgz",
+   "name": "egyptian.svgz",
+   "inode": 21033,
+   "size": 529178,
+   "sha256": "a3b7409f109843e7c6d584275c4430bf31d5849ebf5c9f3c07e09ac534b55967",
+   "runs": [
+    [
+     534679552,
+     49152
+    ],
+    [
+     534732800,
+     480026
+    ]
+   ],
+   "indirect": [
+    [
+     534728704,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08000000000000009cb7d70e84c8b6a679cf53d4d4d58ce87d80c424ec39",
+   "trailer": "a907c436edaa0a00",
+   "output_sha256": "fa4459c386217f2fcb08a86921e8cb4215e3572bd5a7f40844def3fc3a195ac7",
+   "output_size": 699117
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kmahjongglib/tilesets/alphabet.svgz",
+   "name": "alphabet.svgz",
+   "inode": 21013,
+   "size": 399633,
+   "sha256": "33475b04235d09877f73c7fd8526bbc6e7e88098649940d2d573b4ecaa763445",
+   "runs": [
+    [
+     532910080,
+     49152
+    ],
+    [
+     532963328,
+     350481
+    ]
+   ],
+   "indirect": [
+    [
+     532959232,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec9d5d6f1c397686eff757289a9b5960441d9e6f7ac6",
+   "trailer": "d52e3d4de17e1e00",
+   "output_sha256": "678d26a372b7f6f44124976ef2f2f9f54e8569a60e7f3ffaa646a958e3c5d1fe",
+   "output_size": 1998561
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kmahjongglib/tilesets/traditional.svgz",
+   "name": "traditional.svgz",
+   "inode": 21014,
+   "size": 156179,
+   "sha256": "14f6cfb8ab897cc227fce20127b5191d7912f4be481e0bd60efbce6528f734f8",
+   "runs": [
+    [
+     533315584,
+     49152
+    ],
+    [
+     533368832,
+     107027
+    ]
+   ],
+   "indirect": [
+    [
+     533364736,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec9d5b731dc971e7dffd29b0d48b144b14f37ee168ec",
+   "trailer": "8263a068a48c0900",
+   "output_sha256": "3f15d3b62befb58d0ad64c60c173a2ddac8542a03f2ca0c4c454482f5b9ef14b",
+   "output_size": 625828
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kmahjongglib/tilesets/default.svgz",
+   "name": "default.svgz",
+   "inode": 21019,
+   "size": 97521,
+   "sha256": "0451869cf1df5ac250d23d0f9276d36a7fccf7601531c97766b2dfb6701a6e58",
+   "runs": [
+    [
+     533499904,
+     49152
+    ],
+    [
+     533553152,
+     48369
+    ]
+   ],
+   "indirect": [
+    [
+     533549056,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec9d5d731bc991aeeff757e0706eec58b2981f959995",
+   "trailer": "649d3c177b130600",
+   "output_sha256": "e133074564a3735f086b234bb41f3b2b0f8683664119a4655da55a30e35b016c",
+   "output_size": 398203
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kmahjongglib/tilesets/egypt.svgz",
+   "name": "egypt.svgz",
+   "inode": 21021,
+   "size": 135176,
+   "sha256": "8e18ffaa153013cfd0b4f2f8b6f59d7beccd3841d60ade10a0ceca8b7aef5348",
+   "runs": [
+    [
+     534003712,
+     49152
+    ],
+    [
+     534056960,
+     86024
+    ]
+   ],
+   "indirect": [
+    [
+     534052864,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec7d5b73234772eebb7f050ff5b213872ce6b5328bd2",
+   "trailer": "6afc70bfb5900b00",
+   "output_sha256": "a6c7848848a380ccb3b9935081f67dc23b64d0fa27c658d05aa07f1603fad248",
+   "output_size": 757941
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kmahjongglib/tilesets/jade.svgz",
+   "name": "jade.svgz",
+   "inode": 21025,
+   "size": 99509,
+   "sha256": "1d5dd1b2d197431c89345fe35e98b7ef4ed7ea30eaff083c59b660396c3d225a",
+   "runs": [
+    [
+     534159360,
+     49152
+    ],
+    [
+     534212608,
+     50357
+    ]
+   ],
+   "indirect": [
+    [
+     534208512,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec5d6d73db4872fe7ebf42e17e595789a37e9f69efea",
+   "trailer": "be6fd2a9365e0800",
+   "output_sha256": "adfc869f9cc2f1636f005c47256acdbec47715d0ba08cb0e15063a4ca631a8d0",
+   "output_size": 548406
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kpat/themes/greenblaze.svgz",
+   "name": "greenblaze.svgz",
+   "inode": 20937,
+   "size": 1151170,
+   "sha256": "d706027a7c440d93e540749df31e747c6557cfe1371486f94340d99ce6272d2c",
+   "runs": [
+    [
+     530362368,
+     49152
+    ],
+    [
+     530415616,
+     1102018
+    ]
+   ],
+   "indirect": [
+    [
+     530411520,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec7a59979b48b6ee7bff0aaefbe59ca5ca649edc557d",
+   "trailer": "ac19bcbd845f1900",
+   "output_sha256": "3c1ae3a55abecbe9ac0d7a619cd72855867ae951914cf3805a2f01ebc481fe70",
+   "output_size": 1662852
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kpat/themes/ancientegypt.svgz",
+   "name": "ancientegypt.svgz",
+   "inode": 20940,
+   "size": 667660,
+   "sha256": "9915262b88bb40d67bb9ac2ac826c385a7183e48ebb071d000a05456e6455958",
+   "runs": [
+    [
+     531570688,
+     49152
+    ],
+    [
+     531623936,
+     618508
+    ]
+   ],
+   "indirect": [
+    [
+     531619840,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec9cdf73ebb6b1c7dffb57b8ce4b3b9560ec02fb03ee",
+   "trailer": "7ae57be7e9c21900",
+   "output_sha256": "69eec177db80644f178773662290d4e35c53ace6109300c52c77a78dffb6ae91",
+   "output_size": 1688297
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kfontinst/icons/oxygen/scalable/actions/fontstatus.svgz",
+   "name": "fontstatus.svgz",
+   "inode": 20543,
+   "size": 55218,
+   "sha256": "2e39bee93ee09fb14e576a89a7cad3c20bf22478e7261445d4d1f6d2eb57006c",
+   "runs": [
+    [
+     521187328,
+     49152
+    ],
+    [
+     521240576,
+     6066
+    ]
+   ],
+   "indirect": [
+    [
+     521236480,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec7d5b73dc46b2e6f3f85770352fc711ec62de2f3ae3",
+   "trailer": "bdeadbf080000200",
+   "output_sha256": "cc103370b0d39a2e34538da3276a3935684d1cb8f850a3abe8bf41244ffe3cf7",
+   "output_size": 131200
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kfontinst/icons/oxygen/scalable/actions/addfont.svgz",
+   "name": "addfont.svgz",
+   "inode": 20544,
+   "size": 55400,
+   "sha256": "193f684ab2e093572b5fc981c98f983dea4006750262e6f684da260d66378068",
+   "runs": [
+    [
+     521248768,
+     49152
+    ],
+    [
+     521302016,
+     6248
+    ]
+   ],
+   "indirect": [
+    [
+     521297920,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec7d6d73db4696eee7c9afd06abe6caac8569ff773bc",
+   "trailer": "64180d4ef9f80100",
+   "output_sha256": "aca4ea764da54fa0539d1c18f20341867a3edc750d27634f8727d17ea71fda53",
+   "output_size": 129273
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kfontinst/icons/oxygen/scalable/actions/disablefont.svgz",
+   "name": "disablefont.svgz",
+   "inode": 20545,
+   "size": 55550,
+   "sha256": "edd0ce82e7a302a50d858f2803f55ce3b62212674d7f651386683378cb9ce20a",
+   "runs": [
+    [
+     521310208,
+     49152
+    ],
+    [
+     521363456,
+     6398
+    ]
+   ],
+   "indirect": [
+    [
+     521359360,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec7d5b73dc4692eef3f85770392feb0876b1f29ea9b5",
+   "trailer": "e0e0589602f80100",
+   "output_sha256": "9fa4db627ff53386ab1145719500c3b7b370cbc6c950ead1b3a25b80c1ea6a9a",
+   "output_size": 129026
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kfontinst/icons/oxygen/scalable/actions/enablefont.svgz",
+   "name": "enablefont.svgz",
+   "inode": 20546,
+   "size": 55250,
+   "sha256": "bd5e01acd1a69aeb0b907960491c604e74dad265f35d70cf7c1758227faa0f20",
+   "runs": [
+    [
+     521371648,
+     49152
+    ],
+    [
+     521424896,
+     6098
+    ]
+   ],
+   "indirect": [
+    [
+     521420800,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec7d5b73dc46b2e6f3ccafe0725e8e23d8c5bc5f74ec",
+   "trailer": "18b848e174000200",
+   "output_sha256": "eaccd494c5ac86e57ee0b3517acdd0164ed088f2b40fd03318a6545987a25177",
+   "output_size": 131188
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/k3b/icons/oxygen/scalable/actions/tools-rip-audio-cd.svgz",
+   "name": "tools-rip-audio-cd.svgz",
+   "inode": 20446,
+   "size": 64325,
+   "sha256": "32452280b94da6bec56ad08a7c5c18c5ee84bb09ed53b2feabcf93f7a1607a89",
+   "runs": [
+    [
+     516001792,
+     49152
+    ],
+    [
+     516055040,
+     15173
+    ]
+   ],
+   "indirect": [
+    [
+     516050944,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec7ddb721cb991e8b3f51575e8172b4e1588bc22a1d1",
+   "trailer": "f1f6ea9c0f910200",
+   "output_sha256": "6a8783bad5014e3f14c8bb2dca88418a171eee89950484d80810d52688cae693",
+   "output_size": 168207
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/k3b/icons/oxygen/scalable/actions/tools-rip-video-cd.svgz",
+   "name": "tools-rip-video-cd.svgz",
+   "inode": 20447,
+   "size": 82893,
+   "sha256": "5e8b827faac4b71fcf7e1ab3bce3cf820cc4be4bf70b949403bf86c121465e0a",
+   "runs": [
+    [
+     516071424,
+     49152
+    ],
+    [
+     516124672,
+     33741
+    ]
+   ],
+   "indirect": [
+    [
+     516120576,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec7ddb721b3992e8f3f657f0685e467158505e8184a7",
+   "trailer": "f3364be0b4000300",
+   "output_sha256": "10417495e0673224ee514346a08f3beaff5464d841e7e0b27f90b4faae86a978",
+   "output_size": 196788
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/k3b/icons/oxygen/scalable/actions/tools-rip-video-dvd.svgz",
+   "name": "tools-rip-video-dvd.svgz",
+   "inode": 20448,
+   "size": 82893,
+   "sha256": "5e8b827faac4b71fcf7e1ab3bce3cf820cc4be4bf70b949403bf86c121465e0a",
+   "runs": [
+    [
+     516161536,
+     49152
+    ],
+    [
+     516214784,
+     33741
+    ]
+   ],
+   "indirect": [
+    [
+     516210688,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec7ddb721b3992e8f3f657f0685e467158505e8184a7",
+   "trailer": "f3364be0b4000300",
+   "output_sha256": "10417495e0673224ee514346a08f3beaff5464d841e7e0b27f90b4faae86a978",
+   "output_size": 196788
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/k3b/icons/oxygen/scalable/mimetypes/application-x-k3b.svgz",
+   "name": "application-x-k3b.svgz",
+   "inode": 20444,
+   "size": 593369,
+   "sha256": "b29a98e6d59cd64bd966ab18d2e1e8b0cc0b2bc8b1b3aa83d2bbeb2599c38e24",
+   "runs": [
+    [
+     515399680,
+     49152
+    ],
+    [
+     515452928,
+     544217
+    ]
+   ],
+   "indirect": [
+    [
+     515448832,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec7d6d6f23c7b1eee7f857f02a5f6280acadf7978d9d",
+   "trailer": "0aaa52333c7a0d00",
+   "output_sha256": "182161ed2a9b84543fd6b31a18372a32938ca47172bfafe229334eda884c6b3b",
+   "output_size": 883260
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/k3b/icons/oxygen/scalable/devices/media-optical-data.svgz",
+   "name": "media-optical-data.svgz",
+   "inode": 20437,
+   "size": 100288,
+   "sha256": "206e2decb29622f84b48ebce2bd99cc439ed918d9dfe6988a5422001f158e794",
+   "runs": [
+    [
+     512126976,
+     49152
+    ],
+    [
+     512180224,
+     51136
+    ]
+   ],
+   "indirect": [
+    [
+     512176128,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08000000000000009c7659afab6a92e57bfe0afad64b95a873980ddccacc",
+   "trailer": "5be19c8a80df0300",
+   "output_sha256": "f8af43b8691b4a294cd88c91ac92819fa60343dcce5921b0e7ad192c15e64dab",
+   "output_size": 253824
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/k3b/icons/oxygen/scalable/devices/media-optical-dvd-video.svgz",
+   "name": "media-optical-dvd-video.svgz",
+   "inode": 20438,
+   "size": 625595,
+   "sha256": "e9c546e1801102164e9cd74ae890e274b26b41910178fe083c5f294f2cf9d6f4",
+   "runs": [
+    [
+     512233472,
+     49152
+    ],
+    [
+     512286720,
+     576443
+    ]
+   ],
+   "indirect": [
+    [
+     512282624,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08000000000000009c7557d3abda95edbb7f05f7f44bbbf0de6401a76ddf",
+   "trailer": "b7bb0ccdb6361300",
+   "output_sha256": "3dd9b38819ec632841122ec52dc0e8fbbc30ec2e58c7e0940b43c699996f7c97",
+   "output_size": 1259190
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/k3b/icons/oxygen/scalable/devices/media-optical-audio.svgz",
+   "name": "media-optical-audio.svgz",
+   "inode": 20439,
+   "size": 585733,
+   "sha256": "3b24b504cef51f48eaf0299f1f61e2ba590324c2c451fbfbe88303611bb4ecbf",
+   "runs": [
+    [
+     512864256,
+     49152
+    ],
+    [
+     512917504,
+     536581
+    ]
+   ],
+   "indirect": [
+    [
+     512913408,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec7d5977e248b2f0f3f4afd0f5bc4c1d439211916b4d",
+   "trailer": "9942577cdfed0c00",
+   "output_sha256": "783458dcdb011df46201eac55370f4c811e5eb1db9fc333f5f9e0b13713f8642",
+   "output_size": 847327
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/k3b/icons/oxygen/scalable/devices/media-optical-video.svgz",
+   "name": "media-optical-video.svgz",
+   "inode": 20440,
+   "size": 621894,
+   "sha256": "5722180187c2074ef9bfb012a45dace2e17b3325fcb9a380561162627f8f4fc3",
+   "runs": [
+    [
+     513458176,
+     49152
+    ],
+    [
+     513511424,
+     572742
+    ]
+   ],
+   "indirect": [
+    [
+     513507328,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08000000000000009c7557d3a35a76f6fdfc0abee31b4f31dd6401c733e3",
+   "trailer": "01587a0c9af41200",
+   "output_sha256": "f529e5a49759cde6341d91dd7df7c3f55d26ce8ad7d87f90a101ddcf3205ff36",
+   "output_size": 1242266
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/k3b/icons/oxygen/scalable/devices/media-optical-cd-video.svgz",
+   "name": "media-optical-cd-video.svgz",
+   "inode": 20441,
+   "size": 621894,
+   "sha256": "5722180187c2074ef9bfb012a45dace2e17b3325fcb9a380561162627f8f4fc3",
+   "runs": [
+    [
+     514084864,
+     49152
+    ],
+    [
+     514138112,
+     572742
+    ]
+   ],
+   "indirect": [
+    [
+     514134016,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08000000000000009c7557d3a35a76f6fdfc0abee31b4f31dd6401c733e3",
+   "trailer": "01587a0c9af41200",
+   "output_sha256": "f529e5a49759cde6341d91dd7df7c3f55d26ce8ad7d87f90a101ddcf3205ff36",
+   "output_size": 1242266
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/k3b/icons/oxygen/scalable/devices/media-optical-mixed-cd.svgz",
+   "name": "media-optical-mixed-cd.svgz",
+   "inode": 20442,
+   "size": 678399,
+   "sha256": "b8ce32123635b056f448a059dc8ee24819d1ac7fc700088f81fd4f5469269e9f",
+   "runs": [
+    [
+     514711552,
+     49152
+    ],
+    [
+     514764800,
+     629247
+    ]
+   ],
+   "indirect": [
+    [
+     514760704,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08000000000000009c75d70ee35a72edfb7c05eff18b077437b3481ecf8c",
+   "trailer": "d91d54d78c101000",
+   "output_sha256": "e14462ca95068ce885a59612ba166e3b3aa4ea257bc950b701cbfd0b49e9381b",
+   "output_size": 1052812
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kreversi/pics/default_theme.svgz",
+   "name": "default_theme.svgz",
+   "inode": 52462,
+   "size": 68263,
+   "sha256": "87a92bcb6a89e7fa452d49d570c777a450deabd3799f9c283da48f248a4b3dca",
+   "runs": [
+    [
+     1228828672,
+     49152
+    ],
+    [
+     1228881920,
+     19111
+    ]
+   ],
+   "indirect": [
+    [
+     1228877824,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ecdd6d73db569620e0eff32bbcea2f932af0e8bcbf64",
+   "trailer": "404f31742ffa0400",
+   "output_sha256": "a65f38450fed6e79d1dfe5ba05c2d8b211588e6e35f9bd7a6e7a6f6525e1247b",
+   "output_size": 326191
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kmines/themes/graveyard-mayhem.svgz",
+   "name": "graveyard-mayhem.svgz",
+   "inode": 19950,
+   "size": 201626,
+   "sha256": "b381f80e9b88eb4add758783ff7c3e3ae30f04cee2f91132039ed951acfbd8cc",
+   "runs": [
+    [
+     506138624,
+     49152
+    ],
+    [
+     506191872,
+     152474
+    ]
+   ],
+   "indirect": [
+    [
+     506187776,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ccddcd721c579225e07d3d0587bde9368342feefc735",
+   "trailer": "50044ff059bb0a00",
+   "output_sha256": "b7e92a85a010281937f89ae6d473d274c2c846c1fb52bc6ddeabe80b0974a4be",
+   "output_size": 703321
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/kmines/themes/kmines_green.svgz",
+   "name": "kmines_green.svgz",
+   "inode": 19952,
+   "size": 198491,
+   "sha256": "4b899cc639267bb9119d91418835e5ea273b7547b1060a115ffcdd8868dca67f",
+   "runs": [
+    [
+     506368000,
+     49152
+    ],
+    [
+     506421248,
+     149339
+    ]
+   ],
+   "indirect": [
+    [
+     506417152,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec9d4b731bdb71c7f7f9140abdb1aa8056bf1fd796bd",
+   "trailer": "80244ec6279c1300",
+   "output_sha256": "b3e2b1defda88e2cdcf26b7ff4f4fd94789e52af559c18df8a2210d20fed2339",
+   "output_size": 1285159
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/desktoptheme/openSUSEdefault/widgets/clock.svgz",
+   "name": "clock.svgz",
+   "inode": 19823,
+   "size": 94681,
+   "sha256": "241f9b60e2a06a3a61081fec416c9766b4c5ded203ac8ec2b43d2d922ad3b00a",
+   "runs": [
+    [
+     503365632,
+     49152
+    ],
+    [
+     503418880,
+     45529
+    ]
+   ],
+   "indirect": [
+    [
+     503414784,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ecbd5997a3669a2d7cdfbf822ffbe6f4c219cc93cbae",
+   "trailer": "919a98f7a6ac0400",
+   "output_sha256": "f077a56998718b63c7471d9105caec74005a8e6c77619e363e77a7f9dc4f0fd1",
+   "output_size": 306342
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/desktoptheme/default/widgets/clock.svgz",
+   "name": "clock.svgz",
+   "inode": 19729,
+   "size": 90047,
+   "sha256": "b7cd07449e95432b52dd4914e5889b49395012a6862c2cedc62dc41962128085",
+   "runs": [
+    [
+     501977088,
+     49152
+    ],
+    [
+     502030336,
+     40895
+    ]
+   ],
+   "indirect": [
+    [
+     502026240,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000d47a57b7dbc8b1eefbf915b8f28bbd302272923d3eab",
+   "trailer": "becb9f9b36000400",
+   "output_sha256": "0faab9034f6e2da91780da32d48a188eb64e4bca3d8aa2a07a625c1575ed27b1",
+   "output_size": 262198
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/desktoptheme/default/widgets/luna.svgz",
+   "name": "luna.svgz",
+   "inode": 19739,
+   "size": 137503,
+   "sha256": "0ef74af2ffbe4fe417c552cdfa6e9706e3c7df9be88a0aa77d2c969c6be2e975",
+   "runs": [
+    [
+     502124544,
+     49152
+    ],
+    [
+     502177792,
+     88351
+    ]
+   ],
+   "indirect": [
+    [
+     502173696,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000dc7deb725cc991deff7d0a988a7068c28d62de2f5c8d",
+   "trailer": "e43939f5e8fc0500",
+   "output_sha256": "260fe04ae061bfa3200b350cc18f633616a12ed089e4e3381ccd0367e280fcd0",
+   "output_size": 392424
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/carddecks/svg-oxygen-white/oxygen-white.svgz",
+   "name": "oxygen-white.svgz",
+   "inode": 18944,
+   "size": 878535,
+   "sha256": "96d4e4162b8c190a774f54469d2a62e4e86cdd1363cb3167ac2e1bcd89ac9589",
+   "runs": [
+    [
+     491126784,
+     49152
+    ],
+    [
+     491180032,
+     829383
+    ]
+   ],
+   "indirect": [
+    [
+     491175936,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec9d6d8fe3c691c7dfe7532c266f129c54d3f55cb5f1",
+   "trailer": "aacaa09b77b63000",
+   "output_sha256": "f0fce834239718f5f7d942a668da934a646e0851c68805c4809338c67c0fc944",
+   "output_size": 3192439
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/carddecks/svg-ancient-egyptians/Ancient_Egyptians.svgz",
+   "name": "Ancient_Egyptians.svgz",
+   "inode": 18940,
+   "size": 318638,
+   "sha256": "ce6e1390e5e6b7829a3874de8bdbff92f0087f4c7b431760a1a0e87706a44d3f",
+   "runs": [
+    [
+     490786816,
+     49152
+    ],
+    [
+     490840064,
+     269486
+    ]
+   ],
+   "indirect": [
+    [
+     490835968,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec9d5d6f1cd79186effd2b98c94d0298a353df555ad1",
+   "trailer": "de81eab951c72c00",
+   "output_sha256": "9b8dd1ad85c357aa36270d3439d08e9f5e2d50862a9061157d5f15e504f58c7e",
+   "output_size": 2934609
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/carddecks/decks/deck17.svgz",
+   "name": "deck17.svgz",
+   "inode": 18885,
+   "size": 52784,
+   "sha256": "ec90cba262001142c16c34f3e742146149fdcb85f837a445512cbf17b29caa39",
+   "runs": [
+    [
+     489426944,
+     49152
+    ],
+    [
+     489480192,
+     3632
+    ]
+   ],
+   "indirect": [
+    [
+     489476096,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec9c59575b49b2b6efcfafe073df742fe324638e7057",
+   "trailer": "dcd13471bed90200",
+   "output_sha256": "4b87b184013354e26a8f73e4c4e351601d2365ec115f3857e7fe229d649e968a",
+   "output_size": 186814
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/carddecks/decks/deck3.svgz",
+   "name": "deck3.svgz",
+   "inode": 18898,
+   "size": 91843,
+   "sha256": "5a251de243a369e65a0fe947c69013103239dd5aeb2ffeb61c196b00ee8ac2a1",
+   "runs": [
+    [
+     489713664,
+     49152
+    ],
+    [
+     489766912,
+     42691
+    ]
+   ],
+   "indirect": [
+    [
+     489762816,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec9c6d6f1c4972e7dfdfa720b46f6c1cd5ca788ed07a",
+   "trailer": "c902a8e1cd2d0500",
+   "output_sha256": "4fe6ec4c095c8d41ed8ff91b3723095961afc6e8c61f9ff765f406002c4dd347",
+   "output_size": 339405
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/carddecks/decks/deck8.svgz",
+   "name": "deck8.svgz",
+   "inode": 18912,
+   "size": 367665,
+   "sha256": "ded625073c67989ad8d9c433401ea94733002229d007d011214113f232886bc9",
+   "runs": [
+    [
+     489914368,
+     49152
+    ],
+    [
+     489967616,
+     318513
+    ]
+   ],
+   "indirect": [
+    [
+     489963520,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000e4dc4b6f5cc99527f07d7f0a8ebc6963acd0793f0497",
+   "trailer": "492b4d809bcc1200",
+   "output_sha256": "29091aded43cf303075a62e97d0475c160584d27d1ca3524d31d4c87a2acca8f",
+   "output_size": 1232027
+  },
+  {
+   "logical_file": "/usr/share/kde4/apps/carddecks/decks/deck16.svgz",
+   "name": "deck16.svgz",
+   "inode": 18932,
+   "size": 142256,
+   "sha256": "c78125b09231f1b5086b2de9975965041aaba8f612508f55a71e013687a94acd",
+   "runs": [
+    [
+     490512384,
+     49152
+    ],
+    [
+     490565632,
+     93104
+    ]
+   ],
+   "indirect": [
+    [
+     490561536,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000b47859b3a3c892e67bff0a26fba5db74f388456c75bb",
+   "trailer": "90363346c0330300",
+   "output_sha256": "af68da4a1ca7ea488c334bc9a9c37fb698013fb1c46c3b8ecad7da464d330525",
+   "output_size": 209856
+  },
+  {
+   "logical_file": "/usr/share/info/gdbint.info.gz",
+   "name": "gdbint.info.gz",
+   "inode": 37115,
+   "size": 112767,
+   "sha256": "0eab6384f750b51a24da409d2c7e805a94091bb1d0f3add90c272b070cd57d39",
+   "runs": [
+    [
+     1078484992,
+     49152
+    ],
+    [
+     1078538240,
+     63615
+    ]
+   ],
+   "indirect": [
+    [
+     1078534144,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5b4d731b47923d6ffd89adc51c286a015aa4341333",
+   "trailer": "8fc973fdc90a0600",
+   "output_sha256": "b2b769c96d96931a1c749c0581283a3b67b76ad4f9f3da4d3092a77f86dcfbda",
+   "output_size": 395977
+  },
+  {
+   "logical_file": "/usr/share/info/gdb.info.gz",
+   "name": "gdb.info.gz",
+   "inode": 37117,
+   "size": 402462,
+   "sha256": "978a1ca64c4f8599245c4ef53d467724ba187f23073fd6c1c24014331a9e4837",
+   "runs": [
+    [
+     1078628352,
+     49152
+    ],
+    [
+     1078681600,
+     353310
+    ]
+   ],
+   "indirect": [
+    [
+     1078677504,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5b597bdbb8927dbefc1383c94bec6e4971ec249d38",
+   "trailer": "e85e23e920c31600",
+   "output_sha256": "162dfa396d37be58aaad2f7426ddbc46df7842cb63821a54905cf15dd7e3bbba",
+   "output_size": 1491744
+  },
+  {
+   "logical_file": "/usr/share/info/tar.info-1.gz",
+   "name": "tar.info-1.gz",
+   "inode": 37118,
+   "size": 91730,
+   "sha256": "7f5cd4045a33bf3e91ae2da20459d3b46a68e0688926318a76a7ea0789b8a225",
+   "runs": [
+    [
+     1079037952,
+     49152
+    ],
+    [
+     1079091200,
+     42578
+    ]
+   ],
+   "indirect": [
+    [
+     1079087104,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ecfd7b77db5896270afe7fbec4a075bb87525e9296ec",
+   "trailer": "6fdac89ee99a0400",
+   "output_sha256": "f61cb352a58d4922b0a859dc0e0c128e8378d17e0f4f2889acf394e9fa0b0a57",
+   "output_size": 301801
+  },
+  {
+   "logical_file": "/usr/share/info/groff.info-1.gz",
+   "name": "groff.info-1.gz",
+   "inode": 37120,
+   "size": 88089,
+   "sha256": "dc5cfd56f8cefe946271a0a87d232466f3d47eb283b4ccc5d8ef2bbca822ed04",
+   "runs": [
+    [
+     1079152640,
+     49152
+    ],
+    [
+     1079205888,
+     38937
+    ]
+   ],
+   "indirect": [
+    [
+     1079201792,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5b6b731bb792fd8e3fb1286dd54a4c51b4653bc9b5",
+   "trailer": "aec43c1add910400",
+   "output_sha256": "9c94f65fa6ec7e802248988e57145e73088f4619378c88442f1c2bf188126122",
+   "output_size": 299485
+  },
+  {
+   "logical_file": "/usr/share/info/tar.info-2.gz",
+   "name": "tar.info-2.gz",
+   "inode": 37122,
+   "size": 81134,
+   "sha256": "441af3bf2bb35ee0d3074d06ba8c85c9383463d9dc8eb83831abfb64667ce54d",
+   "runs": [
+    [
+     1079259136,
+     49152
+    ],
+    [
+     1079312384,
+     31982
+    ]
+   ],
+   "indirect": [
+    [
+     1079308288,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ecfd6b77dc4892258a7ec79fb81876d704992722f8d0",
+   "trailer": "7605379805820400",
+   "output_sha256": "9ca99946d3e7d7602a2730cddd4274fb4cb105b25605f4b918c9f9ec9a57b4e7",
+   "output_size": 295429
+  },
+  {
+   "logical_file": "/usr/share/info/stabs.info.gz",
+   "name": "stabs.info.gz",
+   "inode": 37123,
+   "size": 54195,
+   "sha256": "0f9d97a27e1debe48111bfa3d59ad41188d28caec5efa91b47563be029dd5ecb",
+   "runs": [
+    [
+     1079345152,
+     49152
+    ],
+    [
+     1079398400,
+     5043
+    ]
+   ],
+   "indirect": [
+    [
+     1079394304,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5b5b73e336967e0efec4629c4ac94e64b525cb6eb7",
+   "trailer": "0d04308be8cd0200",
+   "output_sha256": "007047c0e250dabc5d3d33b51d1f2bf58950d24ed9c44113dde727a2389fa3fb",
+   "output_size": 183784
+  },
+  {
+   "logical_file": "/usr/share/info/gawk.info.gz",
+   "name": "gawk.info.gz",
+   "inode": 37125,
+   "size": 306005,
+   "sha256": "2ed82fc3d10859170b4444847bc244aee8013903d392d15061cd380c2498f9f2",
+   "runs": [
+    [
+     1079418880,
+     49152
+    ],
+    [
+     1079472128,
+     256853
+    ]
+   ],
+   "indirect": [
+    [
+     1079468032,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ecfd7b7fdbc8b5268cfe5f5fe220dc3da1e426294bbe",
+   "trailer": "ddb5c084238c1000",
+   "output_sha256": "8c11995b38cc88e9b16ccaf7e4e4a7ed10c42fceb7f1b88ba63bef19e35182cf",
+   "output_size": 1084451
+  },
+  {
+   "logical_file": "/usr/share/info/diff.info.gz",
+   "name": "diff.info.gz",
+   "inode": 37126,
+   "size": 60485,
+   "sha256": "c3d7f32c715006a6297cb463a7fadb027a111dcc08e10e015a899a14e3c082c6",
+   "runs": [
+    [
+     1079730176,
+     49152
+    ],
+    [
+     1079783424,
+     11333
+    ]
+   ],
+   "indirect": [
+    [
+     1079779328,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ecbdf97fdb58762f383fcee09f18442ff5685593b416",
+   "trailer": "11cc3e106e530300",
+   "output_sha256": "ac0cc817269dc46d7aa68132bbe87a478ad8db910dcb8315362b866ab6062a46",
+   "output_size": 217966
+  },
+  {
+   "logical_file": "/usr/share/info/gnupg.info-1.gz",
+   "name": "gnupg.info-1.gz",
+   "inode": 37130,
+   "size": 87773,
+   "sha256": "f8ee6b0559fbe7e18792a885fd2c36cc2683a60e57a1ca654aa06867a5145281",
+   "runs": [
+    [
+     1079881728,
+     49152
+    ],
+    [
+     1079934976,
+     38621
+    ]
+   ],
+   "indirect": [
+    [
+     1079930880,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ecfd7d5fe358962e88fe7dfd25ae9aeeba861cdb01c4",
+   "trailer": "5f890fdd346b0400",
+   "output_sha256": "cc49cfd4780c9c5f955b1b5165de9b1e937a8ae462bcd5365c120fcc40f1b416",
+   "output_size": 289588
+  },
+  {
+   "logical_file": "/usr/share/info/mysql.info.gz",
+   "name": "mysql.info.gz",
+   "inode": 37131,
+   "size": 3346631,
+   "sha256": "5a53b7477002dad3c72a7eef562500cc4bbdc668ede01c854b9b92ace0bce583",
+   "runs": [
+    [
+     1079975936,
+     49152
+    ],
+    [
+     1080029184,
+     3297479
+    ]
+   ],
+   "indirect": [
+    [
+     1080025088,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5cdb721b39927dc74f2ca22376693948caed1d4f6f",
+   "trailer": "ae8ae4230555d300",
+   "output_sha256": "558398d999711127548ea74570035f793e7e250533dda7a942fbd652e6f1bdab",
+   "output_size": 13849861
+  },
+  {
+   "logical_file": "/usr/share/info/aspell.info.gz",
+   "name": "aspell.info.gz",
+   "inode": 37133,
+   "size": 86723,
+   "sha256": "995ed42a618dd011dcca0c7a711755dc1b06ba8f85ff95b4981263d273d50424",
+   "runs": [
+    [
+     1083346944,
+     49152
+    ],
+    [
+     1083400192,
+     37571
+    ]
+   ],
+   "indirect": [
+    [
+     1083396096,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ecfddb76db5896360adeaf97d84855569172929425db",
+   "trailer": "9142de170a520400",
+   "output_sha256": "7ad6727993d96963c301ee9bdffbfab7cc0d07d6b994ab85e213e7700844ae73",
+   "output_size": 283146
+  },
+  {
+   "logical_file": "/usr/share/info/gawkinet.info.gz",
+   "name": "gawkinet.info.gz",
+   "inode": 37137,
+   "size": 66248,
+   "sha256": "1578f00cd9609b334a2797e5bd3ee74d1adae0aac39e252af1dddbd8bb77ac3a",
+   "runs": [
+    [
+     1083469824,
+     49152
+    ],
+    [
+     1083523072,
+     17096
+    ]
+   ],
+   "indirect": [
+    [
+     1083518976,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5b5d771b37927dc79f580c1fd664866222c79b3de3",
+   "trailer": "0f0dd2410a2c0300",
+   "output_sha256": "36739d02f1a480ea6b6ee4df8d9daed9013d267bd616f8a3409e8f5b2d8c506b",
+   "output_size": 207882
+  },
+  {
+   "logical_file": "/usr/share/info/find.info.gz",
+   "name": "find.info.gz",
+   "inode": 37138,
+   "size": 86899,
+   "sha256": "5f017f9855f5256a6042509c4e2ba0269b052f6a466b22645c67ead0d2f6c2c8",
+   "runs": [
+    [
+     1083543552,
+     49152
+    ],
+    [
+     1083596800,
+     37747
+    ]
+   ],
+   "indirect": [
+    [
+     1083592704,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ecfd6b63db56922e0a7fc79f7831eacea19490d4c576",
+   "trailer": "7a643432b9920400",
+   "output_sha256": "601b23b7024d8a46466e835da9a55c78fab2cf8420f26fcb8cec5d6361c75b04",
+   "output_size": 299705
+  },
+  {
+   "logical_file": "/usr/share/info/libidn.info.gz",
+   "name": "libidn.info.gz",
+   "inode": 37142,
+   "size": 62886,
+   "sha256": "5ed74b4c59a3419a1aa825ddf5487effe1f67b447eb0289effb7d8e43e6dc125",
+   "runs": [
+    [
+     1083678720,
+     49152
+    ],
+    [
+     1083731968,
+     13734
+    ]
+   ],
+   "indirect": [
+    [
+     1083727872,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5bfb531b4992de1f77fa9fd80acf4508bc92300263",
+   "trailer": "527351324a890300",
+   "output_sha256": "c5fbeb542d68f9224f23699dbeb2e397968cb9cd89bb2cf4c9698e3eea428b46",
+   "output_size": 231754
+  },
+  {
+   "logical_file": "/usr/share/info/coreutils.info.gz",
+   "name": "coreutils.info.gz",
+   "inode": 37145,
+   "size": 192552,
+   "sha256": "4cf79e3ee4a80d1f8bef548740feda158b4c23be80bd99ed700c410dd3567db0",
+   "runs": [
+    [
+     1083785216,
+     49152
+    ],
+    [
+     1083838464,
+     143400
+    ]
+   ],
+   "indirect": [
+    [
+     1083834368,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ecfd6b63db56922e8c7ec79f3818efeea19490b424db",
+   "trailer": "7b642cced48a0b00",
+   "output_sha256": "6c49335841d436c7da5bfd5be7759eb61b786d531ea4ed05f26b702d913c5008",
+   "output_size": 756436
+  },
+  {
+   "logical_file": "/usr/share/info/groff.info-2.gz",
+   "name": "groff.info-2.gz",
+   "inode": 37147,
+   "size": 53939,
+   "sha256": "0091c704f6ff89c274d778c65e4cff878f99b8bf78c391c756012ccee4e65c5b",
+   "runs": [
+    [
+     1083998208,
+     49152
+    ],
+    [
+     1084051456,
+     4787
+    ]
+   ],
+   "indirect": [
+    [
+     1084047360,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203cc5c6d77dbc6b1fece3fd18d7b4f4125242bc976d2c8",
+   "trailer": "62d3823d29710300",
+   "output_sha256": "dc8485641a660dc11c49e6c2f417b6db89b76280c84dd5dc51807cc1339d1bab",
+   "output_size": 225577
+  },
+  {
+   "logical_file": "/usr/share/info/a2ps.info.gz",
+   "name": "a2ps.info.gz",
+   "inode": 37150,
+   "size": 82514,
+   "sha256": "1da9d16361554a14c35bd22e644fc93662fadd77d7ad907975c440c96cdf0c7f",
+   "runs": [
+    [
+     1084080128,
+     49152
+    ],
+    [
+     1084133376,
+     33362
+    ]
+   ],
+   "indirect": [
+    [
+     1084129280,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203dc5b5d97db36927de79f586c5eecf6512bb193d933e9",
+   "trailer": "566096317e0f0400",
+   "output_sha256": "d363b5892ed08c576280b9fff82216c4b85b596c6da5df72fb6ab813fbe4e79f",
+   "output_size": 266110
+  },
+  {
+   "logical_file": "/usr/share/info/recode.info-1.gz",
+   "name": "recode.info-1.gz",
+   "inode": 37159,
+   "size": 72745,
+   "sha256": "c7e2e6634e690b3f7f4220690db0a338774a6272c07c2466c626834292a951d1",
+   "runs": [
+    [
+     1084305408,
+     49152
+    ],
+    [
+     1084358656,
+     23593
+    ]
+   ],
+   "indirect": [
+    [
+     1084354560,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ecfdfb7e1bd7952e8afe5f2f718aeabd03d20d4004ef",
+   "trailer": "4f4b97699cb70300",
+   "output_sha256": "4acf57499429e4ce9ef991f3d93ad1f22bedbb6d84ed976823032833d0ffa573",
+   "output_size": 243612
+  },
+  {
+   "logical_file": "/usr/share/info/wget.info.gz",
+   "name": "wget.info.gz",
+   "inode": 37164,
+   "size": 62412,
+   "sha256": "974e36645c3242ae80218c92609d2d6b2a13121865a992b91643ae440395b4b6",
+   "runs": [
+    [
+     1084420096,
+     49152
+    ],
+    [
+     1084473344,
+     13260
+    ]
+   ],
+   "indirect": [
+    [
+     1084469248,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ecfd6b731b4992260a7fc79f7873d06716640d004aaa",
+   "trailer": "91654eeadd090300",
+   "output_sha256": "70a2ddbb0aa159d2e10c58ac8812af73a8d42f261b74fee4ecc2fc78fd99b41b",
+   "output_size": 199133
+  },
+  {
+   "logical_file": "/usr/share/doc/packages/mailx/manual.ps.gz",
+   "name": "manual.ps.gz",
+   "inode": 7202,
+   "size": 86975,
+   "sha256": "97cd88d90a5992f00127ef34fea867dd02a6f52f7983c0abec72a0ec861ae99b",
+   "runs": [
+    [
+     234295296,
+     49152
+    ],
+    [
+     234348544,
+     37823
+    ]
+   ],
+   "indirect": [
+    [
+     234344448,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08083e39644d02036d616e75616c2e707300cc7d6b77e3c695e077fc8a5a",
+   "trailer": "42772a79fdc10300",
+   "output_sha256": "1822f8d5f5d867f0368a619c4572f707297e8ffa142e0b5a761f60994ddb22ed",
+   "output_size": 246269
+  },
+  {
+   "logical_file": "/usr/share/doc/packages/rpm/CHANGES.gz",
+   "name": "CHANGES.gz",
+   "inode": 57545,
+   "size": 53144,
+   "sha256": "ea0ed9405c9150572ee4a986d12b3415412a479dfd79f987196a6b99ccdba289",
+   "runs": [
+    [
+     1519886336,
+     49152
+    ],
+    [
+     1519939584,
+     3992
+    ]
+   ],
+   "indirect": [
+    [
+     1519935488,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b080801131d4b02034348414e47455300a47d7973db46b6efdf2f9f025729",
+   "trailer": "23feb55cf32f0200",
+   "output_sha256": "66fd9c3f2d582c787ae5cf0d6bcfe31e683eccc4066ffa29d608c7c2ef3ef4c7",
+   "output_size": 143347
+  },
+  {
+   "logical_file": "/usr/share/man/man5/smb.conf.5.gz",
+   "name": "smb.conf.5.gz",
+   "inode": 59013,
+   "size": 98146,
+   "sha256": "2dfd90d353559874c44755c907fdafc153d11409e7b53f97ad0d2f6aa763882e",
+   "runs": [
+    [
+     4841472,
+     49152
+    ],
+    [
+     4894720,
+     48994
+    ]
+   ],
+   "indirect": [
+    [
+     4890624,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203cc5c7b77db3696ff7bfc29b09ec9d86e2dc94edb6927",
+   "trailer": "d29b13735da90500",
+   "output_sha256": "1b2d3e398e9125837e49b1a0a611ecad3e23c176ac21e567f561dc76ee995367",
+   "output_size": 371037
+  },
+  {
+   "logical_file": "/usr/share/man/man5/postconf.5.gz",
+   "name": "postconf.5.gz",
+   "inode": 59139,
+   "size": 88626,
+   "sha256": "4e3d2fbeb5b732bfc6448a00c0d5ee0b15e3b1f6e06711034861d81956778b40",
+   "runs": [
+    [
+     5730304,
+     49152
+    ],
+    [
+     5783552,
+     39474
+    ]
+   ],
+   "indirect": [
+    [
+     5779456,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ecbd7b7f1bc79526fcf7d6a7e820da35f90684445992",
+   "trailer": "5f79d89365d80500",
+   "output_sha256": "213c56c29cb5d6d52f82f224f15c5b9b19a8481db6a04560778ca7889cefce94",
+   "output_size": 383077
+  },
+  {
+   "logical_file": "/usr/share/man/man8/openvpn.8.gz",
+   "name": "openvpn.8.gz",
+   "inode": 47774,
+   "size": 52160,
+   "sha256": "06c50be631165990a9a3349729fa3b26b4d435a1972478b2c8f74509ab32cc72",
+   "runs": [
+    [
+     1187586048,
+     49152
+    ],
+    [
+     1187639296,
+     3008
+    ]
+   ],
+   "indirect": [
+    [
+     1187635200,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203bc5bfb73db4692fe7dfe8a29a6ea64ed92d4c34ed676",
+   "trailer": "3099267c21bc0200",
+   "output_sha256": "4ac046a1056819be7b36d9460cd3224e153cfe4e1ae1f14f212d0383a3dca29a",
+   "output_size": 179233
+  },
+  {
+   "logical_file": "/usr/share/man/man3/DBI.3pm.gz",
+   "name": "DBI.3pm.gz",
+   "inode": 36879,
+   "size": 83695,
+   "sha256": "6bed9978bb8d5af91641bd6062dc36aa10b7fb20b5264b46d260a3ffa87cc524",
+   "runs": [
+    [
+     1072164864,
+     49152
+    ],
+    [
+     1072218112,
+     34543
+    ]
+   ],
+   "indirect": [
+    [
+     1072214016,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ac5b7b7713b7b6ff7f3e85569ad636d8e3d8402f2714",
+   "trailer": "2e87cf2aeb730400",
+   "output_sha256": "ceeb5a9e5a254275144b2a8e8d2b2460b50449f624f1d83e0a67182d3f1bdbb1",
+   "output_size": 291819
+  },
+  {
+   "logical_file": "/usr/share/man/man1/xterm.1.gz",
+   "name": "xterm.1.gz",
+   "inode": 29450,
+   "size": 55671,
+   "sha256": "338306431968131b561186e815aa27ded7b1dfdb613d2bf537132e7e02da198d",
+   "runs": [
+    [
+     733044736,
+     49152
+    ],
+    [
+     733097984,
+     6519
+    ]
+   ],
+   "indirect": [
+    [
+     733093888,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5b6d731b3792fe9cf91528d556595a53b4e5e4728e",
+   "trailer": "4e51dde77c190300",
+   "output_sha256": "c3d1164f449f1885f1061735958322713db1c0c9cb25986c0073220b64c4ef12",
+   "output_size": 203132
+  },
+  {
+   "logical_file": "/usr/share/man/ru/man1/mc.1.gz",
+   "name": "mc.1.gz",
+   "inode": 29063,
+   "size": 74097,
+   "sha256": "3c4f8a7a780bc2aed2a068f29a054ce9c547aa0c1f5683b52cd015e85d968a29",
+   "runs": [
+    [
+     730992640,
+     49152
+    ],
+    [
+     731045888,
+     24945
+    ]
+   ],
+   "indirect": [
+    [
+     731041792,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ecfd5b735bd7952e0c5f67fd8a19742702d28ba0e5a4",
+   "trailer": "14960dcaef7d0800",
+   "output_sha256": "ff1b082e1be97bbfb541581eee9fdf20c3180d3f34577688d7e940ea7eb4d799",
+   "output_size": 556527
+  },
+  {
+   "logical_file": "/usr/share/icons/oxygen/scalable/mimetypes/x-mail-distribution-list.svgz",
+   "name": "x-mail-distribution-list.svgz",
+   "inode": 50342,
+   "size": 62141,
+   "sha256": "63c6eca778ba03826c78ddda28b40c49915b312bac192ed1382bede0a0736d2b",
+   "runs": [
+    [
+     1213272064,
+     49152
+    ],
+    [
+     1213325312,
+     12989
+    ]
+   ],
+   "indirect": [
+    [
+     1213321216,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec7d6d731cc791e6f7fd153cf88b193793c8f717d9da",
+   "trailer": "09c86de2af4d0800",
+   "output_sha256": "07d51dfe329da772c285242f1e8742427d52f5338625f9a52794217381ba77e7",
+   "output_size": 544175
+  },
+  {
+   "logical_file": "/usr/share/icons/oxygen/scalable/apps/preferences-desktop-font-installer.svgz",
+   "name": "preferences-desktop-font-installer.svgz",
+   "inode": 50333,
+   "size": 54135,
+   "sha256": "1880d475a7874ca4108ca9a00cb743cffdd69e5435c8f36aad6bdfeeda87e940",
+   "runs": [
+    [
+     1213177856,
+     49152
+    ],
+    [
+     1213231104,
+     4983
+    ]
+   ],
+   "indirect": [
+    [
+     1213227008,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000ec7d5b77db46b2eef3f857f0785e4e56a456d7bdca3b",
+   "trailer": "448daf4ca2dd0100",
+   "output_sha256": "d46bb0c4f27b92160b97103489d0bd1b2c21e7486fdbae47be589f73ef605e60",
+   "output_size": 122274
+  },
+  {
+   "logical_file": "/usr/share/icons/hicolor/scalable/apps/k3b.svgz",
+   "name": "k3b.svgz",
+   "inode": 40559,
+   "size": 590742,
+   "sha256": "301226665b8166d9db8539b95d67864141303f503a04524d5cc447b6efcb46e5",
+   "runs": [
+    [
+     1126100992,
+     49152
+    ],
+    [
+     1126154240,
+     541590
+    ]
+   ],
+   "indirect": [
+    [
+     1126150144,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000000bc7859b3a3d8b1f5bb7f055ff9e5dea0eb009bb9edf6",
+   "trailer": "24fd9a6eae280d00",
+   "output_sha256": "d9b8af0bbc3a456550c32dc092379f9fc5743f83582c60a1d31dc168b3b21097",
+   "output_size": 862382
+  },
+  {
+   "logical_file": "/boot/vmlinux-2.6.37.1-1.2-desktop.gz",
+   "name": "vmlinux-2.6.37.1-1.2-desktop.gz",
+   "inode": 33471,
+   "size": 5292005,
+   "sha256": "fb5c7facc8cd48f147bafdc146da080f1fa6588e9c1871c019d23f989a348b1c",
+   "runs": [
+    [
+     845434880,
+     49152
+    ],
+    [
+     845488128,
+     4194304
+    ],
+    [
+     849690624,
+     1048549
+    ]
+   ],
+   "indirect": [
+    [
+     845484032,
+     4096
+    ],
+    [
+     849682432,
+     4096
+    ],
+    [
+     849686528,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096,
+    8192
+   ],
+   "head": "1f8b08081472644d0203766d6c696e75782d322e362e33372e312d312e322d64",
+   "trailer": "8e9ec03abf214c01",
+   "output_sha256": "bb2eaeec3d7a856b73ed29aefa84a63b4580b17df583139943cb8318ef6e1e03",
+   "output_size": 21766591
+  },
+  {
+   "logical_file": "/boot/symvers-2.6.37.1-1.2-desktop.gz",
+   "name": "symvers-2.6.37.1-1.2-desktop.gz",
+   "inode": 33487,
+   "size": 196435,
+   "sha256": "b87505a3591e7076717bec62cadbdc66d310146684b8dcf07b96e4fc3c8a5b15",
+   "runs": [
+    [
+     850956288,
+     49152
+    ],
+    [
+     851009536,
+     147283
+    ]
+   ],
+   "indirect": [
+    [
+     851005440,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800bf6e644d02039c5b596fec3c727d56fe8bd124b53f66904c30409219",
+   "trailer": "52d622d399aa0a00",
+   "output_sha256": "8b6e4cdba6592a85cb86db8120fa252d53c831ae1d29a709fa6c70e46a4fe209",
+   "output_size": 699033
+  }
+ ],
+ "skipped": [],
+ "candidates": 2939,
+ "missing_roots": [],
+ "scope": "active regular files in /boot, /usr, /lib, /opt; size>4096; gzip magic; inode deduplication; fragmented; single gzip members"
+}

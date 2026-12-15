@@ -1,0 +1,20 @@
+[
+ {
+  "tag": "fresh",
+  "image": "外检/fresh.ext4",
+  "image_sha256": "364615cd45d442ec00ec31d5c1874ccffe824f1b65a64942b2d8e12bd66e1255",
+  "missing_roots": [],
+  "other_type": 503,
+  "regular": 3762,
+  "in_range": 821,
+  "gzip_headers": 696,
+  "discarded": [],
+  "listed": 696,
+  "md5_found": 696,
+  "mismatch": [],
+  "fragmented": 0,
+  "manifests": 315,
+  "manifest_files": 15966,
+  "block_size": 4096
+ }
+]

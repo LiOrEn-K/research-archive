@@ -1,0 +1,59 @@
+{
+ "masked_sha256": "9c010026fca53af536c471a0c4085ecb14e0d716ee4e0bcff8e079c465f61a8b",
+ "volumes": [
+  {
+   "image": "Fedora-11-x86_64-Live-KDE.img",
+   "masked": 50331648,
+   "bound_tests": 156,
+   "targets": 77,
+   "original_external": 2,
+   "external_after": 2,
+   "external_set_unchanged": true,
+   "inline_records": 4,
+   "inline_files": 3,
+   "inode_shape_files": 3,
+   "union": 5,
+   "unexplained": 72,
+   "outside": 0,
+   "correct_starts": [
+    1356275712,
+    1887289344,
+    1946025984,
+    1952448512,
+    2107117568
+   ]
+  },
+  {
+   "image": "CentOS-6.1-x86_64-LiveCD.img",
+   "masked": 67108864,
+   "bound_tests": 201,
+   "targets": 2,
+   "original_external": 0,
+   "external_after": 0,
+   "external_set_unchanged": true,
+   "inline_records": 0,
+   "inline_files": 0,
+   "inode_shape_files": 0,
+   "union": 0,
+   "unexplained": 2,
+   "outside": 0,
+   "correct_starts": []
+  },
+  {
+   "image": "Fedora-12-x86_64-Live.img",
+   "masked": 50331648,
+   "bound_tests": 153,
+   "targets": 2,
+   "original_external": 0,
+   "external_after": 0,
+   "external_set_unchanged": true,
+   "inline_records": 0,
+   "inline_files": 0,
+   "inode_shape_files": 0,
+   "union": 0,
+   "unexplained": 2,
+   "outside": 0,
+   "correct_starts": []
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>再铸 · 压缩数据修复实证</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f6f6f2;color:#142c31;font:16px/1.88 'Microsoft YaHei UI','PingFang SC',sans-serif}main,nav div{margin:auto;width:min(91vw,920px)}nav{background:#14343b;color:white}nav div{display:flex;align-items:center;gap:24px;height:62px}nav b{margin-right:auto;letter-spacing:.1em;font-size:15px}nav a{color:#f1fafa;font-size:14px;text-decoration:none}main{padding:44px 0}article{padding-bottom:36px;border-bottom:1px solid #bccdcb;margin-bottom:36px}article:last-child{border:none}
+h1,h2,h3{line-height:1.42;color:#123e47}h1{font-size:32px;letter-spacing:.01em;margin:0 0 14px}h2{font-size:22px;border-left:4px solid #00877c;padding-left:11px;margin:36px 0 14px}a{color:#006f6e;text-underline-offset:4px}p,li,td{overflow-wrap:anywhere}li{margin:10px 0}p{margin:12px 0}strong{font-weight:700;color:#0b4d53}table{width:100%;border-collapse:collapse;background:white;font-size:15px;line-height:1.65}th,td{text-align:left;vertical-align:top;padding:11px 14px;border:1px solid #d6e0e0}th{background:#dcebe8;color:#114347}td:first-child{width:28%}td:nth-child(2){width:23%}code{font: .94em/1.6 Consolas,'Microsoft YaHei',monospace;overflow-wrap:anywhere;color:#184a59;background:#e9eeec;border-radius:4px;padding:.125em .32em}pre{padding:16px;background:#102f36;overflow:auto;border-radius:6px}pre code{padding:0;background:none;color:#fff}
+.s{background:white;padding:20px 24px;box-shadow:0 1px 2px #d9dfdc;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:24px 0;font-size:14px;color:#415359}.s div+div{border-left:1px solid #d4dfdf;padding-left:24px}.s b{display:block;font-size:28px;line-height:1.4;font-weight:600;font-family:Consolas,'Microsoft YaHei';color:#00695f}.s div:last-child b{color:#984e24}
+@media(max-width:650px){body{font-size:15px}main{padding-top:25px}h1{font-size:24px}h2{font-size:18px}nav div{gap:14px;height:50px}nav b{font-size:13px}nav a{font-size:12px}.s{padding:12px;gap:10px;grid-template-columns:1fr}.s div+div{border:0;border-top:1px solid #dee5e5;padding:8px 0 0}.s b{font-size:22px}table{font-size:13px}th,td{padding:7px}li{margin:10px 0}ul,ol{padding-left:1.35em}}
+@media print{body{background:white;font-size:10pt}nav{display:none}article{break-before:page}article:first-child{break-before:auto}h1{font-size:19pt}h2{font-size:14pt;break-after:avoid}tr,.s{break-inside:avoid}table{font-size:9pt}main{padding:0}pre{white-space:pre-wrap}}
+</style></head><body><nav><div><b>再铸</b><a href="#report">实测结果</a><a href="#home">家庭复验</a><a href="#prior">交底与查新</a></div></nav><main><article id="report"><h1>一个缺失扇区，怎样从旧版本里找回新版原件？</h1>
+<p><strong>再铸｜技术核验报告 · 2026 年 12 月 14 日</strong></p>
+<p>这次留下的是一项可复验的修复方法：<strong>用新版幸存的压缩指令，反推旧版正文从哪里开始错位，再按新版原有编码填回缺失扇区</strong>。我把它用于离线镜像：知道损坏位置，有同一路径的旧版本，却找不到完整新版。普通文件能从发行站直接下载时，直接取得原件更省事。</p>
+<p>目前最值得继续保护的是“错位切点怎么找”。原来的双窗口、后来的预置字典，以及双缺口双色探针，都不作为主要创新点。下文把能做出来、有额外收益和有专利创造性分开判断。</p>
+<div class="s"><div><b>334 → 342</b>536 次外检，强对照再加反演</div><div><b>66 字节</b>真实分段例中旧版多出的正文</div><div><b>仍待论证</b>中国发明专利创造性</div></div><h2>1　先看一次实际恢复</h2>
+<p>openSUSE 12.2 的 <code>wget.info.gz</code> 存在两个不连续的物理区段。第一区段从卷内偏移 2,406,875,136 起，长 49,152 字节；第二区段从 2,406,928,384 起，中间隔了 4,096 字节。区段之间的空隙不是丢失的数据。这次真正遮去的是<strong>第二段开头的 512 字节</strong>。分段来自原盘，遮挡是实验操作。</p>
+<p>能利用的材料只有损坏文件的前后两段，以及 openSUSE 11.4 中的旧文件。缺口碰到一段后来删掉的文字，直接续接旧内容失败。程序从压缩指令边界算出，缺口涉及 1,333 个展开字节；旧版两处对应位置之间多出 66 字节。它在旧版局部第 191 字节处切换取值，恢复了被遮掉的 512 字节。起点从 0 计数。两次尝试若一直沿用同一侧的旧版取值，后文分别有 5,244 和 724 个字节会出错。</p>
+<p>把压缩文件前段、候选补片和后段合并后，SHA-256 与封存原件一致。这个案例没有单独的软件包清单作接受依据，测试时用的是真值比对。ZIP 内的 <code>断点复验.py</code> 只拿到旧版和遮挡副本，先产生候选，再核验摘要。</p>
+<h2>2　有多少文件真正受益？</h2>
+<p>外检使用<a href="https://cloud.debian.org/images/cloud/bullseye/20260821-2577/">Debian 11 发行镜像</a>和<a href="https://cloud.debian.org/images/cloud/buster/20220812-1105/">Debian 10 旧版</a>。锁定试验方案后，剔除旧索引里已出现的目标压缩件；同一目标只算一次，只保留路径相同、解压内容不同、大小合规、清单可核的文件。134 个目标各测 4 个位置。每次只去掉一个扇区，未恢复的位置也在分母里。</p>
+<table>
+<thead>
+<tr>
+  <th>同一批 536 次单扇区测试</th>
+  <th style="text-align:right">按原压缩字节恢复</th>
+  <th>解释</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>原有方法合并</td>
+  <td style="text-align:right">326</td>
+  <td>左侧局部重压、尾部反推、直接旧片命中；直接旧片搜索用了真值，给对照额外便利</td>
+</tr>
+<tr>
+  <td>原有方法再加切点反演</td>
+  <td style="text-align:right">338</td>
+  <td>新增 12 处，分布在 9 个目标里</td>
+</tr>
+<tr>
+  <td>原有方法再加事后文本清洗</td>
+  <td style="text-align:right">334</td>
+  <td>针对空白、排版符号等再试，含按位置改变单个片段</td>
+</tr>
+<tr>
+  <td>前述对照再加切点反演</td>
+  <td style="text-align:right">342</td>
+  <td>仍多 8 处，净增 1.49 个百分点；194 处未恢复</td>
+</tr>
+</tbody>
+</table>
+<p>最后一行是各方法命中集合的并集，不是说一个按钮自动找回 342 处。家庭程序跑的是切点反演和两种锚点对照，没有把看过结果才加的清洗规则算进产品。536 次也不是 536 块独立硬盘。134 个目标来自一份新镜像，供体、软件包及相邻版本有共同来源。</p>
+<p>新增的 12 处里，缺口所对应的整段新版明文都没有作为连续子串出现在旧文件中。这不表示每个字都从未出现。最清楚的一处是 <code>resolvconf/README.gz</code>：在文件偏移 8,704 处遮挡 512 字节，旧文本多出 107 字节。程序找到局部切点 1,902；若不跟踪幸存指令如何回指，左右两种固定后文各错 577 和 612 字节。另一份 tar 变更记录的两个删空格切点可被一条文本规则复现，已从独有收益中扣除。</p>
+<h2>3　真实碎片与人为缺失分开验</h2>
+<table>
+<thead>
+<tr>
+  <th>数据</th>
+  <th>实际观察</th>
+  <th>缺失如何产生</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://ftp.gwdg.de/pub/opensuse/discontinued/distribution/11.4/iso/">openSUSE 11.4</a> → <a href="https://ftp.gwdg.de/pub/opensuse/discontinued/distribution/12.2/iso/">12.2</a></td>
+  <td>16 对文件，目标各两个区段，都是同一类 4 KiB 间隔；连续读 16 个都不等于原件</td>
+  <td>在每个分界前后各测两个位置，合计 64 次</td>
+</tr>
+<tr>
+  <td>Debian 11 外检</td>
+  <td>目标均为单区段，原始分区有 dpkg 校验清单</td>
+  <td>按路径和偏移散列排序，每份 4 个位置</td>
+</tr>
+<tr>
+  <td>Ubuntu、Debian 13、Raspberry Pi OS</td>
+  <td>用真实文件补充测试，不当作独立硬盘故障</td>
+  <td>测试位置和各项结果留在原始记录中</td>
+</tr>
+</tbody>
+</table>
+<p>在 64 个分界附近测试中，左锚法命中 35，切点法命中 30，重合 29，合计 36。紧贴分界的 32 个位置，两法合计命中 19。另有一处 <code>default_theme.svgz</code> 候选通过解压和 CRC，正文完全相同，但压缩字节不同。这是原件核验的反例，不计成功。分区结构只代表这批镜像；还没在自然坏盘上做现场验证。</p>
+<h2>4　三轮质疑和修改</h2>
+<p><strong>第一轮：是不是普通压缩器也能做？</strong> 在 Ubuntu 组合中，对照组最初没能恢复的 161 个位置，后来都能重现。做法是先由旧版提供缺段，用幸存指令展开真实后文，再用 GNU gzip 整体重压。另一次对照把历史数据直接拼在前面，重压后丢弃前段命令，也重现了局部方法的命中。临时字典和普通重压不再是拟保护的核心。开发时有一版把后文匹配方向写反，已作废并用相等率至少 90% 的版本重跑。</p>
+<p><strong>第二轮：新方法具体省了什么？</strong> 单段删除专用程序在外检 536 处上独立找回 10 处，涉及 9 个文件。只比较这 10 处成功案例，给三种内核相同的候选错位量、压缩边界和后文回指。每例各计时 15 次，交叉轮换顺序，先取各例中位数，再跨例取中位数。</p>
+<table>
+<thead>
+<tr>
+  <th>查找切点的内核</th>
+  <th style="text-align:right">本机封存耗时</th>
+  <th>候选集</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>逐个切点更新受影响的后文并核验整段 CRC</td>
+  <td style="text-align:right">3,396.2 微秒</td>
+  <td>相同</td>
+</tr>
+<tr>
+  <td>每个根字节保存八列权重</td>
+  <td style="text-align:right">60.1 微秒</td>
+  <td>相同</td>
+</tr>
+<tr>
+  <td>每个根字节只合并一份位置权重</td>
+  <td style="text-align:right">26.7 微秒</td>
+  <td>相同</td>
+</tr>
+</tbody>
+</table>
+<p>这里节省的是寻找切点时的运算。单根权重数组由每位置 32 字节减至 4 字节，不是整个进程内存缩小八倍。计时不含找左右锚、试探位偏移、读盘和最后重编码。独立复核指出候选去重键不完整，我已修正并重跑，让同位置但净删长不同的候选不再互相遮蔽；这批成功位置没有改变。</p>
+<p><strong>第三轮：两个缺口能否证明方案不可替代？</strong> 不能。两处同时缺 512 字节，起点相差 1,024 字节；每个文件最多取 110 组。双删除联立法在 Debian 11 命中 6/5,178，在 Ubuntu 命中 5/11,611。普通顺序法加四种统一清洗，分别命中 3,468 和 2,948。联立法只补了前组 1 例，而这 1 例事后剔除旧版手册里的字号标记也能恢复。双删限定很窄，不适合作为通用入口。</p>
+<p>另选 29 个已知两个单洞都能修的开发组合和 22 个复核组合（上述 11 个命中加 11 个未命中），测试新编码。51 组中重现了 31 个原件，涉及 18 个目标。31 个已知成功的固定边界里，切换事件共 99,197 个。端点分配将一种地址编码的 98,398 次额外字节权重乘积降至 0；但同一个候选搜索内核的中位耗时，地址法 1.0537 毫秒、端点法 1.0932 毫秒。端点法多了分配步骤，只在 2/31 例更快。<strong>没有证据说这一步使软件整体更快。</strong></p>
+<h2>5　研发判断</h2>
+<p>最有用的是单缺口修复。不要求预先提供哪个段落被删、删在哪里，也不需要完整新版。代价是必须知道缺口位置，有近似的旧版和可用的头尾。要把结果标作原件，还要有可信的压缩件摘要。摘要来自同卷 dpkg 清单时，适合排查意外损坏；它不能排除文件和清单同时被改动的情形。</p>
+<p>本次形成的是可以交底和复验的技术候选。检索能指出与现有工作的区别，也找到了能达到相同结果的其他推导。现有证据不支持以“首次双窗口”“唯一可修复”“整机提速百倍”申报。真正需要判断的是，如何从异版错位构造切点响应、如何利用跨缺口回指、如何恢复被遮掉的压缩位串，这三项操作的结合是否有足够的创造性。</p>
+</article><article id="home"><h1>家庭复验说明</h1>
+<h2>不需要坏硬盘</h2>
+<p>解压 ZIP 后在 Windows 64 位系统上运行，目录内保留“程序”“实测”“样本”。本次测试用 Python 3.12.10、NumPy 2.5.3、Python 自带 zlib 1.3.1。原生对照另外静态链接 zlib 1.3.2，已附 C++ 源码。无需联网、管理员权限、虚拟机或 3D 打印机。先用这台电脑已经装好的环境；换电脑缺 NumPy 时才需要安装。</p>
+<ul>
+<li><strong>直接双击 START.cmd。</strong> 它只读样本，不写回。预期三份匹配原件，一份拒绝，四次故意传入错误摘要都被拒绝。双缺口样本要等几秒。</li>
+<li><strong>再测真实分段。</strong> 进入解压目录，在地址栏输入 powershell 并回车，依次运行下面几条命令。第一条用真实跨区段的文件；第二条核对速度；第三条从逐案记录重算汇总，并不重新扫描镜像。</li>
+</ul>
+<pre><code class="language-powershell">py -3.12 -B .\断点复验.py
+py -3.12 -B .\切点计时.py
+py -3.12 -B .\复算.py
+</code></pre>
+<p>没有 py 启动器时，用这台电脑的解释器。示例同时展示如何将结果写到<strong>新建的副本</strong>，已有同名文件会拒绝覆盖。</p>
+<pre><code class="language-powershell">$py = &quot;$env:LOCALAPPDATA\Programs\Python\Python312\python.exe&quot;
+&amp; $py -B .\家庭复验.py --damaged .\样本\107B.damaged.gz --old .\样本\107B.previous.gz --offsets 8704 --hash 4eb8ba239554b6a2c2aedbe78567167b --out .\恢复的说明.gz
+Get-FileHash .\恢复的说明.gz -Algorithm SHA256
+</code></pre>
+<p>这次输出应为 <code>D169EA98FF4570AACB0FED159963567BDEF45E5B0E1F7D700C58F46FC3B30847</code>。若给出 64 位 SHA-256，程序就按 SHA-256 验证。MD5 只复现发行盘上的清单，不等于来源认证。</p>
+<h2>怎样测自己的文件</h2>
+<p>保留一份完好的原件，在另一份同长度副本里把某个内部扇区的 512 字节置零。直接删除这段会使后文前移，超出本程序的输入条件。使用同名旧版本，不能把完好的目标文件又当作旧版本。命令中传入损坏文件名、旧文件名、缺口起点和<strong>损坏之前压缩文件</strong>的摘要。起点是从零计数的文件字节偏移，不是磁盘扇区号。两个缺口可填写 <code>--offsets 13312 14336</code>。验证前程序不看待补区的内容。</p>
+<p>当前程序针对单个 gzip 成员。压缩文件副本不超过 1 MiB，展开上限 32 MiB。只有 1 或 2 处各 512 字节缺失，位置已知、头尾保留、两个起点相隔 1,024 至 4,608 字节，才进入相应模式。双缺口命令专测端点编码分支，并不覆盖普通顺序法。文件名、旧版本可得性、原件摘要和损坏位置的识别不在本程序能力内。缺少可信摘要时，示例只作候选试验，不自动交付原件。</p>
+<h2>如何核对原始数据</h2>
+<p>样本目录保留五组遮挡副本和对应旧文件，没有放入完整的新版目标。四组 Debian 的文件位置、摘要、清单位置和行号见 <code>样本/cases.json</code>。第五组 openSUSE 对应 <code>实测/分段反例.json</code> 中的 wget 条目。数据用于在本机核对技术结果，源文件作者及各发行版许可不因这一实验改变。旧文件的压缩字节保留原样。</p>
+<p>“来源”保存原盘和分区的校验值、发布地址、文件索引及软件包清单索引。ZIP 不含完整磁盘镜像。要从分区重新运行批量试验，使用本机原始工作区，不能只用 ZIP。原盘只读，脚本的输出名必须是尚未存在的新文件。</p>
+<pre><code class="language-powershell">Set-Location '..'
+$py = &quot;$env:LOCALAPPDATA\Programs\Python\Python312\python.exe&quot;
+&amp; $py -B .\再铸\程序\cases.py
+&amp; $py -B .\再铸\程序\fresh.py .\复跑外检.jsonl
+&amp; $py -B .\再铸\程序\pressure.py .\复跑文本.jsonl
+&amp; $py -B .\再铸\程序\slope.py .\复跑切点.jsonl
+&amp; $py -B .\再铸\程序\seam.py .\复跑分段.jsonl
+</code></pre>
+<p>完整分区位于同级“外检”“原盘”“外部”“留出”，Debian 10 和 openSUSE 由上一级“回声桥四期”中的“外部E”和“外部D”提供。早期开发筛选还用到“开发/试验”中的历史记录。冻结清单用于界定先后版本，不是第三方时间戳。全部相对路径以原工作区为准。</p>
+<h2>实测文件怎么读</h2>
+<table>
+<thead>
+<tr>
+  <th>要核对的结论</th>
+  <th>记录或程序</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>134 份外检及 8 处附加收益</td>
+  <td>实测/F1-fresh.jsonl、文本强对照.jsonl、反证-fresh.jsonl</td>
+</tr>
+<tr>
+  <td>分区真碎片与相同明文的错误压缩件</td>
+  <td>实测/真实分段.jsonl、分段反例.json</td>
+</tr>
+<tr>
+  <td>新旧三种计算的每轮纳秒数</td>
+  <td>实测/变长单删复验.jsonl，按每个命中中的 ns 和 median_ns 核算</td>
+</tr>
+<tr>
+  <td>双缺口全部分母与规则对照</td>
+  <td>实测/F2- 开头两份、顺序- 开头两份、简法双缺口和字号对照</td>
+</tr>
+<tr>
+  <td>固定边界下的两路解码与强对照</td>
+  <td>实测/闭环.jsonl、F4.jsonl、原生重放.jsonl、等价强对照.jsonl</td>
+</tr>
+</tbody>
+</table>
+<p><code>exact</code> 指代码与原件的字节比较；<code>unseen</code> 只指该段完整明文在旧正文中不能整段找到。程序内部的 <code>rawslots</code> 不含双删段，<code>product</code> 是候选数的乘积上界，均不是实际解压次数。旧版 bench 的 <code>main</code> 模式省略多种对照，判断创新时须回到逐案对照，不依据 added 等派生值。</p>
+<h2>从源代码重编</h2>
+<p>在另行解压的副本中进入“程序”目录。用装有 zlib 静态库和头文件的 MinGW-w64，运行以下 PowerShell 命令。构建后的二进制可能因编译器和链接时间不同而改变；复算原始冻结摘要用未经重编的发行副本。</p>
+<pre><code class="language-powershell">foreach ($n in 'suffix','lens','bridge','duplex','endpoint','scalar','slope') {
+    g++ -std=c++17 -O3 -DNDEBUG -static -shared &quot;$n.cpp&quot; -o &quot;$n.dll&quot; -lz
+    if ($LASTEXITCODE) { throw &quot;构建失败：$n&quot; }
+}
+</code></pre>
+</article><article id="prior"><h1>技术交底｜利用幸存回指反演异版切点的压缩数据修复方法</h1>
+<h2>交底范围</h2>
+<p>目标是恢复已知位置丢失的压缩文件字节，而不只生成一份能打开的副本。处理对象限单成员 gzip，主体为 DEFLATE。压缩件前缀、后缀和末尾的 CRC-32、ISIZE 仍可读。输入还包括内容近似的旧版和缺失长度。外部摘要不参与猜测，只在候选生成后使用。</p>
+<p>主实施例针对一个 512 字节缺口。问题在于：旧版在缺口里可能多出一段文字，切换点未知；而新版后续的复制指令还在引用这段文字。切换点挪动一个字节，影响的可能是后文成百上千处。直接把旧正文拼进缺口、再依赖后文不变的校验，可能排除正确答案。</p>
+<h2>计算过程</h2>
+<ol>
+<li><strong>截取状态。</strong> 只解码缺口前已经读全的指令。记录其后第一条指令的起始位 p、已输出长度 m、最近不超过 32,768 字节的历史 H、当前块码表与终止标志。保留 p 到缺失扇区起点之间可见的残位。左锚取 H 最后 24 字节，在旧版明文 D 中要求唯一，锚后位置记作 l。</li>
+<li><strong>枚举右边界。</strong> 对缺口后最初 0 至 47 位分别试跳，记作 q。按幸有码表解析后文。若输出 t 字节，缺口涉及的完整指令须输出 n = ISIZE − m − t 字节。把后文每个字节沿复制链追到根：常量、H 中的已知值或缺口内编号 j 的待定值。重叠复制逐位置传播。无有效码表、缺失处覆盖无法重建的块头、或计算越界则不作对应推断。</li>
+<li><strong>确定旧版两端。</strong> 从后文能确定的字节中选连续片段，定位 D 中对应的续接点 r。实现用最前 4,096 个后文字节、最多 5 段连续已知串、每段最多 4 个出现位置；已知样本至少 24 个，抽查最多 1,024 个，至少 90% 相等。每个分支计算 δ = r − l − n。δ 不是预先输入的删长。</li>
+<li><strong>形成可切换的旧版轨迹。</strong> 令 A[j] = D[l+j]，B[j] = D[l+j+δ]。若 δ &gt; 0，候选切点 i 对应 A 的前 i 个字节和 B 的后 n−i 个字节。以全 B 为初值，切点从 i 移至 i+1，只有缺口根 i 从 B[i] 变成 A[i]。后文所有依赖这个根的字节都同时改变。</li>
+<li><strong>把后文影响折回到切点。</strong> 对完整输出的每个位序，按 gzip 的反射 CRC 多项式计算单比特响应。同一根直接写入和所有复制后代的响应按异或合并。速算版只存每个根的一个 32 位基权 W[j]。输出长度固定时 CRC 的初末常量相消；递推的位序和字节序见下式。</li>
+<li><strong>压缩域复核。</strong> 只让命中历史 CRC 的候选进入这一步。用 H 作临时字典，送入候选明文及一段后续前瞻；丢弃临时压缩形成的码表，只取字面量、长度和距离，再按目标原有码表编码。生成的完整指令必须同时满足左残位、缺失位数、右残位 q 和展开长度 n。仅替换缺口，保留其他字节，重新完整解压验证。</li>
+<li><strong>接受条件。</strong> 原压缩件的独立摘要只用于最终筛选。只把与该摘要一致、经完整解码且去重后仅一份的候选写入新文件。真实数据集还另用完好原件逐字节核验。搜索有上限，不把“搜索里只余一份”写成“数学上唯一”。</li>
+</ol>
+<h2>单权重递推的精确定义</h2>
+<p>令 T(u) 为无符号 32 位字右移一位，并在原最低位为 1 时异或 0xEDB88320。初始 u = 1，从整个输出的最后一个字节倒推到缺口展开起点。每个位置若属于根 j，先让 W[j] 异或当前 u；无论是否属于缺口，都令 u = T⁸(u)。前缀不变，计算起始候选的 CRC 时已计入。</p>
+<p>定义 F(w,x) 为 8 个响应的异或：从字节 x 的第 7 位向第 0 位扫描，每次先令 w = T(w)，当前位为 1 才把 w 异或到结果中。若 R(i) 为切点 i 的完整候选 CRC，则</p>
+<p><strong>R(i+1) = R(i) XOR F(W[i], A[i] XOR B[i])。</strong></p>
+<p>这一步只改一个根的贡献，不重新展开它的后代。A[i] 等于 B[i] 时两种切法的正文相同，保留一个代表。不同切点若 CRC 碰撞，全部保留给压缩域复核。单段专用程序对 δ = 1…1,536 搜索。它不包含所有扩展情形。</p>
+<h2>两个扩展及证据边界</h2>
+<p><strong>一次替换或两个切点。</strong> 通用程序可在一个切换处放入至多两个未知字节，按相应根位列解 GF(2) 方程，或加入偏移 u 的中间轨迹，在两个删段之间取旧版另一段。双删搜索从左向右移动右端点，只把已经经过的左端点放进余式索引，保证先后顺序。u 只取靠近两端或恰好居中的一组值。每次求解至多保留 8 个自由变量组合，每分支候选缓冲 96，最多处理 48 个通过定位的分支和 64 个不同 CRC 候选。它是有限搜索。完整线性法配合双切点枚举可重现双删结果，不能把解集说成独有。</p>
+<p><strong>双缺口端点分配。</strong> 两处缺口之间的完好指令把第一处缺口里的值传到中段，末段又会继续复制。对每一个随切点改变的事件，将其旧、备字节 B 和 C 看成两个可选行。两路预置字典中，常量用相同字节对，变化事件用彼此不同且不重复的有序对。选定首字节后，次字节只有 255 个不等值可用。先分给 B，满时选 C，再满时沿已分配事件反向腾出位置；无解则切回可纠正的任意编码。两条解码路径各自串接中段与末段。因每个首字节恰取 B 或 C，首路 CRC 只需异或被改派到 C 的事件响应，即得全 B 的 CRC。不需要为这些事件另算任意字节到基准字节的修正乘积。</p>
+<p>这项区别在实现中存在，但目前不列为主项。两路是在已给定边界、表和轨迹的条件下各重放一次，不代表整个搜寻过程只解压两次。31 个固定案例的定向法没有跑赢等价的单权重地址法。对超过 510 个同端点事件的极端分布，两个行的容量之和不足，回退已实测。</p>
+<h2>拟讨论的独立权利要求骨架</h2>
+<p>一种由计算设备执行的压缩数据修复方法，其包括：从含已定位不可读区间的压缩成员取得前缀解码状态，对其后幸存位流按候选接续相位解析出复制根关系，并由成员记录的展开长度确定各相位所对应的缺口展开长度；依据前缀和后缀中已知的解码内容定位异版参考数据的两个边界，将两边界间长度与所述缺口展开长度之差转换为同一目标坐标上的两条取值轨迹；对各缺口根的直接输出位置和通过幸存复制关系到达的间接输出位置合并校验位置权重，利用相邻轨迹切换位置之间改变的根值及所述合并权重递推更新整个成员的校验余式；将余式匹配的轨迹片段按前缀历史重新分词，并利用前缀解码状态对应的码表重编码；仅在候选满足缺失位预算、两侧幸存位约束及同一接续相位的展开长度时，将所得压缩字节写入该区间对应的副本位置。</p>
+<p>这段是技术讨论稿，不是已定稿的申请书。保护重点是各步骤使用同一相位和同一缺口坐标系的关系，而非 gzip、CRC 或双窗口的名称。外部摘要筛选、落盘前拒绝多解、双删段检索可作为从属特征继续评价。</p>
+<h2>最接近的公开方案及组合质疑</h2>
+<table>
+<thead>
+<tr>
+  <th>公开资料</th>
+  <th>已给出的手段</th>
+  <th>对本案的影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://patents.google.com/patent/CN122309215B/zh">CN122309215B</a>；<a href="https://dfrws.org/sites/default/files/session-files/2013_USA_paper-improved_recovery_and_reconstruction_of_deflated_files.pdf#page=7">Brown 2013</a></td>
+  <td>压缩碎片状态、残位拼接、丢失字节的共同索引和跨损坏引用</td>
+  <td>利用后文、保留字典均有公开先例</td>
+</tr>
+<tr>
+  <td><a href="https://github.com/Crazykimwipe/deflate-exact-recovery/blob/8ea6330e0050fa19d2a184c784d7adc74f685380/erasure/paper.tex#L40-L66">Yoshida 擦除研究，第 40–66 行</a>；<a href="https://github.com/Crazykimwipe/deflate-exact-recovery/blob/8ea6330e0050fa19d2a184c784d7adc74f685380/layout_crc.inc#L92-L160">同项目校验实现</a></td>
+  <td>候选相位、长度定位、同根位置异或、余式配对</td>
+  <td>本案最接近的起点。区别在于由异版净偏移确定两条取值轨迹，并由同一相位验证缺失压缩位串</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/pdf/1310.2026#page=6">插删同步论文，第 6 页</a>；<a href="https://patents.google.com/patent/US6601216B1/en">差分 CRC 专利</a>；<a href="https://github.com/madler/zlib/blob/v1.3.1/crc32.c#L264-L272">zlib 源码</a></td>
+  <td>锚点偏移、旧校验值的差分更新、多项式运算</td>
+  <td>把这些手段与上一行结合，有理由推导出切点扫描。单权重化本身尤其容易被解释为代数简化</td>
+</tr>
+<tr>
+  <td><a href="https://patents.google.com/patent/CN114337678A/zh">CN114337678A</a>；<a href="https://suntong30.github.io/assets/pdf/INFOCOM24_MDiffPatch.pdf#page=5">MDiffPatch 图 6</a></td>
+  <td>参考数据临时压缩、提取命令、重新熵编码和恢复原码表</td>
+  <td>重分词回填不能单独承担创造性</td>
+</tr>
+<tr>
+  <td><a href="https://stackoverflow.com/questions/31097976/recover-a-gzip-file-of-which-first-361-bytes-are-truncated">Adler 的双字典方法</a>；<a href="https://arxiv.org/pdf/1905.07224#page=6">pugz</a>；<a href="https://arxiv.org/pdf/2308.08955#page=4">Rapidgzip</a></td>
+  <td>双路比较、未知根标识、标记字典传播</td>
+  <td>两路探测或历史地址化都不是可靠的新颖性依据</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/pdf/1104.5111#page=5">有容量的双候选分配</a>；<a href="https://patents.google.com/patent/CN108287840B/zh">CN108287840B</a></td>
+  <td>主备位置、满桶改派、增广路径</td>
+  <td>双缺口分支可讨论的仅是改派选择与已经算出的校验响应恰好对应</td>
+</tr>
+</tbody>
+</table>
+<p>检索覆盖中文及英文专利全文、论文和开源实现。关键词包括“压缩碎片重组、版本差异、校验余式、错位恢复”，以及 DEFLATE erasure、co-index、insertion deletion synchronization、differential CRC、parallel inflate markers。没有完成所有法域的同族追踪、申请日前公开日逐项认证或未公开在先申请排查。没有找到一份逐项披露上述全部联系的文件，仍不足以推出组合具有创造性。</p>
+<p><a href="https://www.cnipa.gov.cn/art/2020/11/23/art_524_171347.html">中国专利法第二十二条</a>区分新颖性、创造性和实用性。<a href="https://www.cnipa.gov.cn/art/2025/11/14/art_99_202568.html">国家知识产权局第 84 号令相关修改</a>要求针对权利要求的整体方案评价，并把产生实际贡献的特征写入权利要求。本项目已记录可复现的局部计算效果，但普通线性方法能得到相同解集。技术交底保留，宽泛主张撤下，不给出授权概率。</p>
+</article></main></body></html>

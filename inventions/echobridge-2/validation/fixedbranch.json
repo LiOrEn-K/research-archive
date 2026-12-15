@@ -1,0 +1,6644 @@
+{
+ "version": "28c3f6626902dc43dcba457e90b44d869d1451eb2a35759c95ae7d88225ffb48",
+ "large": {
+  "blocks": [
+   [
+    2,
+    0,
+    240,
+    54187
+   ],
+   [
+    1,
+    54187,
+    54190,
+    54221
+   ],
+   [
+    2,
+    54221,
+    54474,
+    114746
+   ]
+  ],
+  "sha": "c7a68329c2582e091752f736b0f6a94166d1ba59bd68f96072504f9b34230648",
+  "N": 18773,
+  "crc": "07392a19",
+  "G": 69120,
+  "step": 512,
+  "phase": 137,
+  "oracle": [
+   [
+    2697,
+    6656,
+    6793
+   ]
+  ],
+  "joined_auto": {
+   "triples": 50652,
+   "htries": 56,
+   "htests": 0,
+   "hops": 0,
+   "left_trials": 804,
+   "middle_ops": 98072,
+   "reuse": 632,
+   "groups": 0,
+   "splits": 0,
+   "right_trials": 0,
+   "matched": 0,
+   "passes": 0,
+   "decodes": 0,
+   "zlib": 0,
+   "rectangles": 0,
+   "area": 0,
+   "axis": 0,
+   "prefix_crc": 0,
+   "suffix_crc": 0,
+   "joined": 0,
+   "scope": "pivot_and_header",
+   "ms": 1.2824,
+   "hits": []
+  },
+  "fixed": {
+   "triples": 50652,
+   "htries": 2,
+   "htests": 1,
+   "hops": 9595,
+   "left_trials": 804,
+   "middle_ops": 98072,
+   "reuse": 632,
+   "groups": 76,
+   "splits": 76,
+   "right_trials": 1,
+   "matched": 0,
+   "passes": 34,
+   "decodes": 72,
+   "zlib": 1,
+   "rectangles": 0,
+   "area": 0,
+   "axis": 0,
+   "prefix_crc": 0,
+   "suffix_crc": 0,
+   "joined": 0,
+   "scope": "first_fixed_pivot",
+   "ms": 1.0886,
+   "hits": [
+    [
+     2697,
+     6656,
+     6793
+    ]
+   ]
+  }
+ },
+ "stats": {
+  "retest_good": 12,
+  "retest_pos": 11,
+  "retest_cases": 12,
+  "retest_grid": 3779,
+  "new_good": 77,
+  "new_pos": 74,
+  "new_cases": 77,
+  "new_grid": 31028
+ },
+ "rows": [
+  {
+   "id": 505,
+   "seed": 881626,
+   "sha256": "67a8f3d309bbca9bd4cd8013aae9693bef01fbb232828384b70ae22ed8454c7c",
+   "n": 2806,
+   "crc": "c8c0f332",
+   "g": 128,
+   "s": 64,
+   "ph": 41,
+   "blocks": [
+    [
+     2,
+     0,
+     211,
+     7803
+    ],
+    [
+     1,
+     7803,
+     7806,
+     7837
+    ],
+    [
+     2,
+     7837,
+     8012,
+     13652
+    ]
+   ],
+   "true": [
+    [
+     41,
+     64,
+     1001
+    ]
+   ],
+   "nn": 351,
+   "actual": [
+    41,
+    64,
+    1001
+   ],
+   "fixed": {
+    "triples": 351,
+    "htries": 5,
+    "htests": 3,
+    "hops": 881,
+    "left_trials": 16,
+    "middle_ops": 1953,
+    "reuse": 12,
+    "groups": 5,
+    "splits": 13,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 3,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3891,
+    "hits": [
+     [
+      41,
+      64,
+      1001
+     ]
+    ]
+   }
+  },
+  {
+   "id": 506,
+   "seed": 881627,
+   "sha256": "96f211d05ad90ec4bc5c95f50da9e2fc33e2b595fcef0f59cb72de4e065a82b4",
+   "n": 2123,
+   "crc": "48c119f4",
+   "g": 268,
+   "s": 67,
+   "ph": 28,
+   "blocks": [
+    [
+     2,
+     0,
+     189,
+     3851
+    ],
+    [
+     1,
+     3851,
+     3854,
+     3885
+    ],
+    [
+     2,
+     3885,
+     4072,
+     9409
+    ]
+   ],
+   "true": [],
+   "nn": 459,
+   "actual": [
+    296,
+    201,
+    497
+   ],
+   "fixed": {
+    "triples": 459,
+    "htries": 5,
+    "htests": 1,
+    "hops": 874,
+    "left_trials": 15,
+    "middle_ops": 1053,
+    "reuse": 9,
+    "groups": 3,
+    "splits": 3,
+    "right_trials": 5,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 368,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3254,
+    "hits": []
+   }
+  },
+  {
+   "id": 507,
+   "seed": 881628,
+   "sha256": "af725a9cf1919cdb9dbf6ebb3f1a9434f9af9f608f923bf2aa862c896263d05c",
+   "n": 3035,
+   "crc": "04c154ff",
+   "g": 134,
+   "s": 67,
+   "ph": 62,
+   "blocks": [
+    [
+     2,
+     0,
+     181,
+     5281
+    ],
+    [
+     1,
+     5281,
+     5284,
+     5315
+    ],
+    [
+     2,
+     5315,
+     5598,
+     15235
+    ]
+   ],
+   "true": [
+    [
+     531,
+     67,
+     665
+    ]
+   ],
+   "nn": 378,
+   "actual": [
+    531,
+    67,
+    665
+   ],
+   "fixed": {
+    "triples": 378,
+    "htries": 5,
+    "htests": 1,
+    "hops": 1478,
+    "left_trials": 10,
+    "middle_ops": 2007,
+    "reuse": 6,
+    "groups": 3,
+    "splits": 3,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3433,
+    "hits": [
+     [
+      531,
+      67,
+      665
+     ]
+    ]
+   }
+  },
+  {
+   "id": 508,
+   "seed": 881629,
+   "sha256": "c847907726b051229a7362e7681b2f2ee231b295a074f817481a7c73fc4a6588",
+   "n": 2432,
+   "crc": "deeceba0",
+   "g": 415,
+   "s": 83,
+   "ph": 77,
+   "blocks": [
+    [
+     2,
+     0,
+     175,
+     4298
+    ],
+    [
+     1,
+     4298,
+     4301,
+     4332
+    ],
+    [
+     2,
+     4332,
+     4602,
+     13979
+    ]
+   ],
+   "true": [
+    [
+     77,
+     83,
+     575
+    ]
+   ],
+   "nn": 840,
+   "actual": [
+    77,
+    83,
+    575
+   ],
+   "fixed": {
+    "triples": 840,
+    "htries": 4,
+    "htests": 1,
+    "hops": 1445,
+    "left_trials": 4,
+    "middle_ops": 833,
+    "reuse": 3,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.2932,
+    "hits": [
+     [
+      77,
+      83,
+      575
+     ]
+    ]
+   }
+  },
+  {
+   "id": 509,
+   "seed": 881630,
+   "sha256": "c2ae55a9d66c2dfb0f1935856d54f516be48840b29854dce6f464b3df742e8f3",
+   "n": 2834,
+   "crc": "b049ac08",
+   "g": 332,
+   "s": 83,
+   "ph": 47,
+   "blocks": [
+    [
+     2,
+     0,
+     211,
+     6303
+    ],
+    [
+     1,
+     6303,
+     6306,
+     6337
+    ],
+    [
+     2,
+     6337,
+     6531,
+     14921
+    ]
+   ],
+   "true": [
+    [
+     545,
+     166,
+     794
+    ]
+   ],
+   "nn": 693,
+   "actual": [
+    545,
+    166,
+    794
+   ],
+   "fixed": {
+    "triples": 693,
+    "htries": 8,
+    "htests": 1,
+    "hops": 1544,
+    "left_trials": 21,
+    "middle_ops": 1785,
+    "reuse": 17,
+    "groups": 3,
+    "splits": 3,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3638,
+    "hits": [
+     [
+      545,
+      166,
+      794
+     ]
+    ]
+   }
+  },
+  {
+   "id": 510,
+   "seed": 881631,
+   "sha256": "80e6dee0932500671b8ee333ab07016992c3819c728ad7dae0264bfbcb33703c",
+   "n": 2584,
+   "crc": "33a7b7fb",
+   "g": 192,
+   "s": 96,
+   "ph": 54,
+   "blocks": [
+    [
+     2,
+     0,
+     192,
+     4234
+    ],
+    [
+     1,
+     4234,
+     4237,
+     4268
+    ],
+    [
+     2,
+     4268,
+     4447,
+     11641
+    ]
+   ],
+   "true": [
+    [
+     54,
+     96,
+     534
+    ]
+   ],
+   "nn": 105,
+   "actual": [
+    54,
+    96,
+    534
+   ],
+   "fixed": {
+    "triples": 105,
+    "htries": 3,
+    "htests": 1,
+    "hops": 1216,
+    "left_trials": 6,
+    "middle_ops": 1230,
+    "reuse": 3,
+    "groups": 4,
+    "splits": 4,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3544,
+    "hits": [
+     [
+      54,
+      96,
+      534
+     ]
+    ]
+   }
+  },
+  {
+   "id": 511,
+   "seed": 881632,
+   "sha256": "2ce10d896cb05441b02cbf745a50dd3595240a4997e6a1e70e0985bd841e31a2",
+   "n": 2929,
+   "crc": "b82f0319",
+   "g": 288,
+   "s": 96,
+   "ph": 2,
+   "blocks": [
+    [
+     2,
+     0,
+     206,
+     6694
+    ],
+    [
+     1,
+     6694,
+     6697,
+     6728
+    ],
+    [
+     2,
+     6728,
+     6931,
+     14602
+    ]
+   ],
+   "true": [
+    [
+     290,
+     192,
+     866
+    ]
+   ],
+   "nn": 380,
+   "actual": [
+    290,
+    192,
+    866
+   ],
+   "fixed": {
+    "triples": 380,
+    "htries": 3,
+    "htests": 1,
+    "hops": 1347,
+    "left_trials": 6,
+    "middle_ops": 1119,
+    "reuse": 2,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3259,
+    "hits": [
+     [
+      290,
+      192,
+      866
+     ]
+    ]
+   }
+  },
+  {
+   "id": 512,
+   "seed": 881633,
+   "sha256": "87bee152ea337c109a26be7f6376908f63f8b9548f7ca6546fc2aad614e91e44",
+   "n": 2476,
+   "crc": "fb3142f4",
+   "g": 384,
+   "s": 128,
+   "ph": 124,
+   "blocks": [
+    [
+     2,
+     0,
+     258,
+     10085
+    ],
+    [
+     1,
+     10085,
+     10088,
+     10119
+    ],
+    [
+     2,
+     10119,
+     10375,
+     15857
+    ]
+   ],
+   "true": [
+    [
+     1148,
+     128,
+     1276
+    ]
+   ],
+   "nn": 210,
+   "actual": [
+    1148,
+    128,
+    1276
+   ],
+   "fixed": {
+    "triples": 210,
+    "htries": 6,
+    "htests": 1,
+    "hops": 868,
+    "left_trials": 20,
+    "middle_ops": 2620,
+    "reuse": 16,
+    "groups": 13,
+    "splits": 18,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3789,
+    "hits": [
+     [
+      1148,
+      128,
+      1276
+     ]
+    ]
+   }
+  },
+  {
+   "id": 513,
+   "seed": 881634,
+   "sha256": "383199b5d2797b68e500fc42c168fa33eedd2bd836b3a9878d81caaf4164a723",
+   "n": 2275,
+   "crc": "c392bcf8",
+   "g": 640,
+   "s": 128,
+   "ph": 0,
+   "blocks": [
+    [
+     2,
+     0,
+     219,
+     6109
+    ],
+    [
+     1,
+     6109,
+     6112,
+     6143
+    ],
+    [
+     2,
+     6143,
+     6357,
+     12996
+    ]
+   ],
+   "true": [
+    [
+     256,
+     512,
+     768
+    ]
+   ],
+   "nn": 312,
+   "actual": [
+    256,
+    512,
+    768
+   ],
+   "fixed": {
+    "triples": 312,
+    "htries": 12,
+    "htests": 1,
+    "hops": 1368,
+    "left_trials": 24,
+    "middle_ops": 4724,
+    "reuse": 21,
+    "groups": 16,
+    "splits": 22,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3525,
+    "hits": [
+     [
+      256,
+      512,
+      768
+     ]
+    ]
+   }
+  },
+  {
+   "id": 514,
+   "seed": 881635,
+   "sha256": "fc2befd0e08368b3a0d01f5f56d80a5da1a6f1f0bb321d011ecdda8614e97540",
+   "n": 1670,
+   "crc": "4d79d663",
+   "g": 1250,
+   "s": 250,
+   "ph": 213,
+   "blocks": [
+    [
+     2,
+     0,
+     173,
+     3424
+    ],
+    [
+     1,
+     3424,
+     3427,
+     3458
+    ],
+    [
+     2,
+     3458,
+     3706,
+     9352
+    ]
+   ],
+   "true": [
+    [
+     213,
+     750,
+     463
+    ]
+   ],
+   "nn": 24,
+   "actual": [
+    213,
+    750,
+    463
+   ],
+   "fixed": {
+    "triples": 24,
+    "htries": 2,
+    "htests": 1,
+    "hops": 891,
+    "left_trials": 4,
+    "middle_ops": 766,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.2775,
+    "hits": [
+     [
+      213,
+      750,
+      463
+     ]
+    ]
+   }
+  },
+  {
+   "id": 515,
+   "seed": 881636,
+   "sha256": "86b708d868f8a11d8770a375ecfd20c55d9172993c4815d2636dbb23bc07fe61",
+   "n": 1859,
+   "crc": "b7d6d5b8",
+   "g": 500,
+   "s": 250,
+   "ph": 156,
+   "blocks": [
+    [
+     2,
+     0,
+     237,
+     5152
+    ],
+    [
+     1,
+     5152,
+     5155,
+     5186
+    ],
+    [
+     2,
+     5186,
+     5433,
+     11354
+    ]
+   ],
+   "true": [
+    [
+     156,
+     250,
+     656
+    ]
+   ],
+   "nn": 15,
+   "actual": [
+    156,
+    250,
+    656
+   ],
+   "fixed": {
+    "triples": 15,
+    "htries": 2,
+    "htests": 1,
+    "hops": 953,
+    "left_trials": 1,
+    "middle_ops": 640,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.2793,
+    "hits": [
+     [
+      156,
+      250,
+      656
+     ]
+    ]
+   }
+  },
+  {
+   "id": 516,
+   "seed": 881637,
+   "sha256": "fc18e90fc52af2fbb8f3b6c82d740a5ad69a115c0289acaaa0f490aef43ca129",
+   "n": 2575,
+   "crc": "d9a3f24a",
+   "g": 2560,
+   "s": 512,
+   "ph": 396,
+   "blocks": [
+    [
+     2,
+     0,
+     191,
+     7225
+    ],
+    [
+     1,
+     7225,
+     7228,
+     7259
+    ],
+    [
+     2,
+     7259,
+     7481,
+     13063
+    ]
+   ],
+   "true": [
+    [
+     396,
+     1536,
+     908
+    ]
+   ],
+   "nn": 12,
+   "actual": [
+    396,
+    1536,
+    908
+   ],
+   "fixed": {
+    "triples": 12,
+    "htries": 1,
+    "htests": 1,
+    "hops": 921,
+    "left_trials": 8,
+    "middle_ops": 4287,
+    "reuse": 5,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3242,
+    "hits": [
+     [
+      396,
+      1536,
+      908
+     ]
+    ]
+   }
+  },
+  {
+   "id": 517,
+   "seed": 881638,
+   "sha256": "425ce7a8e05efd9759292d3b293f5d013b874f537bdedb5491836e50c45f8425",
+   "n": 2787,
+   "crc": "2c3483f0",
+   "g": 2048,
+   "s": 512,
+   "ph": 470,
+   "blocks": [
+    [
+     2,
+     0,
+     226,
+     7566
+    ],
+    [
+     1,
+     7566,
+     7569,
+     7600
+    ],
+    [
+     2,
+     7600,
+     7857,
+     16192
+    ]
+   ],
+   "true": [
+    [
+     470,
+     1024,
+     982
+    ]
+   ],
+   "nn": 18,
+   "actual": [
+    470,
+    1024,
+    982
+   ],
+   "fixed": {
+    "triples": 18,
+    "htries": 1,
+    "htests": 1,
+    "hops": 1293,
+    "left_trials": 3,
+    "middle_ops": 967,
+    "reuse": 0,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3423,
+    "hits": [
+     [
+      470,
+      1024,
+      982
+     ]
+    ]
+   }
+  },
+  {
+   "id": 518,
+   "seed": 881639,
+   "sha256": "099d827b7c3f8ff9e7dded5688d07ac7a14321546c48f41e346d1aa98c9ff30c",
+   "n": 2105,
+   "crc": "803d8dea",
+   "g": 192,
+   "s": 64,
+   "ph": 58,
+   "blocks": [
+    [
+     2,
+     0,
+     166,
+     6336
+    ],
+    [
+     1,
+     6336,
+     6339,
+     6370
+    ],
+    [
+     2,
+     6370,
+     6630,
+     11513
+    ]
+   ],
+   "true": [
+    [
+     570,
+     64,
+     826
+    ]
+   ],
+   "nn": 462,
+   "actual": [
+    570,
+    64,
+    826
+   ],
+   "fixed": {
+    "triples": 462,
+    "htries": 10,
+    "htests": 1,
+    "hops": 773,
+    "left_trials": 18,
+    "middle_ops": 1406,
+    "reuse": 11,
+    "groups": 3,
+    "splits": 3,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.326,
+    "hits": [
+     [
+      570,
+      64,
+      826
+     ]
+    ]
+   }
+  },
+  {
+   "id": 519,
+   "seed": 881640,
+   "sha256": "764d7304dcf08953c37b4ae025fb89dd233b7bb543792836d40b8d6653ec164c",
+   "n": 3058,
+   "crc": "b754bcb7",
+   "g": 320,
+   "s": 64,
+   "ph": 44,
+   "blocks": [
+    [
+     2,
+     0,
+     232,
+     8508
+    ],
+    [
+     1,
+     8508,
+     8511,
+     8542
+    ],
+    [
+     2,
+     8542,
+     8733,
+     17086
+    ]
+   ],
+   "true": [
+    [
+     876,
+     128,
+     1068
+    ]
+   ],
+   "nn": 2112,
+   "actual": [
+    876,
+    128,
+    1068
+   ],
+   "fixed": {
+    "triples": 2112,
+    "htries": 20,
+    "htests": 1,
+    "hops": 1562,
+    "left_trials": 72,
+    "middle_ops": 4663,
+    "reuse": 67,
+    "groups": 25,
+    "splits": 61,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3797,
+    "hits": [
+     [
+      876,
+      128,
+      1068
+     ]
+    ]
+   }
+  },
+  {
+   "id": 520,
+   "seed": 881641,
+   "sha256": "d90f139f5c3c76eb6f8da8dd761326367e36d7c2e00fd282c1cdf4fdf8ca0ead",
+   "n": 2397,
+   "crc": "cbf62bb7",
+   "g": 134,
+   "s": 67,
+   "ph": 27,
+   "blocks": [
+    [
+     2,
+     0,
+     198,
+     9595
+    ],
+    [
+     1,
+     9595,
+     9598,
+     9629
+    ],
+    [
+     2,
+     9629,
+     9872,
+     14643
+    ]
+   ],
+   "true": [
+    [
+     630,
+     67,
+     1233
+    ]
+   ],
+   "nn": 351,
+   "actual": [
+    630,
+    67,
+    1233
+   ],
+   "fixed": {
+    "triples": 351,
+    "htries": 4,
+    "htests": 1,
+    "hops": 764,
+    "left_trials": 10,
+    "middle_ops": 1799,
+    "reuse": 5,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 2,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 43,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3337,
+    "hits": [
+     [
+      630,
+      67,
+      1233
+     ]
+    ]
+   }
+  },
+  {
+   "id": 521,
+   "seed": 881642,
+   "sha256": "488410afee33af2f44a80c9963153d1a0ae9608f1936a1f41f8b0bd639eb9f81",
+   "n": 2714,
+   "crc": "c150747d",
+   "g": 201,
+   "s": 67,
+   "ph": 33,
+   "blocks": [
+    [
+     2,
+     0,
+     213,
+     5551
+    ],
+    [
+     1,
+     5551,
+     5554,
+     5585
+    ],
+    [
+     2,
+     5585,
+     5818,
+     14968
+    ]
+   ],
+   "true": [
+    [
+     301,
+     67,
+     703
+    ]
+   ],
+   "nn": 756,
+   "actual": [
+    301,
+    67,
+    703
+   ],
+   "fixed": {
+    "triples": 756,
+    "htries": 5,
+    "htests": 1,
+    "hops": 1585,
+    "left_trials": 10,
+    "middle_ops": 1798,
+    "reuse": 9,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3206,
+    "hits": [
+     [
+      301,
+      67,
+      703
+     ]
+    ]
+   }
+  },
+  {
+   "id": 522,
+   "seed": 881643,
+   "sha256": "e4a7f8511ff244d922a21290e7011270dd616baae121fd181659e87ee3d13089",
+   "n": 2282,
+   "crc": "d241648d",
+   "g": 166,
+   "s": 83,
+   "ph": 24,
+   "blocks": [
+    [
+     2,
+     0,
+     166,
+     4135
+    ],
+    [
+     1,
+     4135,
+     4138,
+     4169
+    ],
+    [
+     2,
+     4169,
+     4419,
+     11458
+    ]
+   ],
+   "true": [
+    [
+     107,
+     83,
+     522
+    ]
+   ],
+   "nn": 136,
+   "actual": [
+    107,
+    83,
+    522
+   ],
+   "fixed": {
+    "triples": 136,
+    "htries": 4,
+    "htests": 1,
+    "hops": 1121,
+    "left_trials": 7,
+    "middle_ops": 742,
+    "reuse": 5,
+    "groups": 3,
+    "splits": 4,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.309,
+    "hits": [
+     [
+      107,
+      83,
+      522
+     ]
+    ]
+   }
+  },
+  {
+   "id": 523,
+   "seed": 881644,
+   "sha256": "1de01bc9024859a692427f1cf3549aa8d10b6687946d4905c0776cda316e5c40",
+   "n": 2458,
+   "crc": "c5e66331",
+   "g": 166,
+   "s": 83,
+   "ph": 29,
+   "blocks": [
+    [
+     2,
+     0,
+     178,
+     6612
+    ],
+    [
+     1,
+     6612,
+     6615,
+     6646
+    ],
+    [
+     2,
+     6646,
+     6880,
+     11258
+    ]
+   ],
+   "true": [
+    [
+     693,
+     83,
+     859
+    ]
+   ],
+   "nn": 136,
+   "actual": [
+    693,
+    83,
+    859
+   ],
+   "fixed": {
+    "triples": 136,
+    "htries": 4,
+    "htests": 1,
+    "hops": 745,
+    "left_trials": 11,
+    "middle_ops": 1168,
+    "reuse": 6,
+    "groups": 3,
+    "splits": 3,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.355,
+    "hits": [
+     [
+      693,
+      83,
+      859
+     ]
+    ]
+   }
+  },
+  {
+   "id": 524,
+   "seed": 881645,
+   "sha256": "f268c99cc8ed18b261a58d2ac98c6bb8fbf46d811519fcd469d6281cc619f77c",
+   "n": 2740,
+   "crc": "69a22e86",
+   "g": 384,
+   "s": 96,
+   "ph": 80,
+   "blocks": [
+    [
+     2,
+     0,
+     210,
+     5937
+    ],
+    [
+     1,
+     5937,
+     5940,
+     5971
+    ],
+    [
+     2,
+     5971,
+     6199,
+     15568
+    ]
+   ],
+   "true": [
+    [
+     368,
+     96,
+     752
+    ]
+   ],
+   "nn": 570,
+   "actual": [
+    368,
+    96,
+    752
+   ],
+   "fixed": {
+    "triples": 570,
+    "htries": 9,
+    "htests": 1,
+    "hops": 1607,
+    "left_trials": 12,
+    "middle_ops": 1125,
+    "reuse": 10,
+    "groups": 4,
+    "splits": 4,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.362,
+    "hits": [
+     [
+      368,
+      96,
+      752
+     ]
+    ]
+   }
+  },
+  {
+   "id": 525,
+   "seed": 881646,
+   "sha256": "9f6362fe968c782a8c8c000a0fce0911b38df8937b31f3d189d0cfd8a338df66",
+   "n": 1813,
+   "crc": "05650d58",
+   "g": 192,
+   "s": 96,
+   "ph": 53,
+   "blocks": [
+    [
+     2,
+     0,
+     202,
+     5761
+    ],
+    [
+     1,
+     5761,
+     5764,
+     5795
+    ],
+    [
+     2,
+     5795,
+     6035,
+     10060
+    ]
+   ],
+   "true": [
+    [
+     533,
+     96,
+     725
+    ]
+   ],
+   "nn": 78,
+   "actual": [
+    533,
+    96,
+    725
+   ],
+   "fixed": {
+    "triples": 78,
+    "htries": 3,
+    "htests": 1,
+    "hops": 690,
+    "left_trials": 8,
+    "middle_ops": 1473,
+    "reuse": 5,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.2965,
+    "hits": [
+     [
+      533,
+      96,
+      725
+     ]
+    ]
+   }
+  },
+  {
+   "id": 526,
+   "seed": 881647,
+   "sha256": "d78e0bc101b902c026fd6c2cca3002fe911c892a22d1b8413c45f51947cdead3",
+   "n": 1649,
+   "crc": "484c9bbf",
+   "g": 512,
+   "s": 128,
+   "ph": 11,
+   "blocks": [
+    [
+     2,
+     0,
+     171,
+     2909
+    ],
+    [
+     1,
+     2909,
+     2912,
+     2943
+    ],
+    [
+     2,
+     2943,
+     3167,
+     7887
+    ]
+   ],
+   "true": [
+    [
+     139,
+     128,
+     395
+    ]
+   ],
+   "nn": 84,
+   "actual": [
+    139,
+    128,
+    395
+   ],
+   "fixed": {
+    "triples": 84,
+    "htries": 3,
+    "htests": 1,
+    "hops": 854,
+    "left_trials": 3,
+    "middle_ops": 1253,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.2895,
+    "hits": [
+     [
+      139,
+      128,
+      395
+     ]
+    ]
+   }
+  },
+  {
+   "id": 527,
+   "seed": 881648,
+   "sha256": "037d4124fbd9a31afa04340f7e707c49daedee3f8b543035770e3fcaf2391ddc",
+   "n": 2471,
+   "crc": "da5ed1ed",
+   "g": 512,
+   "s": 128,
+   "ph": 25,
+   "blocks": [
+    [
+     2,
+     0,
+     174,
+     6296
+    ],
+    [
+     1,
+     6296,
+     6299,
+     6330
+    ],
+    [
+     2,
+     6330,
+     6541,
+     13325
+    ]
+   ],
+   "true": [
+    [
+     153,
+     384,
+     793
+    ]
+   ],
+   "nn": 234,
+   "actual": [
+    153,
+    384,
+    793
+   ],
+   "fixed": {
+    "triples": 234,
+    "htries": 3,
+    "htests": 1,
+    "hops": 1147,
+    "left_trials": 6,
+    "middle_ops": 1679,
+    "reuse": 3,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3161,
+    "hits": [
+     [
+      153,
+      384,
+      793
+     ]
+    ]
+   }
+  },
+  {
+   "id": 528,
+   "seed": 881649,
+   "sha256": "475387dfc100a798c9232fc98b270925c6fca81cf89d9f1f625d51d3ed6f6bfe",
+   "n": 2360,
+   "crc": "ea69997a",
+   "g": 750,
+   "s": 250,
+   "ph": 199,
+   "blocks": [
+    [
+     2,
+     0,
+     225,
+     9557
+    ],
+    [
+     1,
+     9557,
+     9560,
+     9591
+    ],
+    [
+     2,
+     9591,
+     9792,
+     14209
+    ]
+   ],
+   "true": [
+    [
+     199,
+     250,
+     1199
+    ]
+   ],
+   "nn": 42,
+   "actual": [
+    199,
+    250,
+    1199
+   ],
+   "fixed": {
+    "triples": 42,
+    "htries": 2,
+    "htests": 1,
+    "hops": 758,
+    "left_trials": 10,
+    "middle_ops": 4083,
+    "reuse": 8,
+    "groups": 4,
+    "splits": 4,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3208,
+    "hits": [
+     [
+      199,
+      250,
+      1199
+     ]
+    ]
+   }
+  },
+  {
+   "id": 529,
+   "seed": 881650,
+   "sha256": "924023ef7a0ada32916f1e995ae269a4679acf1003baeb695e4e925cd4ac2c11",
+   "n": 2178,
+   "crc": "a21b8638",
+   "g": 750,
+   "s": 250,
+   "ph": 171,
+   "blocks": [
+    [
+     2,
+     0,
+     234,
+     5122
+    ],
+    [
+     1,
+     5122,
+     5125,
+     5156
+    ],
+    [
+     2,
+     5156,
+     5375,
+     12962
+    ]
+   ],
+   "true": [],
+   "nn": 30,
+   "actual": [
+    171,
+    250,
+    671
+   ],
+   "fixed": {
+    "triples": 30,
+    "htries": 4,
+    "htests": 1,
+    "hops": 1341,
+    "left_trials": 2,
+    "middle_ops": 640,
+    "reuse": 1,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.4431,
+    "hits": []
+   }
+  },
+  {
+   "id": 530,
+   "seed": 881651,
+   "sha256": "93f697e61ce4372a38b7d0e28cb3e5164782ebea6e985c9d586a3acaf7d1da33",
+   "n": 2873,
+   "crc": "36eb8fbc",
+   "g": 1536,
+   "s": 512,
+   "ph": 268,
+   "blocks": [
+    [
+     2,
+     0,
+     280,
+     10130
+    ],
+    [
+     1,
+     10130,
+     10133,
+     10164
+    ],
+    [
+     2,
+     10164,
+     10395,
+     18427
+    ]
+   ],
+   "true": [
+    [
+     268,
+     1024,
+     1292
+    ]
+   ],
+   "nn": 12,
+   "actual": [
+    268,
+    1024,
+    1292
+   ],
+   "fixed": {
+    "triples": 12,
+    "htries": 1,
+    "htests": 1,
+    "hops": 1280,
+    "left_trials": 2,
+    "middle_ops": 1220,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3277,
+    "hits": [
+     [
+      268,
+      1024,
+      1292
+     ]
+    ]
+   }
+  },
+  {
+   "id": 531,
+   "seed": 881652,
+   "sha256": "8622d9811627f28794448b09f9560d8f373062793fd19c3c7c3a4f03971f1334",
+   "n": 2571,
+   "crc": "83d6ad35",
+   "g": 2560,
+   "s": 512,
+   "ph": 299,
+   "blocks": [
+    [
+     2,
+     0,
+     198,
+     6450
+    ],
+    [
+     1,
+     6450,
+     6453,
+     6484
+    ],
+    [
+     2,
+     6484,
+     6694,
+     14429
+    ]
+   ],
+   "true": [
+    [
+     299,
+     512,
+     811
+    ]
+   ],
+   "nn": 12,
+   "actual": [
+    299,
+    512,
+    811
+   ],
+   "fixed": {
+    "triples": 12,
+    "htries": 1,
+    "htests": 1,
+    "hops": 1293,
+    "left_trials": 8,
+    "middle_ops": 15166,
+    "reuse": 3,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3614,
+    "hits": [
+     [
+      299,
+      512,
+      811
+     ]
+    ]
+   }
+  },
+  {
+   "id": 532,
+   "seed": 881653,
+   "sha256": "15e86e74f225bb087e7719f4f7f564d9edece7c870a92920b9939a4f8d7f47aa",
+   "n": 1718,
+   "crc": "37bb9ad2",
+   "g": 192,
+   "s": 64,
+   "ph": 52,
+   "blocks": [
+    [
+     2,
+     0,
+     203,
+     4825
+    ],
+    [
+     1,
+     4825,
+     4828,
+     4859
+    ],
+    [
+     2,
+     4859,
+     5031,
+     8063
+    ]
+   ],
+   "true": [
+    [
+     500,
+     128,
+     628
+    ]
+   ],
+   "nn": 210,
+   "actual": [
+    500,
+    128,
+    628
+   ],
+   "fixed": {
+    "triples": 210,
+    "htries": 10,
+    "htests": 2,
+    "hops": 425,
+    "left_trials": 16,
+    "middle_ops": 1265,
+    "reuse": 12,
+    "groups": 6,
+    "splits": 10,
+    "right_trials": 4,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 52,
+    "zlib": 2,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3116,
+    "hits": [
+     [
+      500,
+      128,
+      628
+     ]
+    ]
+   }
+  },
+  {
+   "id": 533,
+   "seed": 881654,
+   "sha256": "7c83f9b770ed218e0f030e4043f039d238f48581aeb8cdbfa4bfb393e8f42c4c",
+   "n": 2390,
+   "crc": "b0f680d3",
+   "g": 128,
+   "s": 64,
+   "ph": 48,
+   "blocks": [
+    [
+     2,
+     0,
+     223,
+     6389
+    ],
+    [
+     1,
+     6389,
+     6392,
+     6423
+    ],
+    [
+     2,
+     6423,
+     6679,
+     14292
+    ]
+   ],
+   "true": [
+    [
+     688,
+     64,
+     816
+    ]
+   ],
+   "nn": 378,
+   "actual": [
+    688,
+    64,
+    816
+   ],
+   "fixed": {
+    "triples": 378,
+    "htries": 5,
+    "htests": 1,
+    "hops": 1210,
+    "left_trials": 13,
+    "middle_ops": 2051,
+    "reuse": 10,
+    "groups": 4,
+    "splits": 12,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3762,
+    "hits": [
+     [
+      688,
+      64,
+      816
+     ]
+    ]
+   }
+  },
+  {
+   "id": 534,
+   "seed": 881655,
+   "sha256": "3e1b7fc2e5a4b32f9e4cf7f0f0504cd95a46ccb5a0e87b8ca7a3a9a97d5c61c9",
+   "n": 2492,
+   "crc": "98ae7e45",
+   "g": 268,
+   "s": 67,
+   "ph": 35,
+   "blocks": [
+    [
+     2,
+     0,
+     253,
+     7742
+    ],
+    [
+     1,
+     7742,
+     7745,
+     7776
+    ],
+    [
+     2,
+     7776,
+     8046,
+     15719
+    ]
+   ],
+   "true": [
+    [
+     35,
+     201,
+     973
+    ]
+   ],
+   "nn": 1218,
+   "actual": [
+    35,
+    201,
+    973
+   ],
+   "fixed": {
+    "triples": 1218,
+    "htries": 15,
+    "htests": 1,
+    "hops": 1191,
+    "left_trials": 51,
+    "middle_ops": 4157,
+    "reuse": 46,
+    "groups": 21,
+    "splits": 48,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 5,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3951,
+    "hits": [
+     [
+      35,
+      201,
+      973
+     ]
+    ]
+   }
+  },
+  {
+   "id": 535,
+   "seed": 881656,
+   "sha256": "f13c54cf5c96bc835b46b3b97c8b44d70e7b92dcadddff7521c8960b111bc033",
+   "n": 2318,
+   "crc": "a88e9079",
+   "g": 201,
+   "s": 67,
+   "ph": 42,
+   "blocks": [
+    [
+     2,
+     0,
+     209,
+     5428
+    ],
+    [
+     1,
+     5428,
+     5431,
+     5462
+    ],
+    [
+     2,
+     5462,
+     5699,
+     13438
+    ]
+   ],
+   "true": [
+    [
+     377,
+     67,
+     712
+    ]
+   ],
+   "nn": 600,
+   "actual": [
+    377,
+    67,
+    712
+   ],
+   "fixed": {
+    "triples": 600,
+    "htries": 8,
+    "htests": 1,
+    "hops": 1279,
+    "left_trials": 12,
+    "middle_ops": 974,
+    "reuse": 10,
+    "groups": 3,
+    "splits": 3,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3364,
+    "hits": [
+     [
+      377,
+      67,
+      712
+     ]
+    ]
+   }
+  },
+  {
+   "id": 536,
+   "seed": 881657,
+   "sha256": "3c0b12204ea591ba25ff0563c98dd0dabc4a0e3aa2904fc006d0fe50a9c5195d",
+   "n": 3043,
+   "crc": "7296d76e",
+   "g": 249,
+   "s": 83,
+   "ph": 6,
+   "blocks": [
+    [
+     2,
+     0,
+     222,
+     7798
+    ],
+    [
+     1,
+     7798,
+     7801,
+     7832
+    ],
+    [
+     2,
+     7832,
+     8064,
+     18250
+    ]
+   ],
+   "true": [
+    [
+     753,
+     83,
+     1002
+    ]
+   ],
+   "nn": 756,
+   "actual": [
+    753,
+    83,
+    1002
+   ],
+   "fixed": {
+    "triples": 756,
+    "htries": 8,
+    "htests": 1,
+    "hops": 1624,
+    "left_trials": 18,
+    "middle_ops": 1864,
+    "reuse": 17,
+    "groups": 3,
+    "splits": 3,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.4392,
+    "hits": [
+     [
+      753,
+      83,
+      1002
+     ]
+    ]
+   }
+  },
+  {
+   "id": 537,
+   "seed": 881658,
+   "sha256": "7d05f82f0e1d3102361c4b65a7d5c50dc056f5037b1b185ea6a7d05f881d26e6",
+   "n": 3275,
+   "crc": "ad32168a",
+   "g": 249,
+   "s": 83,
+   "ph": 56,
+   "blocks": [
+    [
+     2,
+     0,
+     170,
+     7711
+    ],
+    [
+     1,
+     7711,
+     7714,
+     7745
+    ],
+    [
+     2,
+     7745,
+     7947,
+     15667
+    ]
+   ],
+   "true": [
+    [
+     554,
+     83,
+     969
+    ]
+   ],
+   "nn": 506,
+   "actual": [
+    554,
+    83,
+    969
+   ],
+   "fixed": {
+    "triples": 506,
+    "htries": 8,
+    "htests": 1,
+    "hops": 1258,
+    "left_trials": 24,
+    "middle_ops": 2569,
+    "reuse": 18,
+    "groups": 8,
+    "splits": 9,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.4664,
+    "hits": [
+     [
+      554,
+      83,
+      969
+     ]
+    ]
+   }
+  },
+  {
+   "id": 538,
+   "seed": 881659,
+   "sha256": "0045f43a6ecbbcb7f126a3b16e7e5e692911d8e8e21eb79109176c08a0ee3dec",
+   "n": 2587,
+   "crc": "85370e21",
+   "g": 288,
+   "s": 96,
+   "ph": 57,
+   "blocks": [
+    [
+     2,
+     0,
+     178,
+     3313
+    ],
+    [
+     1,
+     3313,
+     3316,
+     3347
+    ],
+    [
+     2,
+     3347,
+     3532,
+     10891
+    ]
+   ],
+   "true": [
+    [
+     153,
+     96,
+     441
+    ]
+   ],
+   "nn": 182,
+   "actual": [
+    153,
+    96,
+    441
+   ],
+   "fixed": {
+    "triples": 182,
+    "htries": 3,
+    "htests": 1,
+    "hops": 1382,
+    "left_trials": 4,
+    "middle_ops": 340,
+    "reuse": 2,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3377,
+    "hits": [
+     [
+      153,
+      96,
+      441
+     ]
+    ]
+   }
+  },
+  {
+   "id": 539,
+   "seed": 881660,
+   "sha256": "1620ccbeadbf7f90467d6b9ad7ba7aa08d8d7429c3ec7d433495a7c33ab208ab",
+   "n": 1566,
+   "crc": "ee2c2f27",
+   "g": 384,
+   "s": 96,
+   "ph": 93,
+   "blocks": [
+    [
+     2,
+     0,
+     260,
+     5173
+    ],
+    [
+     1,
+     5173,
+     5176,
+     5207
+    ],
+    [
+     2,
+     5207,
+     5366,
+     7945
+    ]
+   ],
+   "true": [
+    [
+     381,
+     192,
+     669
+    ]
+   ],
+   "nn": 135,
+   "actual": [
+    381,
+    192,
+    669
+   ],
+   "fixed": {
+    "triples": 135,
+    "htries": 9,
+    "htests": 1,
+    "hops": 431,
+    "left_trials": 24,
+    "middle_ops": 2631,
+    "reuse": 22,
+    "groups": 15,
+    "splits": 17,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.4464,
+    "hits": [
+     [
+      381,
+      192,
+      669
+     ]
+    ]
+   }
+  },
+  {
+   "id": 540,
+   "seed": 881661,
+   "sha256": "851f0a583ece2e7d84d73b92417ce88b5c3a4f1d65e089dbb6a2a1eb65e15509",
+   "n": 2597,
+   "crc": "ba8fcdfd",
+   "g": 640,
+   "s": 128,
+   "ph": 6,
+   "blocks": [
+    [
+     2,
+     0,
+     224,
+     9224
+    ],
+    [
+     1,
+     9224,
+     9227,
+     9258
+    ],
+    [
+     2,
+     9258,
+     9467,
+     14509
+    ]
+   ],
+   "true": [
+    [
+     134,
+     128,
+     1158
+    ]
+   ],
+   "nn": 420,
+   "actual": [
+    134,
+    128,
+    1158
+   ],
+   "fixed": {
+    "triples": 420,
+    "htries": 12,
+    "htests": 1,
+    "hops": 855,
+    "left_trials": 36,
+    "middle_ops": 6692,
+    "reuse": 30,
+    "groups": 11,
+    "splits": 13,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.6655,
+    "hits": [
+     [
+      134,
+      128,
+      1158
+     ]
+    ]
+   }
+  },
+  {
+   "id": 541,
+   "seed": 881662,
+   "sha256": "e6be12887c60c067fa2b382bdcb5279cd2a994f4e3737ff74142d3981d8906b1",
+   "n": 2200,
+   "crc": "5ecd4ce6",
+   "g": 384,
+   "s": 128,
+   "ph": 8,
+   "blocks": [
+    [
+     2,
+     0,
+     220,
+     5952
+    ],
+    [
+     1,
+     5952,
+     5955,
+     5986
+    ],
+    [
+     2,
+     5986,
+     6216,
+     12532
+    ]
+   ],
+   "true": [
+    [
+     520,
+     128,
+     776
+    ]
+   ],
+   "nn": 156,
+   "actual": [
+    520,
+    128,
+    776
+   ],
+   "fixed": {
+    "triples": 156,
+    "htries": 3,
+    "htests": 1,
+    "hops": 1073,
+    "left_trials": 12,
+    "middle_ops": 1581,
+    "reuse": 10,
+    "groups": 3,
+    "splits": 3,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.381,
+    "hits": [
+     [
+      520,
+      128,
+      776
+     ]
+    ]
+   }
+  },
+  {
+   "id": 542,
+   "seed": 881663,
+   "sha256": "4e31746ca5bda942c4f5726a15913af64cfdad4d74d6b7a82819972ea6321ccc",
+   "n": 2442,
+   "crc": "e94febcb",
+   "g": 750,
+   "s": 250,
+   "ph": 42,
+   "blocks": [
+    [
+     2,
+     0,
+     277,
+     10246
+    ],
+    [
+     1,
+     10246,
+     10249,
+     10280
+    ],
+    [
+     2,
+     10280,
+     10520,
+     15459
+    ]
+   ],
+   "true": [
+    [
+     1042,
+     250,
+     1292
+    ]
+   ],
+   "nn": 56,
+   "actual": [
+    1042,
+    250,
+    1292
+   ],
+   "fixed": {
+    "triples": 56,
+    "htries": 4,
+    "htests": 1,
+    "hops": 819,
+    "left_trials": 12,
+    "middle_ops": 2767,
+    "reuse": 10,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3487,
+    "hits": [
+     [
+      1042,
+      250,
+      1292
+     ]
+    ]
+   }
+  },
+  {
+   "id": 543,
+   "seed": 881664,
+   "sha256": "5e15bd75b03f5a52b2b8afd4113cbb85d429fb30f4b2edcee2e6e4c699a90804",
+   "n": 2654,
+   "crc": "4bea1d30",
+   "g": 1250,
+   "s": 250,
+   "ph": 249,
+   "blocks": [
+    [
+     2,
+     0,
+     175,
+     3953
+    ],
+    [
+     1,
+     3953,
+     3956,
+     3987
+    ],
+    [
+     2,
+     3987,
+     4158,
+     9724
+    ]
+   ],
+   "true": [
+    [
+     249,
+     500,
+     499
+    ]
+   ],
+   "nn": 24,
+   "actual": [
+    249,
+    500,
+    499
+   ],
+   "fixed": {
+    "triples": 24,
+    "htries": 4,
+    "htests": 1,
+    "hops": 945,
+    "left_trials": 12,
+    "middle_ops": 2638,
+    "reuse": 6,
+    "groups": 2,
+    "splits": 3,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.328,
+    "hits": [
+     [
+      249,
+      500,
+      499
+     ]
+    ]
+   }
+  },
+  {
+   "id": 544,
+   "seed": 881665,
+   "sha256": "5ec6a94fed1149df3b8be2a16397561795f232b23dac21114a74ced4a43336e7",
+   "n": 3026,
+   "crc": "1ce56450",
+   "g": 2048,
+   "s": 512,
+   "ph": 26,
+   "blocks": [
+    [
+     2,
+     0,
+     191,
+     8117
+    ],
+    [
+     1,
+     8117,
+     8120,
+     8151
+    ],
+    [
+     2,
+     8151,
+     8408,
+     16345
+    ]
+   ],
+   "true": [
+    [
+     26,
+     1536,
+     1050
+    ]
+   ],
+   "nn": 18,
+   "actual": [
+    26,
+    1536,
+    1050
+   ],
+   "fixed": {
+    "triples": 18,
+    "htries": 1,
+    "htests": 1,
+    "hops": 1294,
+    "left_trials": 3,
+    "middle_ops": 1737,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.4234,
+    "hits": [
+     [
+      26,
+      1536,
+      1050
+     ]
+    ]
+   }
+  },
+  {
+   "id": 545,
+   "seed": 881666,
+   "sha256": "21076f1f4ace5a92d4837018119f368030cafa29612a99c15fe353f231d50c08",
+   "n": 3147,
+   "crc": "7221ed4f",
+   "g": 2560,
+   "s": 512,
+   "ph": 368,
+   "blocks": [
+    [
+     2,
+     0,
+     198,
+     6897
+    ],
+    [
+     1,
+     6897,
+     6900,
+     6931
+    ],
+    [
+     2,
+     6931,
+     7138,
+     15367
+    ]
+   ],
+   "true": [
+    [
+     368,
+     1024,
+     880
+    ]
+   ],
+   "nn": 24,
+   "actual": [
+    368,
+    1024,
+    880
+   ],
+   "fixed": {
+    "triples": 24,
+    "htries": 2,
+    "htests": 1,
+    "hops": 1453,
+    "left_trials": 12,
+    "middle_ops": 5180,
+    "reuse": 7,
+    "groups": 3,
+    "splits": 6,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.5059,
+    "hits": [
+     [
+      368,
+      1024,
+      880
+     ]
+    ]
+   }
+  },
+  {
+   "id": 546,
+   "seed": 881667,
+   "sha256": "2df55dc13484f339d210afd06e3b7a29666130b57ca89d021b7326db3868b9be",
+   "n": 1783,
+   "crc": "5024ceeb",
+   "g": 192,
+   "s": 64,
+   "ph": 28,
+   "blocks": [
+    [
+     2,
+     0,
+     265,
+     4796
+    ],
+    [
+     1,
+     4796,
+     4799,
+     4830
+    ],
+    [
+     2,
+     4830,
+     5094,
+     11673
+    ]
+   ],
+   "true": [
+    [
+     476,
+     128,
+     604
+    ]
+   ],
+   "nn": 506,
+   "actual": [
+    476,
+    128,
+    604
+   ],
+   "fixed": {
+    "triples": 506,
+    "htries": 10,
+    "htests": 1,
+    "hops": 1007,
+    "left_trials": 20,
+    "middle_ops": 2994,
+    "reuse": 16,
+    "groups": 11,
+    "splits": 17,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3698,
+    "hits": [
+     [
+      476,
+      128,
+      604
+     ]
+    ]
+   }
+  },
+  {
+   "id": 547,
+   "seed": 881668,
+   "sha256": "4be11c2f1572052246a7824b5e7e94c60f451716b53728bde26c8eb97ec62837",
+   "n": 1933,
+   "crc": "3824c8c7",
+   "g": 256,
+   "s": 64,
+   "ph": 61,
+   "blocks": [
+    [
+     2,
+     0,
+     270,
+     6381
+    ],
+    [
+     1,
+     6381,
+     6384,
+     6415
+    ],
+    [
+     2,
+     6415,
+     6636,
+     12054
+    ]
+   ],
+   "true": [
+    [
+     253,
+     64,
+     829
+    ]
+   ],
+   "nn": 759,
+   "actual": [
+    253,
+    64,
+    829
+   ],
+   "fixed": {
+    "triples": 759,
+    "htries": 5,
+    "htests": 1,
+    "hops": 890,
+    "left_trials": 15,
+    "middle_ops": 1831,
+    "reuse": 11,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3999,
+    "hits": [
+     [
+      253,
+      64,
+      829
+     ]
+    ]
+   }
+  },
+  {
+   "id": 548,
+   "seed": 881669,
+   "sha256": "584d2000a2cb0c04b44c72e003875eca9020d8bf712f6c119c2636d9ea435442",
+   "n": 2294,
+   "crc": "6f554909",
+   "g": 335,
+   "s": 67,
+   "ph": 31,
+   "blocks": [
+    [
+     2,
+     0,
+     194,
+     3350
+    ],
+    [
+     1,
+     3350,
+     3353,
+     3384
+    ],
+    [
+     2,
+     3384,
+     3610,
+     12043
+    ]
+   ],
+   "true": [
+    [
+     299,
+     67,
+     433
+    ]
+   ],
+   "nn": 1012,
+   "actual": [
+    299,
+    67,
+    433
+   ],
+   "fixed": {
+    "triples": 1012,
+    "htries": 5,
+    "htests": 1,
+    "hops": 1489,
+    "left_trials": 20,
+    "middle_ops": 1740,
+    "reuse": 18,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3069,
+    "hits": [
+     [
+      299,
+      67,
+      433
+     ]
+    ]
+   }
+  },
+  {
+   "id": 549,
+   "seed": 881670,
+   "sha256": "df39f6aac74b3bceee82fab811db90d327bfc4c9e22485023367af1c2e0f25c7",
+   "n": 2568,
+   "crc": "8876f201",
+   "g": 134,
+   "s": 67,
+   "ph": 48,
+   "blocks": [
+    [
+     2,
+     0,
+     188,
+     5708
+    ],
+    [
+     1,
+     5708,
+     5711,
+     5742
+    ],
+    [
+     2,
+     5742,
+     5988,
+     13056
+    ]
+   ],
+   "true": [
+    [
+     383,
+     67,
+     718
+    ]
+   ],
+   "nn": 276,
+   "actual": [
+    383,
+    67,
+    718
+   ],
+   "fixed": {
+    "triples": 276,
+    "htries": 5,
+    "htests": 1,
+    "hops": 1132,
+    "left_trials": 7,
+    "middle_ops": 1296,
+    "reuse": 6,
+    "groups": 2,
+    "splits": 3,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3514,
+    "hits": [
+     [
+      383,
+      67,
+      718
+     ]
+    ]
+   }
+  },
+  {
+   "id": 550,
+   "seed": 881671,
+   "sha256": "c9d89350174f746c3f8a50dcbbd92443e15a50eb66a827dffaa88339ec5cda31",
+   "n": 2091,
+   "crc": "f18d1b64",
+   "g": 415,
+   "s": 83,
+   "ph": 15,
+   "blocks": [
+    [
+     2,
+     0,
+     210,
+     6514
+    ],
+    [
+     1,
+     6514,
+     6517,
+     6548
+    ],
+    [
+     2,
+     6548,
+     6763,
+     12048
+    ]
+   ],
+   "true": [
+    [
+     513,
+     83,
+     845
+    ]
+   ],
+   "nn": 612,
+   "actual": [
+    513,
+    83,
+    845
+   ],
+   "fixed": {
+    "triples": 612,
+    "htries": 16,
+    "htests": 1,
+    "hops": 917,
+    "left_trials": 24,
+    "middle_ops": 1519,
+    "reuse": 20,
+    "groups": 8,
+    "splits": 10,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3596,
+    "hits": [
+     [
+      513,
+      83,
+      845
+     ]
+    ]
+   }
+  },
+  {
+   "id": 551,
+   "seed": 881672,
+   "sha256": "65ff8fe623fcbca760397546d267ddfe8b303c703a182ba8c9098a638a4fd4fa",
+   "n": 2775,
+   "crc": "f132399f",
+   "g": 249,
+   "s": 83,
+   "ph": 43,
+   "blocks": [
+    [
+     2,
+     0,
+     242,
+     9499
+    ],
+    [
+     1,
+     9499,
+     9502,
+     9533
+    ],
+    [
+     2,
+     9533,
+     9745,
+     16994
+    ]
+   ],
+   "true": [
+    [
+     956,
+     83,
+     1205
+    ]
+   ],
+   "nn": 650,
+   "actual": [
+    956,
+    83,
+    1205
+   ],
+   "fixed": {
+    "triples": 650,
+    "htries": 8,
+    "htests": 1,
+    "hops": 1202,
+    "left_trials": 30,
+    "middle_ops": 2550,
+    "reuse": 24,
+    "groups": 12,
+    "splits": 25,
+    "right_trials": 1,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 4,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3886,
+    "hits": [
+     [
+      956,
+      83,
+      1205
+     ]
+    ]
+   }
+  },
+  {
+   "id": 552,
+   "seed": 881673,
+   "sha256": "be75f506c66d17250b30fe085ed988c3b9585d70b4ccad306296294104c6b70c",
+   "n": 2420,
+   "crc": "a5f7483b",
+   "g": 192,
+   "s": 96,
+   "ph": 10,
+   "blocks": [
+    [
+     2,
+     0,
+     197,
+     6188
+    ],
+    [
+     1,
+     6188,
+     6191,
+     6222
+    ],
+    [
+     2,
+     6222,
+     6429,
+     13144
+    ]
+   ],
+   "true": [],
+   "nn": 153,
+   "actual": [
+    298,
+    96,
+    778
+   ],
+   "fixed": {
+    "triples": 153,
+    "htries": 3,
+    "htests": 1,
+    "hops": 1173,
+    "left_trials": 8,
+    "middle_ops": 1573,
+    "reuse": 6,
+    "groups": 4,
+    "splits": 7,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3052,
+    "hits": []
+   }
+  },
+  {
+   "id": 553,
+   "seed": 881674,
+   "sha256": "038ceccab5ab3a1b52bb8d91d5c392f6a12775c7a3eeadf044b4efd838299792",
+   "n": 2340,
+   "crc": "eab936cc",
+   "g": 384,
+   "s": 96,
+   "ph": 12,
+   "blocks": [
+    [
+     2,
+     0,
+     187,
+     6008
+    ],
+    [
+     1,
+     6008,
+     6011,
+     6042
+    ],
+    [
+     2,
+     6042,
+     6245,
+     9309
+    ]
+   ],
+   "true": [
+    [
+     492,
+     288,
+     780
+    ]
+   ],
+   "nn": 234,
+   "actual": [
+    492,
+    288,
+    780
+   ],
+   "fixed": {
+    "triples": 234,
+    "htries": 2,
+    "htests": 1,
+    "hops": 603,
+    "left_trials": 15,
+    "middle_ops": 1343,
+    "reuse": 13,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 4,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 465,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.2661,
+    "hits": [
+     [
+      492,
+      288,
+      780
+     ]
+    ]
+   }
+  },
+  {
+   "id": 554,
+   "seed": 881675,
+   "sha256": "90f6a5bdbabf245fbd5d71ef3e8ed7c369f5adc95ca612c84a72b2914f2e4a71",
+   "n": 2647,
+   "crc": "8ab4a71d",
+   "g": 512,
+   "s": 128,
+   "ph": 124,
+   "blocks": [
+    [
+     2,
+     0,
+     210,
+     7959
+    ],
+    [
+     1,
+     7959,
+     7962,
+     7993
+    ],
+    [
+     2,
+     7993,
+     8220,
+     15607
+    ]
+   ],
+   "true": [
+    [
+     764,
+     384,
+     1020
+    ]
+   ],
+   "nn": 315,
+   "actual": [
+    764,
+    384,
+    1020
+   ],
+   "fixed": {
+    "triples": 315,
+    "htries": 9,
+    "htests": 1,
+    "hops": 1283,
+    "left_trials": 30,
+    "middle_ops": 4764,
+    "reuse": 27,
+    "groups": 14,
+    "splits": 24,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.7122,
+    "hits": [
+     [
+      764,
+      384,
+      1020
+     ]
+    ]
+   }
+  },
+  {
+   "id": 555,
+   "seed": 881676,
+   "sha256": "162777d4b94b5bfa466f4a6cc8b49a38df76205c1ac35b06e2eb7b9bea8be7aa",
+   "n": 1987,
+   "crc": "2f48d7ac",
+   "g": 640,
+   "s": 128,
+   "ph": 121,
+   "blocks": [
+    [
+     2,
+     0,
+     161,
+     2974
+    ],
+    [
+     1,
+     2974,
+     2977,
+     3008
+    ],
+    [
+     2,
+     3008,
+     3258,
+     10717
+    ]
+   ],
+   "true": [
+    [
+     121,
+     128,
+     377
+    ]
+   ],
+   "nn": 180,
+   "actual": [
+    121,
+    128,
+    377
+   ],
+   "fixed": {
+    "triples": 180,
+    "htries": 3,
+    "htests": 1,
+    "hops": 1175,
+    "left_trials": 12,
+    "middle_ops": 3224,
+    "reuse": 9,
+    "groups": 6,
+    "splits": 6,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3985,
+    "hits": [
+     [
+      121,
+      128,
+      377
+     ]
+    ]
+   }
+  },
+  {
+   "id": 556,
+   "seed": 881677,
+   "sha256": "de7d910fd25644937e04305c49fc800d43535dff56bfa52faa8683774a40428b",
+   "n": 1620,
+   "crc": "e809c056",
+   "g": 1250,
+   "s": 250,
+   "ph": 82,
+   "blocks": [
+    [
+     2,
+     0,
+     215,
+     4456
+    ],
+    [
+     1,
+     4456,
+     4459,
+     4490
+    ],
+    [
+     2,
+     4490,
+     4661,
+     8222
+    ]
+   ],
+   "true": [
+    [
+     332,
+     500,
+     582
+    ]
+   ],
+   "nn": 24,
+   "actual": [
+    332,
+    500,
+    582
+   ],
+   "fixed": {
+    "triples": 24,
+    "htries": 4,
+    "htests": 1,
+    "hops": 720,
+    "left_trials": 8,
+    "middle_ops": 1697,
+    "reuse": 4,
+    "groups": 5,
+    "splits": 5,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3181,
+    "hits": [
+     [
+      332,
+      500,
+      582
+     ]
+    ]
+   }
+  },
+  {
+   "id": 557,
+   "seed": 881678,
+   "sha256": "6e57e410d19cf82f0593dc5670c5f8f4db7e5648394f1047a5df706eafec6d84",
+   "n": 1973,
+   "crc": "22e27580",
+   "g": 1000,
+   "s": 250,
+   "ph": 141,
+   "blocks": [
+    [
+     2,
+     0,
+     196,
+     4987
+    ],
+    [
+     1,
+     4987,
+     4990,
+     5021
+    ],
+    [
+     2,
+     5021,
+     5172,
+     10275
+    ]
+   ],
+   "true": [
+    [
+     141,
+     250,
+     641
+    ]
+   ],
+   "nn": 30,
+   "actual": [
+    141,
+    250,
+    641
+   ],
+   "fixed": {
+    "triples": 30,
+    "htries": 4,
+    "htests": 1,
+    "hops": 967,
+    "left_trials": 3,
+    "middle_ops": 1548,
+    "reuse": 1,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.2945,
+    "hits": [
+     [
+      141,
+      250,
+      641
+     ]
+    ]
+   }
+  },
+  {
+   "id": 558,
+   "seed": 881679,
+   "sha256": "f5ea8bc6a901b0c51040e4b1598c20896c32eb7921896d3d7630c12a3b7d32db",
+   "n": 2349,
+   "crc": "e834ff84",
+   "g": 2048,
+   "s": 512,
+   "ph": 148,
+   "blocks": [
+    [
+     2,
+     0,
+     210,
+     5240
+    ],
+    [
+     1,
+     5240,
+     5243,
+     5274
+    ],
+    [
+     2,
+     5274,
+     5501,
+     14360
+    ]
+   ],
+   "true": [
+    [
+     148,
+     512,
+     660
+    ]
+   ],
+   "nn": 18,
+   "actual": [
+    148,
+    512,
+    660
+   ],
+   "fixed": {
+    "triples": 18,
+    "htries": 1,
+    "htests": 1,
+    "hops": 1426,
+    "left_trials": 6,
+    "middle_ops": 8724,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3392,
+    "hits": [
+     [
+      148,
+      512,
+      660
+     ]
+    ]
+   }
+  },
+  {
+   "id": 559,
+   "seed": 881680,
+   "sha256": "b7da99ae131f56b1b8ee7e6b9a22553727272fd3cf9add5be6bbc5a2b133a0fa",
+   "n": 2892,
+   "crc": "2b1d5f9f",
+   "g": 1536,
+   "s": 512,
+   "ph": 47,
+   "blocks": [
+    [
+     2,
+     0,
+     219,
+     8268
+    ],
+    [
+     1,
+     8268,
+     8271,
+     8302
+    ],
+    [
+     2,
+     8302,
+     8569,
+     17782
+    ]
+   ],
+   "true": [
+    [
+     47,
+     1024,
+     1071
+    ]
+   ],
+   "nn": 20,
+   "actual": [
+    47,
+    1024,
+    1071
+   ],
+   "fixed": {
+    "triples": 20,
+    "htries": 1,
+    "htests": 1,
+    "hops": 1405,
+    "left_trials": 2,
+    "middle_ops": 1618,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.277,
+    "hits": [
+     [
+      47,
+      1024,
+      1071
+     ]
+    ]
+   }
+  },
+  {
+   "id": 560,
+   "seed": 881681,
+   "sha256": "f180ac225f0ec5968b66d2fa0d6accb209b14578f347e86dfbcec1142f942d42",
+   "n": 2987,
+   "crc": "c5a0170b",
+   "g": 192,
+   "s": 64,
+   "ph": 34,
+   "blocks": [
+    [
+     2,
+     0,
+     182,
+     8344
+    ],
+    [
+     1,
+     8344,
+     8347,
+     8378
+    ],
+    [
+     2,
+     8378,
+     8613,
+     15645
+    ]
+   ],
+   "true": [
+    [
+     226,
+     64,
+     1058
+    ]
+   ],
+   "nn": 930,
+   "actual": [
+    226,
+    64,
+    1058
+   ],
+   "fixed": {
+    "triples": 930,
+    "htries": 5,
+    "htests": 1,
+    "hops": 1176,
+    "left_trials": 8,
+    "middle_ops": 1519,
+    "reuse": 5,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3089,
+    "hits": [
+     [
+      226,
+      64,
+      1058
+     ]
+    ]
+   }
+  },
+  {
+   "id": 561,
+   "seed": 881682,
+   "sha256": "1fd96b1a9b32a87b5e33bbeef861e56b01c8d4ce19fa9ac669f517dae42f7d49",
+   "n": 1882,
+   "crc": "6db23b7e",
+   "g": 192,
+   "s": 64,
+   "ph": 30,
+   "blocks": [
+    [
+     2,
+     0,
+     197,
+     5832
+    ],
+    [
+     1,
+     5832,
+     5835,
+     5866
+    ],
+    [
+     2,
+     5866,
+     6081,
+     9787
+    ]
+   ],
+   "true": [
+    [
+     222,
+     128,
+     734
+    ]
+   ],
+   "nn": 342,
+   "actual": [
+    222,
+    128,
+    734
+   ],
+   "fixed": {
+    "triples": 342,
+    "htries": 10,
+    "htests": 1,
+    "hops": 646,
+    "left_trials": 26,
+    "middle_ops": 2666,
+    "reuse": 23,
+    "groups": 12,
+    "splits": 24,
+    "right_trials": 4,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 107,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3705,
+    "hits": [
+     [
+      222,
+      128,
+      734
+     ]
+    ]
+   }
+  },
+  {
+   "id": 562,
+   "seed": 881683,
+   "sha256": "983ddb7693f49a663ffff3679d953be4bb10c550a11cfff025cc19becc3be888",
+   "n": 2887,
+   "crc": "7cd01020",
+   "g": 201,
+   "s": 67,
+   "ph": 32,
+   "blocks": [
+    [
+     2,
+     0,
+     272,
+     10177
+    ],
+    [
+     1,
+     10177,
+     10180,
+     10211
+    ],
+    [
+     2,
+     10211,
+     10441,
+     17906
+    ]
+   ],
+   "true": [
+    [
+     434,
+     67,
+     1305
+    ]
+   ],
+   "nn": 1056,
+   "actual": [
+    434,
+    67,
+    1305
+   ],
+   "fixed": {
+    "triples": 1056,
+    "htries": 8,
+    "htests": 3,
+    "hops": 1264,
+    "left_trials": 38,
+    "middle_ops": 3643,
+    "reuse": 33,
+    "groups": 7,
+    "splits": 36,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 3,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3785,
+    "hits": [
+     [
+      434,
+      67,
+      1305
+     ]
+    ]
+   }
+  },
+  {
+   "id": 563,
+   "seed": 881684,
+   "sha256": "a28f907d0c6fd7bf22ee61219efcd198290a2b57e3fe77944cf2d45897e2b559",
+   "n": 2542,
+   "crc": "ced1e05c",
+   "g": 335,
+   "s": 67,
+   "ph": 46,
+   "blocks": [
+    [
+     2,
+     0,
+     207,
+     7828
+    ],
+    [
+     1,
+     7828,
+     7831,
+     7862
+    ],
+    [
+     2,
+     7862,
+     8071,
+     14903
+    ]
+   ],
+   "true": [
+    [
+     917,
+     67,
+     984
+    ]
+   ],
+   "nn": 1512,
+   "actual": [
+    917,
+    67,
+    984
+   ],
+   "fixed": {
+    "triples": 1512,
+    "htries": 15,
+    "htests": 1,
+    "hops": 1177,
+    "left_trials": 60,
+    "middle_ops": 4668,
+    "reuse": 44,
+    "groups": 12,
+    "splits": 15,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.4054,
+    "hits": [
+     [
+      917,
+      67,
+      984
+     ]
+    ]
+   }
+  },
+  {
+   "id": 564,
+   "seed": 881685,
+   "sha256": "355d116fb5ee575f3bc98657a91df091028a0d1218640b1babf79fa13d9f125d",
+   "n": 1909,
+   "crc": "7ee66575",
+   "g": 332,
+   "s": 83,
+   "ph": 46,
+   "blocks": [
+    [
+     2,
+     0,
+     255,
+     4979
+    ],
+    [
+     1,
+     4979,
+     4982,
+     5013
+    ],
+    [
+     2,
+     5013,
+     5215,
+     11453
+    ]
+   ],
+   "true": [
+    [
+     46,
+     166,
+     627
+    ]
+   ],
+   "nn": 408,
+   "actual": [
+    46,
+    166,
+    627
+   ],
+   "fixed": {
+    "triples": 408,
+    "htries": 12,
+    "htests": 1,
+    "hops": 1096,
+    "left_trials": 27,
+    "middle_ops": 2678,
+    "reuse": 20,
+    "groups": 17,
+    "splits": 21,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3486,
+    "hits": [
+     [
+      46,
+      166,
+      627
+     ]
+    ]
+   }
+  },
+  {
+   "id": 565,
+   "seed": 881686,
+   "sha256": "938b35ad925526466dfccdce0705fcaedc9a1e72e0f04cc872f8d7aebb39599a",
+   "n": 2633,
+   "crc": "cd2e0300",
+   "g": 415,
+   "s": 83,
+   "ph": 60,
+   "blocks": [
+    [
+     2,
+     0,
+     252,
+     9542
+    ],
+    [
+     1,
+     9542,
+     9545,
+     9576
+    ],
+    [
+     2,
+     9576,
+     9782,
+     15990
+    ]
+   ],
+   "true": [
+    [
+     641,
+     83,
+     1222
+    ]
+   ],
+   "nn": 1104,
+   "actual": [
+    641,
+    83,
+    1222
+   ],
+   "fixed": {
+    "triples": 1104,
+    "htries": 16,
+    "htests": 1,
+    "hops": 2289,
+    "left_trials": 60,
+    "middle_ops": 3667,
+    "reuse": 52,
+    "groups": 27,
+    "splits": 52,
+    "right_trials": 4,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 66,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3989,
+    "hits": [
+     [
+      641,
+      83,
+      1222
+     ]
+    ]
+   }
+  },
+  {
+   "id": 566,
+   "seed": 881687,
+   "sha256": "01c581fd490442bb66c04afdc956354e0dbb348cbdb494e6b68efd6dc61b23e8",
+   "n": 2730,
+   "crc": "167d57f8",
+   "g": 192,
+   "s": 96,
+   "ph": 69,
+   "blocks": [
+    [
+     2,
+     0,
+     272,
+     10456
+    ],
+    [
+     1,
+     10456,
+     10459,
+     10490
+    ],
+    [
+     2,
+     10490,
+     10660,
+     15275
+    ]
+   ],
+   "true": [
+    [
+     165,
+     96,
+     1317
+    ]
+   ],
+   "nn": 190,
+   "actual": [
+    165,
+    96,
+    1317
+   ],
+   "fixed": {
+    "triples": 190,
+    "htries": 3,
+    "htests": 1,
+    "hops": 859,
+    "left_trials": 2,
+    "middle_ops": 1457,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3003,
+    "hits": [
+     [
+      165,
+      96,
+      1317
+     ]
+    ]
+   }
+  },
+  {
+   "id": 567,
+   "seed": 881688,
+   "sha256": "574e9aaeaabc50e8fcf84fdab60e1e8971d578268f0ed63a6a83371d5710ed41",
+   "n": 2655,
+   "crc": "d4acad3d",
+   "g": 192,
+   "s": 96,
+   "ph": 71,
+   "blocks": [
+    [
+     2,
+     0,
+     208,
+     8208
+    ],
+    [
+     1,
+     8208,
+     8211,
+     8242
+    ],
+    [
+     2,
+     8242,
+     8472,
+     13961
+    ]
+   ],
+   "true": [
+    [
+     455,
+     96,
+     1031
+    ]
+   ],
+   "nn": 153,
+   "actual": [
+    455,
+    96,
+    1031
+   ],
+   "fixed": {
+    "triples": 153,
+    "htries": 3,
+    "htests": 1,
+    "hops": 982,
+    "left_trials": 11,
+    "middle_ops": 2168,
+    "reuse": 9,
+    "groups": 6,
+    "splits": 10,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3057,
+    "hits": [
+     [
+      455,
+      96,
+      1031
+     ]
+    ]
+   }
+  },
+  {
+   "id": 568,
+   "seed": 881689,
+   "sha256": "88663c3e5a7282a29eecac11baf9b2dbd3807bf6979c9893a5afcc87df99b33d",
+   "n": 2811,
+   "crc": "560d1322",
+   "g": 384,
+   "s": 128,
+   "ph": 101,
+   "blocks": [
+    [
+     2,
+     0,
+     198,
+     7720
+    ],
+    [
+     1,
+     7720,
+     7723,
+     7754
+    ],
+    [
+     2,
+     7754,
+     7981,
+     16364
+    ]
+   ],
+   "true": [
+    [
+     613,
+     256,
+     997
+    ]
+   ],
+   "nn": 240,
+   "actual": [
+    613,
+    256,
+    997
+   ],
+   "fixed": {
+    "triples": 240,
+    "htries": 6,
+    "htests": 1,
+    "hops": 1451,
+    "left_trials": 12,
+    "middle_ops": 1422,
+    "reuse": 9,
+    "groups": 7,
+    "splits": 11,
+    "right_trials": 2,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 25,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3193,
+    "hits": [
+     [
+      613,
+      256,
+      997
+     ]
+    ]
+   }
+  },
+  {
+   "id": 569,
+   "seed": 881690,
+   "sha256": "eb4dac0814a333a9061b5727a6afa60824f88b2d6e28ce911b0093efe17d67e5",
+   "n": 2441,
+   "crc": "85ad8bd2",
+   "g": 256,
+   "s": 128,
+   "ph": 82,
+   "blocks": [
+    [
+     2,
+     0,
+     211,
+     5650
+    ],
+    [
+     1,
+     5650,
+     5653,
+     5684
+    ],
+    [
+     2,
+     5684,
+     5920,
+     14283
+    ]
+   ],
+   "true": [
+    [
+     82,
+     128,
+     722
+    ]
+   ],
+   "nn": 91,
+   "actual": [
+    82,
+    128,
+    722
+   ],
+   "fixed": {
+    "triples": 91,
+    "htries": 3,
+    "htests": 1,
+    "hops": 1459,
+    "left_trials": 1,
+    "middle_ops": 810,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3231,
+    "hits": [
+     [
+      82,
+      128,
+      722
+     ]
+    ]
+   }
+  },
+  {
+   "id": 570,
+   "seed": 881691,
+   "sha256": "2bc4cc835d3895e5b0819fd2ae02912bbf9568ad6858d08b38ea4e458f5f6044",
+   "n": 3245,
+   "crc": "f07882cf",
+   "g": 500,
+   "s": 250,
+   "ph": 198,
+   "blocks": [
+    [
+     2,
+     0,
+     221,
+     9544
+    ],
+    [
+     1,
+     9544,
+     9547,
+     9578
+    ],
+    [
+     2,
+     9578,
+     9838,
+     19208
+    ]
+   ],
+   "true": [
+    [
+     448,
+     250,
+     1198
+    ]
+   ],
+   "nn": 36,
+   "actual": [
+    448,
+    250,
+    1198
+   ],
+   "fixed": {
+    "triples": 36,
+    "htries": 2,
+    "htests": 1,
+    "hops": 1458,
+    "left_trials": 5,
+    "middle_ops": 2112,
+    "reuse": 3,
+    "groups": 4,
+    "splits": 4,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3154,
+    "hits": [
+     [
+      448,
+      250,
+      1198
+     ]
+    ]
+   }
+  },
+  {
+   "id": 571,
+   "seed": 881692,
+   "sha256": "46791681654ad02dc54dd55d033c3d8a9974a330ad9be58932aece070a54f4e9",
+   "n": 2195,
+   "crc": "cf644270",
+   "g": 500,
+   "s": 250,
+   "ph": 54,
+   "blocks": [
+    [
+     2,
+     0,
+     179,
+     6142
+    ],
+    [
+     1,
+     6142,
+     6145,
+     6176
+    ],
+    [
+     2,
+     6176,
+     6434,
+     11959
+    ]
+   ],
+   "true": [
+    [
+     554,
+     250,
+     804
+    ]
+   ],
+   "nn": 15,
+   "actual": [
+    554,
+    250,
+    804
+   ],
+   "fixed": {
+    "triples": 15,
+    "htries": 2,
+    "htests": 1,
+    "hops": 871,
+    "left_trials": 3,
+    "middle_ops": 731,
+    "reuse": 0,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.2705,
+    "hits": [
+     [
+      554,
+      250,
+      804
+     ]
+    ]
+   }
+  },
+  {
+   "id": 572,
+   "seed": 881693,
+   "sha256": "3fccac774a72cfe2ef8cbeec670da7a5a8901db5595a9740c73b619be9d81316",
+   "n": 2837,
+   "crc": "93944125",
+   "g": 2048,
+   "s": 512,
+   "ph": 285,
+   "blocks": [
+    [
+     2,
+     0,
+     191,
+     6162
+    ],
+    [
+     1,
+     6162,
+     6165,
+     6196
+    ],
+    [
+     2,
+     6196,
+     6383,
+     12836
+    ]
+   ],
+   "true": [
+    [
+     285,
+     1536,
+     797
+    ]
+   ],
+   "nn": 9,
+   "actual": [
+    285,
+    1536,
+    797
+   ],
+   "fixed": {
+    "triples": 9,
+    "htries": 1,
+    "htests": 1,
+    "hops": 853,
+    "left_trials": 3,
+    "middle_ops": 708,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.287,
+    "hits": [
+     [
+      285,
+      1536,
+      797
+     ]
+    ]
+   }
+  },
+  {
+   "id": 573,
+   "seed": 881694,
+   "sha256": "7c89d43e108956667135510a6417c4afa64a4f179f1f283fd095f9af28c2814c",
+   "n": 2300,
+   "crc": "4dcf0753",
+   "g": 2048,
+   "s": 512,
+   "ph": 71,
+   "blocks": [
+    [
+     2,
+     0,
+     244,
+     4625
+    ],
+    [
+     1,
+     4625,
+     4628,
+     4659
+    ],
+    [
+     2,
+     4659,
+     4938,
+     14821
+    ]
+   ],
+   "true": [
+    [
+     71,
+     1024,
+     583
+    ]
+   ],
+   "nn": 18,
+   "actual": [
+    71,
+    1024,
+    583
+   ],
+   "fixed": {
+    "triples": 18,
+    "htries": 2,
+    "htests": 1,
+    "hops": 1514,
+    "left_trials": 9,
+    "middle_ops": 7149,
+    "reuse": 7,
+    "groups": 2,
+    "splits": 3,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3331,
+    "hits": [
+     [
+      71,
+      1024,
+      583
+     ]
+    ]
+   }
+  },
+  {
+   "id": 574,
+   "seed": 881695,
+   "sha256": "14d73d868ab60e52a9f93f2dace9571a0151aabb51cfc39204f0d18cbee3f602",
+   "n": 2286,
+   "crc": "01da1b4f",
+   "g": 256,
+   "s": 64,
+   "ph": 52,
+   "blocks": [
+    [
+     2,
+     0,
+     168,
+     3237
+    ],
+    [
+     1,
+     3237,
+     3240,
+     3271
+    ],
+    [
+     2,
+     3271,
+     3490,
+     11867
+    ]
+   ],
+   "true": [
+    [
+     244,
+     128,
+     436
+    ]
+   ],
+   "nn": 759,
+   "actual": [
+    244,
+    128,
+    436
+   ],
+   "fixed": {
+    "triples": 759,
+    "htries": 5,
+    "htests": 1,
+    "hops": 1404,
+    "left_trials": 12,
+    "middle_ops": 866,
+    "reuse": 8,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.2969,
+    "hits": [
+     [
+      244,
+      128,
+      436
+     ]
+    ]
+   }
+  },
+  {
+   "id": 575,
+   "seed": 881696,
+   "sha256": "1c81d63fd2b476eb3a1f0e871a6d11009a6a7197cef3430d775aee9fd3f8f1d0",
+   "n": 2535,
+   "crc": "2c778351",
+   "g": 256,
+   "s": 64,
+   "ph": 58,
+   "blocks": [
+    [
+     2,
+     0,
+     213,
+     9096
+    ],
+    [
+     1,
+     9096,
+     9099,
+     9130
+    ],
+    [
+     2,
+     9130,
+     9367,
+     14119
+    ]
+   ],
+   "true": [],
+   "nn": 1053,
+   "actual": [
+    186,
+    192,
+    1146
+   ],
+   "fixed": {
+    "triples": 1053,
+    "htries": 15,
+    "htests": 1,
+    "hops": 808,
+    "left_trials": 18,
+    "middle_ops": 2273,
+    "reuse": 12,
+    "groups": 9,
+    "splits": 13,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.4258,
+    "hits": []
+   }
+  },
+  {
+   "id": 576,
+   "seed": 881697,
+   "sha256": "674c925d92d85ded2cfe85f1efb95cf082ab4c4cefc6396fe9404663b715e523",
+   "n": 2249,
+   "crc": "e818de2f",
+   "g": 268,
+   "s": 67,
+   "ph": 47,
+   "blocks": [
+    [
+     2,
+     0,
+     186,
+     7304
+    ],
+    [
+     1,
+     7304,
+     7307,
+     7338
+    ],
+    [
+     2,
+     7338,
+     7549,
+     12068
+    ]
+   ],
+   "true": [
+    [
+     382,
+     134,
+     918
+    ]
+   ],
+   "nn": 693,
+   "actual": [
+    382,
+    134,
+    918
+   ],
+   "fixed": {
+    "triples": 693,
+    "htries": 15,
+    "htests": 1,
+    "hops": 742,
+    "left_trials": 45,
+    "middle_ops": 6315,
+    "reuse": 39,
+    "groups": 14,
+    "splits": 23,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3763,
+    "hits": [
+     [
+      382,
+      134,
+      918
+     ]
+    ]
+   }
+  },
+  {
+   "id": 577,
+   "seed": 881698,
+   "sha256": "09ac48fe1d9036b8ea3c9510eaf807921e9cac795229477e71c4662f725253f3",
+   "n": 2548,
+   "crc": "5b9cfd62",
+   "g": 268,
+   "s": 67,
+   "ph": 45,
+   "blocks": [
+    [
+     2,
+     0,
+     201,
+     7083
+    ],
+    [
+     1,
+     7083,
+     7086,
+     7117
+    ],
+    [
+     2,
+     7117,
+     7335,
+     14584
+    ]
+   ],
+   "true": [
+    [
+     45,
+     201,
+     916
+    ]
+   ],
+   "nn": 1053,
+   "actual": [
+    45,
+    201,
+    916
+   ],
+   "fixed": {
+    "triples": 1053,
+    "htries": 12,
+    "htests": 1,
+    "hops": 1184,
+    "left_trials": 48,
+    "middle_ops": 3633,
+    "reuse": 43,
+    "groups": 21,
+    "splits": 39,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.4132,
+    "hits": [
+     [
+      45,
+      201,
+      916
+     ]
+    ]
+   }
+  },
+  {
+   "id": 578,
+   "seed": 881699,
+   "sha256": "24ebcace6e68de2c292c6ed36533749de90996cc41b57ab87ee296e6bba73c87",
+   "n": 2454,
+   "crc": "3d4b4a1a",
+   "g": 166,
+   "s": 83,
+   "ph": 23,
+   "blocks": [
+    [
+     2,
+     0,
+     215,
+     4582
+    ],
+    [
+     1,
+     4582,
+     4585,
+     4616
+    ],
+    [
+     2,
+     4616,
+     4889,
+     15072
+    ]
+   ],
+   "true": [
+    [
+     189,
+     83,
+     604
+    ]
+   ],
+   "nn": 253,
+   "actual": [
+    189,
+    83,
+    604
+   ],
+   "fixed": {
+    "triples": 253,
+    "htries": 4,
+    "htests": 1,
+    "hops": 1584,
+    "left_trials": 2,
+    "middle_ops": 586,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3568,
+    "hits": [
+     [
+      189,
+      83,
+      604
+     ]
+    ]
+   }
+  },
+  {
+   "id": 579,
+   "seed": 881700,
+   "sha256": "4d9b9b1249603afd6bc32a27c815e3e8ee494a39c015bd75ca7fe3e00089207e",
+   "n": 1715,
+   "crc": "bc9eb7c5",
+   "g": 415,
+   "s": 83,
+   "ph": 47,
+   "blocks": [
+    [
+     2,
+     0,
+     166,
+     3654
+    ],
+    [
+     1,
+     3654,
+     3657,
+     3688
+    ],
+    [
+     2,
+     3688,
+     3916,
+     9520
+    ]
+   ],
+   "true": [
+    [
+     213,
+     166,
+     462
+    ]
+   ],
+   "nn": 364,
+   "actual": [
+    213,
+    166,
+    462
+   ],
+   "fixed": {
+    "triples": 364,
+    "htries": 16,
+    "htests": 1,
+    "hops": 931,
+    "left_trials": 28,
+    "middle_ops": 4590,
+    "reuse": 18,
+    "groups": 13,
+    "splits": 14,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 5,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3645,
+    "hits": [
+     [
+      213,
+      166,
+      462
+     ]
+    ]
+   }
+  },
+  {
+   "id": 580,
+   "seed": 881701,
+   "sha256": "fdc23832b92b70a5116ac941565d1bc48fa8a08d5662848dd3a45a449ab4bff1",
+   "n": 2040,
+   "crc": "6da95a30",
+   "g": 288,
+   "s": 96,
+   "ph": 12,
+   "blocks": [
+    [
+     2,
+     0,
+     233,
+     6728
+    ],
+    [
+     1,
+     6728,
+     6731,
+     6762
+    ],
+    [
+     2,
+     6762,
+     7014,
+     11998
+    ]
+   ],
+   "true": [
+    [
+     396,
+     96,
+     876
+    ]
+   ],
+   "nn": 240,
+   "actual": [
+    396,
+    96,
+    876
+   ],
+   "fixed": {
+    "triples": 240,
+    "htries": 6,
+    "htests": 2,
+    "hops": 815,
+    "left_trials": 18,
+    "middle_ops": 2178,
+    "reuse": 16,
+    "groups": 9,
+    "splits": 11,
+    "right_trials": 2,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 74,
+    "zlib": 2,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.4292,
+    "hits": [
+     [
+      396,
+      96,
+      876
+     ]
+    ]
+   }
+  },
+  {
+   "id": 581,
+   "seed": 881702,
+   "sha256": "2e1bef2c94c9c3b3437fed7ff97a4b1bb14516a580cbb59cad85f3c68aed9f79",
+   "n": 2653,
+   "crc": "ea328a9e",
+   "g": 192,
+   "s": 96,
+   "ph": 42,
+   "blocks": [
+    [
+     2,
+     0,
+     216,
+     7000
+    ],
+    [
+     1,
+     7000,
+     7003,
+     7034
+    ],
+    [
+     2,
+     7034,
+     7287,
+     16186
+    ]
+   ],
+   "true": [
+    [
+     330,
+     96,
+     906
+    ]
+   ],
+   "nn": 210,
+   "actual": [
+    330,
+    96,
+    906
+   ],
+   "fixed": {
+    "triples": 210,
+    "htries": 3,
+    "htests": 1,
+    "hops": 1391,
+    "left_trials": 4,
+    "middle_ops": 1133,
+    "reuse": 3,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3067,
+    "hits": [
+     [
+      330,
+      96,
+      906
+     ]
+    ]
+   }
+  },
+  {
+   "id": 582,
+   "seed": 881703,
+   "sha256": "7d06900fa77283494c4189e55c2dccea8cbec84a7c20b8caa106549f44a48cd5",
+   "n": 2197,
+   "crc": "1ca313b9",
+   "g": 640,
+   "s": 128,
+   "ph": 123,
+   "blocks": [
+    [
+     2,
+     0,
+     186,
+     4016
+    ],
+    [
+     1,
+     4016,
+     4019,
+     4050
+    ],
+    [
+     2,
+     4050,
+     4239,
+     10243
+    ]
+   ],
+   "true": [
+    [
+     251,
+     512,
+     507
+    ]
+   ],
+   "nn": 180,
+   "actual": [
+    251,
+    512,
+    507
+   ],
+   "fixed": {
+    "triples": 180,
+    "htries": 12,
+    "htests": 1,
+    "hops": 1067,
+    "left_trials": 28,
+    "middle_ops": 7380,
+    "reuse": 25,
+    "groups": 17,
+    "splits": 25,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3952,
+    "hits": [
+     [
+      251,
+      512,
+      507
+     ]
+    ]
+   }
+  },
+  {
+   "id": 583,
+   "seed": 881704,
+   "sha256": "a20815f93e857871d22baf71c3ca64c2d7a47a9d0b8087905e12fa2c182915de",
+   "n": 2134,
+   "crc": "a1a62545",
+   "g": 640,
+   "s": 128,
+   "ph": 119,
+   "blocks": [
+    [
+     2,
+     0,
+     211,
+     7931
+    ],
+    [
+     1,
+     7931,
+     7934,
+     7965
+    ],
+    [
+     2,
+     7965,
+     8122,
+     11610
+    ]
+   ],
+   "true": [
+    [
+     375,
+     384,
+     1015
+    ]
+   ],
+   "nn": 220,
+   "actual": [
+    375,
+    384,
+    1015
+   ],
+   "fixed": {
+    "triples": 220,
+    "htries": 11,
+    "htests": 3,
+    "hops": 792,
+    "left_trials": 40,
+    "middle_ops": 3192,
+    "reuse": 30,
+    "groups": 17,
+    "splits": 28,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 3,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.4208,
+    "hits": [
+     [
+      375,
+      384,
+      1015
+     ]
+    ]
+   }
+  },
+  {
+   "id": 584,
+   "seed": 881705,
+   "sha256": "59a893970e2b268a0c498dc49d30bf5b9b1f6b4945b9be421174ee7ba2ee6b1d",
+   "n": 3138,
+   "crc": "a3a15276",
+   "g": 1000,
+   "s": 250,
+   "ph": 100,
+   "blocks": [
+    [
+     2,
+     0,
+     184,
+     8599
+    ],
+    [
+     1,
+     8599,
+     8602,
+     8633
+    ],
+    [
+     2,
+     8633,
+     8810,
+     14423
+    ]
+   ],
+   "true": [
+    [
+     350,
+     500,
+     1100
+    ]
+   ],
+   "nn": 63,
+   "actual": [
+    350,
+    500,
+    1100
+   ],
+   "fixed": {
+    "triples": 63,
+    "htries": 2,
+    "htests": 1,
+    "hops": 733,
+    "left_trials": 6,
+    "middle_ops": 1174,
+    "reuse": 2,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3281,
+    "hits": [
+     [
+      350,
+      500,
+      1100
+     ]
+    ]
+   }
+  },
+  {
+   "id": 585,
+   "seed": 881706,
+   "sha256": "ef1ea9e331cb10267ac074dbf6009f8591114ec58ab0f9b8835554d2ceac91fe",
+   "n": 2582,
+   "crc": "65af5e7a",
+   "g": 500,
+   "s": 250,
+   "ph": 176,
+   "blocks": [
+    [
+     2,
+     0,
+     174,
+     5371
+    ],
+    [
+     1,
+     5371,
+     5374,
+     5405
+    ],
+    [
+     2,
+     5405,
+     5589,
+     12759
+    ]
+   ],
+   "true": [
+    [
+     426,
+     250,
+     676
+    ]
+   ],
+   "nn": 15,
+   "actual": [
+    426,
+    250,
+    676
+   ],
+   "fixed": {
+    "triples": 15,
+    "htries": 2,
+    "htests": 1,
+    "hops": 1299,
+    "left_trials": 3,
+    "middle_ops": 1472,
+    "reuse": 0,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3938,
+    "hits": [
+     [
+      426,
+      250,
+      676
+     ]
+    ]
+   }
+  },
+  {
+   "id": 587,
+   "seed": 881708,
+   "sha256": "154a0f35e1a3102f0dbf009074013d5d6cd7c45bd47afb90322e7fb93d591c03",
+   "n": 2713,
+   "crc": "6a53d4df",
+   "g": 1024,
+   "s": 512,
+   "ph": 474,
+   "blocks": [
+    [
+     2,
+     0,
+     242,
+     7629
+    ],
+    [
+     1,
+     7629,
+     7632,
+     7663
+    ],
+    [
+     2,
+     7663,
+     7897,
+     15903
+    ]
+   ],
+   "true": [
+    [
+     474,
+     512,
+     986
+    ]
+   ],
+   "nn": 3,
+   "actual": [
+    474,
+    512,
+    986
+   ],
+   "fixed": {
+    "triples": 3,
+    "htries": 1,
+    "htests": 1,
+    "hops": 1424,
+    "left_trials": 2,
+    "middle_ops": 1758,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3107,
+    "hits": [
+     [
+      474,
+      512,
+      986
+     ]
+    ]
+   }
+  },
+  {
+   "id": 588,
+   "seed": 881709,
+   "sha256": "f9c3fcb7f14e67adbd39efc311ff117d083ee42eab699eb049f144a233d5c530",
+   "n": 1943,
+   "crc": "e15f5766",
+   "g": 320,
+   "s": 64,
+   "ph": 3,
+   "blocks": [
+    [
+     2,
+     0,
+     179,
+     4596
+    ],
+    [
+     1,
+     4596,
+     4599,
+     4630
+    ],
+    [
+     2,
+     4630,
+     4858,
+     9829
+    ]
+   ],
+   "true": [
+    [
+     515,
+     192,
+     579
+    ]
+   ],
+   "nn": 760,
+   "actual": [
+    515,
+    192,
+    579
+   ],
+   "fixed": {
+    "triples": 760,
+    "htries": 15,
+    "htests": 1,
+    "hops": 819,
+    "left_trials": 44,
+    "middle_ops": 5880,
+    "reuse": 40,
+    "groups": 14,
+    "splits": 22,
+    "right_trials": 4,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 61,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3355,
+    "hits": [
+     [
+      515,
+      192,
+      579
+     ]
+    ]
+   }
+  },
+  {
+   "id": 589,
+   "seed": 881710,
+   "sha256": "f7eeadf87abb128345ca39fb65ef2bc3b8c76d1fe58eebba797ffc6689ca4609",
+   "n": 3120,
+   "crc": "29dd70dc",
+   "g": 320,
+   "s": 64,
+   "ph": 51,
+   "blocks": [
+    [
+     2,
+     0,
+     252,
+     9403
+    ],
+    [
+     1,
+     9403,
+     9406,
+     9437
+    ],
+    [
+     2,
+     9437,
+     9627,
+     17858
+    ]
+   ],
+   "true": [
+    [
+     115,
+     256,
+     1203
+    ]
+   ],
+   "nn": 2380,
+   "actual": [
+    115,
+    256,
+    1203
+   ],
+   "fixed": {
+    "triples": 2380,
+    "htries": 20,
+    "htests": 1,
+    "hops": 1531,
+    "left_trials": 88,
+    "middle_ops": 6568,
+    "reuse": 76,
+    "groups": 18,
+    "splits": 73,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.4558,
+    "hits": [
+     [
+      115,
+      256,
+      1203
+     ]
+    ]
+   }
+  },
+  {
+   "id": 590,
+   "seed": 881711,
+   "sha256": "e7122c037b0837e769b22421729e061ebeedc97196115ec38fa66f4f0d0e541c",
+   "n": 2641,
+   "crc": "b652f741",
+   "g": 134,
+   "s": 67,
+   "ph": 7,
+   "blocks": [
+    [
+     2,
+     0,
+     178,
+     5831
+    ],
+    [
+     1,
+     5831,
+     5834,
+     5865
+    ],
+    [
+     2,
+     5865,
+     6076,
+     11142
+    ]
+   ],
+   "true": [
+    [
+     409,
+     67,
+     744
+    ]
+   ],
+   "nn": 210,
+   "actual": [
+    409,
+    67,
+    744
+   ],
+   "fixed": {
+    "triples": 210,
+    "htries": 5,
+    "htests": 1,
+    "hops": 920,
+    "left_trials": 6,
+    "middle_ops": 636,
+    "reuse": 4,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.2989,
+    "hits": [
+     [
+      409,
+      67,
+      744
+     ]
+    ]
+   }
+  },
+  {
+   "id": 591,
+   "seed": 881712,
+   "sha256": "6f3fcd484ec5c2dd665d60ef34e41e0767072ef7cdafd98f1ef7edd4e4ff52fa",
+   "n": 2469,
+   "crc": "191ab205",
+   "g": 134,
+   "s": 67,
+   "ph": 24,
+   "blocks": [
+    [
+     2,
+     0,
+     180,
+     4977
+    ],
+    [
+     1,
+     4977,
+     4980,
+     5011
+    ],
+    [
+     2,
+     5011,
+     5241,
+     12926
+    ]
+   ],
+   "true": [
+    [
+     225,
+     67,
+     627
+    ]
+   ],
+   "nn": 276,
+   "actual": [
+    225,
+    67,
+    627
+   ],
+   "fixed": {
+    "triples": 276,
+    "htries": 5,
+    "htests": 1,
+    "hops": 1323,
+    "left_trials": 10,
+    "middle_ops": 1588,
+    "reuse": 7,
+    "groups": 5,
+    "splits": 7,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3263,
+    "hits": [
+     [
+      225,
+      67,
+      627
+     ]
+    ]
+   }
+  },
+  {
+   "id": 592,
+   "seed": 881713,
+   "sha256": "48a64969bb160a56197f549023e526e284a4ffce01114388578aa1eddc85823f",
+   "n": 3193,
+   "crc": "32fe7b2c",
+   "g": 415,
+   "s": 83,
+   "ph": 81,
+   "blocks": [
+    [
+     2,
+     0,
+     236,
+     8406
+    ],
+    [
+     1,
+     8406,
+     8409,
+     8440
+    ],
+    [
+     2,
+     8440,
+     8624,
+     15445
+    ]
+   ],
+   "true": [
+    [
+     247,
+     166,
+     1077
+    ]
+   ],
+   "nn": 1012,
+   "actual": [
+    247,
+    166,
+    1077
+   ],
+   "fixed": {
+    "triples": 1012,
+    "htries": 16,
+    "htests": 2,
+    "hops": 999,
+    "left_trials": 56,
+    "middle_ops": 4097,
+    "reuse": 53,
+    "groups": 19,
+    "splits": 36,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 2,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.4164,
+    "hits": [
+     [
+      247,
+      166,
+      1077
+     ]
+    ]
+   }
+  },
+  {
+   "id": 593,
+   "seed": 881714,
+   "sha256": "4590ba6492171a054444daadfe52659c759d1e703ecbaa8ec4090737a58a6411",
+   "n": 3274,
+   "crc": "f9f03aec",
+   "g": 166,
+   "s": 83,
+   "ph": 46,
+   "blocks": [
+    [
+     2,
+     0,
+     263,
+     10098
+    ],
+    [
+     1,
+     10098,
+     10101,
+     10132
+    ],
+    [
+     2,
+     10132,
+     10362,
+     19891
+    ]
+   ],
+   "true": [
+    [
+     793,
+     83,
+     1291
+    ]
+   ],
+   "nn": 435,
+   "actual": [
+    793,
+    83,
+    1291
+   ],
+   "fixed": {
+    "triples": 435,
+    "htries": 4,
+    "htests": 1,
+    "hops": 1594,
+    "left_trials": 10,
+    "middle_ops": 2029,
+    "reuse": 8,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3522,
+    "hits": [
+     [
+      793,
+      83,
+      1291
+     ]
+    ]
+   }
+  },
+  {
+   "id": 594,
+   "seed": 881715,
+   "sha256": "0e292c167dd04f7151426463231d14150bbef6964b111ccf1156f4d5104a8fc2",
+   "n": 2151,
+   "crc": "deb842d6",
+   "g": 288,
+   "s": 96,
+   "ph": 43,
+   "blocks": [
+    [
+     2,
+     0,
+     180,
+     3378
+    ],
+    [
+     1,
+     3378,
+     3381,
+     3412
+    ],
+    [
+     2,
+     3412,
+     3664,
+     12354
+    ]
+   ],
+   "true": [
+    [
+     235,
+     192,
+     427
+    ]
+   ],
+   "nn": 240,
+   "actual": [
+    235,
+    192,
+    427
+   ],
+   "fixed": {
+    "triples": 240,
+    "htries": 6,
+    "htests": 1,
+    "hops": 1357,
+    "left_trials": 12,
+    "middle_ops": 2834,
+    "reuse": 10,
+    "groups": 5,
+    "splits": 8,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "first_fixed_pivot",
+    "ms": 0.3293,
+    "hits": [
+     [
+      235,
+      192,
+      427
+     ]
+    ]
+   }
+  }
+ ]
+}

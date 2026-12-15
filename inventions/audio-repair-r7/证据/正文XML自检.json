@@ -1,0 +1,24 @@
+{
+ "100001": {
+  "valid": true,
+  "log": [],
+  "xml_sha256": "6ad0e761a6fc194d15df82b1b6c93f1cb6d3892e79c29e530d831f42797e3618"
+ },
+ "100002": {
+  "valid": true,
+  "log": [],
+  "xml_sha256": "f3d3c280f5225297888862463d845dd2800becc3088c91b4f7899df2813ce612"
+ },
+ "100003": {
+  "valid": true,
+  "log": [
+   "DTD_CONTENT_NOT_DETERMINIST"
+  ],
+  "xml_sha256": "5c534f4233f7a567d53fec8b264cd346cb70bccb0304109b321f9320b407d901"
+ },
+ "100004": {
+  "valid": true,
+  "log": [],
+  "xml_sha256": "2dcc913a5333914b3ef2de19ebc616dc69d847eb75f7498cdae4ca01f55a8541"
+ }
+}

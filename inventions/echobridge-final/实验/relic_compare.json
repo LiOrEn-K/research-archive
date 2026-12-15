@@ -1,0 +1,854 @@
+{
+ "exact": {
+  "constant": {
+   "unique": 1,
+   "alias": 0,
+   "nonliteral": 33026
+  },
+  "naive": {
+   "unique": 32768,
+   "alias": 128,
+   "nonliteral": 32898
+  },
+  "skip": {
+   "unique": 32768,
+   "alias": 0,
+   "nonliteral": 33026
+  },
+  "xor": {
+   "unique": 32768,
+   "alias": 0,
+   "nonliteral": 33026
+  }
+ },
+ "relic": [
+  {
+   "mode": 3,
+   "seconds": 7.657921600039117,
+   "checked": true,
+   "valid": [
+    {
+     "sha": "c942751ba1f0ce458381d385917a1c0bee8b2ab0f507ec4e7c915f17c3b3f29d",
+     "runs": [
+      [
+       132464640,
+       132775936
+      ],
+      [
+       126607360,
+       126910464
+      ],
+      [
+       131133440,
+       131428352
+      ],
+      [
+       24064000,
+       24358912
+      ],
+      [
+       84242432,
+       84533248
+      ],
+      [
+       66379776,
+       66670592
+      ],
+      [
+       18190336,
+       18467923
+      ]
+     ]
+    }
+   ],
+   "metrics": {
+    "start": 132464640,
+    "compressed": 2063361,
+    "groups": 40,
+    "finals": 1,
+    "nodes": 10,
+    "edges": 319,
+    "paths": 34,
+    "wrong_length": 3,
+    "wrong_output": 0,
+    "checks": 1,
+    "valid": 1,
+    "joins": 958,
+    "half": 36456,
+    "full_pairs": 62208000,
+    "chains": 2,
+    "certified": 958,
+    "audit_ok": 958,
+    "patches": 671,
+    "probes": 150,
+    "classes": 764,
+    "windows": 915,
+    "part_calls": 243,
+    "compressed_only": 4332778,
+    "output_only": 958,
+    "dual": 958,
+    "part_bytes": 81630690
+   },
+   "round": 1
+  },
+  {
+   "mode": 4,
+   "seconds": 7.221114700078033,
+   "checked": true,
+   "valid": [
+    {
+     "sha": "c942751ba1f0ce458381d385917a1c0bee8b2ab0f507ec4e7c915f17c3b3f29d",
+     "runs": [
+      [
+       132464640,
+       132775936
+      ],
+      [
+       126607360,
+       126910464
+      ],
+      [
+       131133440,
+       131428352
+      ],
+      [
+       24064000,
+       24358912
+      ],
+      [
+       84242432,
+       84533248
+      ],
+      [
+       66379776,
+       66670592
+      ],
+      [
+       18190336,
+       18467923
+      ]
+     ]
+    }
+   ],
+   "metrics": {
+    "start": 132464640,
+    "compressed": 2063361,
+    "groups": 40,
+    "finals": 1,
+    "nodes": 10,
+    "edges": 319,
+    "paths": 34,
+    "wrong_length": 3,
+    "wrong_output": 0,
+    "checks": 1,
+    "valid": 1,
+    "joins": 958,
+    "half": 36456,
+    "full_pairs": 62208000,
+    "chains": 2,
+    "certified": 958,
+    "audit_ok": 958,
+    "patches": 671,
+    "probes": 150,
+    "classes": 764,
+    "windows": 915,
+    "part_calls": 243,
+    "compressed_only": 4332778,
+    "output_only": 958,
+    "dual": 958,
+    "part_bytes": 81630690
+   },
+   "round": 1
+  },
+  {
+   "mode": 4,
+   "seconds": 0.5279796000104398,
+   "checked": false,
+   "valid": [
+    {
+     "sha": "c942751ba1f0ce458381d385917a1c0bee8b2ab0f507ec4e7c915f17c3b3f29d",
+     "runs": [
+      [
+       132464640,
+       132775936
+      ],
+      [
+       126607360,
+       126910464
+      ],
+      [
+       131133440,
+       131428352
+      ],
+      [
+       24064000,
+       24358912
+      ],
+      [
+       84242432,
+       84533248
+      ],
+      [
+       66379776,
+       66670592
+      ],
+      [
+       18190336,
+       18467923
+      ]
+     ]
+    }
+   ],
+   "metrics": {
+    "start": 132464640,
+    "compressed": 2063361,
+    "groups": 40,
+    "finals": 1,
+    "nodes": 10,
+    "edges": 319,
+    "paths": 34,
+    "wrong_length": 3,
+    "wrong_output": 0,
+    "checks": 1,
+    "valid": 1,
+    "joins": 958,
+    "half": 36456,
+    "full_pairs": 62208000,
+    "chains": 2,
+    "certified": 958,
+    "audit_ok": 0,
+    "patches": 671,
+    "probes": 150,
+    "classes": 764,
+    "windows": 915,
+    "part_calls": 243,
+    "compressed_only": 4332778,
+    "output_only": 958,
+    "dual": 958,
+    "part_bytes": 81630690
+   },
+   "round": 2
+  },
+  {
+   "mode": 3,
+   "seconds": 0.5334127000533044,
+   "checked": false,
+   "valid": [
+    {
+     "sha": "c942751ba1f0ce458381d385917a1c0bee8b2ab0f507ec4e7c915f17c3b3f29d",
+     "runs": [
+      [
+       132464640,
+       132775936
+      ],
+      [
+       126607360,
+       126910464
+      ],
+      [
+       131133440,
+       131428352
+      ],
+      [
+       24064000,
+       24358912
+      ],
+      [
+       84242432,
+       84533248
+      ],
+      [
+       66379776,
+       66670592
+      ],
+      [
+       18190336,
+       18467923
+      ]
+     ]
+    }
+   ],
+   "metrics": {
+    "start": 132464640,
+    "compressed": 2063361,
+    "groups": 40,
+    "finals": 1,
+    "nodes": 10,
+    "edges": 319,
+    "paths": 34,
+    "wrong_length": 3,
+    "wrong_output": 0,
+    "checks": 1,
+    "valid": 1,
+    "joins": 958,
+    "half": 36456,
+    "full_pairs": 62208000,
+    "chains": 2,
+    "certified": 958,
+    "audit_ok": 0,
+    "patches": 671,
+    "probes": 150,
+    "classes": 764,
+    "windows": 915,
+    "part_calls": 243,
+    "compressed_only": 4332778,
+    "output_only": 958,
+    "dual": 958,
+    "part_bytes": 81630690
+   },
+   "round": 2
+  },
+  {
+   "mode": 3,
+   "seconds": 0.5346843999577686,
+   "checked": false,
+   "valid": [
+    {
+     "sha": "c942751ba1f0ce458381d385917a1c0bee8b2ab0f507ec4e7c915f17c3b3f29d",
+     "runs": [
+      [
+       132464640,
+       132775936
+      ],
+      [
+       126607360,
+       126910464
+      ],
+      [
+       131133440,
+       131428352
+      ],
+      [
+       24064000,
+       24358912
+      ],
+      [
+       84242432,
+       84533248
+      ],
+      [
+       66379776,
+       66670592
+      ],
+      [
+       18190336,
+       18467923
+      ]
+     ]
+    }
+   ],
+   "metrics": {
+    "start": 132464640,
+    "compressed": 2063361,
+    "groups": 40,
+    "finals": 1,
+    "nodes": 10,
+    "edges": 319,
+    "paths": 34,
+    "wrong_length": 3,
+    "wrong_output": 0,
+    "checks": 1,
+    "valid": 1,
+    "joins": 958,
+    "half": 36456,
+    "full_pairs": 62208000,
+    "chains": 2,
+    "certified": 958,
+    "audit_ok": 0,
+    "patches": 671,
+    "probes": 150,
+    "classes": 764,
+    "windows": 915,
+    "part_calls": 243,
+    "compressed_only": 4332778,
+    "output_only": 958,
+    "dual": 958,
+    "part_bytes": 81630690
+   },
+   "round": 3
+  },
+  {
+   "mode": 4,
+   "seconds": 0.5293643000768498,
+   "checked": false,
+   "valid": [
+    {
+     "sha": "c942751ba1f0ce458381d385917a1c0bee8b2ab0f507ec4e7c915f17c3b3f29d",
+     "runs": [
+      [
+       132464640,
+       132775936
+      ],
+      [
+       126607360,
+       126910464
+      ],
+      [
+       131133440,
+       131428352
+      ],
+      [
+       24064000,
+       24358912
+      ],
+      [
+       84242432,
+       84533248
+      ],
+      [
+       66379776,
+       66670592
+      ],
+      [
+       18190336,
+       18467923
+      ]
+     ]
+    }
+   ],
+   "metrics": {
+    "start": 132464640,
+    "compressed": 2063361,
+    "groups": 40,
+    "finals": 1,
+    "nodes": 10,
+    "edges": 319,
+    "paths": 34,
+    "wrong_length": 3,
+    "wrong_output": 0,
+    "checks": 1,
+    "valid": 1,
+    "joins": 958,
+    "half": 36456,
+    "full_pairs": 62208000,
+    "chains": 2,
+    "certified": 958,
+    "audit_ok": 0,
+    "patches": 671,
+    "probes": 150,
+    "classes": 764,
+    "windows": 915,
+    "part_calls": 243,
+    "compressed_only": 4332778,
+    "output_only": 958,
+    "dual": 958,
+    "part_bytes": 81630690
+   },
+   "round": 3
+  },
+  {
+   "mode": 4,
+   "seconds": 0.5282384000020102,
+   "checked": false,
+   "valid": [
+    {
+     "sha": "c942751ba1f0ce458381d385917a1c0bee8b2ab0f507ec4e7c915f17c3b3f29d",
+     "runs": [
+      [
+       132464640,
+       132775936
+      ],
+      [
+       126607360,
+       126910464
+      ],
+      [
+       131133440,
+       131428352
+      ],
+      [
+       24064000,
+       24358912
+      ],
+      [
+       84242432,
+       84533248
+      ],
+      [
+       66379776,
+       66670592
+      ],
+      [
+       18190336,
+       18467923
+      ]
+     ]
+    }
+   ],
+   "metrics": {
+    "start": 132464640,
+    "compressed": 2063361,
+    "groups": 40,
+    "finals": 1,
+    "nodes": 10,
+    "edges": 319,
+    "paths": 34,
+    "wrong_length": 3,
+    "wrong_output": 0,
+    "checks": 1,
+    "valid": 1,
+    "joins": 958,
+    "half": 36456,
+    "full_pairs": 62208000,
+    "chains": 2,
+    "certified": 958,
+    "audit_ok": 0,
+    "patches": 671,
+    "probes": 150,
+    "classes": 764,
+    "windows": 915,
+    "part_calls": 243,
+    "compressed_only": 4332778,
+    "output_only": 958,
+    "dual": 958,
+    "part_bytes": 81630690
+   },
+   "round": 4
+  },
+  {
+   "mode": 3,
+   "seconds": 0.5344047000398859,
+   "checked": false,
+   "valid": [
+    {
+     "sha": "c942751ba1f0ce458381d385917a1c0bee8b2ab0f507ec4e7c915f17c3b3f29d",
+     "runs": [
+      [
+       132464640,
+       132775936
+      ],
+      [
+       126607360,
+       126910464
+      ],
+      [
+       131133440,
+       131428352
+      ],
+      [
+       24064000,
+       24358912
+      ],
+      [
+       84242432,
+       84533248
+      ],
+      [
+       66379776,
+       66670592
+      ],
+      [
+       18190336,
+       18467923
+      ]
+     ]
+    }
+   ],
+   "metrics": {
+    "start": 132464640,
+    "compressed": 2063361,
+    "groups": 40,
+    "finals": 1,
+    "nodes": 10,
+    "edges": 319,
+    "paths": 34,
+    "wrong_length": 3,
+    "wrong_output": 0,
+    "checks": 1,
+    "valid": 1,
+    "joins": 958,
+    "half": 36456,
+    "full_pairs": 62208000,
+    "chains": 2,
+    "certified": 958,
+    "audit_ok": 0,
+    "patches": 671,
+    "probes": 150,
+    "classes": 764,
+    "windows": 915,
+    "part_calls": 243,
+    "compressed_only": 4332778,
+    "output_only": 958,
+    "dual": 958,
+    "part_bytes": 81630690
+   },
+   "round": 4
+  },
+  {
+   "mode": 4,
+   "seconds": 0.5188903999514878,
+   "checked": false,
+   "valid": [
+    {
+     "sha": "c942751ba1f0ce458381d385917a1c0bee8b2ab0f507ec4e7c915f17c3b3f29d",
+     "runs": [
+      [
+       132464640,
+       132775936
+      ],
+      [
+       126607360,
+       126910464
+      ],
+      [
+       131133440,
+       131428352
+      ],
+      [
+       24064000,
+       24358912
+      ],
+      [
+       84242432,
+       84533248
+      ],
+      [
+       66379776,
+       66670592
+      ],
+      [
+       18190336,
+       18467923
+      ]
+     ]
+    }
+   ],
+   "metrics": {
+    "start": 132464640,
+    "compressed": 2063361,
+    "groups": 40,
+    "finals": 1,
+    "nodes": 10,
+    "edges": 319,
+    "paths": 34,
+    "wrong_length": 3,
+    "wrong_output": 0,
+    "checks": 1,
+    "valid": 1,
+    "joins": 958,
+    "half": 36456,
+    "full_pairs": 62208000,
+    "chains": 2,
+    "certified": 958,
+    "audit_ok": 0,
+    "patches": 671,
+    "probes": 150,
+    "classes": 764,
+    "windows": 915,
+    "part_calls": 243,
+    "compressed_only": 4332778,
+    "output_only": 958,
+    "dual": 958,
+    "part_bytes": 81630690
+   },
+   "round": 5
+  },
+  {
+   "mode": 3,
+   "seconds": 0.5340821000281721,
+   "checked": false,
+   "valid": [
+    {
+     "sha": "c942751ba1f0ce458381d385917a1c0bee8b2ab0f507ec4e7c915f17c3b3f29d",
+     "runs": [
+      [
+       132464640,
+       132775936
+      ],
+      [
+       126607360,
+       126910464
+      ],
+      [
+       131133440,
+       131428352
+      ],
+      [
+       24064000,
+       24358912
+      ],
+      [
+       84242432,
+       84533248
+      ],
+      [
+       66379776,
+       66670592
+      ],
+      [
+       18190336,
+       18467923
+      ]
+     ]
+    }
+   ],
+   "metrics": {
+    "start": 132464640,
+    "compressed": 2063361,
+    "groups": 40,
+    "finals": 1,
+    "nodes": 10,
+    "edges": 319,
+    "paths": 34,
+    "wrong_length": 3,
+    "wrong_output": 0,
+    "checks": 1,
+    "valid": 1,
+    "joins": 958,
+    "half": 36456,
+    "full_pairs": 62208000,
+    "chains": 2,
+    "certified": 958,
+    "audit_ok": 0,
+    "patches": 671,
+    "probes": 150,
+    "classes": 764,
+    "windows": 915,
+    "part_calls": 243,
+    "compressed_only": 4332778,
+    "output_only": 958,
+    "dual": 958,
+    "part_bytes": 81630690
+   },
+   "round": 5
+  },
+  {
+   "mode": 3,
+   "seconds": 0.5293161000590771,
+   "checked": false,
+   "valid": [
+    {
+     "sha": "c942751ba1f0ce458381d385917a1c0bee8b2ab0f507ec4e7c915f17c3b3f29d",
+     "runs": [
+      [
+       132464640,
+       132775936
+      ],
+      [
+       126607360,
+       126910464
+      ],
+      [
+       131133440,
+       131428352
+      ],
+      [
+       24064000,
+       24358912
+      ],
+      [
+       84242432,
+       84533248
+      ],
+      [
+       66379776,
+       66670592
+      ],
+      [
+       18190336,
+       18467923
+      ]
+     ]
+    }
+   ],
+   "metrics": {
+    "start": 132464640,
+    "compressed": 2063361,
+    "groups": 40,
+    "finals": 1,
+    "nodes": 10,
+    "edges": 319,
+    "paths": 34,
+    "wrong_length": 3,
+    "wrong_output": 0,
+    "checks": 1,
+    "valid": 1,
+    "joins": 958,
+    "half": 36456,
+    "full_pairs": 62208000,
+    "chains": 2,
+    "certified": 958,
+    "audit_ok": 0,
+    "patches": 671,
+    "probes": 150,
+    "classes": 764,
+    "windows": 915,
+    "part_calls": 243,
+    "compressed_only": 4332778,
+    "output_only": 958,
+    "dual": 958,
+    "part_bytes": 81630690
+   },
+   "round": 6
+  },
+  {
+   "mode": 4,
+   "seconds": 0.544192900066264,
+   "checked": false,
+   "valid": [
+    {
+     "sha": "c942751ba1f0ce458381d385917a1c0bee8b2ab0f507ec4e7c915f17c3b3f29d",
+     "runs": [
+      [
+       132464640,
+       132775936
+      ],
+      [
+       126607360,
+       126910464
+      ],
+      [
+       131133440,
+       131428352
+      ],
+      [
+       24064000,
+       24358912
+      ],
+      [
+       84242432,
+       84533248
+      ],
+      [
+       66379776,
+       66670592
+      ],
+      [
+       18190336,
+       18467923
+      ]
+     ]
+    }
+   ],
+   "metrics": {
+    "start": 132464640,
+    "compressed": 2063361,
+    "groups": 40,
+    "finals": 1,
+    "nodes": 10,
+    "edges": 319,
+    "paths": 34,
+    "wrong_length": 3,
+    "wrong_output": 0,
+    "checks": 1,
+    "valid": 1,
+    "joins": 958,
+    "half": 36456,
+    "full_pairs": 62208000,
+    "chains": 2,
+    "certified": 958,
+    "audit_ok": 0,
+    "patches": 671,
+    "probes": 150,
+    "classes": 764,
+    "windows": 915,
+    "part_calls": 243,
+    "compressed_only": 4332778,
+    "output_only": 958,
+    "dual": 958,
+    "part_bytes": 81630690
+   },
+   "round": 6
+  }
+ ]
+}

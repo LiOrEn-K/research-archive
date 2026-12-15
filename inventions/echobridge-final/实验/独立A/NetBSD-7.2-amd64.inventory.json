@@ -1,0 +1,567 @@
+{
+ "image": "NetBSD-7.2-amd64-install.img",
+ "image_sha256": "829a6777e62993f54a3de7c434470cc9319e09d85bc2ebdf3556943a9f0f32e2",
+ "size": 576716800,
+ "source": "https://ftp.fau.de/netbsd/images/7.2/NetBSD-7.2-amd64-install.img.gz",
+ "official": "https://archive.netbsd.org/pub/NetBSD-archive/NetBSD-7.2/images/NetBSD-7.2-amd64-install.img.gz",
+ "archive_sha512": "b4e8b3e956b574d66c547cf415f0c4b81db022d44620108d0d41b0eeb6581422ba8db56cfdbbd8638d5c88d2dcc48c5ca96a8172dac15e2f88484cb66cbfab88",
+ "archive_bytes": 385623592,
+ "archive_manifest": "https://archive.netbsd.org/pub/NetBSD-archive/NetBSD-7.2/images/SHA512",
+ "member_manifest": "https://archive.netbsd.org/pub/NetBSD-archive/NetBSD-7.2/amd64/binary/sets/SHA512",
+ "fs": "FFS1",
+ "partition": 1048576,
+ "fragment": 2048,
+ "entries": [
+  {
+   "logical_file": "/amd64/binary/sets/kern-XEN3_DOMU.tgz",
+   "name": "kern-XEN3_DOMU.tgz",
+   "sha256": "f8e1dfe15799fdc677497e55bc8beefd78fe1d8b908378b1ea2caa7507c3e26c",
+   "size": 2243370,
+   "sha512": "dc26fb9688e2d5033d205e27ddd90886fbfd7af494953e3c4fe2292d1e36e424079a59539464d18210677b0f8d5a2e9fbf9282d671123cd6b9b8c325007bcd7b",
+   "inode": 9531,
+   "runs": [
+    [
+     233209856,
+     196608
+    ],
+    [
+     233422848,
+     2046762
+    ]
+   ],
+   "gaps": [
+    16384
+   ],
+   "indirect": [
+    [
+     233406464,
+     16384
+    ]
+   ],
+   "format": "gzip",
+   "output_size": 7147520,
+   "output_sha256": "23da7b852997124d5d3e1b90dd4c08a39d6057e3242381f162f1d568db8a1adb",
+   "head": "1f8b0800000000000203ecdd0d7c14d5bdf8ffdd644316046741d0a0a851c22d",
+   "trailer": "a6ade34e00106d00"
+  },
+  {
+   "logical_file": "/amd64/binary/sets/kern-GENERIC.tgz",
+   "name": "kern-GENERIC.tgz",
+   "sha256": "9ba903892aa3abed8404bab569a9c9756f7f6e37bdbf7a1ead87cc599f0a607c",
+   "size": 7272318,
+   "sha512": "fbbab48e5f227d2a9e803d66e94f7f3c94d30e6d509989755e3b94079d047739c1d002e26506c602822e1ecea4932097111bd6797492e0173bcd05763465d940",
+   "inode": 9532,
+   "runs": [
+    [
+     235470848,
+     196608
+    ],
+    [
+     235683840,
+     7075710
+    ]
+   ],
+   "gaps": [
+    16384
+   ],
+   "indirect": [
+    [
+     235667456,
+     16384
+    ]
+   ],
+   "format": "gzip",
+   "output_size": 17940480,
+   "output_sha256": "3246e48ca37090bfcb7829e029a01e9d3b1b31e8e822ea826d257429f1056c07",
+   "head": "1f8b0800000000000203ecdd0b7c14d5d9f8f1d99040447017058c8a26d250b1",
+   "trailer": "60ea363200c01101"
+  },
+  {
+   "logical_file": "/amd64/binary/sets/kern-XEN3_DOM0.tgz",
+   "name": "kern-XEN3_DOM0.tgz",
+   "sha256": "5732220c670bca0356ef111f33e720c232e23e47f1a94a644a911a29669503c7",
+   "size": 5505668,
+   "sha512": "e936512cfcada9cc0d82fe94951fdb648d2124239be6ed6778bc9bdd38e53c8598c0ae28899c94052f8e317bc82a1eef610ba581678992d9922c4344a5e2fbaf",
+   "inode": 9535,
+   "runs": [
+    [
+     242761728,
+     196608
+    ],
+    [
+     242974720,
+     5309060
+    ]
+   ],
+   "gaps": [
+    16384
+   ],
+   "indirect": [
+    [
+     242958336,
+     16384
+    ]
+   ],
+   "format": "gzip",
+   "output_size": 14704640,
+   "output_sha256": "12c988eab32897297a0f0af5112ad9505d1af8375bfdc2bee8d6e6a45579eaac",
+   "head": "1f8b0800000000000203ecdd0b7854d5bdf0ffc90d2304f7a8a05151630d3dd0",
+   "trailer": "d89dee750060e000"
+  },
+  {
+   "logical_file": "/amd64/binary/sets/misc.tgz",
+   "name": "misc.tgz",
+   "sha256": "4360baa89daa6015f81fb39472c41aa821df9d68fdb64ff310da3fbff2da6941",
+   "size": 5250578,
+   "sha512": "8411fe3d27061b7a6e791f25aac665e30b306b798a0ee9156811c8c9527dc411756e498a6a407caadce2fe141be4f359e923639e8b600aede0f59fe41289b592",
+   "inode": 9536,
+   "runs": [
+    [
+     248299520,
+     196608
+    ],
+    [
+     248512512,
+     5053970
+    ]
+   ],
+   "gaps": [
+    16384
+   ],
+   "indirect": [
+    [
+     248496128,
+     16384
+    ]
+   ],
+   "format": "gzip",
+   "output_size": 15319040,
+   "output_sha256": "a3216e15dc8d4acfdfa138b02a7284cab10a9140b0b7c092f9266db7f3c856b2",
+   "head": "1f8b0800000000000203dcbdd9765dc7912deae7fb15fe0191d9370f7ea025ba",
+   "trailer": "c02cf3c700c0e900"
+  },
+  {
+   "logical_file": "/amd64/binary/sets/xetc.tgz",
+   "name": "xetc.tgz",
+   "sha256": "30f8ec83daf74c99fa96f5084cfa1f4787e723e484b27dfd96e35985049bc5bc",
+   "size": 23807,
+   "sha512": "6ba4d167cacaef6685267ef8075ae5f1b56f53f2abc5e993b6dea288c92472d729216be299501c513508d8cf3d598daa9a6d678def56cb4b62e759d81afcd187",
+   "inode": 9537,
+   "runs": [
+    [
+     253575168,
+     23807
+    ]
+   ],
+   "gaps": [],
+   "indirect": [],
+   "format": "gzip",
+   "output_size": 153600,
+   "output_sha256": "a6aecac58523657be64558214df088f36737dccb089150978ad44e27cc81f1d0",
+   "head": "1f8b0800000000000203edbdcb76e348b220585bf12b3c99792b1e25520008f0",
+   "trailer": "87e0dba500580200"
+  },
+  {
+   "logical_file": "/amd64/binary/sets/xserver.tgz",
+   "name": "xserver.tgz",
+   "sha256": "f805b80984773f5ed443a949e23da72036e79eeac7d5d57212e4294fc55fe70d",
+   "size": 13034542,
+   "sha512": "440a33be81cc38e4b8ef718d0991073ad7e9e0dd9a04ce18aaa4e237496f5ebfc901f987692d5fb89e806e62cda4ac7b25ffcd01ec7d884db987db961d633067",
+   "inode": 9538,
+   "runs": [
+    [
+     253607936,
+     196608
+    ],
+    [
+     253820928,
+     12837934
+    ]
+   ],
+   "gaps": [
+    16384
+   ],
+   "indirect": [
+    [
+     253804544,
+     16384
+    ]
+   ],
+   "format": "gzip",
+   "output_size": 37068800,
+   "output_sha256": "6e8da946d83346acb3df05ff1de2a29bddea3c65790a41fadc0964e49dab60a7",
+   "head": "1f8b0800000000000203e47d07bc2545d1ef9273ce79c979777a7aba7b86b86c",
+   "trailer": "fbe0bc7b00a03502"
+  },
+  {
+   "logical_file": "/amd64/binary/sets/xfont.tgz",
+   "name": "xfont.tgz",
+   "sha256": "0864aef4d55968541a4e2c024fb790534cb84f75cb1693ab28e9d48d8b7890ad",
+   "size": 32782836,
+   "sha512": "7d01d29a1f6ac86183f1b40fe84fa4b03e5873f30436b73ff30180c4871b7fa361e48b159dbbcb5ee6b73f84d381e1acdd329b25922b475cb9e5bd30475455bd",
+   "inode": 9539,
+   "runs": [
+    [
+     266665984,
+     196608
+    ],
+    [
+     266878976,
+     32586228
+    ]
+   ],
+   "gaps": [
+    16384
+   ],
+   "indirect": [
+    [
+     266862592,
+     16384
+    ]
+   ],
+   "format": "gzip",
+   "output_size": 77281280,
+   "output_sha256": "4ac4f03c52ac25c7e37abea47d4461363f065e5e73b0c31f073e73ef1a26673d",
+   "head": "1f8b0800000000000203dcbdcb8e654d929dd7633d45bf00abccefee839e7022",
+   "trailer": "dc74817e00389b04"
+  },
+  {
+   "logical_file": "/amd64/binary/sets/xcomp.tgz",
+   "name": "xcomp.tgz",
+   "sha256": "544bd7de06b4ed946971af6b7564ca273199b119fa10fd64c9314d954aafe729",
+   "size": 14146314,
+   "sha512": "fc0edbe87f2f4bac3e9edffc7c6bab84f6772d2b464ca5df5acf8d03395d9a32c70d5a6fe3cfb280cc257cdb75adeb20f30ed87c140addfeefa7634bb18756df",
+   "inode": 9540,
+   "runs": [
+    [
+     299466752,
+     196608
+    ],
+    [
+     299679744,
+     13949706
+    ]
+   ],
+   "gaps": [
+    16384
+   ],
+   "indirect": [
+    [
+     299663360,
+     16384
+    ]
+   ],
+   "format": "gzip",
+   "output_size": 59310080,
+   "output_sha256": "1744a0a42dabd8383d45bc86a501ba05c179be0f92d689b892169553af56c55e",
+   "head": "1f8b0800000000000203dcbdcb76a5c791a5a9713f855ea044bf5f0639c89494",
+   "trailer": "a26333d500008903"
+  },
+  {
+   "logical_file": "/amd64/binary/sets/man.tgz",
+   "name": "man.tgz",
+   "sha256": "ba39fc29c68185d47118b1e67457ec9780febdfd56c854e705a0587d2ec819aa",
+   "size": 10895103,
+   "sha512": "8d3cbee4209c0fc2a0afdd511ec06d7ecfd7124a593e84754d29c59df65cb402102974d8cb5dd3010602acaabca9287c05ad95bf14ed87bd6f3f1b831aa59444",
+   "inode": 9541,
+   "runs": [
+    [
+     313638912,
+     196608
+    ],
+    [
+     313851904,
+     10698495
+    ]
+   ],
+   "gaps": [
+    16384
+   ],
+   "indirect": [
+    [
+     313835520,
+     16384
+    ]
+   ],
+   "format": "gzip",
+   "output_size": 52203520,
+   "output_sha256": "f133cfeced71a1d48b753e44e14accfc73175ff215e9b97294a5921ed116d30d",
+   "head": "1f8b0800000000000203dcbddb725fc991bda76b3f855e40529d0f1773e1f0b5",
+   "trailer": "46c1e2b300901c03"
+  },
+  {
+   "logical_file": "/amd64/binary/sets/games.tgz",
+   "name": "games.tgz",
+   "sha256": "3d93ec0fac7966f06e464d5376aee6e25dd04042c59640bfbd66080831173ef2",
+   "size": 3272034,
+   "sha512": "e38d1f0aff5117a6f0af35e0da058af02d3e6a11b0990cba8e0403ae2503f27283448cbd46211dd0c29103a25352d9b4f5815fd11884b9fa19c6a5809a47c320",
+   "inode": 9542,
+   "runs": [
+    [
+     324550656,
+     196608
+    ],
+    [
+     324763648,
+     3075426
+    ]
+   ],
+   "gaps": [
+    16384
+   ],
+   "indirect": [
+    [
+     324747264,
+     16384
+    ]
+   ],
+   "format": "gzip",
+   "output_size": 8161280,
+   "output_sha256": "f8a132fe330324c44ce80708b957c1552736edd0fe34b114b45610f94a0c8c52",
+   "head": "1f8b0800000000000203dcbd0b9c655575267e0bbab5c78045140c3e1088f840",
+   "trailer": "1735568d00887c00"
+  },
+  {
+   "logical_file": "/amd64/binary/sets/text.tgz",
+   "name": "text.tgz",
+   "sha256": "9154a622b332bbdfc99bfac92828ad0196269e499fae67cbb3b28ecc1d4405b3",
+   "size": 2799136,
+   "sha512": "234916f66cb853bde52fa7280225dcfd9b18bcc9670eb532defb95d5f0a08ea6494318657e3d7bf12f23b3ae46d9b1adf306fde100fcef714445c2d98de57c4b",
+   "inode": 9543,
+   "runs": [
+    [
+     327843840,
+     196608
+    ],
+    [
+     328056832,
+     2602528
+    ]
+   ],
+   "gaps": [
+    16384
+   ],
+   "indirect": [
+    [
+     328040448,
+     16384
+    ]
+   ],
+   "format": "gzip",
+   "output_size": 13434880,
+   "output_sha256": "e4659f0a13818466546dfeb2dea22c1bff839306f9133ae898838f3a62952688",
+   "head": "1f8b0800000000000203dcbdd98e5ec995a5a9eb7e0abd4046d83c5ce4456ae8",
+   "trailer": "e34635a90000cd00"
+  },
+  {
+   "logical_file": "/amd64/binary/sets/base.tgz",
+   "name": "base.tgz",
+   "sha256": "fa5440d1274e7e61ebf35d8e35147dc175dd7c4d23907c575843ba713b929029",
+   "size": 60569680,
+   "sha512": "750552ea235fe5e1a861560200e26944403498e196a40ab25dcf1f5fea8f056f2bf5d3e2f60f94a15cc3e92fc596d2132c60384b42d36edacf25f9d635400ff4",
+   "inode": 9544,
+   "runs": [
+    [
+     330661888,
+     196608
+    ],
+    [
+     330874880,
+     55771136
+    ],
+    [
+     389693440,
+     4601936
+    ]
+   ],
+   "gaps": [
+    16384,
+    3047424
+   ],
+   "indirect": [
+    [
+     330858496,
+     16384
+    ]
+   ],
+   "format": "gzip",
+   "output_size": 172564480,
+   "output_sha256": "fd55dc22e48d7a505208eb15139324957f66707cafa0fde83ec681d74501c24f",
+   "head": "1f8b0800000000000203ec5d0b5c5455febf33308aa8cca8a0e4f3aa83410932",
+   "trailer": "161c25170020490a"
+  },
+  {
+   "logical_file": "/amd64/binary/sets/modules.tgz",
+   "name": "modules.tgz",
+   "sha256": "e582eec929a2626537702cb088c77cdd050d8655142fd711ddcf6780f07849e0",
+   "size": 6105582,
+   "sha512": "c8c075e7ec0e5d4e1e026602e1805fd9f735edd86c77a8d7aa0acc8e90653ddbc405a8c8661502e84d7c85f189f2e281e5fb1d3322817bb6120383fdeecd8a5e",
+   "inode": 9545,
+   "runs": [
+    [
+     394297344,
+     196608
+    ],
+    [
+     394510336,
+     5908974
+    ]
+   ],
+   "gaps": [
+    16384
+   ],
+   "indirect": [
+    [
+     394493952,
+     16384
+    ]
+   ],
+   "format": "gzip",
+   "output_size": 21268480,
+   "output_sha256": "c9825ceb44d959533424f4d8d7fcec539cdd1dfb4e827e072756823c1b473944",
+   "head": "1f8b0800000000000203dcbd597a24398e2d5ccf7715b581bf8af3f0506b898f",
+   "trailer": "25f3b71c00884401"
+  },
+  {
+   "logical_file": "/amd64/binary/sets/xbase.tgz",
+   "name": "xbase.tgz",
+   "sha256": "abc55c93f112bcaa131add9d77e530b0a9308184355ebe31c08353354884b2c1",
+   "size": 7141629,
+   "sha512": "84bee0f247b80b7f91e33f23e7945fbba021fe0d410b85a6db3be821b55cfd07c4adecdceccdef7fb39a7c3b91d4b7fb6d2919c9e347f0ec23e5f9c3a037ee19",
+   "inode": 9546,
+   "runs": [
+    [
+     400424960,
+     196608
+    ],
+    [
+     400637952,
+     6945021
+    ]
+   ],
+   "gaps": [
+    16384
+   ],
+   "indirect": [
+    [
+     400621568,
+     16384
+    ]
+   ],
+   "format": "gzip",
+   "output_size": 23623680,
+   "output_sha256": "5bc1081c7c90d1dc6bebf7c746995d855fbbdbf96d472c4015bd973795e556ec",
+   "head": "1f8b0800000000000203dcbddb965c398e2558cff315f90321f14ee2211fbaa2",
+   "trailer": "cd2a209700786801"
+  },
+  {
+   "logical_file": "/amd64/binary/sets/comp.tgz",
+   "name": "comp.tgz",
+   "sha256": "636c988f9da335b5d5a78c975fe171403a90bb9aedca0e269fbfad5c283f16e1",
+   "size": 104634483,
+   "sha512": "f99a3fa0299d891031f067a5496bc143dfd30128802c8b3c6f59ab54002b889d7c613824e679294f30a61746650e51852ad2be4d85144dde174951f2a9062459",
+   "inode": 9547,
+   "runs": [
+    [
+     407584768,
+     196608
+    ],
+    [
+     407797760,
+     67108864
+    ],
+    [
+     474939392,
+     37329011
+    ]
+   ],
+   "gaps": [
+    16384,
+    32768
+   ],
+   "indirect": [
+    [
+     407781376,
+     16384
+    ],
+    [
+     474906624,
+     16384
+    ],
+    [
+     474923008,
+     16384
+    ]
+   ],
+   "format": "gzip",
+   "output_size": 368926720,
+   "output_sha256": "b196cae20b671e1fcf091c56ad1d973a554f7200163014cdab2d3ab305b323a4",
+   "head": "1f8b0800000000000203dcbdd9765d4776b5e9eb7a0adfe77066f4cd85dfa1de",
+   "trailer": "6bfaa4dc0060fd15"
+  },
+  {
+   "logical_file": "/amd64/binary/sets/tests.tgz",
+   "name": "tests.tgz",
+   "sha256": "dade089228395e576f7c31314429f9bf380579a394fb8f378249790da9b52164",
+   "size": 6624873,
+   "sha512": "383a1d3264197a03a256fce87d6f7781d9f13fdcbc7e0d3e856646d60392ef75eebd154b29cabbfd1cda07bca342b0b8d5743686c36d95bc6bcd9a61b0015cba",
+   "inode": 9548,
+   "runs": [
+    [
+     512278528,
+     196608
+    ],
+    [
+     512491520,
+     6428265
+    ]
+   ],
+   "gaps": [
+    16384
+   ],
+   "indirect": [
+    [
+     512475136,
+     16384
+    ]
+   ],
+   "format": "gzip",
+   "output_size": 23296000,
+   "output_sha256": "1ee4bf018beebcae6809370c284331cf02a58cb932ef77b4123a6d09bf230947",
+   "head": "1f8b0800000000000203dcbdc9765d4776b5ebf67d0af73dfe64d445c38dfb24",
+   "trailer": "0281a67f00786301"
+  },
+  {
+   "logical_file": "/amd64/binary/sets/etc.tgz",
+   "name": "etc.tgz",
+   "sha256": "d0ac8264c80e76be6a6e1b42e70caa2bbef966e1caf74553fdd1eae7ffc41d69",
+   "size": 585641,
+   "sha512": "02b89b20376d6fc8a8980ae7c30a46fb8586c0e4fae175b1b0200cf05cac8ab9eec90667a66a3cc0845b68b67cfeb332fcd5e3207338749ea18012db1d8d69bd",
+   "inode": 9549,
+   "runs": [
+    [
+     518930432,
+     196608
+    ],
+    [
+     519143424,
+     389033
+    ]
+   ],
+   "gaps": [
+    16384
+   ],
+   "indirect": [
+    [
+     519127040,
+     16384
+    ]
+   ],
+   "format": "gzip",
+   "output_size": 3788800,
+   "output_sha256": "58fa4298ec0dd16d79517bd65d8e50799fd00c0e34ec98da52cb572210d76c0f",
+   "head": "1f8b0800000000000203ecbd7963db36d238bcff4a9f0295d5b5955a07a9c3b6",
+   "trailer": "7a76382a00d03900"
+  }
+ ]
+}

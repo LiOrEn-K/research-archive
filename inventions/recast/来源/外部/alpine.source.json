@@ -1,0 +1,23 @@
+{
+ "image": "alpine.ext4",
+ "volume_sha256": "2c051eff8ad2e73058d798fcf3a1887bc9259122918c1121555d880cf8b4aeb2",
+ "volume_bytes": 1073741824,
+ "raw_start": 0,
+ "raw_end": 1073741824,
+ "raw_sha256": "2c051eff8ad2e73058d798fcf3a1887bc9259122918c1121555d880cf8b4aeb2",
+ "raw_bytes": 1073741824,
+ "metadata_csum": true,
+ "inodes": 94208,
+ "block_size": 1024,
+ "features": [
+  "0x3c",
+  "0x242",
+  "0x46b"
+ ],
+ "blocks": 376832,
+ "uuid": "8dca3445302440f490e9a91fe263181d",
+ "archive": "https://dl-cdn.alpinelinux.org/alpine/v3.20/releases/cloud/gcp_alpine-3.20.10-x86_64-bios-cloudinit-metal-r0.raw.tar.gz",
+ "archive_bytes": 197284586,
+ "manifest": "https://dl-cdn.alpinelinux.org/alpine/v3.20/releases/cloud/gcp_alpine-3.20.10-x86_64-bios-cloudinit-metal-r0.raw.tar.gz.sha512",
+ "publisher_digest": "b9fbdb697e6190681d73f527bd2b5de54a522040aef1417b738c1f743390f34bbdf3325d993bab09b89163ae98bff6c17d86b8778cd170340d31674b6127880f"
+}

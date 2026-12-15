@@ -1,0 +1,789 @@
+[
+ {
+  "image": "amd6479",
+  "name": "base79.tgz",
+  "inode": 514,
+  "sha256": "923d2e03f06408d50d4848334398c6d04b5514dcac7917badfc178a0eef248de",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1392180,
+  "endbit": 1591281,
+  "p": 265322496,
+  "r": 265338880,
+  "bit_type": 2,
+  "valid": 24,
+  "exact": 1,
+  "native": 2,
+  "strict": 1,
+  "histories": 24,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 372610,
+  "key": "cf8ac2a085e67b822889efc5",
+  "window": {
+   "phase": 1,
+   "stop": 1198719,
+   "final": false,
+   "n": 372610,
+   "k": 24,
+   "truth": 20,
+   "native_ix": [
+    4,
+    20
+   ],
+   "strict_ix": [
+    20
+   ],
+   "exact_ix": [
+    20
+   ]
+  }
+ },
+ {
+  "image": "amd6479",
+  "name": "base79.tgz",
+  "inode": 514,
+  "sha256": "923d2e03f06408d50d4848334398c6d04b5514dcac7917badfc178a0eef248de",
+  "gap": 1,
+  "cut": 67305472,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 538404009,
+  "endbit": 538595888,
+  "p": 332447744,
+  "r": 529596416,
+  "bit_type": 2,
+  "valid": 96,
+  "exact": 1,
+  "native": 8,
+  "strict": 1,
+  "histories": 96,
+  "exact_histories": 1,
+  "native_histories": 8,
+  "strict_histories": 1,
+  "suffix": 333525,
+  "key": "cb633bfd7c8c18ae6a555cab",
+  "window": {
+   "phase": 0,
+   "stop": 1139876,
+   "final": false,
+   "n": 333525,
+   "k": 96,
+   "truth": 20,
+   "native_ix": [
+    16,
+    20,
+    24,
+    28,
+    80,
+    84,
+    88,
+    92
+   ],
+   "strict_ix": [
+    20
+   ],
+   "exact_ix": [
+    20
+   ]
+  }
+ },
+ {
+  "image": "amd6479",
+  "name": "base79.tgz",
+  "inode": 514,
+  "sha256": "923d2e03f06408d50d4848334398c6d04b5514dcac7917badfc178a0eef248de",
+  "gap": 2,
+  "cut": 134414336,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1075113919,
+  "endbit": 1075342494,
+  "p": 596705280,
+  "r": 5619712,
+  "bit_type": 2,
+  "valid": 196,
+  "exact": 1,
+  "native": 12,
+  "strict": 1,
+  "histories": 196,
+  "exact_histories": 1,
+  "native_histories": 12,
+  "strict_histories": 1,
+  "suffix": 388129,
+  "key": "07df2fc3af3792f18f8d622f",
+  "window": {
+   "phase": 6,
+   "stop": 715191,
+   "final": false,
+   "n": 388129,
+   "k": 196,
+   "truth": 84,
+   "native_ix": [
+    28,
+    32,
+    36,
+    40,
+    84,
+    88,
+    92,
+    96,
+    140,
+    144,
+    148,
+    152
+   ],
+   "strict_ix": [
+    84
+   ],
+   "exact_ix": [
+    84
+   ]
+  }
+ },
+ {
+  "image": "amd6479",
+  "name": "base79.tgz",
+  "inode": 514,
+  "sha256": "923d2e03f06408d50d4848334398c6d04b5514dcac7917badfc178a0eef248de",
+  "gap": 3,
+  "cut": 268632064,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 2148955720,
+  "endbit": 2149087621,
+  "p": 139837440,
+  "r": 332529664,
+  "bit_type": 2,
+  "valid": 64,
+  "exact": 1,
+  "native": 4,
+  "strict": 1,
+  "histories": 29,
+  "exact_histories": 1,
+  "native_histories": 3,
+  "strict_histories": 1,
+  "suffix": 333636,
+  "key": "7bad377d2271d41fbd24eb38",
+  "window": {
+   "phase": 5,
+   "stop": 2632320,
+   "final": false,
+   "n": 333636,
+   "k": 29,
+   "truth": 22,
+   "native_ix": [
+    7,
+    22,
+    26
+   ],
+   "strict_ix": [
+    22
+   ],
+   "exact_ix": [
+    22
+   ]
+  }
+ },
+ {
+  "image": "amd6479",
+  "name": "base79.tgz",
+  "inode": 514,
+  "sha256": "923d2e03f06408d50d4848334398c6d04b5514dcac7917badfc178a0eef248de",
+  "gap": 4,
+  "cut": 335740928,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 2685918040,
+  "endbit": 2686049336,
+  "p": 399638528,
+  "r": 596705280,
+  "bit_type": 0,
+  "valid": 4,
+  "exact": 4,
+  "native": 1,
+  "strict": 1,
+  "histories": 4,
+  "exact_histories": 4,
+  "native_histories": 1,
+  "strict_histories": 1,
+  "suffix": 335698,
+  "key": "57aad32fab1ea1808b335b35",
+  "window": {
+   "phase": 0,
+   "stop": 2643369,
+   "final": false,
+   "n": 335698,
+   "k": 4,
+   "truth": 0,
+   "native_ix": [
+    0
+   ],
+   "strict_ix": [
+    0
+   ],
+   "exact_ix": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ {
+  "image": "amd6479",
+  "name": "base79.tgz",
+  "inode": 514,
+  "sha256": "923d2e03f06408d50d4848334398c6d04b5514dcac7917badfc178a0eef248de",
+  "gap": 5,
+  "cut": 402849792,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 3222745352,
+  "endbit": 3222878202,
+  "p": 663814144,
+  "r": 139837440,
+  "bit_type": 2,
+  "valid": 12,
+  "exact": 1,
+  "native": 1,
+  "strict": 1,
+  "histories": 12,
+  "exact_histories": 1,
+  "native_histories": 1,
+  "strict_histories": 1,
+  "suffix": 342665,
+  "key": "7bf5cc2d90bb473777d6b18a",
+  "window": {
+   "phase": 2,
+   "stop": 2530336,
+   "final": false,
+   "n": 342665,
+   "k": 12,
+   "truth": 5,
+   "native_ix": [
+    5
+   ],
+   "strict_ix": [
+    5
+   ],
+   "exact_ix": [
+    5
+   ]
+  }
+ },
+ {
+  "image": "amd6479",
+  "name": "base79.tgz",
+  "inode": 514,
+  "sha256": "923d2e03f06408d50d4848334398c6d04b5514dcac7917badfc178a0eef248de",
+  "gap": 6,
+  "cut": 469958656,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 3759669036,
+  "endbit": 3759801422,
+  "p": 206946304,
+  "r": 399687680,
+  "bit_type": 2,
+  "valid": 1,
+  "exact": 1,
+  "native": 1,
+  "strict": 1,
+  "histories": 1,
+  "exact_histories": 1,
+  "native_histories": 1,
+  "strict_histories": 1,
+  "suffix": 333188
+ },
+ {
+  "image": "amd6479",
+  "name": "comp79.tgz",
+  "inode": 515,
+  "sha256": "21a67af20aebcabf85b09f4206fc95b4cae0a35d42b154b976f0159f457724f9",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1532253,
+  "endbit": 1722357,
+  "p": 465272832,
+  "r": 465289216,
+  "bit_type": 2,
+  "valid": 55,
+  "exact": 1,
+  "native": 6,
+  "strict": 1,
+  "histories": 46,
+  "exact_histories": 1,
+  "native_histories": 4,
+  "strict_histories": 1,
+  "suffix": 430959,
+  "key": "3e07859c14df2b69da280e1e",
+  "window": {
+   "phase": 5,
+   "stop": 613088,
+   "final": false,
+   "n": 430959,
+   "k": 46,
+   "truth": 14,
+   "native_ix": [
+    9,
+    10,
+    14,
+    36
+   ],
+   "strict_ix": [
+    14
+   ],
+   "exact_ix": [
+    14
+   ]
+  }
+ },
+ {
+  "image": "amd6479",
+  "name": "comp79.tgz",
+  "inode": 515,
+  "sha256": "21a67af20aebcabf85b09f4206fc95b4cae0a35d42b154b976f0159f457724f9",
+  "gap": 1,
+  "cut": 64389120,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 515047782,
+  "endbit": 515232146,
+  "p": 529481728,
+  "r": 663814144,
+  "bit_type": 2,
+  "valid": 80,
+  "exact": 1,
+  "native": 4,
+  "strict": 1,
+  "histories": 80,
+  "exact_histories": 1,
+  "native_histories": 4,
+  "strict_histories": 1,
+  "suffix": 337557,
+  "key": "d1419c30f91a731924fca47f",
+  "window": {
+   "phase": 2,
+   "stop": 1325973,
+   "final": false,
+   "n": 337557,
+   "k": 80,
+   "truth": 8,
+   "native_ix": [
+    8,
+    28,
+    48,
+    68
+   ],
+   "strict_ix": [
+    8
+   ],
+   "exact_ix": [
+    8
+   ]
+  }
+ },
+ {
+  "image": "amd6479",
+  "name": "comp79.tgz",
+  "inode": 515,
+  "sha256": "21a67af20aebcabf85b09f4206fc95b4cae0a35d42b154b976f0159f457724f9",
+  "gap": 2,
+  "cut": 67305472,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 538377405,
+  "endbit": 538559607,
+  "p": 666730496,
+  "r": 666746880,
+  "bit_type": 2,
+  "valid": 14,
+  "exact": 1,
+  "native": 1,
+  "strict": 1,
+  "histories": 14,
+  "exact_histories": 1,
+  "native_histories": 1,
+  "strict_histories": 1,
+  "suffix": 363182,
+  "key": "82281b654bb71e7efd285c41",
+  "window": {
+   "phase": 7,
+   "stop": 1139141,
+   "final": false,
+   "n": 363182,
+   "k": 14,
+   "truth": 10,
+   "native_ix": [
+    10
+   ],
+   "strict_ix": [
+    10
+   ],
+   "exact_ix": [
+    10
+   ]
+  }
+ },
+ {
+  "image": "amd6479",
+  "name": "game79.tgz",
+  "inode": 516,
+  "sha256": "368f24183d061b3fdacc706014ca60c89ebea21df8ef4aeee4c54d6323b817f9",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1505948,
+  "endbit": 1685305,
+  "p": 690667520,
+  "r": 690683904,
+  "bit_type": 2,
+  "valid": 55,
+  "exact": 1,
+  "native": 3,
+  "strict": 1,
+  "histories": 43,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 327722,
+  "key": "13da29d371c7fabfee56b15a",
+  "window": {
+   "phase": 1,
+   "stop": 873344,
+   "final": false,
+   "n": 327722,
+   "k": 43,
+   "truth": 21,
+   "native_ix": [
+    9,
+    21
+   ],
+   "strict_ix": [
+    21
+   ],
+   "exact_ix": [
+    21
+   ]
+  }
+ },
+ {
+  "image": "amd6479",
+  "name": "man79.tgz",
+  "inode": 517,
+  "sha256": "7a5e66facf678b41b6b4722b073c357d1eea27facaf4610701ffbec1c80751af",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1458522,
+  "endbit": 1699463,
+  "p": 693501952,
+  "r": 693518336,
+  "bit_type": 2,
+  "valid": 66,
+  "exact": 1,
+  "native": 3,
+  "strict": 1,
+  "histories": 53,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 331327,
+  "key": "b0b174c8cf3577d9bc31b69c",
+  "window": {
+   "phase": 7,
+   "stop": 728672,
+   "final": false,
+   "n": 331327,
+   "k": 53,
+   "truth": 31,
+   "native_ix": [
+    10,
+    31
+   ],
+   "strict_ix": [
+    31
+   ],
+   "exact_ix": [
+    31
+   ]
+  }
+ },
+ {
+  "image": "amd6479",
+  "name": "bsd.rd",
+  "inode": 519,
+  "sha256": "6f0974bf92e28e2a97594987cfd1db135fc2fb4aea00f3f3e35ca6f70448f034",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1471970,
+  "endbit": 1661441,
+  "p": 735133696,
+  "r": 735150080,
+  "bit_type": 2,
+  "valid": 55,
+  "exact": 1,
+  "native": 3,
+  "strict": 1,
+  "histories": 43,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 371125,
+  "key": "382eceb0ff0e8680f026a0b7",
+  "window": {
+   "phase": 1,
+   "stop": 1477127,
+   "final": false,
+   "n": 371125,
+   "k": 43,
+   "truth": 27,
+   "native_ix": [
+    9,
+    27
+   ],
+   "strict_ix": [
+    27
+   ],
+   "exact_ix": [
+    27
+   ]
+  }
+ },
+ {
+  "image": "amd6479",
+  "name": "xbase79.tgz",
+  "inode": 523,
+  "sha256": "9418643106bdd17bdf1fad19e2dd9af789c42d5a184999696af23c6e71b94edb",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1496188,
+  "endbit": 1708252,
+  "p": 773160960,
+  "r": 773177344,
+  "bit_type": 2,
+  "valid": 28,
+  "exact": 1,
+  "native": 2,
+  "strict": 1,
+  "histories": 28,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 367149,
+  "key": "38c1f1982af746afa88f1266",
+  "window": {
+   "phase": 4,
+   "stop": 1001032,
+   "final": false,
+   "n": 367149,
+   "k": 28,
+   "truth": 18,
+   "native_ix": [
+    14,
+    18
+   ],
+   "strict_ix": [
+    18
+   ],
+   "exact_ix": [
+    18
+   ]
+  }
+ },
+ {
+  "image": "amd6479",
+  "name": "xbase79.tgz",
+  "inode": 523,
+  "sha256": "9418643106bdd17bdf1fad19e2dd9af789c42d5a184999696af23c6e71b94edb",
+  "gap": 1,
+  "cut": 20971520,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 167642537,
+  "endbit": 167825000,
+  "p": 793952256,
+  "r": 794050560,
+  "bit_type": 2,
+  "valid": 253,
+  "exact": 1,
+  "native": 16,
+  "strict": 1,
+  "histories": 149,
+  "exact_histories": 1,
+  "native_histories": 12,
+  "strict_histories": 1,
+  "suffix": 401572,
+  "key": "fb93559c706d9644b313d99a",
+  "window": {
+   "phase": 0,
+   "stop": 1097112,
+   "final": false,
+   "n": 401572,
+   "k": 149,
+   "truth": 33,
+   "native_ix": [
+    9,
+    11,
+    30,
+    33,
+    37,
+    50,
+    71,
+    75,
+    105,
+    109,
+    140,
+    144
+   ],
+   "strict_ix": [
+    33
+   ],
+   "exact_ix": [
+    33
+   ]
+  }
+ },
+ {
+  "image": "amd6479",
+  "name": "xfont79.tgz",
+  "inode": 524,
+  "sha256": "72ca863adeff7c719f27bd5b74b98f4dd1ecd7980a44ec38fc368d807becf6a2",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1461608,
+  "endbit": 1595161,
+  "p": 207142912,
+  "r": 207159296,
+  "bit_type": 2,
+  "valid": 36,
+  "exact": 1,
+  "native": 3,
+  "strict": 1,
+  "histories": 28,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 329411,
+  "key": "8ad5b2de231c61625ca15189",
+  "window": {
+   "phase": 1,
+   "stop": 2257125,
+   "final": false,
+   "n": 329411,
+   "k": 28,
+   "truth": 19,
+   "native_ix": [
+    7,
+    19
+   ],
+   "strict_ix": [
+    19
+   ],
+   "exact_ix": [
+    19
+   ]
+  }
+ },
+ {
+  "image": "amd6479",
+  "name": "xshare79.tgz",
+  "inode": 525,
+  "sha256": "4a16fb91da827ddd5ef8cea43f3d22753ac02137144bd23bdd7fd91e8ab186a6",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1380490,
+  "endbit": 1590329,
+  "p": 230735872,
+  "r": 230752256,
+  "bit_type": 2,
+  "valid": 55,
+  "exact": 1,
+  "native": 6,
+  "strict": 1,
+  "histories": 43,
+  "exact_histories": 1,
+  "native_histories": 4,
+  "strict_histories": 1,
+  "suffix": 474684,
+  "key": "cfe37b8e7cbece6ce033a291",
+  "window": {
+   "phase": 1,
+   "stop": 456855,
+   "final": false,
+   "n": 474684,
+   "k": 43,
+   "truth": 36,
+   "native_ix": [
+    9,
+    10,
+    14,
+    36
+   ],
+   "strict_ix": [
+    36
+   ],
+   "exact_ix": [
+    36
+   ]
+  }
+ },
+ {
+  "image": "amd6479",
+  "name": "xserv79.tgz",
+  "inode": 526,
+  "sha256": "2983b33123226d3086290ea7e0497e93553abdf0ffd3bda633cfa47e8b8f7be7",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1511895,
+  "endbit": 1694162,
+  "p": 235438080,
+  "r": 235454464,
+  "bit_type": 2,
+  "valid": 21,
+  "exact": 1,
+  "native": 1,
+  "strict": 1,
+  "histories": 21,
+  "exact_histories": 1,
+  "native_histories": 1,
+  "strict_histories": 1,
+  "suffix": 348736,
+  "key": "1a8f1d5da026b400f8fc938b",
+  "window": {
+   "phase": 2,
+   "stop": 1463143,
+   "final": false,
+   "n": 348736,
+   "k": 21,
+   "truth": 6,
+   "native_ix": [
+    6
+   ],
+   "strict_ix": [
+    6
+   ],
+   "exact_ix": [
+    6
+   ]
+  }
+ }
+]

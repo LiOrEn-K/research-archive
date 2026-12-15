@@ -1,0 +1,137 @@
+{
+ "original_exact": 9,
+ "files": 9,
+ "attempted": 160,
+ "excluded_headers": [
+  180224
+ ],
+ "active_sector_trials": 97,
+ "edge_accepted_and_exact": 94,
+ "split_or_edge_accepted_and_exact": 97,
+ "wrong_accepted": [],
+ "details": [
+  {
+   "name": "base78.tgz",
+   "start": 65609728,
+   "original_exact": true,
+   "sectors": 16,
+   "edge": 16,
+   "split_or_edge": 16,
+   "extra": [],
+   "failed": [],
+   "seconds": 26.0176
+  },
+  {
+   "name": "comp78.tgz",
+   "start": 116195328,
+   "original_exact": true,
+   "sectors": 16,
+   "edge": 15,
+   "split_or_edge": 16,
+   "extra": [
+    {
+     "index": 14,
+     "offset": 116300800,
+     "split": 13,
+     "tested": 19,
+     "bridge_trials": 0
+    }
+   ],
+   "failed": [],
+   "seconds": 7.76274
+  },
+  {
+   "name": "game78.tgz",
+   "start": 183459840,
+   "original_exact": true,
+   "sectors": 3,
+   "edge": 3,
+   "split_or_edge": 3,
+   "extra": [],
+   "failed": [],
+   "seconds": 0.07275
+  },
+  {
+   "name": "man78.tgz",
+   "start": 186228736,
+   "original_exact": true,
+   "sectors": 9,
+   "edge": 9,
+   "split_or_edge": 9,
+   "extra": [],
+   "failed": [],
+   "seconds": 0.77238
+  },
+  {
+   "name": "bsd.rd",
+   "start": 309174272,
+   "original_exact": true,
+   "sectors": 4,
+   "edge": 4,
+   "split_or_edge": 4,
+   "extra": [],
+   "failed": [],
+   "seconds": 0.13096
+  },
+  {
+   "name": "xbase78.tgz",
+   "start": 37847040,
+   "original_exact": true,
+   "sectors": 16,
+   "edge": 16,
+   "split_or_edge": 16,
+   "extra": [],
+   "failed": [],
+   "seconds": 9.71258
+  },
+  {
+   "name": "xfont78.tgz",
+   "start": 54771712,
+   "original_exact": true,
+   "sectors": 16,
+   "edge": 15,
+   "split_or_edge": 16,
+   "extra": [
+    {
+     "index": 10,
+     "offset": 54875136,
+     "split": 23,
+     "tested": 34,
+     "bridge_trials": 0
+    }
+   ],
+   "failed": [],
+   "seconds": 1.89905
+  },
+  {
+   "name": "xshare78.tgz",
+   "start": 457211904,
+   "original_exact": true,
+   "sectors": 5,
+   "edge": 4,
+   "split_or_edge": 5,
+   "extra": [
+    {
+     "index": 1,
+     "offset": 457310720,
+     "split": 39,
+     "tested": 45,
+     "bridge_trials": 0
+    }
+   ],
+   "failed": [],
+   "seconds": 0.33132
+  },
+  {
+   "name": "xserv78.tgz",
+   "start": 485408768,
+   "original_exact": true,
+   "sectors": 12,
+   "edge": 12,
+   "split_or_edge": 12,
+   "extra": [],
+   "failed": [],
+   "seconds": 1.20688
+  }
+ ]
+}

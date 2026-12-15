@@ -1,0 +1,21 @@
+{
+ "version": "F1",
+ "note": "Only corrected lens.py (A6986057); v0 run stopped and quarantined. No search/score changes after pin. Already inspected Y2+Y3 results; new method on existing cases, not blind data.",
+ "sha": {
+  "bench.py": "2b369d1f80ce2dde5a05cc5dbb08860fd1fcd322dacc13b502fa33c471ee89b8",
+  "codebook.hpp": "77bcc27e8ee8fa5cb07b22901efc7657f2e8188605ee835f199bffe88ea99350",
+  "graft.py": "ae23144e68623d441477fc4550edde89b0833655b1decf5429986e09d6892145",
+  "lens.cpp": "766bef801ee0da8cae83fe9d47d12eeafe4ca196a390d37e91d96f93706047d2",
+  "lens.dll": "4b16dcd1fd133e356b9584a66c4f5bc49f28d3551cdc8c7e7cdb31a6c8e3b5f8",
+  "lens.py": "a6986057d77ea424b3552d8a45641e8e1a868438fb5ffc0f544d2b6aa11cb917",
+  "multi.py": "129867124172612ecd227cfd0550a2a4bc79073611c63b486a039592469e4e49",
+  "recast.py": "8eace4005536f825c652b6bcd7dbc9a842e73d481592ac444b868ae8b79181e7",
+  "side.py": "451493d4c96d9e394454eadf4c7c04cc511446d1f6fb7a7aae2623391548946b",
+  "suffix.cpp": "83ce41687208b77018bcace3248768f8cada934778b494f5509eea5f59d1e1f0",
+  "suffix.dll": "1414d32f38d6041d8ca5f6d0d0c2cddccd4fb02a75bfd8449aca29dd56a37d26",
+  "suffix.py": "6ab00cd8cbda0343607b7d925c018fde21d0b788a0c821e9a1a7e213a9a17dc8",
+  "sweep.py": "3b88123d18a411efd69e82ce1adaa03ba667516ac0d873bb6c6de4a6dd315ee9",
+  "tailtest.py": "f109471b3ce07424ba1f7fa8fb27b9a0e2e2cf3f1c08b0971d68f47f5001fdf7"
+ },
+ "plan": "Run F1 independently on all four fixed cuts of focal-noble and deb12-deb13, including previous misses and hits. Count patches after MD5 and direct match, number of targets, unseen=true (whole gap plaintext absent as substring anywhere in old plaintext), track effects; compare locked-position controls (also give them true q and boundaries). Supplementary op fragmented, pi, historical misses explicitly marked. No combination with prior method if multiple inconsistent digest-pass candidates. Working sync rule: score>=.90. All code paths read physically disjoint input before reference comparison."
+}

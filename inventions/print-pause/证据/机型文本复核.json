@@ -1,0 +1,43 @@
+{
+ "R0_control": {
+  "layers": 138,
+  "pauses": [
+   [
+    26,
+    26,
+    26
+   ],
+   [
+    31,
+    31,
+    31
+   ],
+   [
+    36,
+    36,
+    36
+   ]
+  ],
+  "segments": 20340,
+  "nominal_feed_mm": 2642.02211,
+  "min_external_lift": 1.4,
+  "peak_mm3sec_before_flow_factor": 3.102,
+  "hash": "21e0ab50ca03422cbec88083ee8e61e37094899f832f29f8d94ec694c8b1055f"
+ },
+ "R1_joint": {
+  "layers": 138,
+  "pauses": [
+   [
+    26,
+    31,
+    36
+   ]
+  ],
+  "segments": 20340,
+  "nominal_feed_mm": 2642.02211,
+  "min_external_lift": 1.4,
+  "peak_mm3sec_before_flow_factor": 3.102,
+  "hash": "3ad17922618fa9c2417e23fff45996c54a4b7463b4a50e223c66c8623ddba506"
+ },
+ "negative_tests": 4
+}

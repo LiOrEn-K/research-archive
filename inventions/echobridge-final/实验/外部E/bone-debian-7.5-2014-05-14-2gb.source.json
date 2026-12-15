@@ -1,0 +1,12 @@
+{
+ "image": "bone-debian-7.5-2014-05-14-2gb.img",
+ "image_sha256": "cb4b5c2abd8ca08aa0942f845c8c7ec373da6c62aaafe206dda50bbd5037b6fe",
+ "size": 1680867328,
+ "source": "https://files.beagle.cc/file/beagleboard-public-2021/images/bone-debian-7.5-2014-05-14-2gb.img.xz",
+ "official": "https://www.beagleboard.org/distros/debian-7-5-beaglebone-beaglebone-black-2gb-sd-2014-05-14",
+ "archive_sha256": "22b494a2de31fcbe21aa9d08b6143eb95ac464c6106c71d6d2b1735abb4872a1",
+ "archive_bytes": 510957964,
+ "archive_manifest": "https://files.beagle.cc/file/beagleboard-public-2021/images/bone-debian-7.5-2014-05-14-2gb.img.xz.sha256sum",
+ "disk_bytes": 1782579200,
+ "start_byte": 101711872
+}

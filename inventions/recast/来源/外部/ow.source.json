@@ -1,0 +1,23 @@
+{
+ "image": "ow.ext4",
+ "volume_sha256": "ae89f3d472a58ead358b0cd4a1dcd4247ce3a9be14928773914e106233f04a7b",
+ "volume_bytes": 109051904,
+ "raw_start": 0,
+ "raw_end": 109051904,
+ "raw_sha256": "ae89f3d472a58ead358b0cd4a1dcd4247ce3a9be14928773914e106233f04a7b",
+ "raw_bytes": 109051904,
+ "metadata_csum": false,
+ "inodes": 6656,
+ "block_size": 4096,
+ "features": [
+  "0x1c",
+  "0x42",
+  "0x13"
+ ],
+ "blocks": 26624,
+ "uuid": "ff313567e9f15a5d98953ba130b4a864",
+ "archive": "https://downloads.openwrt.org/releases/25.12.0/targets/x86/64/openwrt-25.12.0-x86-64-generic-ext4-rootfs.img.gz",
+ "archive_bytes": 7521583,
+ "manifest": "https://downloads.openwrt.org/releases/25.12.0/targets/x86/64/sha256sums",
+ "publisher_digest": "7c92eef202ce72af69376c4e5182e1e17ed335c21c3fe61be6a79b8da7d876a5"
+}

@@ -1,0 +1,66 @@
+{
+ "openSUSE-11.4-KDE-LiveCD-x86_64": {
+  "image_sha256": "61518a75ff64956dbad5d873b3a3d770f6caf1b6b2295e67663a455e9e123254",
+  "primary_sha256": "80b879476db55eacb6a7de1849adcea0c1aa94e8c7ce722c78ff490adff23d2a",
+  "unresolved": {}
+ },
+ "openSUSE-12.2-KDE-LiveCD-x86_64": {
+  "image_sha256": "2356d0db3a671d8ae0be915f9a94057dc32c3a9184d3e2a817b66bd37b99dfbd",
+  "primary_sha256": "77fcb28e0c2104ffb3777608efff5e4dc90590df46afa26accac942ec4e9ef53",
+  "unresolved": {
+   "2415915008": {
+    "group_prefix": {
+     "metadata": [
+      {
+       "block_bitmap": 589824,
+       "group": 18,
+       "inode_bitmap": 589825,
+       "inode_table": 589826,
+       "inode_table_blocks": 353,
+       "resume": 590179
+      }
+     ],
+     "ok": true,
+     "output_sha256": "a71f3e061dd9d3abf96c770cf23e4268da7364d3ce03bc49aa361f6b12436b6f",
+     "output_size": 20625,
+     "runs": [
+      [
+       2415915008,
+       4096
+      ],
+      [
+       2417373184,
+       2150
+      ]
+     ],
+     "sha256": "677cec7e4b68fad632591efac4cc156f9e4296cf286d30b5fe91667a309915a8",
+     "size": 6246
+    },
+    "single_1MiB": {
+     "attempts": 1280,
+     "offered": 257540096,
+     "ok": false
+    },
+    "single_4MiB": {
+     "attempts": 355,
+     "offered": 57262080,
+     "ok": true,
+     "output_sha256": "a71f3e061dd9d3abf96c770cf23e4268da7364d3ce03bc49aa361f6b12436b6f",
+     "output_size": 20625,
+     "runs": [
+      [
+       2415915008,
+       4096
+      ],
+      [
+       2417373184,
+       2150
+      ]
+     ],
+     "sha256": "677cec7e4b68fad632591efac4cc156f9e4296cf286d30b5fe91667a309915a8",
+     "size": 6246
+    }
+   }
+  }
+ }
+}

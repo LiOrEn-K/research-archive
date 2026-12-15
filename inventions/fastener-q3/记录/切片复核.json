@@ -1,0 +1,132 @@
+{
+  "01_base": {
+    "layers": 191,
+    "extrusion_segments": 162237,
+    "bed_edge_min_mm": 26.821,
+    "cleared_core_count": 4,
+    "cm3": 65.87,
+    "est_g_1_24": 81.68,
+    "time_est": "6h 38m 1s",
+    "seconds": 23881
+  },
+  "02_guide": {
+    "layers": 122,
+    "extrusion_segments": 137877,
+    "bed_edge_min_mm": 7.821,
+    "cleared_core_count": 12,
+    "cm3": 50.9,
+    "est_g_1_24": 63.12,
+    "time_est": "5h 17m 31s",
+    "seconds": 19051
+  },
+  "03_lid": {
+    "layers": 98,
+    "extrusion_segments": 100115,
+    "bed_edge_min_mm": 26.821,
+    "cleared_core_count": 1,
+    "cm3": 64.13,
+    "est_g_1_24": 79.52,
+    "time_est": "5h 59m 36s",
+    "seconds": 21576
+  },
+  "04_pull": {
+    "layers": 55,
+    "extrusion_segments": 38794,
+    "bed_edge_min_mm": 91.321,
+    "cleared_core_count": 1,
+    "cm3": 7.68,
+    "est_g_1_24": 9.52,
+    "time_est": "55m 40s",
+    "seconds": 3340
+  },
+  "05_link_L": {
+    "layers": 45,
+    "extrusion_segments": 20961,
+    "bed_edge_min_mm": 101.321,
+    "cleared_core_count": 2,
+    "cm3": 5.63,
+    "est_g_1_24": 6.98,
+    "time_est": "41m 17s",
+    "seconds": 2477
+  },
+  "06_bridge": {
+    "layers": 105,
+    "extrusion_segments": 66488,
+    "bed_edge_min_mm": 100.321,
+    "cleared_core_count": 2,
+    "cm3": 9.01,
+    "est_g_1_24": 11.17,
+    "time_est": "1h 17m 21s",
+    "seconds": 4641
+  },
+  "07_link_R": {
+    "layers": 45,
+    "extrusion_segments": 20961,
+    "bed_edge_min_mm": 101.321,
+    "cleared_core_count": 2,
+    "cm3": 5.63,
+    "est_g_1_24": 6.98,
+    "time_est": "41m 17s",
+    "seconds": 2477
+  },
+  "08_flag": {
+    "layers": 110,
+    "extrusion_segments": 30906,
+    "bed_edge_min_mm": 91.821,
+    "cleared_core_count": 1,
+    "cm3": 7.5,
+    "est_g_1_24": 9.3,
+    "time_est": "54m 58s",
+    "seconds": 3298
+  },
+  "09_testpin": {
+    "layers": 183,
+    "extrusion_segments": 33133,
+    "bed_edge_min_mm": 122.822,
+    "cleared_core_count": 0,
+    "cm3": 1.76,
+    "est_g_1_24": 2.18,
+    "time_est": "19m 11s",
+    "seconds": 1151
+  },
+  "10_reset": {
+    "layers": 165,
+    "extrusion_segments": 88279,
+    "bed_edge_min_mm": 56.321,
+    "cleared_core_count": 0,
+    "cm3": 9.39,
+    "est_g_1_24": 11.64,
+    "time_est": "1h 29m 26s",
+    "seconds": 5366
+  },
+  "11_control": {
+    "layers": 165,
+    "extrusion_segments": 116927,
+    "bed_edge_min_mm": 53.821,
+    "cleared_core_count": 4,
+    "cm3": 43.66,
+    "est_g_1_24": 54.14,
+    "time_est": "4h 27m 49s",
+    "seconds": 16069
+  },
+  "A_pilot": {
+    "layers": 167,
+    "extrusion_segments": 230953,
+    "bed_edge_min_mm": 63.821,
+    "cleared_core_count": 6,
+    "cm3": 52.38,
+    "est_g_1_24": 64.95,
+    "time_est": "5h 56m 22s",
+    "seconds": 21382
+  },
+  "B_main": {
+    "layers": 191,
+    "extrusion_segments": 699222,
+    "bed_edge_min_mm": 7.821,
+    "cleared_core_count": 25,
+    "cm3": 231.02,
+    "est_g_1_24": 286.46,
+    "time_est": "1d 0h 32m 34s",
+    "seconds": 88354
+  }
+}

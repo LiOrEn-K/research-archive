@@ -1,0 +1,116 @@
+{
+ "schedule": [
+  27,
+  80,
+  140612,
+  68071
+ ],
+ "member": "ppt/media/media8.wav",
+ "image_sha256": "b81b9064affc515b0e0fab1548d1b1733dd3963dcfab7abdd339f4c4c6d7ec48",
+ "cluster": 2048,
+ "jumps": [
+  [
+   119,
+   120,
+   190
+  ],
+  [
+   155,
+   225,
+   260
+  ]
+ ],
+ "ms": 124.03120007365942,
+ "exact": true,
+ "candidates": [
+  {
+   "footer": 1195999,
+   "repairs": [
+    {
+     "start": 288123,
+     "stop": 637565,
+     "observed": 349442,
+     "gap": 210944,
+     "phase": 133,
+     "size": 308744,
+     "crc": "a0012284",
+     "one": {
+      "ms": 8.3491,
+      "tries": 130,
+      "eligible": 271,
+      "pruned": 141,
+      "clones": 130,
+      "hits": []
+     },
+     "two": {
+      "triples": 15036435,
+      "left_trials": 53019,
+      "middle_ops": 2126162,
+      "reuse": 52498,
+      "groups": 744,
+      "splits": 746,
+      "right_trials": 15214,
+      "matched": 2,
+      "passes": 10,
+      "decodes": 338584,
+      "zlib": 2,
+      "rectangles": 0,
+      "area": 0,
+      "axis": 0,
+      "prefix_crc": 0,
+      "suffix_crc": 0,
+      "joined": 0,
+      "scope": "pivot_only",
+      "ms": 32.2213,
+      "hits": [
+       [
+        38021,
+        141312,
+        111749
+       ]
+      ]
+     },
+     "raw_sha256": "88b7fc412adfa370ef99dad24714721a6f28026055ec251095c05c26adb12415"
+    }
+   ],
+   "first": 82432,
+   "end": 1196021,
+   "members": 64,
+   "file_size": 902645,
+   "sha256": "9cafda72f2e53ebbeb09076189e7a92224f4ca3e131ccc87ad9544a5d7957ded"
+  }
+ ],
+ "thirds": null,
+ "member_thirds": {
+  "ms": 29.1128,
+  "hits": []
+ },
+ "unshared": {
+  "triples": 15036435,
+  "left_trials": 53019,
+  "middle_ops": 2126162,
+  "reuse": 52498,
+  "groups": 744,
+  "splits": 746,
+  "right_trials": 15214,
+  "matched": 2,
+  "passes": 642,
+  "decodes": 9269038,
+  "zlib": 2,
+  "rectangles": 0,
+  "area": 0,
+  "axis": 0,
+  "prefix_crc": 0,
+  "suffix_crc": 0,
+  "joined": 0,
+  "scope": "pivot_only",
+  "ms": 192.326,
+  "hits": [
+   [
+    38021,
+    141312,
+    111749
+   ]
+  ]
+ }
+}

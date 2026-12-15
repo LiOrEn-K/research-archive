@@ -1,0 +1,26 @@
+[
+ {
+  "file": "click.part",
+  "source": "click/8.2.1",
+  "schedule": 1,
+  "damaged_hash": "27ca456bea1e03c51ca8a536a966f94983e1dc3ccbdacc7ee55dd3245ad899b7",
+  "exact_hash": "61a3265b914e850b85317d0b3109c7f8cd35a670f963866005d6ef1d5175a12b",
+  "bytes": 102215
+ },
+ {
+  "file": "pygments.part",
+  "source": "pygments/2.19.2",
+  "schedule": 0,
+  "damaged_hash": "2a6058e527b0f5795588c180851b7cbe843a4a902f13c8bb87ffc08a67aa69ca",
+  "exact_hash": "86540386c03d588bb81d44bc3928634ff26449851e99741617ecb9037ee5ec0b",
+  "bytes": 1225217
+ },
+ {
+  "file": "pytz.part",
+  "source": "pytz/2025.2",
+  "schedule": 0,
+  "damaged_hash": "772c07cd65fe5512525b685b026a8749de5d21b9493da1f3d5b794746f4c2297",
+  "exact_hash": "5ddf76296dd8c44c26eb8f4b6f35488f3ccbf6fbbd7adee0b7262d43f0ec2f00",
+  "bytes": 509225
+ }
+]

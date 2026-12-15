@@ -1,0 +1,29 @@
+{
+  "tuples": 81,
+  "vertical_endpoint_checks": 1296,
+  "pass_per_mode": 1,
+  "reject_per_mode": 80,
+  "modes": [
+    [
+      0.9,
+      1.45,
+      20,
+      7.3
+    ],
+    [
+      2.3088235294117645,
+      4.133823529411765,
+      19.6,
+      8.8
+    ]
+  ],
+  "conditional_good_output_min": 10.364705882352943,
+  "headroom": 1.5647058823529427,
+  "anchor_input_max": 11.060294117647057,
+  "band_centerline_at_1mm": [
+    83.84040222818633,
+    112.50829235961464
+  ],
+  "unwanted_positive_example": "independent left 9 mm",
+  "tilted_escape_mm": 7
+}

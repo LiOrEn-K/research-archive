@@ -1,0 +1,23 @@
+{
+ "image": "pi.ext4",
+ "volume_sha256": "c1e56f2871f3b26a87f6d8c5fffd5009ae67c3e92bdbc9b84b2ed76cb4539b30",
+ "volume_bytes": 1694498816,
+ "raw_start": 272629760,
+ "raw_end": 1967128576,
+ "raw_sha256": "15e918a71af0d410ac26f35414cba647333e8b9fdb04b52141c54d39fb2d69d6",
+ "raw_bytes": 1967128576,
+ "metadata_csum": true,
+ "inodes": 103584,
+ "block_size": 4096,
+ "features": [
+  "0x3c",
+  "0x242",
+  "0x463"
+ ],
+ "blocks": 413696,
+ "uuid": "cf2895ca6dc247978040f76ba1508f41",
+ "archive": "https://downloads.raspberrypi.com/raspios_lite_armhf/images/raspios_lite_armhf-2023-05-03/2023-05-03-raspios-bullseye-armhf-lite.img.xz",
+ "archive_bytes": 381558864,
+ "manifest": "https://downloads.raspberrypi.com/raspios_lite_armhf/images/raspios_lite_armhf-2023-05-03/2023-05-03-raspios-bullseye-armhf-lite.img.xz.sha256",
+ "publisher_digest": "b5e3a1d984a7eaa402a6e078d707b506b962f6804d331dcc0daa61debae3a19a"
+}

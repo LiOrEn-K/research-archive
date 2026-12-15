@@ -1,0 +1,37 @@
+﻿标识,文献或链接名,URL,用途
+usst,上海理工大学,https://me.usst.edu.cn/2021/1116/c12339a259573/page.htm,交底书
+just1,江苏科技大学,https://sepe.just.edu.cn/2022/0103/c4654a300783/page.htm,交底书
+just2,江苏科技大学,https://sepe.just.edu.cn/_t511/2022/0905/c4654a311644/page.htm,交底书
+sc,中南民族大学,https://www.scuec.edu.cn/__local/F/76/6C/F0B251F0B1C1DF7237FE39E5D6C_538B2D9D_1DD789.pdf#page=1,交底书
+sato,SATO 的 1012 故障说明,https://www.manual.sato-global.com/printer/clnxplus/main/09trb_st00180c_error1012.html,交底书
+scheck,SATO 的打印头检查说明,https://www.manual.sato-global.com/printer/clnxplus/main/main_GUID-05C67762-1C24-489F-8CD2-CD4DE1EA7CE5.html,交底书
+bar,BarTender 的条码对象设置,https://help.seagullscientific.com/11.5/en/Content/Position_PropertyPage_barcode.htm,交底书
+ztest,Zebra 的打印头测试接口,https://docs.zebra.com/us/en/printers/software/zpl-pg/c-sgd-printer-commands/r-sgd-head-element-test.html,交底书
+gf,ZPL 图形字段 ^GF,https://docs.zebra.com/us/en/printers/software/zpl-pg/c-zpl-zpl-commands/r-zpl-gf.html,交底书
+iso,ISO/IEC 15417,https://www.iso.org/standard/43896.html,交底书
+am,2026 年修订件目录,https://www.iso.org/standard/87124.html,交底书
+qual,ISO/IEC 15416:2025,https://www.iso.org/standard/83390.html,交底书
+tec,符号组成,https://www.tec-it.com/en/knowledge-base/code-128,交底书
+id,码字与换集说明,https://www.idautomation.com/barcode-fonts/code-128/user-manual/,交底书
+zint,Zint 代码,https://github.com/zint/zint/blob/master/backend/code128.c,交底书
+zx,ZXing 编码器,https://github.com/zxing/zxing/blob/master/core/src/main/java/com/google/zxing/oned/Code128Writer.java,交底书
+qr,2024 年二维码分段研究,https://www.mdpi.com/2079-9292/13/13/2658,交底书
+law,专利法第六、二十二、二十六条,https://www.cnipa.gov.cn/art/2020/11/23/art_97_155167.html,交底书
+rules,实施细则第十四条,https://www.cnipa.gov.cn/art/2023/12/21/art_98_189197.html,交底书
+guide,审查指南相关修改,https://www.cnipa.gov.cn/art/2025/11/14/art_99_202568.html,交底书
+hd,汉印的故障说明,https://www.hprt.com.cn/News/2033.html,交底书
+cab,cab 设备手册第 26 页,https://www.cab.de/media/pushfile.cfm?file=4014#page=26,交底书
+CN110356936B,CN110356936B,https://patents.google.com/patent/CN110356936B/zh,交底书
+CN111022595B,CN111022595B,https://patents.google.com/patent/CN111022595B/zh,交底书
+CN107762206A,CN107762206A,https://patents.google.com/patent/CN107762206A/zh,交底书
+CN113104162B,CN113104162B,https://patents.google.com/patent/CN113104162B/zh,交底书
+CN106645021B,CN106645021B,https://patents.google.com/patent/CN106645021B/zh,交底书
+CN101746151B,CN101746151B,https://patents.google.com/patent/CN101746151B/zh,交底书
+CN103332022A,CN103332022A,https://patents.google.com/patent/CN103332022A/zh,交底书
+US8662615B2,US8662615B2,https://patents.google.com/patent/US8662615B2/en,交底书
+EP3950360B1,EP3950360B1,https://patents.google.com/patent/EP3950360B1/en,交底书
+JP2009160808A,JP2009160808A,https://patents.google.com/patent/JP2009160808A/en,交底书
+EP0605122A2,EP0605122A2,https://patents.google.com/patent/EP0605122A2/en,交底书
+JP2011218713A,JP2011218713A,https://patents.google.com/patent/JP2011218713A/en,交底书
+JP4550262B2,读码侧打印头错误建模,https://patents.google.com/patent/JP4550262B2/en,检索补充
+EP4575887A1,预印和后印的条码图案调节,https://patents.google.com/patent/EP4575887A1/en,检索补充

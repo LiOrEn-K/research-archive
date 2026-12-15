@@ -1,0 +1,119 @@
+{
+ "reports": [
+  {
+   "image": "BBB-eMMC-flasher-2013.09.04.img",
+   "image_sha256": "6a0ac6e3233546924c663f0d96584efa28fd3e3b767f509c2b62dea8c0cb83a8",
+   "headers": 1,
+   "fragmented": 0,
+   "kinds": {},
+   "segments": {},
+   "eligible_inodes": [],
+   "unique_sha256": 0,
+   "rejected_memory_faults": 0
+  },
+  {
+   "image": "Fedora-11-i686-Live.img",
+   "image_sha256": "885dee9ac1d33b97397e91d101f5dc7f8ea1970a3d46ad5a6c2720a2e2dbdc59",
+   "headers": 2659,
+   "fragmented": 1,
+   "kinds": {
+    "extent": 1
+   },
+   "segments": {
+    "2": 1
+   },
+   "eligible_inodes": [],
+   "unique_sha256": 1,
+   "rejected_memory_faults": 2
+  },
+  {
+   "image": "Fedora-11-i686-Live-KDE.img",
+   "image_sha256": "325eb6d8eb9509f5fbaeb68555d0cdb9ea582396c16c9f1f4bfaa165abfa9931",
+   "headers": 3366,
+   "fragmented": 91,
+   "kinds": {
+    "extent": 91
+   },
+   "segments": {
+    "2": 91
+   },
+   "eligible_inodes": [],
+   "unique_sha256": 91,
+   "rejected_memory_faults": 182
+  },
+  {
+   "image": "Fedora-12-i686-Live-KDE.img",
+   "image_sha256": "ad39e312a513944dc835974b506e1aa5600547f84858d41d794cbf27c1555193",
+   "headers": 1431,
+   "fragmented": 3,
+   "kinds": {
+    "extent": 3
+   },
+   "segments": {
+    "2": 3
+   },
+   "eligible_inodes": [],
+   "unique_sha256": 3,
+   "rejected_memory_faults": 6
+  },
+  {
+   "image": "Fedora-12-x86_64-Live-KDE.img",
+   "image_sha256": "a2d97f633c0bbfc6e8821d882afae2671b6f3c4f8ee61d83c885558b5b538729",
+   "headers": 1431,
+   "fragmented": 20,
+   "kinds": {
+    "extent": 20
+   },
+   "segments": {
+    "2": 16,
+    "3": 3,
+    "4": 1
+   },
+   "eligible_inodes": [
+    76666,
+    76667,
+    76563
+   ],
+   "unique_sha256": 20,
+   "rejected_memory_faults": 40
+  },
+  {
+   "image": "bone-debian-7.5-2014-05-14-2gb.img",
+   "image_sha256": "cb4b5c2abd8ca08aa0942f845c8c7ec373da6c62aaafe206dda50bbd5037b6fe",
+   "headers": 2666,
+   "fragmented": 0,
+   "kinds": {},
+   "segments": {},
+   "eligible_inodes": [],
+   "unique_sha256": 0,
+   "rejected_memory_faults": 0
+  },
+  {
+   "image": "debian-10-generic-amd64-20220812-1105.img",
+   "image_sha256": "d8885f6baddd42e2b2788fb5fbb83f7a9d97b0385418d40979b7c3450d5c2505",
+   "headers": 924,
+   "fragmented": 1,
+   "kinds": {
+    "extent": 1
+   },
+   "segments": {
+    "2": 1
+   },
+   "eligible_inodes": [],
+   "unique_sha256": 1,
+   "rejected_memory_faults": 2
+  },
+  {
+   "image": "ubuntu-10.10-server-cloudimg-amd64.img",
+   "image_sha256": "49ba4f7c99aa55315587a562c56c7f91a80c4be54e97b6910c04301267c72481",
+   "headers": 967,
+   "fragmented": 0,
+   "kinds": {},
+   "segments": {},
+   "eligible_inodes": [],
+   "unique_sha256": 0,
+   "rejected_memory_faults": 0
+  }
+ ],
+ "unique_compressed": 116
+}

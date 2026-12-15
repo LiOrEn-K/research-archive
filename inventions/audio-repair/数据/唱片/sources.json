@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "created_at_utc": "2026-12-15T03:28:59+00:00",
+  "source": "Library of Congress, National Jukebox",
+  "source_list_url": "https://www.loc.gov/collections/national-jukebox/?fo=json&dates=1901%2F1908&c=60&st=list",
+  "audio_version": "美国国会图书馆 National Jukebox 发布的 MP3。原唱片来自加州大学圣巴巴拉分校戴维森图书馆特藏部。仅改本地文件名，未截取或转码。",
+  "selection": "下载前根据馆方目录选定纽约录制的 12 张 Columbia 唱片。目录号、母版号和主要表演者均不重复。按录制年份、馆藏和演出类型选样，未试听或分析波形、频谱、响度、脉冲及算法结果。",
+  "verification": "1902 至 1908 年指馆藏录制年份。文件声道数取自 ffprobe，不代表原始录音为立体声。唱片转录可用于检验旧录音场景，但未确认逐条含有脉冲噪声或是否经过降噪。",
+  "rights_note": "馆方说明，1923 年前发表的录音在美国已进入公有领域。按馆藏年代推定，未逐一核实首次出版日期。馆方元数据允许下载（canDownload=true），同时保留文件权利限制标记（rights_restricted=true）。清单列出来源，音频不随报告分发。",
+  "rights_url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+  "baseline_sha256": {
+    "../../定稿/证据/manifest.json": "ed3771e7fe56d13b601b8eb74c7c93cfe137b271a4a0e6fc583645708e8eea73",
+    "../../定稿/证据/fresh_sources.json": "e1f4079870723826c7544cdc4bfc5e757067c10642f1239904ba92c34ca42dd7",
+    "../../定稿/证据/music.json": "be22eaaeab836bb62f9753f59481933405d975d1e3fb872ed1af16be9d3d7720",
+    "../../定稿/证据/other.json": "e24e23257574bff6e3e653a0b72cced0a7ac73acbf0d4ac1243a2d53c7e22bda",
+    "../新样本/manifest.json": "0cb8f782b86fad23aaa2cc37c339fa469eb13049417c4bb04e3bc6f608de7ec6"
+  },
+  "ffprobe_version": "ffprobe version 9.0.1-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+  "file_count": 12,
+  "total_bytes": 56657398,
+  "duration_s_range": [
+    105.022268,
+    200.632925
+  ],
+  "files": [
+    {
+      "id": "D01_march",
+      "filename": "D01_march.mp3",
+      "source_id": "jukebox-721765",
+      "source_filename": "ucsb_col_1015_01_t1015_04.mp3",
+      "category": "乐队与口哨",
+      "group": "historical_disc",
+      "artist": "Columbia Band",
+      "title": "Chariot race march",
+      "source_url": "https://www.loc.gov/item/jukebox-721765/",
+      "source_metadata": "https://www.loc.gov/item/jukebox-721765/?fo=json",
+      "url": "https://tile.loc.gov/streaming-services/iiif/service:mbrsrs:mbrsjukebox:ucsb_col_1015_01_t1015_04:ucsb_col_1015_01_t1015_04/full/full/0/full/default.mp3",
+      "license": "U.S. public domain presumed from catalog dates; first publication not separately verified",
+      "license_url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+      "loc_access_restricted": false,
+      "loc_can_download": true,
+      "loc_file_rights_restricted": true,
+      "recording_year": 1904,
+      "location": [
+        "united states",
+        "new york"
+      ],
+      "recording_label": "Columbia",
+      "catalog_number": "1015",
+      "matrix": "1015 (Matrix ID)",
+      "take": "4",
+      "disc_size": "10-in.",
+      "repository": "Department of Special Collections, Davidson Library, University of California, Santa Barbara.",
+      "source_duration_s": 152,
+      "sha256": "8405193b6f002605e60f39d1f286282b9f83c203f2137ff245dbb001802af8d7",
+      "bytes": 4875955,
+      "duration_s": 152.300522,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "152.300522"
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "152.300522",
+          "size": "4875955"
+        }
+      },
+      "sample_rate": 44100,
+      "channel_layout": "stereo",
+      "container_duration_s": 152.300522,
+      "retrieved_at_utc": "2026-12-15T03:26:28+00:00",
+      "attribution": "Chariot race march — Columbia Band. Columbia 1015. Library of Congress, National Jukebox. https://www.loc.gov/item/jukebox-721765/"
+    },
+    {
+      "id": "D02_susie",
+      "filename": "D02_susie.mp3",
+      "source_id": "jukebox-721779",
+      "source_filename": "ucsb_col_1020_01_s1020_01.mp3",
+      "category": "男声独唱与钢琴",
+      "group": "historical_disc",
+      "artist": "Arthur Collins",
+      "title": "Susie woosie",
+      "source_url": "https://www.loc.gov/item/jukebox-721779/",
+      "source_metadata": "https://www.loc.gov/item/jukebox-721779/?fo=json",
+      "url": "https://tile.loc.gov/streaming-services/iiif/service:mbrsrs:mbrsjukebox:ucsb_col_1020_01_s1020_01:ucsb_col_1020_01_s1020_01/full/full/0/full/default.mp3",
+      "license": "U.S. public domain presumed from catalog dates; first publication not separately verified",
+      "license_url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+      "loc_access_restricted": false,
+      "loc_can_download": true,
+      "loc_file_rights_restricted": true,
+      "recording_year": 1902,
+      "location": [
+        "united states",
+        "new york"
+      ],
+      "recording_label": "Columbia",
+      "catalog_number": "1020",
+      "matrix": "1020 (Matrix ID)",
+      "take": "1",
+      "disc_size": "7-in.",
+      "repository": "Department of Special Collections, Davidson Library, University of California, Santa Barbara.",
+      "source_duration_s": 109,
+      "sha256": "da9908ada71529bcaed1c3ad7df3c21475131fc49c7dd38305399f1f5eca18c7",
+      "bytes": 3515080,
+      "duration_s": 109.781088,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "109.781088"
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "109.781088",
+          "size": "3515080"
+        }
+      },
+      "sample_rate": 44100,
+      "channel_layout": "stereo",
+      "container_duration_s": 109.781088,
+      "retrieved_at_utc": "2026-12-15T03:27:21+00:00",
+      "attribution": "Susie woosie — Arthur Collins. Columbia 1020. Library of Congress, National Jukebox. https://www.loc.gov/item/jukebox-721779/"
+    },
+    {
+      "id": "D03_pilsen",
+      "filename": "D03_pilsen.mp3",
+      "source_id": "jukebox-721819",
+      "source_filename": "ucsb_col_1043_01_s1043_01.mp3",
+      "category": "管弦乐",
+      "group": "historical_disc",
+      "artist": "Columbia Orchestra",
+      "title": "The prince of Pilsen : Medley march",
+      "source_url": "https://www.loc.gov/item/jukebox-721819/",
+      "source_metadata": "https://www.loc.gov/item/jukebox-721819/?fo=json",
+      "url": "https://tile.loc.gov/streaming-services/iiif/service:mbrsrs:mbrsjukebox:ucsb_col_1043_01_s1043_01:ucsb_col_1043_01_s1043_01/full/full/0/full/default.mp3",
+      "license": "U.S. public domain presumed from catalog dates; first publication not separately verified",
+      "license_url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+      "loc_access_restricted": false,
+      "loc_can_download": true,
+      "loc_file_rights_restricted": true,
+      "recording_year": 1902,
+      "location": [
+        "united states",
+        "new york"
+      ],
+      "recording_label": "Columbia",
+      "catalog_number": "1043",
+      "matrix": "1043 (Matrix ID)",
+      "take": "1",
+      "disc_size": "7-in.",
+      "repository": "Department of Special Collections, Davidson Library, University of California, Santa Barbara.",
+      "source_duration_s": 109,
+      "sha256": "281da910f74f530c63735cf7050e2b5a5c58c263e8b2ca62153dda892300b5eb",
+      "bytes": 3498362,
+      "duration_s": 109.26059,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "109.260590"
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "109.260590",
+          "size": "3498362"
+        }
+      },
+      "sample_rate": 44100,
+      "channel_layout": "stereo",
+      "container_duration_s": 109.26059,
+      "retrieved_at_utc": "2026-12-15T03:26:28+00:00",
+      "attribution": "The prince of Pilsen : Medley march — Columbia Orchestra. Columbia 1043. Library of Congress, National Jukebox. https://www.loc.gov/item/jukebox-721819/"
+    },
+    {
+      "id": "D04_banjo",
+      "filename": "D04_banjo.mp3",
+      "source_id": "jukebox-721911",
+      "source_filename": "ucsb_col_1059_01_t1059_05.mp3",
+      "category": "班卓琴与钢琴",
+      "group": "historical_disc",
+      "artist": "Vess L. Ossman",
+      "title": "Pearl of the harem",
+      "source_url": "https://www.loc.gov/item/jukebox-721911/",
+      "source_metadata": "https://www.loc.gov/item/jukebox-721911/?fo=json",
+      "url": "https://tile.loc.gov/streaming-services/iiif/service:mbrsrs:mbrsjukebox:ucsb_col_1059_01_t1059_05:ucsb_col_1059_01_t1059_05/full/full/0/full/default.mp3",
+      "license": "U.S. public domain presumed from catalog dates; first publication not separately verified",
+      "license_url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+      "loc_access_restricted": false,
+      "loc_can_download": true,
+      "loc_file_rights_restricted": true,
+      "recording_year": 1908,
+      "location": [
+        "united states",
+        "new york"
+      ],
+      "recording_label": "Columbia",
+      "catalog_number": "1059",
+      "matrix": "1059 (Matrix ID)",
+      "take": "5",
+      "disc_size": "10-in.",
+      "repository": "Department of Special Collections, Davidson Library, University of California, Santa Barbara.",
+      "source_duration_s": 158,
+      "sha256": "73858cd8d0a6e57df9deeccc718b1775a2d36319e0029372960553fec6fc6f3a",
+      "bytes": 5057350,
+      "duration_s": 157.985011,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "157.985011"
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "157.985011",
+          "size": "5057350"
+        }
+      },
+      "sample_rate": 44100,
+      "channel_layout": "stereo",
+      "container_duration_s": 157.985011,
+      "retrieved_at_utc": "2026-12-15T03:28:13+00:00",
+      "attribution": "Pearl of the harem — Vess L. Ossman. Columbia 1059. Library of Congress, National Jukebox. https://www.loc.gov/item/jukebox-721911/"
+    },
+    {
+      "id": "D05_firstborn",
+      "filename": "D05_firstborn.mp3",
+      "source_id": "jukebox-721960",
+      "source_filename": "ucsb_col_1071_01_s1071_02.mp3",
+      "category": "挪威语男声与钢琴",
+      "group": "historical_disc",
+      "artist": "Adolf Dahm-Petersen",
+      "title": "Den förstefödte",
+      "source_url": "https://www.loc.gov/item/jukebox-721960/",
+      "source_metadata": "https://www.loc.gov/item/jukebox-721960/?fo=json",
+      "url": "https://tile.loc.gov/streaming-services/iiif/service:mbrsrs:mbrsjukebox:ucsb_col_1071_01_s1071_02:ucsb_col_1071_01_s1071_02/full/full/0/full/default.mp3",
+      "license": "U.S. public domain presumed from catalog dates; first publication not separately verified",
+      "license_url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+      "loc_access_restricted": false,
+      "loc_can_download": true,
+      "loc_file_rights_restricted": true,
+      "recording_year": 1904,
+      "location": [
+        "united states",
+        "new york"
+      ],
+      "recording_label": "Columbia",
+      "catalog_number": "1071",
+      "matrix": "1071 (Matrix ID)",
+      "take": "2",
+      "disc_size": "7-in.",
+      "repository": "Department of Special Collections, Davidson Library, University of California, Santa Barbara.",
+      "source_duration_s": 105,
+      "sha256": "10ecbedfbe23f821e9f7c553132cb61f7969c57c285271386636171a25b90d07",
+      "bytes": 3362943,
+      "duration_s": 105.022268,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "105.022268"
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "105.022268",
+          "size": "3362943"
+        }
+      },
+      "sample_rate": 44100,
+      "channel_layout": "stereo",
+      "container_duration_s": 105.022268,
+      "retrieved_at_utc": "2026-12-15T03:27:26+00:00",
+      "attribution": "Den förstefödte — Adolf Dahm-Petersen. Columbia 1071. Library of Congress, National Jukebox. https://www.loc.gov/item/jukebox-721960/"
+    },
+    {
+      "id": "D06_mutterherz",
+      "filename": "D06_mutterherz.mp3",
+      "source_id": "jukebox-721984",
+      "source_filename": "ucsb_col_1076_01_t1076_02.mp3",
+      "category": "德语男高音与钢琴",
+      "group": "historical_disc",
+      "artist": "Emil Muench",
+      "title": "Das Mutterherz",
+      "source_url": "https://www.loc.gov/item/jukebox-721984/",
+      "source_metadata": "https://www.loc.gov/item/jukebox-721984/?fo=json",
+      "url": "https://tile.loc.gov/streaming-services/iiif/service:mbrsrs:mbrsjukebox:ucsb_col_1076_01_t1076_02:ucsb_col_1076_01_t1076_02/full/full/0/full/default.mp3",
+      "license": "U.S. public domain presumed from catalog dates; first publication not separately verified",
+      "license_url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+      "loc_access_restricted": false,
+      "loc_can_download": true,
+      "loc_file_rights_restricted": true,
+      "recording_year": 1904,
+      "location": [
+        "united states",
+        "new york"
+      ],
+      "recording_label": "Columbia",
+      "catalog_number": "1076",
+      "matrix": "1076 (Matrix ID)",
+      "take": "2",
+      "disc_size": "10-in.",
+      "repository": "Department of Special Collections, Davidson Library, University of California, Santa Barbara.",
+      "source_duration_s": 172,
+      "sha256": "95471cfa38b4b411c7ebb9580f980d768ee796dfc3bd168f94fb9c7630563ae3",
+      "bytes": 5520449,
+      "duration_s": 172.451882,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "172.451882"
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "172.451882",
+          "size": "5520449"
+        }
+      },
+      "sample_rate": 44100,
+      "channel_layout": "stereo",
+      "container_duration_s": 172.451882,
+      "retrieved_at_utc": "2026-12-15T03:27:35+00:00",
+      "attribution": "Das Mutterherz — Emil Muench. Columbia 1076. Library of Congress, National Jukebox. https://www.loc.gov/item/jukebox-721984/"
+    },
+    {
+      "id": "D07_jay",
+      "filename": "D07_jay.mp3",
+      "source_id": "jukebox-722006",
+      "source_filename": "ucsb_col_1080_01_t1080_05.mp3",
+      "category": "女声独唱与钢琴",
+      "group": "historical_disc",
+      "artist": "Daisy Boulay",
+      "title": "The lay of the jay",
+      "source_url": "https://www.loc.gov/item/jukebox-722006/",
+      "source_metadata": "https://www.loc.gov/item/jukebox-722006/?fo=json",
+      "url": "https://tile.loc.gov/streaming-services/iiif/service:mbrsrs:mbrsjukebox:ucsb_col_1080_01_t1080_05:ucsb_col_1080_01_t1080_05/full/full/0/full/default.mp3",
+      "license": "U.S. public domain presumed from catalog dates; first publication not separately verified",
+      "license_url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+      "loc_access_restricted": false,
+      "loc_can_download": true,
+      "loc_file_rights_restricted": true,
+      "recording_year": 1908,
+      "location": [
+        "united states",
+        "new york"
+      ],
+      "recording_label": "Columbia",
+      "catalog_number": "1080",
+      "matrix": "1080 (Matrix ID)",
+      "take": "5",
+      "disc_size": "10-in.",
+      "repository": "Department of Special Collections, Davidson Library, University of California, Santa Barbara.",
+      "source_duration_s": 158,
+      "sha256": "f991e91fe24c59ec1d3c12c74b00353eeef573b422fe943f73893678b33224dc",
+      "bytes": 5085771,
+      "duration_s": 158.85551,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "158.855510"
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "158.855510",
+          "size": "5085771"
+        }
+      },
+      "sample_rate": 44100,
+      "channel_layout": "stereo",
+      "container_duration_s": 158.85551,
+      "retrieved_at_utc": "2026-12-15T03:27:40+00:00",
+      "attribution": "The lay of the jay — Daisy Boulay. Columbia 1080. Library of Congress, National Jukebox. https://www.loc.gov/item/jukebox-722006/"
+    },
+    {
+      "id": "D08_cornet",
+      "filename": "D08_cornet.mp3",
+      "source_id": "jukebox-766605",
+      "source_filename": "ucsb_col_1089_01_t1089_03.mp3",
+      "category": "短号与钢琴",
+      "group": "historical_disc",
+      "artist": "Bohumir Kryl",
+      "title": "Facilita",
+      "source_url": "https://www.loc.gov/item/jukebox-766605/",
+      "source_metadata": "https://www.loc.gov/item/jukebox-766605/?fo=json",
+      "url": "https://tile.loc.gov/streaming-services/iiif/service:mbrsrs:mbrsjukebox:ucsb_col_1089_01_t1089_03:ucsb_col_1089_01_t1089_03/full/full/0/full/default.mp3",
+      "license": "U.S. public domain presumed from catalog dates; first publication not separately verified",
+      "license_url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+      "loc_access_restricted": false,
+      "loc_can_download": true,
+      "loc_file_rights_restricted": true,
+      "recording_year": 1904,
+      "location": [
+        "united states",
+        "new york"
+      ],
+      "recording_label": "Columbia",
+      "catalog_number": "1089",
+      "matrix": "1089 (Matrix ID)",
+      "take": "3",
+      "disc_size": "10-in.",
+      "repository": "Department of Special Collections, Davidson Library, University of California, Santa Barbara.",
+      "source_duration_s": 160,
+      "sha256": "c2b2cbf04504b94dec337f1226f504d53b77e224fe29b9112a7a464f18666180",
+      "bytes": 5132582,
+      "duration_s": 160.320363,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "160.320363"
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "160.320363",
+          "size": "5132582"
+        }
+      },
+      "sample_rate": 44100,
+      "channel_layout": "stereo",
+      "container_duration_s": 160.320363,
+      "retrieved_at_utc": "2026-12-15T03:27:43+00:00",
+      "attribution": "Facilita — Bohumir Kryl. Columbia 1089. Library of Congress, National Jukebox. https://www.loc.gov/item/jukebox-766605/"
+    },
+    {
+      "id": "D09_entreaty",
+      "filename": "D09_entreaty.mp3",
+      "source_id": "jukebox-722101",
+      "source_filename": "ucsb_col_1099_01_t1099_03.mp3",
+      "category": "男声独唱与钢琴",
+      "group": "historical_disc",
+      "artist": "George Alexander",
+      "title": "Entreaty",
+      "source_url": "https://www.loc.gov/item/jukebox-722101/",
+      "source_metadata": "https://www.loc.gov/item/jukebox-722101/?fo=json",
+      "url": "https://tile.loc.gov/streaming-services/iiif/service:mbrsrs:mbrsjukebox:ucsb_col_1099_01_t1099_03:ucsb_col_1099_01_t1099_03/full/full/0/full/default.mp3",
+      "license": "U.S. public domain presumed from catalog dates; first publication not separately verified",
+      "license_url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+      "loc_access_restricted": false,
+      "loc_can_download": true,
+      "loc_file_rights_restricted": true,
+      "recording_year": 1904,
+      "location": [
+        "united states",
+        "new york"
+      ],
+      "recording_label": "Columbia",
+      "catalog_number": "1099",
+      "matrix": "1099 (Matrix ID)",
+      "take": "3B",
+      "disc_size": "10-in.",
+      "repository": "Department of Special Collections, Davidson Library, University of California, Santa Barbara.",
+      "source_duration_s": 200,
+      "sha256": "eac804fb97c6ea7314912894158eee1de752e02585d621eb3e2c3cfda22a3499",
+      "bytes": 6422404,
+      "duration_s": 200.632925,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "200.632925"
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "200.632925",
+          "size": "6422404"
+        }
+      },
+      "sample_rate": 44100,
+      "channel_layout": "stereo",
+      "container_duration_s": 200.632925,
+      "retrieved_at_utc": "2026-12-15T03:27:49+00:00",
+      "attribution": "Entreaty — George Alexander. Columbia 1099. Library of Congress, National Jukebox. https://www.loc.gov/item/jukebox-722101/"
+    },
+    {
+      "id": "D10_turkey",
+      "filename": "D10_turkey.mp3",
+      "source_id": "jukebox-722114",
+      "source_filename": "ucsb_col_1101_01_t1101_03.mp3",
+      "category": "男声独唱与钢琴",
+      "group": "historical_disc",
+      "artist": "Billy Golden",
+      "title": "Turkey in the straw",
+      "source_url": "https://www.loc.gov/item/jukebox-722114/",
+      "source_metadata": "https://www.loc.gov/item/jukebox-722114/?fo=json",
+      "url": "https://tile.loc.gov/streaming-services/iiif/service:mbrsrs:mbrsjukebox:ucsb_col_1101_01_t1101_03:ucsb_col_1101_01_t1101_03/full/full/0/full/default.mp3",
+      "license": "U.S. public domain presumed from catalog dates; first publication not separately verified",
+      "license_url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+      "loc_access_restricted": false,
+      "loc_can_download": true,
+      "loc_file_rights_restricted": true,
+      "recording_year": 1904,
+      "location": [
+        "united states",
+        "new york"
+      ],
+      "recording_label": "Columbia",
+      "catalog_number": "1101",
+      "matrix": "1101 (Matrix ID)",
+      "take": "3",
+      "disc_size": "10-in.",
+      "repository": "Department of Special Collections, Davidson Library, University of California, Santa Barbara.",
+      "source_duration_s": 171,
+      "sha256": "5c1baa95d1f68ca5d6199bd69bcb342c7ff1b012e1a5e89556071c33819e98a7",
+      "bytes": 5478653,
+      "duration_s": 171.137438,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "171.137438"
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "171.137438",
+          "size": "5478653"
+        }
+      },
+      "sample_rate": 44100,
+      "channel_layout": "stereo",
+      "container_duration_s": 171.137438,
+      "retrieved_at_utc": "2026-12-15T03:27:58+00:00",
+      "attribution": "Turkey in the straw — Billy Golden. Columbia 1101. Library of Congress, National Jukebox. https://www.loc.gov/item/jukebox-722114/"
+    },
+    {
+      "id": "D11_money",
+      "filename": "D11_money.mp3",
+      "source_id": "jukebox-714414",
+      "source_filename": "ucsb_col_112_01_s112_02.mp3",
+      "category": "男声独唱与钢琴",
+      "group": "historical_disc",
+      "artist": "Will F. Denny",
+      "title": "I need the money",
+      "source_url": "https://www.loc.gov/item/jukebox-714414/",
+      "source_metadata": "https://www.loc.gov/item/jukebox-714414/?fo=json",
+      "url": "https://tile.loc.gov/streaming-services/iiif/service:mbrsrs:mbrsjukebox:ucsb_col_112_01_s112_02:ucsb_col_112_01_s112_02/full/full/0/full/default.mp3",
+      "license": "U.S. public domain presumed from catalog dates; first publication not separately verified",
+      "license_url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+      "loc_access_restricted": false,
+      "loc_can_download": true,
+      "loc_file_rights_restricted": true,
+      "recording_year": 1905,
+      "location": [
+        "united states",
+        "new york"
+      ],
+      "recording_label": "Columbia",
+      "catalog_number": "112",
+      "matrix": "112 (Matrix ID)",
+      "take": "2",
+      "disc_size": "7-in.",
+      "repository": "Department of Special Collections, Davidson Library, University of California, Santa Barbara.",
+      "source_duration_s": 114,
+      "sha256": "5c074cfc4e04ee8b0c09d226c619780335a060dc612fc7d2d4b7436fc528dad7",
+      "bytes": 3680592,
+      "duration_s": 114.952766,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "114.952766"
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "114.952766",
+          "size": "3680592"
+        }
+      },
+      "sample_rate": 44100,
+      "channel_layout": "stereo",
+      "container_duration_s": 114.952766,
+      "retrieved_at_utc": "2026-12-15T03:27:54+00:00",
+      "attribution": "I need the money — Will F. Denny. Columbia 112. Library of Congress, National Jukebox. https://www.loc.gov/item/jukebox-714414/"
+    },
+    {
+      "id": "D12_grocery",
+      "filename": "D12_grocery.mp3",
+      "source_id": "jukebox-722438",
+      "source_filename": "ucsb_col_1141_01_t1141_04.mp3",
+      "category": "男声二重唱与钢琴",
+      "group": "historical_disc",
+      "artist": "Frank C. Stanley; Byron G. Harlan",
+      "title": "Closing time at the country grocery",
+      "source_url": "https://www.loc.gov/item/jukebox-722438/",
+      "source_metadata": "https://www.loc.gov/item/jukebox-722438/?fo=json",
+      "url": "https://tile.loc.gov/streaming-services/iiif/service:mbrsrs:mbrsjukebox:ucsb_col_1141_01_t1141_04:ucsb_col_1141_01_t1141_04/full/full/0/full/default.mp3",
+      "license": "U.S. public domain presumed from catalog dates; first publication not separately verified",
+      "license_url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/rights-and-access/",
+      "loc_access_restricted": false,
+      "loc_can_download": true,
+      "loc_file_rights_restricted": true,
+      "recording_year": 1904,
+      "location": [
+        "united states",
+        "new york"
+      ],
+      "recording_label": "Columbia",
+      "catalog_number": "1141",
+      "matrix": "1141 (Matrix ID)",
+      "take": "4",
+      "disc_size": "10-in.",
+      "repository": "Department of Special Collections, Davidson Library, University of California, Santa Barbara.",
+      "source_duration_s": 157,
+      "sha256": "685f165704d656b45f3cf961326ee69d9a9e231e3e6a752d1c956cdd841bfc29",
+      "bytes": 5027257,
+      "duration_s": 157.042993,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "157.042993"
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "157.042993",
+          "size": "5027257"
+        }
+      },
+      "sample_rate": 44100,
+      "channel_layout": "stereo",
+      "container_duration_s": 157.042993,
+      "retrieved_at_utc": "2026-12-15T03:28:00+00:00",
+      "attribution": "Closing time at the country grocery — Frank C. Stanley; Byron G. Harlan. Columbia 1141. Library of Congress, National Jukebox. https://www.loc.gov/item/jukebox-722438/"
+    }
+  ]
+}

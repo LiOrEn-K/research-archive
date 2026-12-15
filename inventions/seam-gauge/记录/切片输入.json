@@ -1,0 +1,14 @@
+[
+  {
+    "index": 0,
+    "file": "00_full_fit.stl",
+    "sha256": "7b132a5e5dc59573cbb19829f7fd7ee0849a2f47eb4e8391816ad35093651c13",
+    "name": "00.internal.txt"
+  },
+  {
+    "index": 1,
+    "file": "01_bridge.stl",
+    "sha256": "9a95254bee7e222ebee655624739e7eac2d2901708644a50dacb614a8d9f15fb",
+    "name": "01.internal.txt"
+  }
+]

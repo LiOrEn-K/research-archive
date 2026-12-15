@@ -1,0 +1,9 @@
+{
+ "image": "karmic-server-uec-amd64.img",
+ "image_sha256": "c45c5cf2941a6b66f63b3496932321def06c77846fa2b787ce935e432b86c261",
+ "size": 2147483648,
+ "source": "https://cloud-images.ubuntu.com/releases/9.10/release/ubuntu-9.10-server-uec-amd64.tar.gz",
+ "archive_sha256": "82b0cd15d7a0181cf05bec7e501eb7d0e8c6a51f7e928e4fc908a4e7c075ff5f",
+ "archive_bytes": 194435848,
+ "archive_manifest": "https://cloud-images.ubuntu.com/releases/9.10/release/SHA256SUMS"
+}

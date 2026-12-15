@@ -1,0 +1,72 @@
+[
+ {
+  "name": "B01_guitar",
+  "src": "B01_guitar.mp3",
+  "src_sha": "bbb0cabfd56f7cac00fedb6df08868269ffb1d958a929e6690c6acd7f4413a2e",
+  "pcm_sha": "e6d08811d3c6ea1140110138c95ca3b3963a0a01f4a041c282fc4ffae1db5f0a",
+  "frames": 4366002
+ },
+ {
+  "name": "B02_recorder",
+  "src": "B02_recorder.mp3",
+  "src_sha": "3f4cd70ef98bbff1e592b4b96f0fa556f94d49da4ec4c3bbc55155684053d43e",
+  "pcm_sha": "4298d54d35fe1f16cb51892f67304b05399bb7a475411bee5cd746496d1868c6",
+  "frames": 1152000
+ },
+ {
+  "name": "B03_keyboard",
+  "src": "B03_keyboard.mp3",
+  "src_sha": "47eebb2d63b8ee8dc97041f6b6aea80aa8bd6c3299a6cbcd60e831e8affeb43c",
+  "pcm_sha": "ccaad88058b7d429ca066f6218d2fc365428d7979e2beb28c8c3c7fccaa7056e",
+  "frames": 1407104
+ },
+ {
+  "name": "B04_xylo",
+  "src": "B04_xylo.mp3",
+  "src_sha": "8e991519a85f42715671b1e17e5c2eefd5bf2d11e8a755c83c6c2e11d2b83561",
+  "pcm_sha": "60328bfa23332362e579f765bff872d398a5c8996d7500a1161d2fea3ff1bf40",
+  "frames": 7880273
+ },
+ {
+  "name": "B05_choir",
+  "src": "B05_choir.mp3",
+  "src_sha": "a7a1ebdb7d7dbe28dc3d0d225b29cb6883696bbd0f9817daa656b89eb07a5318",
+  "pcm_sha": "eeee6d64fa80afd6207be047829a7b62bb15e54fa264fc8ec7b70c43057d1a14",
+  "frames": 653129
+ },
+ {
+  "name": "B06_brook",
+  "src": "B06_brook.mp3",
+  "src_sha": "4e799d1215139db8c4f963a0c53a2e44d64611342991f8b9b93c9a32296b5038",
+  "pcm_sha": "8e05a626b9f51d1caea179edfc675fff55e95207e2cfa8fec8711f3d5a813fae",
+  "frames": 1537644
+ },
+ {
+  "name": "B07_meadow",
+  "src": "B07_meadow.mp3",
+  "src_sha": "8049cd5c78832ca5351281d2f95e4347c4eb051400110152861130b3992e6337",
+  "pcm_sha": "6adb0a0345af96e60900d653793d48ea1dd96c94a4996c285d85f300fcaac4e8",
+  "frames": 2162243
+ },
+ {
+  "name": "B08_cafe",
+  "src": "B08_cafe.mp3",
+  "src_sha": "d16816d207fc61cd536b24fde93bca5b597336b2c04ee125582482d60c1649d9",
+  "pcm_sha": "87e4cdb6ff59863cec132d4bb4cd22ee765dee2943fc7d1e891d9a96ee156310",
+  "frames": 1481728
+ },
+ {
+  "name": "B09_subway",
+  "src": "B09_subway.mp3",
+  "src_sha": "b0a38d3856cd68db6121a1e3532a0dd9a3a87ce81fe91ba9a1f9ca60c266a93f",
+  "pcm_sha": "81deeb0b4deb0fd578b3b09291daa61a484d2bc27cf4cfc0aef662cdff78dba7",
+  "frames": 2145408
+ },
+ {
+  "name": "B10_forest",
+  "src": "B10_forest.mp3",
+  "src_sha": "7b3b9e62885fc65c090d450cc2698358a8900e498e8bcc1bce339f52ee1cf596",
+  "pcm_sha": "9fd41db3dd0c85b7e3fb64ea93a81e882482c8eae98030faed84ea4fd3a97b79",
+  "frames": 2692515
+ }
+]

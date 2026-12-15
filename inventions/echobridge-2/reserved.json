@@ -1,0 +1,4363 @@
+[
+ {
+  "project": "pytz/2025.2",
+  "layout": 0,
+  "chain": {
+   "cb": 2048,
+   "jumps": [
+    [
+     30,
+     31,
+     167
+    ],
+    [
+     36,
+     172,
+     395
+    ]
+   ],
+   "physical": 82432,
+   "logical": 56510,
+   "width": 25252,
+   "n": 107471,
+   "c": "3be91217"
+  },
+  "exact": true,
+  "ms": 98.11600006651133,
+  "results": [
+   {
+    "footer": 1322771,
+    "repairs": [
+     {
+      "start": 138942,
+      "stop": 895330,
+      "observed": 756388,
+      "gap": 731136,
+      "phase": 834,
+      "size": 107471,
+      "crc": "3be91217",
+      "step": 2048,
+      "one": {
+       "ms": 0.1044,
+       "tries": 3,
+       "eligible": 12,
+       "pruned": 9,
+       "clones": 3,
+       "hits": []
+      },
+      "seam": {
+       "scope": "same_huffman_payload",
+       "grid": 23496,
+       "blocks": 1,
+       "queries": 606,
+       "transitions": 1555,
+       "merged": 21,
+       "memo": 301,
+       "opcount": 1493420,
+       "zlib": 1,
+       "placements": 1,
+       "same_bytes_skipped": 0,
+       "ms": 11.5179,
+       "hits": [
+        [
+         4930,
+         276480,
+         17218
+        ]
+       ]
+      },
+      "path": "seam",
+      "raw_sha256": "01dcdd0ec4475d1e848635f6614dfbeee7b99c8edc0a605e59ca44a0bd6a1cfc",
+      "route": "BPB",
+      "prior": []
+     }
+    ],
+    "first": 82432,
+    "end": 1322793,
+    "members": 616,
+    "file_size": 509225,
+    "sha256": "5ddf76296dd8c44c26eb8f4b6f35488f3ccbf6fbbd7adee0b7262d43f0ec2f00"
+   }
+  ],
+  "old_scan": false,
+  "old_errors": [
+   "no unique byte string in searched class"
+  ],
+  "category": "two_inside",
+  "anchor": 138942,
+  "expected": [
+   4930,
+   276480,
+   17218
+  ],
+  "total": 731136,
+  "raw_sha": "b5f067d041cd3d3da65945342e65665b8562ae8461332f94045ebd3be2b31dd4",
+  "controls": {
+   "512": {
+    "joined": {
+     "triples": 1678152,
+     "htries": 0,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 0,
+     "middle_ops": 0,
+     "reuse": 0,
+     "groups": 0,
+     "splits": 0,
+     "right_trials": 0,
+     "matched": 0,
+     "passes": 0,
+     "decodes": 0,
+     "zlib": 0,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 0.9353,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "old": {
+     "triples": 1678152,
+     "left_trials": 0,
+     "middle_ops": 0,
+     "reuse": 0,
+     "groups": 0,
+     "splits": 0,
+     "right_trials": 0,
+     "matched": 0,
+     "passes": 0,
+     "decodes": 0,
+     "zlib": 0,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_only",
+     "ms": 0.9027,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 1678152,
+     "blocks": 1,
+     "queries": 38780,
+     "transitions": 52388,
+     "merged": 0,
+     "memo": 40235,
+     "opcount": 3726434,
+     "zlib": 10,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 32.2546,
+     "hits": [
+      [
+       4930,
+       276480,
+       17218
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 1678152,
+     "blocks": 1,
+     "queries": 11439,
+     "transitions": 25257,
+     "merged": 707,
+     "memo": 13104,
+     "opcount": 3726434,
+     "zlib": 10,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 33.5774,
+     "hits": [
+      [
+       4930,
+       276480,
+       17218
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "baseline": {
+     "ms": 500.02,
+     "budget_ms": 500,
+     "aborted": true,
+     "scope": "budget",
+     "grid": 1678152,
+     "first_stop": 4969,
+     "first_status": -3,
+     "prefixes": 11,
+     "probes": 15697,
+     "tries": 8059,
+     "clones": 24181,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 1678152,
+     "blocks": 1,
+     "queries": 11439,
+     "transitions": 25257,
+     "merged": 707,
+     "memo": 13104,
+     "opcount": 3726434,
+     "zlib": 10,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 32.6191,
+     "hits": [
+      [
+       4930,
+       276480,
+       17218
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 1678152,
+     "blocks": 1,
+     "queries": 11439,
+     "transitions": 25257,
+     "merged": 707,
+     "memo": 0,
+     "opcount": 7738258,
+     "zlib": 10,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 59.7072,
+     "hits": [
+      [
+       4930,
+       276480,
+       17218
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "system": {
+     "exact": true,
+     "method": "seam",
+     "inner": 32.5931
+    }
+   },
+   "2048": {
+    "old": {
+     "triples": 23496,
+     "left_trials": 0,
+     "middle_ops": 0,
+     "reuse": 0,
+     "groups": 0,
+     "splits": 0,
+     "right_trials": 0,
+     "matched": 0,
+     "passes": 0,
+     "decodes": 0,
+     "zlib": 23496,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "full_grid",
+     "ms": 346.123,
+     "hits": [
+      [
+       4930,
+       276480,
+       17218
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "joined": {
+     "triples": 23496,
+     "htries": 0,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 0,
+     "middle_ops": 0,
+     "reuse": 0,
+     "groups": 0,
+     "splits": 0,
+     "right_trials": 0,
+     "matched": 0,
+     "passes": 0,
+     "decodes": 0,
+     "zlib": 0,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 1.0684,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 23496,
+     "blocks": 1,
+     "queries": 798,
+     "transitions": 1726,
+     "merged": 0,
+     "memo": 472,
+     "opcount": 1493420,
+     "zlib": 1,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 11.9479,
+     "hits": [
+      [
+       4930,
+       276480,
+       17218
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 23496,
+     "blocks": 1,
+     "queries": 606,
+     "transitions": 1555,
+     "merged": 21,
+     "memo": 301,
+     "opcount": 1493420,
+     "zlib": 1,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 11.9939,
+     "hits": [
+      [
+       4930,
+       276480,
+       17218
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 23496,
+     "blocks": 1,
+     "queries": 606,
+     "transitions": 1555,
+     "merged": 21,
+     "memo": 301,
+     "opcount": 1493420,
+     "zlib": 1,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 12.057,
+     "hits": [
+      [
+       4930,
+       276480,
+       17218
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "baseline": {
+     "ms": 44.0806,
+     "budget_ms": 500,
+     "aborted": false,
+     "scope": "first_hit",
+     "grid": 23496,
+     "first_stop": 4969,
+     "first_status": -3,
+     "prefixes": 1,
+     "probes": 356,
+     "tries": 497,
+     "clones": 914,
+     "hits": [
+      [
+       4930,
+       276480,
+       17218
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 23496,
+     "blocks": 1,
+     "queries": 606,
+     "transitions": 1555,
+     "merged": 21,
+     "memo": 0,
+     "opcount": 1862050,
+     "zlib": 1,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 15.1226,
+     "hits": [
+      [
+       4930,
+       276480,
+       17218
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "system": {
+     "exact": true,
+     "method": "seam",
+     "inner": 12.2497
+    }
+   }
+  }
+ },
+ {
+  "project": "pytz/2025.2",
+  "layout": 1,
+  "chain": {
+   "cb": 2048,
+   "jumps": [
+    [
+     32,
+     33,
+     382
+    ],
+    [
+     37,
+     386,
+     503
+    ]
+   ],
+   "physical": 82432,
+   "logical": 56510,
+   "width": 25252,
+   "n": 107471,
+   "c": "3be91217"
+  },
+  "exact": true,
+  "ms": 112.85959999077022,
+  "results": [
+   {
+    "footer": 1541907,
+    "repairs": [
+     {
+      "start": 138942,
+      "stop": 1114466,
+      "observed": 975524,
+      "gap": 950272,
+      "phase": 834,
+      "size": 107471,
+      "crc": "3be91217",
+      "step": 2048,
+      "one": {
+       "ms": 0.8746,
+       "tries": 11,
+       "eligible": 12,
+       "pruned": 1,
+       "clones": 11,
+       "hits": []
+      },
+      "seam": {
+       "scope": "same_huffman_payload",
+       "grid": 30558,
+       "blocks": 1,
+       "queries": 3260,
+       "transitions": 8132,
+       "merged": 2442,
+       "memo": 4238,
+       "opcount": 4647501,
+       "zlib": 3,
+       "placements": 1,
+       "same_bytes_skipped": 0,
+       "ms": 35.0182,
+       "hits": [
+        [
+         9026,
+         712704,
+         19266
+        ]
+       ]
+      },
+      "path": "seam",
+      "raw_sha256": "01dcdd0ec4475d1e848635f6614dfbeee7b99c8edc0a605e59ca44a0bd6a1cfc",
+      "route": "BPB",
+      "prior": []
+     }
+    ],
+    "first": 82432,
+    "end": 1541929,
+    "members": 616,
+    "file_size": 509225,
+    "sha256": "5ddf76296dd8c44c26eb8f4b6f35488f3ccbf6fbbd7adee0b7262d43f0ec2f00"
+   }
+  ],
+  "old_scan": false,
+  "old_errors": [
+   "no unique byte string in searched class"
+  ],
+  "category": "two_inside",
+  "anchor": 138942,
+  "expected": [
+   9026,
+   712704,
+   19266
+  ],
+  "total": 950272,
+  "raw_sha": "b5a0d9cc3a003ea9e721a40d98796a62bb928bc589a5c0fe373bb8b23fc68727",
+  "controls": {
+   "512": {
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 2181480,
+     "blocks": 1,
+     "queries": 61506,
+     "transitions": 142398,
+     "merged": 54467,
+     "memo": 112873,
+     "opcount": 9045455,
+     "zlib": 73,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 98.9305,
+     "hits": [
+      [
+       9026,
+       712704,
+       19266
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 2181480,
+     "blocks": 1,
+     "queries": 61506,
+     "transitions": 142398,
+     "merged": 54467,
+     "memo": 0,
+     "opcount": 43592682,
+     "zlib": 73,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 339.532,
+     "hits": [
+      [
+       9026,
+       712704,
+       19266
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 2181480,
+     "blocks": 1,
+     "queries": 821371,
+     "transitions": 900332,
+     "merged": 0,
+     "memo": 870807,
+     "opcount": 9045455,
+     "zlib": 73,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 104.46,
+     "hits": [
+      [
+       9026,
+       712704,
+       19266
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 2181480,
+     "blocks": 1,
+     "queries": 61506,
+     "transitions": 142398,
+     "merged": 54467,
+     "memo": 112873,
+     "opcount": 9045455,
+     "zlib": 73,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 99.7223,
+     "hits": [
+      [
+       9026,
+       712704,
+       19266
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "old": {
+     "triples": 2181480,
+     "left_trials": 0,
+     "middle_ops": 0,
+     "reuse": 0,
+     "groups": 0,
+     "splits": 0,
+     "right_trials": 0,
+     "matched": 0,
+     "passes": 0,
+     "decodes": 0,
+     "zlib": 0,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_only",
+     "ms": 1.1832,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "joined": {
+     "triples": 2181480,
+     "htries": 0,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 0,
+     "middle_ops": 0,
+     "reuse": 0,
+     "groups": 0,
+     "splits": 0,
+     "right_trials": 0,
+     "matched": 0,
+     "passes": 0,
+     "decodes": 0,
+     "zlib": 0,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 1.1356,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "baseline": {
+     "ms": 500.069,
+     "budget_ms": 500,
+     "aborted": true,
+     "scope": "budget",
+     "grid": 2181480,
+     "first_stop": 22406,
+     "first_status": 0,
+     "prefixes": 15,
+     "probes": 26146,
+     "tries": 688,
+     "clones": 26912,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "system": {
+     "exact": true,
+     "method": "seam",
+     "inner": 105.54390000000001
+    }
+   },
+   "2048": {
+    "joined": {
+     "triples": 30558,
+     "htries": 0,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 0,
+     "middle_ops": 0,
+     "reuse": 0,
+     "groups": 0,
+     "splits": 0,
+     "right_trials": 0,
+     "matched": 0,
+     "passes": 0,
+     "decodes": 0,
+     "zlib": 0,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 1.2988,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "baseline": {
+     "ms": 432.6969,
+     "budget_ms": 500,
+     "aborted": false,
+     "scope": "first_hit",
+     "grid": 30558,
+     "first_stop": 22406,
+     "first_status": 0,
+     "prefixes": 7,
+     "probes": 3241,
+     "tries": 6777,
+     "clones": 12235,
+     "hits": [
+      [
+       9026,
+       712704,
+       19266
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 30558,
+     "blocks": 1,
+     "queries": 11655,
+     "transitions": 15784,
+     "merged": 0,
+     "memo": 11890,
+     "opcount": 4647501,
+     "zlib": 3,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 34.2798,
+     "hits": [
+      [
+       9026,
+       712704,
+       19266
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 30558,
+     "blocks": 1,
+     "queries": 3260,
+     "transitions": 8132,
+     "merged": 2442,
+     "memo": 4238,
+     "opcount": 4647501,
+     "zlib": 3,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 35.1356,
+     "hits": [
+      [
+       9026,
+       712704,
+       19266
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 30558,
+     "blocks": 1,
+     "queries": 3260,
+     "transitions": 8132,
+     "merged": 2442,
+     "memo": 0,
+     "opcount": 9693874,
+     "zlib": 3,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 69.4999,
+     "hits": [
+      [
+       9026,
+       712704,
+       19266
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 30558,
+     "blocks": 1,
+     "queries": 3260,
+     "transitions": 8132,
+     "merged": 2442,
+     "memo": 4238,
+     "opcount": 4647501,
+     "zlib": 3,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 35.2681,
+     "hits": [
+      [
+       9026,
+       712704,
+       19266
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "old": {
+     "triples": 30558,
+     "left_trials": 0,
+     "middle_ops": 0,
+     "reuse": 0,
+     "groups": 0,
+     "splits": 0,
+     "right_trials": 0,
+     "matched": 0,
+     "passes": 0,
+     "decodes": 0,
+     "zlib": 30558,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "full_grid",
+     "ms": 1529.59,
+     "hits": [
+      [
+       9026,
+       712704,
+       19266
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "system": {
+     "exact": true,
+     "method": "seam",
+     "inner": 37.0494
+    }
+   }
+  }
+ },
+ {
+  "project": "pyparsing/3.2.3",
+  "layout": 0,
+  "chain": {
+   "cb": 2048,
+   "jumps": [
+    [
+     10,
+     11,
+     147
+    ],
+    [
+     22,
+     158,
+     381
+    ]
+   ],
+   "physical": 82432,
+   "logical": 9905,
+   "width": 53765,
+   "n": 234772,
+   "c": "2dbe220a"
+  },
+  "exact": true,
+  "ms": 82.00840000063181,
+  "results": [
+   {
+    "footer": 924666,
+    "repairs": [
+     {
+      "start": 92337,
+      "stop": 877238,
+      "observed": 784901,
+      "gap": 731136,
+      "phase": 335,
+      "size": 234772,
+      "crc": "2dbe220a",
+      "step": 2048,
+      "one": {
+       "ms": 4.3803,
+       "tries": 27,
+       "eligible": 27,
+       "pruned": 0,
+       "clones": 27,
+       "hits": []
+      },
+      "joined": {
+       "triples": 124956,
+       "htries": 0,
+       "htests": 0,
+       "hops": 0,
+       "left_trials": 7120,
+       "middle_ops": 614087,
+       "reuse": 6906,
+       "groups": 2666,
+       "splits": 2668,
+       "right_trials": 2624,
+       "matched": 1,
+       "passes": 15,
+       "decodes": 322318,
+       "zlib": 1,
+       "rectangles": 0,
+       "area": 0,
+       "axis": 0,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_and_header",
+       "ms": 15.1238,
+       "hits": [
+        [
+         10575,
+         276480,
+         35151
+        ]
+       ]
+      },
+      "path": "joined",
+      "raw_sha256": "1b49af8646027154c84514260ab09ef3f4923c9edcb6876f0c8811e26f000f46",
+      "route": "BPB",
+      "prior": []
+     }
+    ],
+    "first": 82432,
+    "end": 924688,
+    "members": 18,
+    "file_size": 111120,
+    "sha256": "a749938e02d6fd0b59b356ca504a24982314bb090c383e3cf201c95ef7e2bfcf"
+   }
+  ],
+  "old_scan": true,
+  "old_errors": [],
+  "category": "two_inside",
+  "anchor": 92337,
+  "expected": [
+   10575,
+   276480,
+   35151
+  ],
+  "total": 731136,
+  "raw_sha": "f8b1230ef9a87a4d399315c709371fef40d370224796fdd823c29e0e8d840ec7",
+  "controls": {
+   "512": {
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 7791420,
+     "blocks": 2,
+     "queries": 145766,
+     "transitions": 290210,
+     "merged": 114653,
+     "memo": 242810,
+     "opcount": 13640458,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 131.905,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 7791420,
+     "blocks": 2,
+     "queries": 145766,
+     "transitions": 290210,
+     "merged": 114653,
+     "memo": 242810,
+     "opcount": 13640458,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 133.355,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 7791420,
+     "blocks": 2,
+     "queries": 145766,
+     "transitions": 290210,
+     "merged": 114653,
+     "memo": 0,
+     "opcount": 83663139,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 644.789,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "joined": {
+     "triples": 7791420,
+     "htries": 0,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 109879,
+     "middle_ops": 3567928,
+     "reuse": 106932,
+     "groups": 42351,
+     "splits": 42554,
+     "right_trials": 42565,
+     "matched": 41,
+     "passes": 15,
+     "decodes": 449310,
+     "zlib": 57,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 88.7295,
+     "hits": [
+      [
+       10575,
+       276480,
+       35151
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "old": {
+     "triples": 7791420,
+     "left_trials": 109879,
+     "middle_ops": 3567928,
+     "reuse": 106932,
+     "groups": 42351,
+     "splits": 42554,
+     "right_trials": 42565,
+     "matched": 41,
+     "passes": 15,
+     "decodes": 449310,
+     "zlib": 57,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_only",
+     "ms": 87.4506,
+     "hits": [
+      [
+       10575,
+       276480,
+       35151
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "baseline": {
+     "ms": 500.0371,
+     "budget_ms": 500,
+     "aborted": true,
+     "scope": "budget",
+     "grid": 7791420,
+     "first_stop": 53765,
+     "first_status": 0,
+     "prefixes": 15,
+     "probes": 21077,
+     "tries": 630,
+     "clones": 21791,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 7791420,
+     "blocks": 2,
+     "queries": 2292047,
+     "transitions": 2403343,
+     "merged": 0,
+     "memo": 2355943,
+     "opcount": 13640458,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 159.832,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "system": {
+     "exact": true,
+     "method": "joined",
+     "inner": 104.0699
+    }
+   },
+   "2048": {
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 124956,
+     "blocks": 2,
+     "queries": 8025,
+     "transitions": 16706,
+     "merged": 5458,
+     "memo": 9644,
+     "opcount": 7789689,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 63.8687,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "baseline": {
+     "ms": 500.026,
+     "budget_ms": 500,
+     "aborted": true,
+     "scope": "budget",
+     "grid": 124956,
+     "first_stop": 53765,
+     "first_status": 0,
+     "prefixes": 15,
+     "probes": 5284,
+     "tries": 630,
+     "clones": 5998,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 124956,
+     "blocks": 2,
+     "queries": 8025,
+     "transitions": 16706,
+     "merged": 5458,
+     "memo": 0,
+     "opcount": 18277471,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 141.095,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "old": {
+     "triples": 124956,
+     "left_trials": 7120,
+     "middle_ops": 614087,
+     "reuse": 6906,
+     "groups": 2666,
+     "splits": 2668,
+     "right_trials": 2624,
+     "matched": 1,
+     "passes": 15,
+     "decodes": 322318,
+     "zlib": 1,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_only",
+     "ms": 15.177,
+     "hits": [
+      [
+       10575,
+       276480,
+       35151
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 124956,
+     "blocks": 2,
+     "queries": 33551,
+     "transitions": 40648,
+     "merged": 0,
+     "memo": 33586,
+     "opcount": 7789689,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 62.3684,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 124956,
+     "blocks": 2,
+     "queries": 8025,
+     "transitions": 16706,
+     "merged": 5458,
+     "memo": 9644,
+     "opcount": 7789689,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 63.6706,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "joined": {
+     "triples": 124956,
+     "htries": 0,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 7120,
+     "middle_ops": 614087,
+     "reuse": 6906,
+     "groups": 2666,
+     "splits": 2668,
+     "right_trials": 2624,
+     "matched": 1,
+     "passes": 15,
+     "decodes": 322318,
+     "zlib": 1,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 15.5958,
+     "hits": [
+      [
+       10575,
+       276480,
+       35151
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "system": {
+     "exact": true,
+     "method": "joined",
+     "inner": 19.7472
+    }
+   }
+  }
+ },
+ {
+  "project": "pyparsing/3.2.3",
+  "layout": 1,
+  "chain": {
+   "cb": 2048,
+   "jumps": [
+    [
+     14,
+     15,
+     364
+    ],
+    [
+     25,
+     374,
+     491
+    ]
+   ],
+   "physical": 82432,
+   "logical": 9905,
+   "width": 53765,
+   "n": 234772,
+   "c": "2dbe220a"
+  },
+  "exact": true,
+  "ms": 87.61460008099675,
+  "results": [
+   {
+    "footer": 1143802,
+    "repairs": [
+     {
+      "start": 92337,
+      "stop": 1096374,
+      "observed": 1004037,
+      "gap": 950272,
+      "phase": 335,
+      "size": 234772,
+      "crc": "2dbe220a",
+      "step": 2048,
+      "one": {
+       "ms": 4.4579,
+       "tries": 27,
+       "eligible": 27,
+       "pruned": 0,
+       "clones": 27,
+       "hits": []
+      },
+      "joined": {
+       "triples": 162513,
+       "htries": 30,
+       "htests": 0,
+       "hops": 0,
+       "left_trials": 11112,
+       "middle_ops": 850283,
+       "reuse": 10823,
+       "groups": 3797,
+       "splits": 3800,
+       "right_trials": 3380,
+       "matched": 2,
+       "passes": 19,
+       "decodes": 414553,
+       "zlib": 2,
+       "rectangles": 0,
+       "area": 0,
+       "axis": 0,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_and_header",
+       "ms": 20.2951,
+       "hits": [
+        [
+         18767,
+         712704,
+         41295
+        ]
+       ]
+      },
+      "path": "joined",
+      "raw_sha256": "1b49af8646027154c84514260ab09ef3f4923c9edcb6876f0c8811e26f000f46",
+      "route": "BPB",
+      "prior": []
+     }
+    ],
+    "first": 82432,
+    "end": 1143824,
+    "members": 18,
+    "file_size": 111120,
+    "sha256": "a749938e02d6fd0b59b356ca504a24982314bb090c383e3cf201c95ef7e2bfcf"
+   }
+  ],
+  "old_scan": true,
+  "old_errors": [],
+  "category": "two_inside",
+  "anchor": 92337,
+  "expected": [
+   18767,
+   712704,
+   41295
+  ],
+  "total": 950272,
+  "raw_sha": "0a4fd9054e1c74d5f5a74de24e74235e7ee5e72322196945e57982b0b73b31e6",
+  "controls": {
+   "512": {
+    "old": {
+     "triples": 10128300,
+     "left_trials": 172515,
+     "middle_ops": 5450770,
+     "reuse": 168808,
+     "groups": 60829,
+     "splits": 61166,
+     "right_trials": 54881,
+     "matched": 103,
+     "passes": 19,
+     "decodes": 577688,
+     "zlib": 103,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_only",
+     "ms": 147.28,
+     "hits": [
+      [
+       18767,
+       712704,
+       41295
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 10128300,
+     "blocks": 2,
+     "queries": 174037,
+     "transitions": 361232,
+     "merged": 148436,
+     "memo": 310651,
+     "opcount": 14675498,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 148.32,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "baseline": {
+     "ms": 500.0304,
+     "budget_ms": 500,
+     "aborted": true,
+     "scope": "budget",
+     "grid": 10128300,
+     "first_stop": 53765,
+     "first_status": 0,
+     "prefixes": 14,
+     "probes": 24362,
+     "tries": 546,
+     "clones": 24986,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 10128300,
+     "blocks": 2,
+     "queries": 2912900,
+     "transitions": 3061719,
+     "merged": 0,
+     "memo": 3011138,
+     "opcount": 14675498,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 182.032,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "joined": {
+     "triples": 10128300,
+     "htries": 376,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 172515,
+     "middle_ops": 5450770,
+     "reuse": 168808,
+     "groups": 60829,
+     "splits": 61166,
+     "right_trials": 54881,
+     "matched": 103,
+     "passes": 19,
+     "decodes": 577688,
+     "zlib": 103,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 141.733,
+     "hits": [
+      [
+       18767,
+       712704,
+       41295
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 10128300,
+     "blocks": 2,
+     "queries": 174037,
+     "transitions": 361232,
+     "merged": 148436,
+     "memo": 310651,
+     "opcount": 14675498,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 149.852,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 10128300,
+     "blocks": 2,
+     "queries": 174037,
+     "transitions": 361232,
+     "merged": 148436,
+     "memo": 0,
+     "opcount": 105295348,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 830.85,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "system": {
+     "exact": true,
+     "method": "joined",
+     "inner": 162.3664
+    }
+   },
+   "2048": {
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 162513,
+     "blocks": 2,
+     "queries": 9471,
+     "transitions": 20649,
+     "merged": 6932,
+     "memo": 12712,
+     "opcount": 8804705,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 73.0777,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "old": {
+     "triples": 162513,
+     "left_trials": 11112,
+     "middle_ops": 850283,
+     "reuse": 10823,
+     "groups": 3797,
+     "splits": 3800,
+     "right_trials": 3380,
+     "matched": 2,
+     "passes": 19,
+     "decodes": 414553,
+     "zlib": 2,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_only",
+     "ms": 21.2704,
+     "hits": [
+      [
+       18767,
+       712704,
+       41295
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 162513,
+     "blocks": 2,
+     "queries": 9471,
+     "transitions": 20649,
+     "merged": 6932,
+     "memo": 0,
+     "opcount": 22747768,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 175.99,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 162513,
+     "blocks": 2,
+     "queries": 42465,
+     "transitions": 51989,
+     "merged": 0,
+     "memo": 44052,
+     "opcount": 8804705,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 71.169,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "joined": {
+     "triples": 162513,
+     "htries": 30,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 11112,
+     "middle_ops": 850283,
+     "reuse": 10823,
+     "groups": 3797,
+     "splits": 3800,
+     "right_trials": 3380,
+     "matched": 2,
+     "passes": 19,
+     "decodes": 414553,
+     "zlib": 2,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 21.0455,
+     "hits": [
+      [
+       18767,
+       712704,
+       41295
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 162513,
+     "blocks": 2,
+     "queries": 9471,
+     "transitions": 20649,
+     "merged": 6932,
+     "memo": 12712,
+     "opcount": 8804705,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 73.3169,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "baseline": {
+     "ms": 500.0943,
+     "budget_ms": 500,
+     "aborted": true,
+     "scope": "budget",
+     "grid": 162513,
+     "first_stop": 53765,
+     "first_status": 0,
+     "prefixes": 13,
+     "probes": 5993,
+     "tries": 468,
+     "clones": 6533,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "system": {
+     "exact": true,
+     "method": "joined",
+     "inner": 25.1511
+    }
+   }
+  }
+ },
+ {
+  "project": "sqlalchemy/2.0.43",
+  "layout": 0,
+  "chain": {
+   "cb": 2048,
+   "jumps": [
+    [
+     646,
+     647,
+     783
+    ],
+    [
+     660,
+     796,
+     1019
+    ]
+   ],
+   "physical": 82432,
+   "logical": 1312823,
+   "width": 61087,
+   "n": 283319,
+   "c": "ca4c31bd"
+  },
+  "exact": true,
+  "ms": 139.3110000062734,
+  "results": [
+   {
+    "footer": 2738305,
+    "repairs": [
+     {
+      "start": 1395255,
+      "stop": 2187478,
+      "observed": 792223,
+      "gap": 731136,
+      "phase": 1993,
+      "size": 283319,
+      "crc": "ca4c31bd",
+      "step": 2048,
+      "one": {
+       "ms": 2.8637,
+       "tries": 29,
+       "eligible": 29,
+       "pruned": 0,
+       "clones": 29,
+       "hits": []
+      },
+      "joined": {
+       "triples": 144536,
+       "htries": 85,
+       "htests": 0,
+       "hops": 0,
+       "left_trials": 10324,
+       "middle_ops": 1851751,
+       "reuse": 10093,
+       "groups": 3272,
+       "splits": 3272,
+       "right_trials": 3367,
+       "matched": 3,
+       "passes": 25,
+       "decodes": 354210,
+       "zlib": 3,
+       "rectangles": 0,
+       "area": 0,
+       "axis": 0,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_and_header",
+       "ms": 30.7746,
+       "hits": [
+        [
+         10185,
+         276480,
+         38857
+        ]
+       ]
+      },
+      "path": "joined",
+      "raw_sha256": "20cd377e3466dccebd6c696c7e02468b5a4c32d3770510f1d47b228dcec55f0f",
+      "route": "BPB",
+      "prior": []
+     }
+    ],
+    "first": 82432,
+    "end": 2738327,
+    "members": 269,
+    "file_size": 1924759,
+    "sha256": "1681c21dd2ccee222c2fe0bef671d1aef7c504087c9c4e800371cfcc8ac966fc"
+   }
+  ],
+  "old_scan": true,
+  "old_errors": [],
+  "category": "two_inside",
+  "anchor": 1395255,
+  "expected": [
+   10185,
+   276480,
+   38857
+  ],
+  "total": 731136,
+  "raw_sha": "2dd64642d4e12b0b4509ec604e8768aa697d8b299a9465d4886f5c64f492fda6",
+  "controls": {
+   "512": {
+    "old": {
+     "triples": 10018967,
+     "left_trials": 169813,
+     "middle_ops": 9098803,
+     "reuse": 168040,
+     "groups": 52173,
+     "splits": 52320,
+     "right_trials": 57022,
+     "matched": 52,
+     "passes": 25,
+     "decodes": 551647,
+     "zlib": 52,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_only",
+     "ms": 153.393,
+     "hits": [
+      [
+       10185,
+       276480,
+       38857
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "joined": {
+     "triples": 10018967,
+     "htries": 1231,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 169813,
+     "middle_ops": 9098803,
+     "reuse": 168040,
+     "groups": 52173,
+     "splits": 52320,
+     "right_trials": 57022,
+     "matched": 52,
+     "passes": 25,
+     "decodes": 551647,
+     "zlib": 52,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 166.067,
+     "hits": [
+      [
+       10185,
+       276480,
+       38857
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "baseline": {
+     "ms": 500.056,
+     "budget_ms": 500,
+     "aborted": true,
+     "scope": "budget",
+     "grid": 10018967,
+     "first_stop": 61087,
+     "first_status": 0,
+     "prefixes": 15,
+     "probes": 20950,
+     "tries": 630,
+     "clones": 21664,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 10018967,
+     "blocks": 2,
+     "queries": 3050606,
+     "transitions": 3170130,
+     "merged": 0,
+     "memo": 3116103,
+     "opcount": 15047952,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 202.15,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 10018967,
+     "blocks": 2,
+     "queries": 171280,
+     "transitions": 337031,
+     "merged": 133932,
+     "memo": 283004,
+     "opcount": 15047952,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 158.856,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 10018967,
+     "blocks": 2,
+     "queries": 171280,
+     "transitions": 337031,
+     "merged": 133932,
+     "memo": 0,
+     "opcount": 94095139,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 775.564,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 10018967,
+     "blocks": 2,
+     "queries": 171280,
+     "transitions": 337031,
+     "merged": 133932,
+     "memo": 283004,
+     "opcount": 15047952,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 163.588,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "system": {
+     "exact": true,
+     "method": "joined",
+     "inner": 174.4823
+    }
+   },
+   "2048": {
+    "old": {
+     "triples": 144536,
+     "left_trials": 10324,
+     "middle_ops": 1851751,
+     "reuse": 10093,
+     "groups": 3272,
+     "splits": 3272,
+     "right_trials": 3367,
+     "matched": 3,
+     "passes": 25,
+     "decodes": 354210,
+     "zlib": 3,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_only",
+     "ms": 30.8576,
+     "hits": [
+      [
+       10185,
+       276480,
+       38857
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 144536,
+     "blocks": 2,
+     "queries": 43303,
+     "transitions": 50501,
+     "merged": 0,
+     "memo": 42392,
+     "opcount": 8666709,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 74.8105,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 144536,
+     "blocks": 2,
+     "queries": 9279,
+     "transitions": 18782,
+     "merged": 6356,
+     "memo": 10673,
+     "opcount": 8666709,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 75.4423,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "baseline": {
+     "ms": 500.0432,
+     "budget_ms": 500,
+     "aborted": true,
+     "scope": "budget",
+     "grid": 144536,
+     "first_stop": 61087,
+     "first_status": 0,
+     "prefixes": 14,
+     "probes": 4905,
+     "tries": 546,
+     "clones": 5529,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "joined": {
+     "triples": 144536,
+     "htries": 85,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 10324,
+     "middle_ops": 1851751,
+     "reuse": 10093,
+     "groups": 3272,
+     "splits": 3272,
+     "right_trials": 3367,
+     "matched": 3,
+     "passes": 25,
+     "decodes": 354210,
+     "zlib": 3,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 31.2856,
+     "hits": [
+      [
+       10185,
+       276480,
+       38857
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 144536,
+     "blocks": 2,
+     "queries": 9279,
+     "transitions": 18782,
+     "merged": 6356,
+     "memo": 0,
+     "opcount": 19906596,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 159.211,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 144536,
+     "blocks": 2,
+     "queries": 9279,
+     "transitions": 18782,
+     "merged": 6356,
+     "memo": 10673,
+     "opcount": 8666709,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 75.3195,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "system": {
+     "exact": true,
+     "method": "joined",
+     "inner": 34.1559
+    }
+   }
+  }
+ },
+ {
+  "project": "sqlalchemy/2.0.43",
+  "layout": 1,
+  "chain": {
+   "cb": 2048,
+   "jumps": [
+    [
+     651,
+     652,
+     1001
+    ],
+    [
+     664,
+     1013,
+     1130
+    ]
+   ],
+   "physical": 82432,
+   "logical": 1312823,
+   "width": 61087,
+   "n": 283319,
+   "c": "ca4c31bd"
+  },
+  "exact": true,
+  "ms": 139.54659993760288,
+  "results": [
+   {
+    "footer": 2957441,
+    "repairs": [
+     {
+      "start": 1395255,
+      "stop": 2406614,
+      "observed": 1011359,
+      "gap": 950272,
+      "phase": 1993,
+      "size": 283319,
+      "crc": "ca4c31bd",
+      "step": 2048,
+      "one": {
+       "ms": 4.4692,
+       "tries": 29,
+       "eligible": 29,
+       "pruned": 0,
+       "clones": 29,
+       "hits": []
+      },
+      "joined": {
+       "triples": 187978,
+       "htries": 103,
+       "htests": 0,
+       "hops": 9543,
+       "left_trials": 13427,
+       "middle_ops": 1869686,
+       "reuse": 13227,
+       "groups": 4305,
+       "splits": 4309,
+       "right_trials": 4201,
+       "matched": 2,
+       "passes": 33,
+       "decodes": 450514,
+       "zlib": 2,
+       "rectangles": 0,
+       "area": 0,
+       "axis": 0,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_and_header",
+       "ms": 34.7718,
+       "hits": [
+        [
+         20425,
+         712704,
+         47049
+        ]
+       ]
+      },
+      "path": "joined",
+      "raw_sha256": "20cd377e3466dccebd6c696c7e02468b5a4c32d3770510f1d47b228dcec55f0f",
+      "route": "BPB",
+      "prior": []
+     }
+    ],
+    "first": 82432,
+    "end": 2957463,
+    "members": 269,
+    "file_size": 1924759,
+    "sha256": "1681c21dd2ccee222c2fe0bef671d1aef7c504087c9c4e800371cfcc8ac966fc"
+   }
+  ],
+  "old_scan": true,
+  "old_errors": [],
+  "category": "two_inside",
+  "anchor": 1395255,
+  "expected": [
+   20425,
+   712704,
+   47049
+  ],
+  "total": 950272,
+  "raw_sha": "81b0e049c413dd0d6ab92379310262afe674d83cd8bff7f1843b832ef310540c",
+  "controls": {
+   "512": {
+    "joined": {
+     "triples": 13023955,
+     "htries": 1480,
+     "htests": 0,
+     "hops": 30370,
+     "left_trials": 220745,
+     "middle_ops": 9627366,
+     "reuse": 218633,
+     "groups": 68840,
+     "splits": 69061,
+     "right_trials": 70310,
+     "matched": 106,
+     "passes": 33,
+     "decodes": 703909,
+     "zlib": 119,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 224.692,
+     "hits": [
+      [
+       20425,
+       712704,
+       47049
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 13023955,
+     "blocks": 2,
+     "queries": 209331,
+     "transitions": 424172,
+     "merged": 172435,
+     "memo": 359942,
+     "opcount": 17958548,
+     "zlib": 35,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 212.239,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "baseline": {
+     "ms": 500.0371,
+     "budget_ms": 500,
+     "aborted": true,
+     "scope": "budget",
+     "grid": 13023955,
+     "first_stop": 61087,
+     "first_status": 0,
+     "prefixes": 13,
+     "probes": 23372,
+     "tries": 468,
+     "clones": 23912,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 13023955,
+     "blocks": 2,
+     "queries": 209331,
+     "transitions": 424172,
+     "merged": 172435,
+     "memo": 0,
+     "opcount": 119372923,
+     "zlib": 35,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 994.807,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "old": {
+     "triples": 13023955,
+     "left_trials": 220745,
+     "middle_ops": 9627366,
+     "reuse": 218633,
+     "groups": 68840,
+     "splits": 69061,
+     "right_trials": 70310,
+     "matched": 106,
+     "passes": 33,
+     "decodes": 703909,
+     "zlib": 119,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_only",
+     "ms": 214.679,
+     "hits": [
+      [
+       20425,
+       712704,
+       47049
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 13023955,
+     "blocks": 2,
+     "queries": 209331,
+     "transitions": 424172,
+     "merged": 172435,
+     "memo": 359942,
+     "opcount": 17958548,
+     "zlib": 35,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 217.241,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 13023955,
+     "blocks": 2,
+     "queries": 3721016,
+     "transitions": 3889677,
+     "merged": 0,
+     "memo": 3825447,
+     "opcount": 17958548,
+     "zlib": 35,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 265.757,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "system": {
+     "exact": true,
+     "method": "joined",
+     "inner": 247.2725
+    }
+   },
+   "2048": {
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 187978,
+     "blocks": 2,
+     "queries": 52834,
+     "transitions": 62936,
+     "merged": 0,
+     "memo": 53984,
+     "opcount": 9640980,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 82.6534,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 187978,
+     "blocks": 2,
+     "queries": 11084,
+     "transitions": 23286,
+     "merged": 7881,
+     "memo": 0,
+     "opcount": 24955476,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 199.112,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "old": {
+     "triples": 187978,
+     "left_trials": 13427,
+     "middle_ops": 1869686,
+     "reuse": 13227,
+     "groups": 4305,
+     "splits": 4309,
+     "right_trials": 4201,
+     "matched": 2,
+     "passes": 33,
+     "decodes": 450514,
+     "zlib": 2,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_only",
+     "ms": 33.5722,
+     "hits": [
+      [
+       20425,
+       712704,
+       47049
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "joined": {
+     "triples": 187978,
+     "htries": 103,
+     "htests": 0,
+     "hops": 9543,
+     "left_trials": 13427,
+     "middle_ops": 1869686,
+     "reuse": 13227,
+     "groups": 4305,
+     "splits": 4309,
+     "right_trials": 4201,
+     "matched": 2,
+     "passes": 33,
+     "decodes": 450514,
+     "zlib": 2,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 34.7686,
+     "hits": [
+      [
+       20425,
+       712704,
+       47049
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 187978,
+     "blocks": 2,
+     "queries": 11084,
+     "transitions": 23286,
+     "merged": 7881,
+     "memo": 14334,
+     "opcount": 9640980,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 84.9767,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "baseline": {
+     "ms": 500.1616,
+     "budget_ms": 500,
+     "aborted": true,
+     "scope": "budget",
+     "grid": 187978,
+     "first_stop": 61087,
+     "first_status": 0,
+     "prefixes": 13,
+     "probes": 5589,
+     "tries": 468,
+     "clones": 6129,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 187978,
+     "blocks": 2,
+     "queries": 11084,
+     "transitions": 23286,
+     "merged": 7881,
+     "memo": 14334,
+     "opcount": 9640980,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 82.8437,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "system": {
+     "exact": true,
+     "method": "joined",
+     "inner": 39.6919
+    }
+   }
+  }
+ },
+ {
+  "project": "python-dateutil/2.9.0.post0",
+  "layout": 0,
+  "chain": {
+   "cb": 2048,
+   "jumps": [
+    [
+     46,
+     47,
+     183
+    ],
+    [
+     81,
+     217,
+     440
+    ]
+   ],
+   "physical": 82432,
+   "logical": 69303,
+   "width": 151392,
+   "n": 156400,
+   "c": "f3430aad"
+  },
+  "exact": true,
+  "ms": 149.86689994111657,
+  "results": [
+   {
+    "footer": 1043438,
+    "repairs": [
+     {
+      "start": 151735,
+      "stop": 1034263,
+      "observed": 882528,
+      "gap": 731136,
+      "phase": 329,
+      "size": 156400,
+      "crc": "f3430aad",
+      "step": 2048,
+      "one": {
+       "ms": 0.3251,
+       "tries": 21,
+       "eligible": 74,
+       "pruned": 53,
+       "clones": 21,
+       "hits": []
+      },
+      "joined": {
+       "triples": 961556,
+       "htries": 107,
+       "htests": 0,
+       "hops": 0,
+       "left_trials": 7476,
+       "middle_ops": 1891874,
+       "reuse": 7220,
+       "groups": 881,
+       "splits": 904,
+       "right_trials": 6635,
+       "matched": 81,
+       "passes": 50,
+       "decodes": 2754290,
+       "zlib": 97,
+       "rectangles": 0,
+       "area": 0,
+       "axis": 0,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_and_header",
+       "ms": 81.2993,
+       "hits": [
+        [
+         24905,
+         276480,
+         96585
+        ]
+       ]
+      },
+      "path": "joined",
+      "raw_sha256": "182a0026982f334a6e59930c1b7879426fbf903c9b166315adb2e72a4758606d",
+      "route": "BPB",
+      "prior": []
+     }
+    ],
+    "first": 82432,
+    "end": 1043460,
+    "members": 25,
+    "file_size": 229892,
+    "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427"
+   }
+  ],
+  "old_scan": true,
+  "old_errors": [],
+  "category": "two_inside",
+  "anchor": 151735,
+  "expected": [
+   24905,
+   276480,
+   96585
+  ],
+  "total": 731136,
+  "raw_sha": "cbcee9d66eb20022748fded4ebe2d6c41ad448c1deb724807a4c533cec7a98b2",
+  "controls": {
+   "512": {
+    "joined": {
+     "triples": 62302820,
+     "htries": 2309,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 115587,
+     "middle_ops": 9933018,
+     "reuse": 114131,
+     "groups": 12791,
+     "splits": 14166,
+     "right_trials": 114314,
+     "matched": 3326,
+     "passes": 52,
+     "decodes": 4069430,
+     "zlib": 6445,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 2496.79,
+     "hits": [
+      [
+       24905,
+       276480,
+       96585
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "baseline": {
+     "ms": 500.1979,
+     "budget_ms": 500,
+     "aborted": true,
+     "scope": "budget",
+     "grid": 62302820,
+     "first_stop": 41633,
+     "first_status": -3,
+     "prefixes": 9,
+     "probes": 11427,
+     "tries": 1152,
+     "clones": 12627,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 62302820,
+     "blocks": 2,
+     "queries": 129648,
+     "transitions": 245145,
+     "merged": 85786,
+     "memo": 217467,
+     "opcount": 13458815,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 73.388,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "old": {
+     "triples": 62302820,
+     "left_trials": 115587,
+     "middle_ops": 9933018,
+     "reuse": 114131,
+     "groups": 12791,
+     "splits": 14166,
+     "right_trials": 114314,
+     "matched": 3326,
+     "passes": 52,
+     "decodes": 4069430,
+     "zlib": 6445,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_only",
+     "ms": 2500.19,
+     "hits": [
+      [
+       24905,
+       276480,
+       96585
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 62302820,
+     "blocks": 2,
+     "queries": 129648,
+     "transitions": 245145,
+     "merged": 85786,
+     "memo": 0,
+     "opcount": 119047936,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 464.336,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 62302820,
+     "blocks": 2,
+     "queries": 1070939,
+     "transitions": 1186436,
+     "merged": 0,
+     "memo": 1158758,
+     "opcount": 13458815,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 74.0702,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 62302820,
+     "blocks": 2,
+     "queries": 129648,
+     "transitions": 245145,
+     "merged": 85786,
+     "memo": 217467,
+     "opcount": 13458815,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 73.562,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "system": {
+     "exact": true,
+     "method": "joined",
+     "inner": 2573.3204
+    }
+   },
+   "2048": {
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 961556,
+     "blocks": 2,
+     "queries": 14526,
+     "transitions": 21998,
+     "merged": 0,
+     "memo": 17343,
+     "opcount": 8143124,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 35.4825,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 961556,
+     "blocks": 2,
+     "queries": 5824,
+     "transitions": 13296,
+     "merged": 2865,
+     "memo": 8641,
+     "opcount": 8143124,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 36.8461,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 961556,
+     "blocks": 2,
+     "queries": 5824,
+     "transitions": 13296,
+     "merged": 2865,
+     "memo": 0,
+     "opcount": 23089667,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 91.6149,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "old": {
+     "triples": 961556,
+     "left_trials": 7476,
+     "middle_ops": 1891874,
+     "reuse": 7220,
+     "groups": 881,
+     "splits": 904,
+     "right_trials": 6635,
+     "matched": 81,
+     "passes": 50,
+     "decodes": 2754290,
+     "zlib": 97,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_only",
+     "ms": 84.7188,
+     "hits": [
+      [
+       24905,
+       276480,
+       96585
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "baseline": {
+     "ms": 500.3056,
+     "budget_ms": 500,
+     "aborted": true,
+     "scope": "budget",
+     "grid": 961556,
+     "first_stop": 41633,
+     "first_status": -3,
+     "prefixes": 20,
+     "probes": 7120,
+     "tries": 2856,
+     "clones": 10120,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "joined": {
+     "triples": 961556,
+     "htries": 107,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 7476,
+     "middle_ops": 1891874,
+     "reuse": 7220,
+     "groups": 881,
+     "splits": 904,
+     "right_trials": 6635,
+     "matched": 81,
+     "passes": 50,
+     "decodes": 2754290,
+     "zlib": 97,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 81.6356,
+     "hits": [
+      [
+       24905,
+       276480,
+       96585
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 961556,
+     "blocks": 2,
+     "queries": 5824,
+     "transitions": 13296,
+     "merged": 2865,
+     "memo": 8641,
+     "opcount": 8143124,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 34.3741,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "system": {
+     "exact": true,
+     "method": "joined",
+     "inner": 82.56089999999999
+    }
+   }
+  }
+ },
+ {
+  "project": "python-dateutil/2.9.0.post0",
+  "layout": 1,
+  "chain": {
+   "cb": 2048,
+   "jumps": [
+    [
+     58,
+     59,
+     408
+    ],
+    [
+     91,
+     440,
+     557
+    ]
+   ],
+   "physical": 82432,
+   "logical": 69303,
+   "width": 151392,
+   "n": 156400,
+   "c": "f3430aad"
+  },
+  "exact": true,
+  "ms": 300.77740002889186,
+  "results": [
+   {
+    "footer": 1262574,
+    "repairs": [
+     {
+      "start": 151735,
+      "stop": 1253399,
+      "observed": 1101664,
+      "gap": 950272,
+      "phase": 329,
+      "size": 156400,
+      "crc": "f3430aad",
+      "step": 2048,
+      "one": {
+       "ms": 2.7406,
+       "tries": 74,
+       "eligible": 74,
+       "pruned": 0,
+       "clones": 74,
+       "hits": []
+      },
+      "joined": {
+       "triples": 1250563,
+       "htries": 427,
+       "htests": 0,
+       "hops": 0,
+       "left_trials": 34262,
+       "middle_ops": 9932772,
+       "reuse": 33319,
+       "groups": 6526,
+       "splits": 6766,
+       "right_trials": 16215,
+       "matched": 86,
+       "passes": 64,
+       "decodes": 4587647,
+       "zlib": 291,
+       "rectangles": 0,
+       "area": 0,
+       "axis": 0,
+       "prefix_crc": 0,
+       "suffix_crc": 0,
+       "joined": 0,
+       "scope": "pivot_and_header",
+       "ms": 226.185,
+       "hits": [
+        [
+         49481,
+         712704,
+         117065
+        ]
+       ]
+      },
+      "path": "joined",
+      "raw_sha256": "182a0026982f334a6e59930c1b7879426fbf903c9b166315adb2e72a4758606d",
+      "route": "BPB",
+      "prior": []
+     }
+    ],
+    "first": 82432,
+    "end": 1262596,
+    "members": 25,
+    "file_size": 229892,
+    "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427"
+   }
+  ],
+  "old_scan": false,
+  "old_errors": [
+   "duo.exe: inconclusive: pivot load\r\n"
+  ],
+  "category": "two_inside",
+  "anchor": 151735,
+  "expected": [
+   49481,
+   712704,
+   117065
+  ],
+  "total": 950272,
+  "raw_sha": "3932e7c161243c0cd89322aed6e6e7abb4063b016b7ad3d06b6808454d1fd8d1",
+  "controls": {
+   "512": {
+    "old": {
+     "error": "duo.exe: inconclusive: pivot load\r\n"
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 80989300,
+     "blocks": 9,
+     "queries": 9953884,
+     "transitions": 10459638,
+     "merged": 0,
+     "memo": 10318886,
+     "opcount": 69143975,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 483.064,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 80989300,
+     "blocks": 9,
+     "queries": 748581,
+     "transitions": 1291613,
+     "merged": 463223,
+     "memo": 1150861,
+     "opcount": 69143975,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 390.082,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nocache": {
+     "error": "seam.exe: inconclusive: decode budget\r\n"
+    },
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 80989300,
+     "blocks": 9,
+     "queries": 748581,
+     "transitions": 1291613,
+     "merged": 463223,
+     "memo": 1150861,
+     "opcount": 69143975,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 396.851,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "joined": {
+     "error": "joined.exe: inconclusive: pivot load\r\n"
+    },
+    "baseline": {
+     "ms": 500.0327,
+     "budget_ms": 500,
+     "aborted": true,
+     "scope": "budget",
+     "grid": 80989300,
+     "first_stop": 151392,
+     "first_status": 0,
+     "prefixes": 25,
+     "probes": 45346,
+     "tries": 1800,
+     "clones": 47290,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "system": {
+     "exact": false,
+     "method": null,
+     "inner": 409.488
+    }
+   },
+   "2048": {
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 1250563,
+     "blocks": 8,
+     "queries": 37998,
+     "transitions": 71233,
+     "merged": 19159,
+     "memo": 47599,
+     "opcount": 43093169,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 184.922,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "baseline": {
+     "ms": 500.2038,
+     "budget_ms": 500,
+     "aborted": true,
+     "scope": "budget",
+     "grid": 1250563,
+     "first_stop": 151392,
+     "first_status": 0,
+     "prefixes": 26,
+     "probes": 12038,
+     "tries": 2016,
+     "clones": 14232,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 1250563,
+     "blocks": 8,
+     "queries": 37998,
+     "transitions": 71233,
+     "merged": 19159,
+     "memo": 0,
+     "opcount": 129896544,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 533.31,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 1250563,
+     "blocks": 8,
+     "queries": 142232,
+     "transitions": 173332,
+     "merged": 0,
+     "memo": 149698,
+     "opcount": 43093169,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 183.399,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 1250563,
+     "blocks": 8,
+     "queries": 37998,
+     "transitions": 71233,
+     "merged": 19159,
+     "memo": 47599,
+     "opcount": 43093169,
+     "zlib": 0,
+     "placements": 0,
+     "same_bytes_skipped": 0,
+     "ms": 184.307,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "old": {
+     "triples": 1250563,
+     "left_trials": 34262,
+     "middle_ops": 9932772,
+     "reuse": 33319,
+     "groups": 6526,
+     "splits": 6766,
+     "right_trials": 16215,
+     "matched": 86,
+     "passes": 64,
+     "decodes": 4587647,
+     "zlib": 291,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_only",
+     "ms": 216.516,
+     "hits": [
+      [
+       49481,
+       712704,
+       117065
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "joined": {
+     "triples": 1250563,
+     "htries": 427,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 34262,
+     "middle_ops": 9932772,
+     "reuse": 33319,
+     "groups": 6526,
+     "splits": 6766,
+     "right_trials": 16215,
+     "matched": 86,
+     "passes": 64,
+     "decodes": 4587647,
+     "zlib": 291,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 218.845,
+     "hits": [
+      [
+       49481,
+       712704,
+       117065
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "system": {
+     "exact": true,
+     "method": "joined",
+     "inner": 224.443
+    }
+   }
+  }
+ },
+ {
+  "project": "fsspec/2025.7.0",
+  "layout": 0,
+  "chain": {
+   "cb": 2048,
+   "jumps": [
+    [
+     30,
+     31,
+     167
+    ],
+    [
+     35,
+     171,
+     394
+    ]
+   ],
+   "physical": 82432,
+   "logical": 57541,
+   "width": 19628,
+   "n": 77298,
+   "c": "192bd340"
+  },
+  "exact": true,
+  "ms": 73.68330005556345,
+  "results": [
+   {
+    "footer": 1013143,
+    "repairs": [
+     {
+      "start": 139973,
+      "stop": 890737,
+      "observed": 750764,
+      "gap": 731136,
+      "phase": 1851,
+      "size": 77298,
+      "crc": "192bd340",
+      "step": 2048,
+      "one": {
+       "ms": 0.0908,
+       "tries": 2,
+       "eligible": 9,
+       "pruned": 7,
+       "clones": 2,
+       "hits": []
+      },
+      "seam": {
+       "scope": "same_huffman_payload",
+       "grid": 12816,
+       "blocks": 1,
+       "queries": 312,
+       "transitions": 860,
+       "merged": 2,
+       "memo": 86,
+       "opcount": 847753,
+       "zlib": 1,
+       "placements": 1,
+       "same_bytes_skipped": 0,
+       "ms": 7.7356,
+       "hits": [
+        [
+         3899,
+         276480,
+         14139
+        ]
+       ]
+      },
+      "path": "seam",
+      "raw_sha256": "9026a1eaa3960a418294285943bcb7eee938bdd3146e5675a5d59eb851593be0",
+      "route": "BPB",
+      "prior": []
+     }
+    ],
+    "first": 82432,
+    "end": 1013165,
+    "members": 60,
+    "file_size": 199597,
+    "sha256": "8b012e39f63c7d5f10474de957f3ab793b47b45ae7d39f2fb735f8bbe25c0e21"
+   }
+  ],
+  "old_scan": false,
+  "old_errors": [
+   "no unique byte string in searched class"
+  ],
+  "category": "two_inside",
+  "anchor": 139973,
+  "expected": [
+   3899,
+   276480,
+   14139
+  ],
+  "total": 731136,
+  "raw_sha": "6ecf1b0f3a41f0e96fe96f48f31205f2a9e386fdb9053ad181bbd557f26e2dc4",
+  "controls": {
+   "512": {
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 1003181,
+     "blocks": 1,
+     "queries": 8051,
+     "transitions": 17521,
+     "merged": 281,
+     "memo": 8519,
+     "opcount": 2581381,
+     "zlib": 3,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 21.4815,
+     "hits": [
+      [
+       3899,
+       276480,
+       14139
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "baseline": {
+     "ms": 121.9274,
+     "budget_ms": 500,
+     "aborted": false,
+     "scope": "first_hit",
+     "grid": 1003181,
+     "first_stop": 3911,
+     "first_status": -3,
+     "prefixes": 9,
+     "probes": 12843,
+     "tries": 2489,
+     "clones": 15449,
+     "hits": [
+      [
+       3899,
+       276480,
+       14139
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 1003181,
+     "blocks": 1,
+     "queries": 8051,
+     "transitions": 17521,
+     "merged": 281,
+     "memo": 8519,
+     "opcount": 2581381,
+     "zlib": 3,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 21.2951,
+     "hits": [
+      [
+       3899,
+       276480,
+       14139
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "joined": {
+     "triples": 1003181,
+     "htries": 0,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 0,
+     "middle_ops": 0,
+     "reuse": 0,
+     "groups": 0,
+     "splits": 0,
+     "right_trials": 0,
+     "matched": 0,
+     "passes": 0,
+     "decodes": 0,
+     "zlib": 0,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 0.8744,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 1003181,
+     "blocks": 1,
+     "queries": 16793,
+     "transitions": 25985,
+     "merged": 0,
+     "memo": 16983,
+     "opcount": 2581381,
+     "zlib": 3,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 22.5701,
+     "hits": [
+      [
+       3899,
+       276480,
+       14139
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "old": {
+     "triples": 1003181,
+     "left_trials": 0,
+     "middle_ops": 0,
+     "reuse": 0,
+     "groups": 0,
+     "splits": 0,
+     "right_trials": 0,
+     "matched": 0,
+     "passes": 0,
+     "decodes": 0,
+     "zlib": 0,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_only",
+     "ms": 0.8464,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 1003181,
+     "blocks": 1,
+     "queries": 8051,
+     "transitions": 17521,
+     "merged": 281,
+     "memo": 0,
+     "opcount": 5015400,
+     "zlib": 3,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 37.7567,
+     "hits": [
+      [
+       3899,
+       276480,
+       14139
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "system": {
+     "exact": true,
+     "method": "seam",
+     "inner": 21.7833
+    }
+   },
+   "2048": {
+    "joined": {
+     "triples": 12816,
+     "htries": 0,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 0,
+     "middle_ops": 0,
+     "reuse": 0,
+     "groups": 0,
+     "splits": 0,
+     "right_trials": 0,
+     "matched": 0,
+     "passes": 0,
+     "decodes": 0,
+     "zlib": 0,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 1.0154,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "baseline": {
+     "ms": 7.0994,
+     "budget_ms": 500,
+     "aborted": false,
+     "scope": "first_hit",
+     "grid": 12816,
+     "first_stop": 3911,
+     "first_status": -3,
+     "prefixes": 1,
+     "probes": 356,
+     "tries": 94,
+     "clones": 468,
+     "hits": [
+      [
+       3899,
+       276480,
+       14139
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "old": {
+     "triples": 12816,
+     "left_trials": 0,
+     "middle_ops": 0,
+     "reuse": 0,
+     "groups": 0,
+     "splits": 0,
+     "right_trials": 0,
+     "matched": 0,
+     "passes": 0,
+     "decodes": 0,
+     "zlib": 12816,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "full_grid",
+     "ms": 133.368,
+     "hits": [
+      [
+       3899,
+       276480,
+       14139
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 12816,
+     "blocks": 1,
+     "queries": 312,
+     "transitions": 860,
+     "merged": 2,
+     "memo": 0,
+     "opcount": 941504,
+     "zlib": 1,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 8.5266,
+     "hits": [
+      [
+       3899,
+       276480,
+       14139
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 12816,
+     "blocks": 1,
+     "queries": 312,
+     "transitions": 860,
+     "merged": 2,
+     "memo": 86,
+     "opcount": 847753,
+     "zlib": 1,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 6.9001,
+     "hits": [
+      [
+       3899,
+       276480,
+       14139
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 12816,
+     "blocks": 1,
+     "queries": 326,
+     "transitions": 872,
+     "merged": 0,
+     "memo": 98,
+     "opcount": 847753,
+     "zlib": 1,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 6.9281,
+     "hits": [
+      [
+       3899,
+       276480,
+       14139
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 12816,
+     "blocks": 1,
+     "queries": 312,
+     "transitions": 860,
+     "merged": 2,
+     "memo": 86,
+     "opcount": 847753,
+     "zlib": 1,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 6.9753,
+     "hits": [
+      [
+       3899,
+       276480,
+       14139
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "system": {
+     "exact": true,
+     "method": "seam",
+     "inner": 6.9979000000000005
+    }
+   }
+  }
+ },
+ {
+  "project": "fsspec/2025.7.0",
+  "layout": 1,
+  "chain": {
+   "cb": 2048,
+   "jumps": [
+    [
+     32,
+     33,
+     382
+    ],
+    [
+     36,
+     385,
+     502
+    ]
+   ],
+   "physical": 82432,
+   "logical": 57541,
+   "width": 19628,
+   "n": 77298,
+   "c": "192bd340"
+  },
+  "exact": true,
+  "ms": 82.82280003186315,
+  "results": [
+   {
+    "footer": 1232279,
+    "repairs": [
+     {
+      "start": 139973,
+      "stop": 1109873,
+      "observed": 969900,
+      "gap": 950272,
+      "phase": 1851,
+      "size": 77298,
+      "crc": "192bd340",
+      "step": 2048,
+      "one": {
+       "ms": 0.1254,
+       "tries": 4,
+       "eligible": 9,
+       "pruned": 5,
+       "clones": 4,
+       "hits": []
+      },
+      "seam": {
+       "scope": "same_huffman_payload",
+       "grid": 16668,
+       "blocks": 1,
+       "queries": 1081,
+       "transitions": 2604,
+       "merged": 143,
+       "memo": 597,
+       "opcount": 2174011,
+       "zlib": 2,
+       "placements": 1,
+       "same_bytes_skipped": 0,
+       "ms": 17.6112,
+       "hits": [
+        [
+         7995,
+         712704,
+         16187
+        ]
+       ]
+      },
+      "path": "seam",
+      "raw_sha256": "9026a1eaa3960a418294285943bcb7eee938bdd3146e5675a5d59eb851593be0",
+      "route": "BPB",
+      "prior": []
+     }
+    ],
+    "first": 82432,
+    "end": 1232301,
+    "members": 60,
+    "file_size": 199597,
+    "sha256": "8b012e39f63c7d5f10474de957f3ab793b47b45ae7d39f2fb735f8bbe25c0e21"
+   }
+  ],
+  "old_scan": false,
+  "old_errors": [
+   "no unique byte string in searched class"
+  ],
+  "category": "two_inside",
+  "anchor": 139973,
+  "expected": [
+   7995,
+   712704,
+   16187
+  ],
+  "total": 950272,
+  "raw_sha": "1ccda5bebf030e06b49609cc14e26ced26cfc9fd794a3831523e1411d3e6d43d",
+  "controls": {
+   "512": {
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 1304065,
+     "blocks": 1,
+     "queries": 21685,
+     "transitions": 48429,
+     "merged": 3607,
+     "memo": 0,
+     "opcount": 13824136,
+     "zlib": 18,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 103.345,
+     "hits": [
+      [
+       7995,
+       712704,
+       16187
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 1304065,
+     "blocks": 1,
+     "queries": 21685,
+     "transitions": 48429,
+     "merged": 3607,
+     "memo": 29518,
+     "opcount": 5387508,
+     "zlib": 18,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 48.3406,
+     "hits": [
+      [
+       7995,
+       712704,
+       16187
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 1304065,
+     "blocks": 1,
+     "queries": 112534,
+     "transitions": 135712,
+     "merged": 0,
+     "memo": 116801,
+     "opcount": 5387508,
+     "zlib": 18,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 47.3858,
+     "hits": [
+      [
+       7995,
+       712704,
+       16187
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "baseline": {
+     "ms": 500.0803,
+     "budget_ms": 500,
+     "aborted": true,
+     "scope": "budget",
+     "grid": 1304065,
+     "first_stop": 8006,
+     "first_status": -3,
+     "prefixes": 17,
+     "probes": 31535,
+     "tries": 7539,
+     "clones": 39414,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 1304065,
+     "blocks": 1,
+     "queries": 21685,
+     "transitions": 48429,
+     "merged": 3607,
+     "memo": 29518,
+     "opcount": 5387508,
+     "zlib": 18,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 46.6197,
+     "hits": [
+      [
+       7995,
+       712704,
+       16187
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "old": {
+     "triples": 1304065,
+     "left_trials": 0,
+     "middle_ops": 0,
+     "reuse": 0,
+     "groups": 0,
+     "splits": 0,
+     "right_trials": 0,
+     "matched": 0,
+     "passes": 0,
+     "decodes": 0,
+     "zlib": 0,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_only",
+     "ms": 1.0243,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "joined": {
+     "triples": 1304065,
+     "htries": 0,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 0,
+     "middle_ops": 0,
+     "reuse": 0,
+     "groups": 0,
+     "splits": 0,
+     "right_trials": 0,
+     "matched": 0,
+     "passes": 0,
+     "decodes": 0,
+     "zlib": 0,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 1.0363,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "system": {
+     "exact": true,
+     "method": "seam",
+     "inner": 46.9438
+    }
+   },
+   "2048": {
+    "merged": {
+     "scope": "same_huffman_payload",
+     "grid": 16668,
+     "blocks": 1,
+     "queries": 1081,
+     "transitions": 2604,
+     "merged": 143,
+     "memo": 597,
+     "opcount": 2174011,
+     "zlib": 2,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 17.2424,
+     "hits": [
+      [
+       7995,
+       712704,
+       16187
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "nomerge": {
+     "scope": "same_huffman_payload",
+     "grid": 16668,
+     "blocks": 1,
+     "queries": 1847,
+     "transitions": 3228,
+     "merged": 0,
+     "memo": 1221,
+     "opcount": 2174011,
+     "zlib": 2,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 16.6524,
+     "hits": [
+      [
+       7995,
+       712704,
+       16187
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "joined": {
+     "triples": 16668,
+     "htries": 0,
+     "htests": 0,
+     "hops": 0,
+     "left_trials": 0,
+     "middle_ops": 0,
+     "reuse": 0,
+     "groups": 0,
+     "splits": 0,
+     "right_trials": 0,
+     "matched": 0,
+     "passes": 0,
+     "decodes": 0,
+     "zlib": 0,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "pivot_and_header",
+     "ms": 1.1118,
+     "hits": [],
+     "exact": false,
+     "chain_hit": false
+    },
+    "baseline": {
+     "ms": 45.4567,
+     "budget_ms": 500,
+     "aborted": false,
+     "scope": "first_hit",
+     "grid": 16668,
+     "first_stop": 8006,
+     "first_status": -3,
+     "prefixes": 1,
+     "probes": 463,
+     "tries": 612,
+     "clones": 1201,
+     "hits": [
+      [
+       7995,
+       712704,
+       16187
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "old": {
+     "triples": 16668,
+     "left_trials": 0,
+     "middle_ops": 0,
+     "reuse": 0,
+     "groups": 0,
+     "splits": 0,
+     "right_trials": 0,
+     "matched": 0,
+     "passes": 0,
+     "decodes": 0,
+     "zlib": 16668,
+     "rectangles": 0,
+     "area": 0,
+     "axis": 0,
+     "prefix_crc": 0,
+     "suffix_crc": 0,
+     "joined": 0,
+     "scope": "full_grid",
+     "ms": 308.213,
+     "hits": [
+      [
+       7995,
+       712704,
+       16187
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "new": {
+     "scope": "same_huffman_payload",
+     "grid": 16668,
+     "blocks": 1,
+     "queries": 1081,
+     "transitions": 2604,
+     "merged": 143,
+     "memo": 597,
+     "opcount": 2174011,
+     "zlib": 2,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 16.6885,
+     "hits": [
+      [
+       7995,
+       712704,
+       16187
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "nocache": {
+     "scope": "same_huffman_payload",
+     "grid": 16668,
+     "blocks": 1,
+     "queries": 1081,
+     "transitions": 2604,
+     "merged": 143,
+     "memo": 0,
+     "opcount": 2832430,
+     "zlib": 2,
+     "placements": 1,
+     "same_bytes_skipped": 0,
+     "ms": 28.4613,
+     "hits": [
+      [
+       7995,
+       712704,
+       16187
+      ]
+     ],
+     "exact": true,
+     "chain_hit": true
+    },
+    "system": {
+     "exact": true,
+     "method": "seam",
+     "inner": 19.259800000000002
+    }
+   }
+  }
+ },
+ {
+  "project": "platformdirs/4.4.0",
+  "layout": 0,
+  "chain": {
+   "cb": 2048,
+   "jumps": [
+    [
+     7,
+     8,
+     144
+    ],
+    [
+     8,
+     144,
+     367
+    ]
+   ],
+   "physical": 82432,
+   "logical": 12886,
+   "width": 3241,
+   "n": 12831,
+   "c": "2f3d591b"
+  },
+  "exact": true,
+  "ms": 65.22440002299845,
+  "results": [
+   {
+    "footer": 832200,
+    "repairs": [
+     {
+      "start": 375264,
+      "stop": 830563,
+      "observed": 455299,
+      "gap": 454656,
+      "phase": 32,
+      "size": 1089,
+      "crc": "5d1bd6ac",
+      "step": 2048,
+      "one": {
+       "ms": 0.0238,
+       "tries": 1,
+       "eligible": 1,
+       "pruned": 0,
+       "clones": 1,
+       "hits": [
+        32
+       ]
+      },
+      "path": "one",
+      "raw_sha256": "157e1ba8f28523a0f9cf4328da6f9cffd27e3fb33863cb0c7f61c89a61c57d42",
+      "route": "BPB",
+      "prior": []
+     },
+     {
+      "start": 95318,
+      "stop": 375039,
+      "observed": 279721,
+      "gap": 276480,
+      "phase": 1450,
+      "size": 12831,
+      "crc": "2f3d591b",
+      "step": 2048,
+      "one": {
+       "ms": 0.0842,
+       "tries": 1,
+       "eligible": 1,
+       "pruned": 0,
+       "clones": 1,
+       "hits": [
+        1450
+       ]
+      },
+      "path": "one",
+      "raw_sha256": "9f951750e2fe6e264f07efddaaa255e705385038beb325b0cd0b710a7a9f1d7d",
+      "route": "BPB",
+      "prior": []
+     }
+    ],
+    "first": 82432,
+    "end": 832222,
+    "members": 13,
+    "file_size": 18654,
+    "sha256": "abd01743f24e5287cd7a5db3752faf1a2d65353f38ec26d98e25a6db65958c85"
+   }
+  ],
+  "old_scan": true,
+  "old_errors": [],
+  "category": "spills_to_next_member",
+  "anchor": 95318,
+  "expected": [
+   1450,
+   276480,
+   3498
+  ],
+  "total": 731136
+ },
+ {
+  "project": "platformdirs/4.4.0",
+  "layout": 1,
+  "chain": {
+   "cb": 2048,
+   "jumps": [
+    [
+     7,
+     8,
+     357
+    ],
+    [
+     8,
+     357,
+     474
+    ]
+   ],
+   "physical": 82432,
+   "logical": 12886,
+   "width": 3241,
+   "n": 12831,
+   "c": "2f3d591b"
+  },
+  "exact": true,
+  "ms": 79.7632000176236,
+  "results": [
+   {
+    "footer": 1051336,
+    "repairs": [
+     {
+      "start": 811488,
+      "stop": 1049699,
+      "observed": 238211,
+      "gap": 237568,
+      "phase": 32,
+      "size": 1089,
+      "crc": "5d1bd6ac",
+      "step": 2048,
+      "one": {
+       "ms": 0.0239,
+       "tries": 1,
+       "eligible": 1,
+       "pruned": 0,
+       "clones": 1,
+       "hits": [
+        32
+       ]
+      },
+      "path": "one",
+      "raw_sha256": "157e1ba8f28523a0f9cf4328da6f9cffd27e3fb33863cb0c7f61c89a61c57d42",
+      "route": "BPB",
+      "prior": []
+     },
+     {
+      "start": 95318,
+      "stop": 811263,
+      "observed": 715945,
+      "gap": 712704,
+      "phase": 1450,
+      "size": 12831,
+      "crc": "2f3d591b",
+      "step": 2048,
+      "one": {
+       "ms": 0.0786,
+       "tries": 1,
+       "eligible": 1,
+       "pruned": 0,
+       "clones": 1,
+       "hits": [
+        1450
+       ]
+      },
+      "path": "one",
+      "raw_sha256": "9f951750e2fe6e264f07efddaaa255e705385038beb325b0cd0b710a7a9f1d7d",
+      "route": "BPB",
+      "prior": []
+     }
+    ],
+    "first": 82432,
+    "end": 1051358,
+    "members": 13,
+    "file_size": 18654,
+    "sha256": "abd01743f24e5287cd7a5db3752faf1a2d65353f38ec26d98e25a6db65958c85"
+   }
+  ],
+  "old_scan": true,
+  "old_errors": [],
+  "category": "spills_to_next_member",
+  "anchor": 95318,
+  "expected": [
+   1450,
+   712704,
+   3498
+  ],
+  "total": 950272
+ }
+]

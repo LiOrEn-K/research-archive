@@ -1,0 +1,159 @@
+[
+  {
+    "case": "107B",
+    "offsets": [
+      8704
+    ],
+    "should_recover": true,
+    "path": "/usr/share/doc/resolvconf/README.gz",
+    "original": "d169ea98ff4570aacb0fed159963567bdef45e5b0e1f7d700c58f46fc3b30847",
+    "donor": "583f9106816d81f6f545b26657632d1c269fed6896874e471e629ddc63f8098b",
+    "masked": "b3c430784177181cc0802f0782645e248ee5365668ca0f3fc064998290311276",
+    "manifest": {
+      "tag": "fresh",
+      "path": "/var/lib/dpkg/info/resolvconf.md5sums",
+      "image": "外检/fresh.ext4",
+      "inode": 20316,
+      "runs": [
+        [
+          1041186816,
+          1075
+        ]
+      ],
+      "sha256": "21cbd7be3726201dfe85c9542c82a02625ee92e36b20fe67e07dcca1b7d9488c",
+      "size": 1075,
+      "line": 8,
+      "md5": "4eb8ba239554b6a2c2aedbe78567167b"
+    },
+    "target_runs": [
+      [
+        1074118656,
+        10549
+      ]
+    ],
+    "old_runs": [
+      [
+        799735808,
+        10556
+      ]
+    ]
+  },
+  {
+    "case": "2cuts",
+    "offsets": [
+      9216
+    ],
+    "should_recover": true,
+    "path": "/usr/share/doc/tar/changelog.Debian.gz",
+    "original": "2c4936eeead98f851b18519ab25325a5d26baa76ee044d13ce11a0102053f5b4",
+    "donor": "300b400cb147af5187c544f3a942b0d01bdf1392bb023fea3995b05dd8a0372d",
+    "masked": "b9417eb3d2464ab6433f9a3a3ab022c61ea0d7244ad4ee530e8dd2ec9c1b01b6",
+    "manifest": {
+      "tag": "fresh",
+      "path": "/var/lib/dpkg/info/tar.md5sums",
+      "image": "外检/fresh.ext4",
+      "inode": 2205,
+      "runs": [
+        [
+          344887296,
+          3693
+        ]
+      ],
+      "sha256": "31edeba25f8caa6c515e18a7a0d5d4e9904d1f03284e3e4ea5d19797ae128197",
+      "size": 3693,
+      "line": 10,
+      "md5": "b58725760307cfe89921a5a3882384ce"
+    },
+    "target_runs": [
+      [
+        345088000,
+        12144
+      ]
+    ],
+    "old_runs": [
+      [
+        498974720,
+        11853
+      ]
+    ]
+  },
+  {
+    "case": "2gaps",
+    "offsets": [
+      13312,
+      14336
+    ],
+    "should_recover": true,
+    "path": "/usr/share/man/man8/tcpdump.8.gz",
+    "original": "58b83e116bbb9588b309509a13ce66c9b83f5c2567ccbb25899400dae9078598",
+    "donor": "ddd2925f94dba82143d205b9b935ca3ac50a5ec7c70a8daffa3b3b64f17eeace",
+    "masked": "049ae88f7d9f1ea03c4209e3193b34abb3e660eeb197b5782a1f02071914cb41",
+    "manifest": {
+      "tag": "fresh",
+      "path": "/var/lib/dpkg/info/tcpdump.md5sums",
+      "image": "外检/fresh.ext4",
+      "inode": 20628,
+      "runs": [
+        [
+          1074810880,
+          844
+        ]
+      ],
+      "sha256": "58c790f3fee5e6c3205724bb7b60550941ec01518463ccc3560c65e9abf7f317",
+      "size": 844,
+      "line": 12,
+      "md5": "b1ef4384a929aa5483fdfc7dde61973f"
+    },
+    "target_runs": [
+      [
+        1061789696,
+        22365
+      ]
+    ],
+    "old_runs": [
+      [
+        339398656,
+        21346
+      ]
+    ]
+  },
+  {
+    "case": "refusal",
+    "offsets": [
+      1024
+    ],
+    "should_recover": false,
+    "path": "/usr/share/doc/chrony/FAQ.gz",
+    "original": "649e8d1cc1753feb885fc7498b8243aea83c903a655816a7af667053d3aba710",
+    "donor": "9fe3176901d5156b0de27831844318380de9821761a469a82a0b6a81972126a5",
+    "masked": "d799ae89f9704fab72c654e50ff0d0a2a40197769bbcf128d71be923c640c9c6",
+    "manifest": {
+      "tag": "fresh",
+      "path": "/var/lib/dpkg/info/chrony.md5sums",
+      "image": "外检/fresh.ext4",
+      "inode": 10380,
+      "runs": [
+        [
+          295555072,
+          1759
+        ]
+      ],
+      "sha256": "4aaa7aa9dbccbbb31661903b02cb39633f752c8276d7eaabb731c82ef6927a43",
+      "size": 1759,
+      "line": 12,
+      "md5": "5d0ece23d18deb7a63d5b68dc51108ff"
+    },
+    "target_runs": [
+      [
+        285675520,
+        10849
+      ]
+    ],
+    "old_runs": [
+      [
+        533209088,
+        8373
+      ]
+    ]
+  }
+]

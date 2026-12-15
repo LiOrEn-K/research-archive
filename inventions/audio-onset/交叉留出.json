@@ -1,0 +1,39 @@
+[
+  {
+    "name": "barcelona_delta.wav",
+    "url": "https://archive.org/download/trendeltaenestaciodefranca/Tren%20Delta%20en%20Estaci%C3%B3%20de%20Fran%C3%A7a.wav",
+    "source": "Albert Murillo field recordings via Internet Archive",
+    "sha256": "33f23e28d85a35b653705d65f0a0efb2a7868564f25a08ecd595043c7247e4ff",
+    "license": "CC0 1.0",
+    "attribution": "Albert Murillo: Tren Delta En Estació De França",
+    "license_source": "https://archive.org/details/trendeltaenestaciodefranca",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "archive_metadata": "https://archive.org/metadata/trendeltaenestaciodefranca",
+    "archive_sha1": "99805babb7fd13605b972c9cd73c0d99ae869b86",
+    "bytes": 7406042,
+    "magic_hex": "52494646",
+    "duration_s": 41.982608,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "codec": "pcm_s16le",
+    "bits_per_sample": 16
+  },
+  {
+    "name": "norfolk_chaffinch.mp3",
+    "url": "https://archive.org/download/ChaffinchMarch2011/Chaffinch110311.mp3",
+    "source": "Adam Clark field recordings via Internet Archive",
+    "sha256": "5a557ed4be67a7908c32b5d572caf819f16a0377381570afe25a482f134c9dd3",
+    "license": "CC0 1.0",
+    "attribution": "Adam Clark: Chaffinch March 2011",
+    "license_source": "https://archive.org/details/ChaffinchMarch2011",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "archive_metadata": "https://archive.org/metadata/ChaffinchMarch2011",
+    "archive_sha1": "c59d714afc26544e0dad36c3c9264eecb25f76cc",
+    "bytes": 1397781,
+    "magic_hex": "49443302",
+    "duration_s": 58.070208,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "codec": "mp3"
+  }
+]

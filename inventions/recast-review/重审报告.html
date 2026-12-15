@@ -1,0 +1,207 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>再铸 · 修复实测与发明点重审</title>
+<style>
+*{box-sizing:border-box} body{margin:0;color:#192f3c;background:#edf2f3;font:17px/1.87 'Microsoft YaHei UI','PingFang SC',sans-serif}main{max-width:986px;margin:auto;background:white;padding:0 clamp(18px,5vw,66px) 50px}nav{background:#122e3d;padding:16px 6%;font-size:15px;display:flex;gap:24px;flex-wrap:wrap;justify-content:center}nav a{color:#edffff;text-decoration:none;border-bottom:2px solid #6ed1be}article{padding-top:20px}h1,h2,h3{font-weight:650;line-height:1.5}h1{font-size:1.8em;letter-spacing:.01em;margin:22px 0 12px}h2{font-size:1.34em;margin:36px 0 10px;border-top:2px solid #147263;padding-top:18px}h3{font-size:1.12em;color:#15585d;margin-top:28px}strong{color:#075f59}a{color:#006666;text-underline-offset:3px}p{margin:12px 0 15px}li{margin-bottom:12px}table{width:100%;border-collapse:collapse;margin:22px 0;font-size:.9em;line-height:1.65;font-variant-numeric:tabular-nums}th{background:#1f4555;color:white;text-align:left}td,th{padding:11px 13px;border-bottom:1px solid #d7e1e4;vertical-align:top}tr:nth-child(even){background:#eff5f5}code{background:#eff5f5;overflow-wrap:anywhere;font-size:.94em}pre{background:#eff5f5;padding:16px;white-space:pre-wrap}#results h1+p,#patent h1+p{color:#586d74;font-size:.92em}#results h1+p+p,#patent h1+p+p{background:#f9f2e7;padding:18px 22px;border-left:4px solid #ba8742}#patent{border-top:5px solid #1f4555;margin-top:52px}#patent td:first-child{width:25%}#results td:not(:first-child){text-align:right}#results th:not(:first-child){text-align:right}
+@media(max-width:600px){body{font-size:15px}td,th{padding:6px}table{font-size:.86em}h1{font-size:1.5em}nav{gap:14px}}@media print{body{background:white;font-size:11pt}main{padding:0}#patent,#home{break-before:page}h2,h3{break-after:avoid}tr{break-inside:avoid}nav{background:white}nav a,th{color:#152e39}}
+</style></head><body><nav><a href="#results">复核结果</a><a href="#patent">专利对照</a><a href="#home">在家复验</a></nav><main><article id="results"><h1>再铸｜异版压缩修复重审</h1>
+<p>2026 年 12 月 14 日　｜　复核原始家庭包，另测 Ubuntu 22.04</p>
+<p><strong>暂缓按上一版技术交底申请发明专利。</strong> 程序确实能补回原压缩字节。复核也找到了一个实在的好处：先利用后文排除错误拼接，能少试很多次重压缩。但原来最有说服力的案例用更简单的规则也能重现，单段删除的局部加速也没有变成全样本的稳定提速。按本项目的立项标准，创造性一项未通过。</p>
+<h2>一　旧结论还剩下多少</h2>
+<p>用旧版文件作参考，在目标文件的 4 个位置各做一次试验。每次只拿掉一个 512 字节的扇区。搜索函数只得到缺口两侧和旧版，找出补片后再核对压缩件摘要与原始字节。4 次不是同一份文件同时坏了 4 处。</p>
+<table>
+<thead>
+<tr>
+<th>从发行镜像重读并复跑</th>
+<th style="text-align:right">Debian 10 → 11</th>
+<th style="text-align:right">Ubuntu 20.04 → 22.04</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>文件对数／遮挡位置数</td>
+<td style="text-align:right">134／536</td>
+<td style="text-align:right">268／1,072</td>
+</tr>
+<tr>
+<td>单独用切点反演（F1）</td>
+<td style="text-align:right">292</td>
+<td style="text-align:right">423</td>
+</tr>
+<tr>
+<td>家庭入口实际恢复／未恢复</td>
+<td style="text-align:right">338／198</td>
+<td style="text-align:right">580／492</td>
+</tr>
+<tr>
+<td>原综合对照</td>
+<td style="text-align:right">334</td>
+<td style="text-align:right">563</td>
+</tr>
+<tr>
+<td>原综合对照与 F1 取并集</td>
+<td style="text-align:right">342</td>
+<td style="text-align:right">584</td>
+</tr>
+<tr>
+<td>F1 比原综合对照多找回的位置</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">21</td>
+</tr>
+<tr>
+<td>反过来，只有原综合对照命中的位置</td>
+<td style="text-align:right">50</td>
+<td style="text-align:right">161</td>
+</tr>
+<tr>
+<td>至少成功一次的文件数：原综合对照 → 并集</td>
+<td style="text-align:right">108 → 108</td>
+<td style="text-align:right">215 → 215</td>
+</tr>
+</tbody>
+</table>
+<p>家庭入口组合了 F1 和左右锚点方法，主试验共 1,608 次，未发现错收。原综合对照另含文本清洗，还用遮去的真值检查旧压缩件中是否存在同一片段，给了对照额外便利。并集是假设每次都能挑对方法的统计上界，不能当成软件输出。</p>
+<p>新增 8 处和 21 处分别涉及 6 份和 20 份文件。这些文件在其他位置已能用原对照恢复，所以“至少一次成功”的文件数没变。如果用户恰好丢了新增的那个扇区，找回它仍有价值。</p>
+<h3>预先固定和看过结果后再试，分开记账</h3>
+<ul>
+<li><strong>Debian。</strong> 看过差异后拟定的六类文本规则和受限枚举，各自找回 8/8。后者在 6,144 字节窗口中删相邻换行符之间的 1 至 4 行，或在前 3,072 个起点删 1 至 8 字节、替换一个小写字母。它不覆盖所有编辑。</li>
+<li><strong>Ubuntu。</strong> 在读取新目标结果前封存上述两套规则。六类规则找回 3/21，受限枚举找回 6/21，前者包含在后者中。还有 <strong>15 处</strong>没有被这两种预定简法解释。</li>
+<li><strong>事后反证。</strong> 看过这 15 处才加上数字、标点、短语及双字母等编辑，实际尝试 223,922 次，15/15 与原件逐字节相同。三份不同语言的手册恰好都在列表里插入了同样的两个字节。不能把它们视作三种独立难题。</li>
+</ul>
+<p>这些简法共用了前缀解码、旧文定位、局部重压和原码表，没有使用 F1 算出的正确位偏移、删长、切点或回指权重。离线测试程序持有完整原件来制作缺口和评分，不把缺失字节交给搜索函数。反证只能推翻“只有这条路线能恢复”。它们是专挑新增位置测试的，不能外推为全样本胜率，也不是新的专利在先文献。</p>
+<h3>样本独立性和边界修正</h3>
+<p>新目标取自 Ubuntu 22.04 KVM 镜像，核对了<a href="https://cloud-images.ubuntu.com/releases/jammy/release-20261213/SHA256SUMS">发布方校验表</a>。供体取自 <a href="https://cloud-images.ubuntu.com/releases/focal/release-20250624/SHA256SUMS">Ubuntu 20.04 镜像</a>。本地镜像的 SHA-256 与发布方清单一致。用两套读取程序核对目录、物理区段和包清单。旧索引已见过 22.04 精简版。本组按整份压缩件和展开内容去重，但仍有 255/268 对沿用先前 20.04 → 24.04 的同路径供体，943/1,072 处还沿用同一偏移。余下 15 处全落在重复偏移里。若只看另外 13 对的 52 处，家庭程序找回 22 处，F1 相对原综合对照新增 0 处。</p>
+<p><strong>补测了遗漏区间。</strong> 锁定文本写 6,000 字节起，原抽取器从 6,144 字节才收录。保留原统计，另以 6,000 字节下限对两份 Ubuntu 卷重建索引，增加 8 对、32 处。家庭程序与综合对照都找回 20 处，F1 没有额外命中。合计 276 对、1,104 处，家庭程序恢复 600 处，综合对照 583 处，并集 604 处。补测沿用历史去重库，未补扫其他历史卷的窄区间。三份封存文件锁定了搜索和对照代码，不包括所有上游索引，也不是第三方预注册。</p>
+<h2>二　后文回指有用，但用在哪里</h2>
+<p>压缩指令常会要求“把前面那段再抄一次”。缺口里的一处修改，可能跟着复制到许多后续位置。对照试验保留原来的定位、候选编辑和最后的重编码，只在循环冗余校验（CRC）筛选时，把后文按旧版左侧或右侧固定，两种结果都算。重编码仍按候选重算前瞻。固定法每侧都能搜索，且没有 F1 的 64 个去重候选总上限，因此不是等预算速度试验。</p>
+<table>
+<thead>
+<tr>
+<th>CRC 筛选方法</th>
+<th style="text-align:right">Debian</th>
+<th style="text-align:right">Ubuntu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>固定后文</td>
+<td style="text-align:right">280</td>
+<td style="text-align:right">407</td>
+</tr>
+<tr>
+<td>随候选拼接联动后文</td>
+<td style="text-align:right">292</td>
+<td style="text-align:right">423</td>
+</tr>
+<tr>
+<td>联动才命中／固定才命中</td>
+<td style="text-align:right">12／0</td>
+<td style="text-align:right">16／0</td>
+</tr>
+</tbody>
+</table>
+<p>例如，Ubuntu 的 <code>grep.1.gz</code> 在偏移 7,680 处遮去一个扇区后，旧版对应段多 297 个字节。若后文分别固定在左右两侧，有 202 和 1,399 个展开字节会出错。联动能找回原件，事后按相同标点边界删除一段也能找回。相反，<code>diffutils/NEWS.gz</code> 改了两个数字，后文没有跟着变，固定法也能过。</p>
+<p>合计 715 个 F1 成功位置中，679 处在定位的两个端点之间恰好等长，无须编辑。其余 36 处另以独立解码核对。其中 3 处虽然端点距离不同，从左端连续取出所需长度仍与原文相同。按整段明文能否在旧版找到来算，合计 682 处能找到，33 处找不到。后者中 28 处要联动后文才能通过这项对照。可用 <code>明文核对.py</code> 复算。联动能避免这类误筛。换一种筛选方法，仍可能得到相同结果。</p>
+<p><strong>最清楚的工程收益是减少候选重编码。</strong> 只比较双方都恢复成功的位置。Debian 的 8 处，六类规则进入局部重编码 5,681 次，F1 进入 44 次。Ubuntu 的 6 处，受限枚举进入 454,170 次，F1 进入 27 次。余下 15 处，事后规则进入 223,922 次，F1 进入 74 次。各法按所写搜索范围运行，F1 另有相位、映射和余式运算。次数差不等于时间差。</p>
+<h3>原来那份真实分段文件</h3>
+<p><a href="https://ftp.gwdg.de/pub/opensuse/discontinued/distribution/12.2/iso/">openSUSE 12.2</a> 的 16 份目标各有两个不连续区段，间隔均为 4,096 字节。区段是真的，扇区缺失是人为设置的。本次重跑的 64 个分界附近的位置上，左锚命中 35 处，F1 命中 30 处，只有 1 处是 F1 成功而左锚失败。另有一处图形文件的候选能解压成相同内容，压缩字节却不同，判为失败。</p>
+<p>这 1 处就是 <code>wget.info.gz</code>。此次在旧文中遍历相同标点之间的短段，共试 1,178 次。在局部索引 191 和 257 的两个同样标点之间删去 66 字节，重编码后，原压缩件 SHA-256 完全一致。这个试验使用封存摘要，没有同卷包清单独立背书。Debian 和 Ubuntu 主试验的目标全是单区段，不能把这两组算成新碎片案例。所有实验均未测试自然坏盘。</p>
+<h2>三　内核加速能不能让整项搜索变快</h2>
+<p>原报告最快的数字来自单段删除专用程序，只测 10 个成功分支。家庭入口实际用的是通用八列程序。本次把失败位置也算上，用同一编译器重建四个内核。每个分支的候选切点列表完全一致。</p>
+<table>
+<thead>
+<tr>
+<th>单段删除专用内核，全部分支中位耗时，微秒</th>
+<th style="text-align:right">Debian，510 分支</th>
+<th style="text-align:right">Ubuntu，848 分支</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 只更新当次改变的根及其后代，再重算 CRC</td>
+<td style="text-align:right">2,963.600</td>
+<td style="text-align:right">7,886.250</td>
+</tr>
+<tr>
+<td>1 每个源字节保存八列权重</td>
+<td style="text-align:right">51.525</td>
+<td style="text-align:right">129.875</td>
+</tr>
+<tr>
+<td>2 先合并位置系数，再计算字节差</td>
+<td style="text-align:right">29.325</td>
+<td style="text-align:right">78.950</td>
+</tr>
+<tr>
+<td>3 每次复制先计算字节差的影响，再按来源合并</td>
+<td style="text-align:right">34.450</td>
+<td style="text-align:right">102.050</td>
+</tr>
+</tbody>
+</table>
+<p>模式 2 与 3 的权重数组都是每个源字节 4 字节。只与模式 1 的 32 字节相比，才有八倍数组空间差。每分支按轮换顺序测 4 轮，成功分支测 12 轮，先取各自中位数再汇总；同一文件的多个分支不是独立文件。</p>
+<p>536 处中仅 15 处、1,072 处中仅 27 处进入单删内核，最终分别找回 10 处和 13 处。把定位、试相位和重编码计入单删搜索，比较模式 1、2、3，每个位置测 3 轮，成功位置测 6 轮。在每个内核分支或搜索位置内先求耗时中位数，再对“模式 3 ÷ 模式 2”取配对中位数，内核为 1.1264 和 1.2297，全部位置为 <strong>0.9980 和 0.9983</strong>。数值接近 1，不能据此断言哪种整项搜索更快。计时不包括读盘、解压供体和最终外部摘要核验，也不代表家庭入口耗时。</p>
+<h2>研发判断</h2>
+<p>如果发行方还保存着同一份完整文件，直接取回通常更简单。这个工具的适用范围是：手头只有旧副本、缺口位置已知、剩余压缩流可用，且有可信的压缩件摘要。只有解压成功、没有独立摘要时，不应把结果标成原件。</p>
+<p>现有资料中，参考版本补扇区、定位压缩后文、合并复制位置的校验影响和增量校验都能找到公开依据。现有证据足以保留一个离线工具，尚不足以把组合认定为难以直接推导的发明。详见<a href="#patent">发明点复核意见</a>。原交付包未替换；涉及对照强度、供体独立性与速度解释，以本次复核为准。</p>
+</article><article id="patent"><h1>再铸｜发明点复核意见</h1>
+<p>2026 年 12 月 14 日 · 研发决策稿</p>
+<p><strong>暂缓以现有交底立项申报。</strong> 软件能恢复部分原件。问题在于，早期公开的技术已经给出了若干关键步骤，而最容易量化的速度优势出现在很短的一段计算中。保留原交底作为实现记录，撤下把“能利用后文”“只算一份权重”单独作为核心发明的说法。</p>
+<h2>它实际解决什么问题</h2>
+<p>假设一份 gzip 文件中间有一个已定位的扇区读不出来，手头还有另一版本。直接抄旧文可能从某个字开始就会错位。后面的解压指令又会多次复制之前的字节，导致错误在缺口之外扩散。修复结果必须与原压缩件被遮去的 512 字节逐字节一致。文件能打开远远不够。程序需要已知缺口位置，不会从任意碎片自动拼出文件。</p>
+<h2>容易遭到质疑的地方</h2>
+<table>
+<thead>
+<tr>
+<th>证据及可核对的部分</th>
+<th>已经公开的做法</th>
+<th>与本案的关系</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://manpages.ubuntu.com/manpages/jammy/man1/lzip.lziprecover.1.html">Lziprecover 的参考文件选项</a>、<a href="https://lzip.nongnu.org/manual/lziprecover_manual.html#performance-of-reproduce">项目手册第 9 节</a></td>
+<td>借助另一个文件的内容，尝试重现被清零的扇区。手册还举了跨版本的例子。</td>
+<td>“旧版补新版”这个目的早已出现。它处理 lzip，依赖能找到所需原文，不能据此说它已经给出了本案的 DEFLATE 错位反演。</td>
+</tr>
+<tr>
+<td><a href="https://patents.google.com/patent/CN122309215B/zh">CN122309215B，图 5 前后的实施例</a></td>
+<td>保存字典、当前编码映射与残位，按位拼接、验证相邻碎片。</td>
+<td>断点状态和残位不能单独作为发明点。该文献着重选取已有候选块，本案要生成已缺失的压缩字节。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Crazykimwipe/deflate-exact-recovery/blob/8ea6330e0050fa19d2a184c784d7adc74f685380/erasure/paper.tex#L40-L68">Yoshida，擦除恢复稿第 40–68 行</a></td>
+<td>从后文相位和展开长度确定缺口，合并同一源字节的复制位置对 CRC 的影响；区分明文可解和压缩编码可实现。</td>
+<td>这是最直接的技术起点。后文联动对恢复有用，但它本身并非新发现。</td>
+</tr>
+<tr>
+<td><a href="https://patents.google.com/patent/CN100384090C/zh">CN100384090C，公式 5 及表 1</a>、<a href="https://patents.google.com/patent/US20200412649A1/en">US20200412649A1，图 8 及表 2</a></td>
+<td>按位置合并差错余数；根据其后字节数取多项式系数进行校验更新。</td>
+<td>在相邻切点只改变一个来源时，增量更新有直接动机。这两件文献本身不处理异版压缩缺口。</td>
+</tr>
+</tbody>
+</table>
+<p>以上是针对具体技术步骤的公开资料复核。检索包括中英文“压缩文件损坏、碎片重组、旧版、校验余式、缺失扇区”和 DEFLATE erasure、reference file、reproduce sector、CRC update 等组合。未发现一份已核对文件逐项给出下述完整组合；没有穷尽所有同族、在先申请和非专利资料。开源稿件还须区分提交记录与向公众开放的时间。</p>
+<h2>还剩下什么可讨论</h2>
+<p>把要解决的技术问题限定为：<strong>在参考版本存在局部错位、缺口后仍有跨区间复制指令的条件下，如何筛掉错误的旧文拼接，且补回的位串恰好接入原编码流？</strong></p>
+<p>具体到单段删除，设选定后文起点的位偏移为 q，缺口展开长度为 n，旧文对应范围比它多 δ 字节。对每个可能的切点 i，前面取旧文的原位置，后面取偏移 δ 的位置。切点向右移动一步，恰好只有一个源字节可能改变，但后文所有直接或间接复制它的位置也必须同时改变。</p>
+<p>在同一个 q 下，先由展开长度和两侧对应关系确定 n 与 δ，再把每个源字节自身及其复制位置的校验影响合并。专用版本为每个源字节保存一个 32 位位置系数，乘以两种取值的异或差来更新余式。通过校验的拼接还须按原码表重编码，匹配两端残位、相同的 n 和 q。最后用独立的压缩件摘要把关，无唯一匹配则不输出。</p>
+<p>这是可验证的技术限定，不是已经成立的权利要求。最强的反驳是：既然已有工作把同源复制位置合并，给定两种旧文取值后，按多项式分配律既可先逐次求差再合并，也可先合并系数再求差。两者都只需每源字节 4 字节的响应数组。本次已把前一种做法编译成同条件对照，见 <code>fair.cpp:31</code> 起的模式 3。相对于八列数组，专用方法确有空间节省；相对于这个对照则没有。</p>
+<p><a href="https://www.cnipa.gov.cn/art/2020/11/23/art_524_171347.html">《专利法》第二十二条</a>区分新颖性、创造性和实用性。<a href="https://www.cnipa.gov.cn/art/2025/11/14/art_99_202568.html">国家知识产权局第 84 号令关于创造性审查的修改</a>要求评价整体技术方案，把产生实际效果的关键特征写入权利要求。事后写出的对照程序不是在先公开文献；它能反驳独有收益，不能单独证明缺乏新颖性。反过来，找不到完全相同的文章，也不能证明组合不容易想到。</p>
+<p>要保护上述组合，需要分清哪些效果来自这组操作，哪些来自已知的同源校验投影。目前只有局部计算收益和相对固定后文的恢复收益。两项都还不足以消除组合质疑。</p>
+</article><article id="home"><h2>在家怎样验证</h2>
+<p>把整个复验包解压到新目录，进入“再铸重审”，双击 <strong>双击复核.cmd</strong>。使用 Windows 64 位、Python 3.12、NumPy。本机验证环境为 Python 3.12.10 和 NumPy 2.5.3。无须网络、管理员权限或坏硬盘。程序只读包内文件。</p>
+<p>第一步重算统计和摘要，并核对新旧版本的散列值。第二步实际重跑 29 个新增位置以及 32 个边界补测位置。最后用两种办法分别处理同一份分段样本。看到“快速复核通过”表示这些结果与封存数据相符，不代表所有位置都能修复。</p>
+<p>如需完整重跑，在解压后的“再铸重审”目录中打开 PowerShell：</p>
+<pre><code class="language-powershell">cd .\重审\发布
+py -3.12 -B .\离线重跑.py --all
+py -3.12 -B .\新增反证.py
+py -3.12 -B .\离线计时.py
+</code></pre>
+<ul>
+<li>第一条用包内的 402 对原件制作遮挡，重新执行家庭程序、单删和固定后文对照，共 1,608 处。它不代替发行镜像的物理区段检查。</li>
+<li>第二条在预定枚举未命中的 15 处重跑事后规则。第三条默认重新定位 23 个成功位置，其中的内核中位数只统计成功分支。追加 <code>--all</code> 时搜索计时包含失败位置，内核中位数仍只看成功分支。所有分支的原始计时请看两份 <code>_fair.jsonl</code> 和复算输出。</li>
+<li>若只想核对封存数据，用 <code>py -3.12 -B .\复算重审.py</code>，只需标准库。另用 <code>py -3.12 -B .\新增点复验.py --slow</code> 可逐个重跑 29 个位置的受限枚举，耗时较长。</li>
+<li>“再铸”目录保留旧版文件，阅读顺序以本次报告为先。“重审”包含本次结果、原始素材和脚本。材料包按摘要命名，保留完整文件供实验程序造缺口、核验字节，并非对外分发的软件仓库。</li>
+<li><code>recheck.py</code>、<code>fair.py</code>、<code>取件.py</code>、<code>边界补测.py</code>、<code>pressure2.py</code>、<code>brute2.py</code> 以及“简法”中的原盘入口保留作审计依据，依赖工作区的完整镜像及索引。普通家庭复验使用上面列出的离线入口，包内不含整盘镜像。</li>
+</ul>
+</article></main></body></html>

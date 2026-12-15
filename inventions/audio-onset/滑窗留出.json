@@ -1,0 +1,39 @@
+[
+  {
+    "name": "frankfurt_finish.wav",
+    "url": "https://archive.org/download/aporee_23863_27724/ZOOM0023LRIronManFrankfurtAmbienteMetaMaratona.WAV",
+    "source": "Radio Aporee via Internet Archive",
+    "sha256": "698f0dd7f24e26fa1aac2c693f34306eba028419e096b22a5435624ac49c21a1",
+    "license": "CC BY 3.0",
+    "attribution": "Carlos Felgueiras: IronMan Frankfurt 2014 Marathon Finish line",
+    "license_source": "https://archive.org/details/aporee_23863_27724",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "archive_metadata": "https://archive.org/metadata/aporee_23863_27724",
+    "archive_sha1": "ccecfb92196ba247e619c552fec40eaf0453ce6a",
+    "bytes": 19721408,
+    "magic_hex": "52494646",
+    "duration_s": 136.726667,
+    "sample_rate_hz": 48000,
+    "channels": 1,
+    "codec": "pcm_s24le",
+    "bits_per_sample": 24
+  },
+  {
+    "name": "gettysburg_shurtagal.mp3",
+    "url": "https://archive.org/download/gettysburg_shurtagal_librivox/Gettysburg_Address_Lincoln.mp3",
+    "source": "LibriVox via Internet Archive",
+    "sha256": "b5469e97cb23748429a5c94ef4e7223e2907cc90ffc1ce4fb34670a3f3cd003d",
+    "license": "Public domain (US; source label)",
+    "attribution": "Abraham Lincoln: The Gettysburg Address, read by Shurtagal for LibriVox",
+    "license_source": "https://archive.org/details/gettysburg_shurtagal_librivox",
+    "license_url": "https://creativecommons.org/licenses/publicdomain/",
+    "archive_metadata": "https://archive.org/metadata/gettysburg_shurtagal_librivox",
+    "archive_sha1": "47c1ac50e327b2aa71a9d7bf52aaa33c434b7973",
+    "bytes": 1607840,
+    "magic_hex": "49443303",
+    "duration_s": 100.357187,
+    "sample_rate_hz": 44100,
+    "channels": 1,
+    "codec": "mp3"
+  }
+]

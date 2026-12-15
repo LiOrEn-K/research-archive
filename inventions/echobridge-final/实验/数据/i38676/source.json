@@ -1,0 +1,7 @@
+{
+  "image": "install76.img",
+  "sha256": "1bb5b9e8b5f770d9e0c8c6ea3a72fb03ca6532090eca463cb72a4031f6f466b4",
+  "base": "https://mirror.yandex.ru/pub/OpenBSD/7.6/i386/",
+  "arch": "i386",
+  "version": "7.6"
+}

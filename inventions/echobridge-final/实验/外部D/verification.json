@@ -1,0 +1,37 @@
+{
+ "reports": [
+  {
+   "image": "openSUSE-11.4-KDE-LiveCD-x86_64.img",
+   "image_sha256": "61518a75ff64956dbad5d873b3a3d770f6caf1b6b2295e67663a455e9e123254",
+   "headers": 2939,
+   "fragmented": 104,
+   "kinds": {
+    "pointers": 104
+   },
+   "segments": {
+    "2": 102,
+    "3": 2
+   },
+   "eligible_inodes": [],
+   "unique_sha256": 102,
+   "rejected_memory_faults": 208
+  },
+  {
+   "image": "openSUSE-12.2-KDE-LiveCD-x86_64.img",
+   "image_sha256": "2356d0db3a671d8ae0be915f9a94057dc32c3a9184d3e2a817b66bd37b99dfbd",
+   "headers": 1311,
+   "fragmented": 96,
+   "kinds": {
+    "pointers": 96
+   },
+   "segments": {
+    "2": 94,
+    "3": 2
+   },
+   "eligible_inodes": [],
+   "unique_sha256": 96,
+   "rejected_memory_faults": 192
+  }
+ ],
+ "unique_compressed": 157
+}

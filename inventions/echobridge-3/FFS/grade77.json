@@ -1,0 +1,142 @@
+{
+ "original_exact": 9,
+ "files": 9,
+ "attempted": 160,
+ "excluded_headers": [
+  180224
+ ],
+ "active_sector_trials": 100,
+ "edge_accepted_and_exact": 97,
+ "split_or_edge_accepted_and_exact": 100,
+ "wrong_accepted": [],
+ "details": [
+  {
+   "name": "base77.tgz",
+   "start": 327688192,
+   "original_exact": true,
+   "sectors": 16,
+   "edge": 16,
+   "split_or_edge": 16,
+   "extra": [],
+   "failed": [],
+   "seconds": 24.18445
+  },
+  {
+   "name": "comp77.tgz",
+   "start": 366059520,
+   "original_exact": true,
+   "sectors": 16,
+   "edge": 16,
+   "split_or_edge": 16,
+   "extra": [],
+   "failed": [],
+   "seconds": 6.60499
+  },
+  {
+   "name": "game77.tgz",
+   "start": 382967808,
+   "original_exact": true,
+   "sectors": 3,
+   "edge": 3,
+   "split_or_edge": 3,
+   "extra": [],
+   "failed": [],
+   "seconds": 0.0707
+  },
+  {
+   "name": "man77.tgz",
+   "start": 385744896,
+   "original_exact": true,
+   "sectors": 8,
+   "edge": 7,
+   "split_or_edge": 8,
+   "extra": [
+    {
+     "index": 6,
+     "offset": 385846272,
+     "split": 125,
+     "tested": 129,
+     "bridge_trials": 0
+    }
+   ],
+   "failed": [],
+   "seconds": 0.71599
+  },
+  {
+   "name": "bsd.rd",
+   "start": 48971776,
+   "original_exact": true,
+   "sectors": 4,
+   "edge": 4,
+   "split_or_edge": 4,
+   "extra": [],
+   "failed": [],
+   "seconds": 0.13308
+  },
+  {
+   "name": "xbase77.tgz",
+   "start": 295763968,
+   "original_exact": true,
+   "sectors": 16,
+   "edge": 16,
+   "split_or_edge": 16,
+   "extra": [],
+   "failed": [],
+   "seconds": 7.5425
+  },
+  {
+   "name": "xfont77.tgz",
+   "start": 312827904,
+   "original_exact": true,
+   "sectors": 16,
+   "edge": 15,
+   "split_or_edge": 16,
+   "extra": [
+    {
+     "index": 14,
+     "offset": 312933376,
+     "split": [
+      "pre_superblock",
+      2,
+      4,
+      2
+     ],
+     "tested": 10,
+     "bridge_trials": 6
+    }
+   ],
+   "failed": [],
+   "seconds": 2.47405
+  },
+  {
+   "name": "xshare77.tgz",
+   "start": 182181888,
+   "original_exact": true,
+   "sectors": 5,
+   "edge": 5,
+   "split_or_edge": 5,
+   "extra": [],
+   "failed": [],
+   "seconds": 0.2518
+  },
+  {
+   "name": "xserv77.tgz",
+   "start": 186867712,
+   "original_exact": true,
+   "sectors": 16,
+   "edge": 15,
+   "split_or_edge": 16,
+   "extra": [
+    {
+     "index": 9,
+     "offset": 186970624,
+     "split": 24,
+     "tested": 32,
+     "bridge_trials": 0
+    }
+   ],
+   "failed": [],
+   "seconds": 2.95244
+  }
+ ]
+}

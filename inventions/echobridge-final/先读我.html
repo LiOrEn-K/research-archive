@@ -1,0 +1,660 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>回声桥｜碎片恢复实测与专利判断</title>
+<style>
+:root{--ink:#172f3d;--teal:#006c64;--line:#d6e3e2}*{box-sizing:border-box}body{margin:0;background:#f1f5f4;color:var(--ink);font:17px/1.9 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;overflow-wrap:anywhere}main,nav{margin:auto;max-width:1110px;padding:0 22px}header{border-bottom:1px solid var(--line);background:#fff}nav{display:flex;align-items:center;gap:22px;min-height:65px;font-size:15px;flex-wrap:wrap}nav strong{margin-right:auto;font-size:18px;letter-spacing:1px}a{color:var(--teal);text-underline-offset:4px;text-decoration-thickness:1px}nav a{text-decoration:none}a:hover{color:#af471f}article,.cover{padding:clamp(22px,5vw,66px);background:white;margin:26px 0;border-radius:14px;border:1px solid var(--line)}.cover{background:#123846;color:white;border:0}.kicker{color:#047066;font:650 14px/1.5 system-ui;letter-spacing:.11em}.cover .kicker{color:#8de2ce}.cover h1{font-size:clamp(28px,4vw,42px);max-width:21em;margin:20px 0}.cover p{max-width:45em;color:#d9e9eb}.metrics{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #36636d;margin:32px 0 28px;padding-top:20px;gap:18px}.metrics b{font:600 clamp(25px,3vw,38px)/1.5 system-ui;color:#b9f2da;display:block}.metrics span{font-size:15px}.cover a{display:inline-block;color:#113f49;padding:7px 17px;background:#a2ead4;border-radius:7px;margin:6px 12px 0 0;text-decoration:none;font-size:16px;font-weight:650}.cover a+a{background:transparent;color:white;box-shadow:inset 0 0 0 1px #79b3b1}
+h1,h2,h3{line-height:1.45;text-wrap:pretty}h1{font-size:clamp(26px,3.2vw,36px);margin:10px 0 20px}h2{margin-top:1.9em;padding-top:.9em;border-top:1px solid var(--line);font-size:clamp(21px,2vw,26px)}h3{font-size:20px;margin:1.8em 0 .5em}p{margin:1em 0}li+li{margin-top:12px}strong{color:#073f4f}ul,ol{padding-left:1.45em}.grid{overflow:auto;margin:24px 0}table{border-collapse:collapse;width:100%;min-width:650px;font-size:15px;line-height:1.7;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #d8e3e4;padding:11px 13px;text-align:left;vertical-align:top}tr:nth-child(2n){background:#f2f7f6}th{color:white;background:#1b4f5e;white-space:normal}code{font-size:.91em;background:#edf5f4;padding:2px 4px;border-radius:4px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.94em;background:#edf5f4;padding:16px;line-height:1.65;border-left:4px solid #0b756a}pre code{padding:0}details{background:#eff6f4;border-radius:8px;padding:12px 20px;font-size:15px}details a{display:block;padding:2px 0}summary{cursor:pointer;color:#16555b;font-weight:600}.up{display:inline-block;margin-top:1em;font-size:15px}
+@media(max-width:690px){body{font-size:16px}nav{padding:12px 14px;gap:13px;font-size:14px}nav strong{font-size:15px}main{padding:0 10px}.metrics{grid-template-columns:1fr;gap:10px}.metrics b{display:inline-block;margin-right:12px;font-size:23px}article,.cover{margin:12px 0;padding:22px 17px}}
+@media print{body{background:white;font-size:10.7pt;color:#122b37}header,.up,details,.cover a{display:none}main{padding:0}.cover,article{padding:0;border:0;margin:0;background:white;color:#122b37}article{break-before:page}.cover .kicker,.cover p,.metrics b{color:#174a57}.cover{padding-top:23mm}table{font-size:9pt;min-width:0}th{background:#eee;color:#123746}td,th{padding:5px}tr,pre{break-inside:avoid}h1,h2,h3{break-after:avoid}.grid{overflow:visible}a{color:#05595e} @page{size:A4;margin:18mm}}
+</style></head><body id="top"><header><nav><strong>回声桥</strong><a href="#evidence">实测</a><a href="#patent">专利对照</a><a href="#home">家庭复验</a></nav></header>
+<main><section class="cover"><div class="kicker">碎片文件恢复　/　2026.12.14</div>
+<h1>能找回文件，但关键不是双窗口</h1>
+<p>从真实分区里找到碎片、把它们拼回原来的位置，是已经验证的用途。双窗口能借普通解压接口核对多种拼法，专用单遍解码器也能给出相同答案。现阶段保留原型，暂不以双窗口为核心申请专利。</p>
+<div class="metrics"><div><b>21 份</b><span>公开磁盘或分区镜像</span></div><div><b>534 份</b><span>核对过原始布局的碎片文件</span></div><div><b>20 / 20</b><span>指定 Fedora 分区的搜索复测</span></div></div>
+<a href="#home">在家跑一次</a><a href="#evidence7">看长度残存的对照</a><a href="#patent">看创造性判断</a></section>
+<article id="evidence"><div class="kicker">研究记录　/　01</div><h1>回声桥：碎片压缩文件的恢复与校验</h1><details><summary>本篇目录</summary><a href="#evidence0">验收结论</a> <a href="#evidence1">一、哪些是真实案例</a> <a href="#evidence2">二、同一文件换了物理布局，算法能否跟上</a> <a href="#evidence3">三、和现成办法比，实际增益在哪里</a> <a href="#evidence4">四、双窗口到底新增了什么</a> <a href="#evidence5">五、把最有希望的新方法放到整盘数据上</a> <a href="#evidence6">六、一个决定应用价值的反例：最后一个坏扇区</a> <a href="#evidence7">七、长度还剩一个字节，双窗口是否仍有用</a> <a href="#evidence8">八、三轮严格复核</a></details>
+<p><strong>第四阶段起的复核报告｜2026年12月14日，新加坡时间</strong></p>
+<h2 id="evidence0">验收结论</h2>
+<p><strong>原型能用，双窗口的创造性证据没有过关。</strong> 本次“整盘”指从 Fedora 12 KDE 发行版中解出的完整 ext4 分区镜像，不是原始 ISO 或用户硬盘。程序在分区内扫到 9,815 个按 4 KiB 对齐的 gzip 标志。20 个头不能连续解压。程序通过近距离两段、正向三段、远距离两段和正向四段搜索，依次找回 13、3、3、1 个文件。搜索结束后才读取文件系统清单。20 份文件在各自首次成功的搜索范围内都只有一个候选，位置、长度、压缩和解压后的 SHA-256 全部相符。首次家庭复测从镜像校验到搜索结束用时 55.9 秒，不含读清单判分。这是已知样本的复测，范围外可能还有其他拼法。</p>
+<p>这次最重要的发现是，<strong>上述整盘流程根本没有调用双窗口定位</strong>。普通解压器也能在相同范围找回三段和四段文件。双窗口有另一项可验证的用途：在大量候选共用一段压缩数据时，借助标准解压接口算出每条路径的校验值，并指出哪些输出位仍不确定。不过，专用标记解码器也能取得相同结果。现有证据支持保留原型，不支持以“双窗口探测”作为独立权利要求的主轴立即申请。</p>
+<ul>
+<li>想动手验证，先看<a href="#home">家庭复验</a>。本机有公开镜像原件，另备不联网的 128 MiB 测试切片。</li>
+<li>判断是否值得申请，见<a href="#patent">专利对照与技术交底</a>。具体数值可用<a href="%E6%A0%B8%E5%AF%B9.py">核对程序</a>从<a href="%E5%AE%9E%E9%AA%8C/">实验记录</a>重算。</li>
+<li>以下“物理位置”均指镜像文件内字节地址。它不等同于 SSD 内部闪存地址。文件内容相同也不等于找对了原位置。</li>
+</ul>
+<h2 id="evidence1">一、哪些是真实案例</h2>
+<p>取样来自公开操作系统发行盘、云磁盘及教学数据。读取文件系统原有分配记录取得位置参照，按每段原始地址重新读取、拼接和解压。没有把连续文件自行切成碎片冒充真实案例。发行盘由打包工具产生，不能代表维修现场故障分布。选择来源时特意寻找有碎片的版本，故不能据此估算一般磁盘的碎片比例。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>记录范围</th>
+<th style="text-align:right">镜像或分区</th>
+<th style="text-align:right">原生碎片 gzip 文件</th>
+<th>核查依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenBSD 7.6、7.9、8.0，各两个架构</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">54</td>
+<td><a href="%E5%AE%9E%E9%AA%8C/%E6%95%B0%E6%8D%AE/">原盘清单</a>、<a href="%E5%AE%9E%E9%AA%8C/getbsd.py">下载程序</a></td>
+</tr>
+<tr>
+<td>NetBSD 7.2、Ubuntu 9.10、Fedora 11 KDE</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">160</td>
+<td><a href="%E5%AE%9E%E9%AA%8C/%E7%8B%AC%E7%AB%8BA/README_A.md">独立 A</a></td>
+</tr>
+<tr>
+<td>CentOS 6.1、Fedora 12 Live</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">4</td>
+<td><a href="%E5%AE%9E%E9%AA%8C/%E5%A4%96%E9%83%A8C/README.md">外部 C</a></td>
+</tr>
+<tr>
+<td>openSUSE 11.4、12.2 KDE</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">200</td>
+<td><a href="%E5%AE%9E%E9%AA%8C/%E5%A4%96%E9%83%A8D/README.md">外部 D</a></td>
+</tr>
+<tr>
+<td>Debian、Ubuntu、两种嵌入式系统、四份 Fedora 发行盘</td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">116</td>
+<td><a href="%E5%AE%9E%E9%AA%8C/%E5%A4%96%E9%83%A8E/README_E.md">外部 E</a></td>
+</tr>
+<tr>
+<td>合计</td>
+<td style="text-align:right">21</td>
+<td style="text-align:right">534</td>
+<td>471 种压缩内容、448 种解压内容、680 处接缝</td>
+</tr>
+</tbody>
+</table></div>
+<p>前 13 份提供 418 个文件、559 个接缝。追加 8 份中有 3 份没找到碎片，保留在分母内。追加的 116 份中有 12 份与之前的压缩内容重复。<strong>534 是核过原位置的文件数，不是恢复数量，也不是独立故障数。</strong> 未纳入上表的候选来源、只下载过部分区间的镜像和未进入算法范围的负例，分别留在各来源说明中。</p>
+<p>研究还用到两类独立材料：</p>
+<ol>
+<li>旧版 RELIC 教学盘的 <a href="https://github.com/jlerouge/relic-dataset/releases/tag/v1.0" rel="noreferrer">NTFS 测试镜像</a>。包内切片按已知区域选取，只验证重复实现，不计新样本。</li>
+<li><a href="https://digitalcorpora.org/corpora/disk-images/" rel="noreferrer">Digital Corpora</a> 两份教学盘的局部簇池。Seed1 的两个五段 ZIP 属于同一内容家族。外层 CRC 能接受 369、416 种拼法，检查内嵌归档后各剩一条。更简单的局部邻接规则也能选对，每份只需 21,962 次索引查询；大范围搜索每份需查 137,030,436 对。Domexusers 的三份文件不算新增命中。<a href="%E5%AE%9E%E9%AA%8C/%E7%8B%AC%E7%AB%8BB/README.md">范围和复跑方法</a></li>
+</ol>
+<h2 id="evidence2">二、同一文件换了物理布局，算法能否跟上</h2>
+<p>四份 SVGZ 图标在两张 openSUSE 盘上都分两段。Fedora 12 KDE 盘把同样的压缩字节分成了三段或四段。将 Fedora 上的每份文件分别和两张旧盘逐字节比较，8 对压缩字节和展开内容全部相同。这是天然的配对对照，排除了文件内容变化，不代表四种新内容。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>文件</th>
+<th>Fedora 12 KDE 物理段长，字节</th>
+<th>跨越的间隙，字节</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>disablefont.svgz</td>
+<td>32,768 / 20,480 / 2,302</td>
+<td>307,200 / 176,128</td>
+</tr>
+<tr>
+<td>enablefont.svgz</td>
+<td>16,384 / 28,672 / 10,194</td>
+<td>299,008 / 233,472</td>
+</tr>
+<tr>
+<td>preferences-desktop-font-installer.svgz</td>
+<td>16,384 / 12,288 / 25,463</td>
+<td>184,320 / 266,240</td>
+</tr>
+<tr>
+<td>addfont.svgz</td>
+<td>28,672 / 12,288 / 8,192 / 6,248</td>
+<td>118,784 / 188,416 / 221,184</td>
+</tr>
+</tbody>
+</table></div>
+<p>原定单跳和双跳方式找不到第四个文件。发现原因后增加第三次跳跃，限定前三段合计不超过 64 KiB，三个正向间隙分别不超过 256 KiB，末段不超过 256 KiB。初版会多算范围外路径，修订版把它们排除在末段搜索之前。标准 zlib 对 146,800,640 种几何组合先排除不可解码的前缀，剩下 211,376 个可达前三段组合、13,528,064 条末段试解。完整穷举和修订版都只接受同一个物理布局。压缩文件 55,400 字节，展开 129,273 字节。没有用另一份同内容文件选路。<a href="%E5%AE%9E%E9%AA%8C/%E5%9B%9B%E6%AE%B518/README_18.md">四段全域复核</a></p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>实际对照</th>
+<th style="text-align:right">可达末段候选</th>
+<th style="text-align:right">完整普通解码对照命中</th>
+<th style="text-align:right">加速搜索命中</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fedora 11 KDE，12 个未解决头，三段</td>
+<td style="text-align:right">20,053,248</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">3</td>
+</tr>
+<tr>
+<td>Fedora 12 KDE，7 个未解决头，三段</td>
+<td style="text-align:right">2,898,816</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">3</td>
+</tr>
+<tr>
+<td>Fedora 12 KDE，余下 1 个头，四段</td>
+<td style="text-align:right">13,528,064</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">1</td>
+</tr>
+</tbody>
+</table></div>
+<p>三段采用首段和中段各至多 64 KiB、两个正向间隙各至多 512 KiB、末段至多 256 KiB。三项普通对照都完整跑完，保持同一搜索范围；它们复用可达前缀，不为每个候选从第一个字节重启。第一行普通法各候选末段累计展开 10,344,954,895,038 字节，这是重复计算，不是磁盘实际读数。四段加速法仍有 2,240 次常规回退，不能说整个过程只解压一次。<a href="%E5%AE%9E%E9%AA%8C/stock.json">三段旧盘</a> · <a href="%E5%AE%9E%E9%AA%8C/field15/kde12_stock.json">三段新盘</a> · <a href="%E5%AE%9E%E9%AA%8C/%E5%9B%9B%E6%AE%B518/baseline_all.json">四段</a></p>
+<p>新 5 份阳性盘的 116 个头，初始三种搜索找到 112 个真实布局。除四段文件外，Fedora 11 i686 KDE 另有三个超范围文件。将这三个未命中头的前缀上限从 64 KiB 放宽到 128 KiB、首个间隙上限从 4 MiB 放宽到 8 MiB 后，普通法和加速法在同样的 120,832 个候选里都找回三份。其中一个文件首段 94,208 字节，单独放宽跳距仍会漏掉。补测后这批 116 个头均包含原布局，至少一个头还存在同内容异位置的解。<strong>不能把看过失败样本后放宽范围的结果写成预先固定算法的成功率。</strong> <a href="%E5%AE%9E%E9%AA%8C/field15/kde32_extended.json">复查记录</a></p>
+<h2 id="evidence3">三、和现成办法比，实际增益在哪里</h2>
+<p>文件系统信息还在时应先用它。三张 ext4 盘的原始元数据本来就能恢复 81 个目标。另两张 openSUSE 盘的 200 个碎片文件，固定跳过预期表块已找回 198 个，按间接表寻址找到 199 个。剩下一例查明跨块组原因后也能处理。<a href="%E5%AE%9E%E9%AA%8C/%E5%9F%BA%E7%BA%BFD/README_D.md">简单对照</a></p>
+<p>为隔离目录信息的影响，在三张 ext4 镜像的私有副本中把主 inode 表覆盖成零，共 80 段、160 MiB。所有命中都核对不跨遮蔽区。<strong>这是人为故障，不是原盘自然损坏。</strong></p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>同一批 81 个目标</th>
+<th style="text-align:right">找到原布局的目标数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>完整 inode 信息</td>
+<td style="text-align:right">81</td>
+</tr>
+<tr>
+<td>遮蔽后，仅扫描残余元数据</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>仅按内容，16 MiB 内正向单跳</td>
+<td style="text-align:right">74</td>
+</tr>
+<tr>
+<td>普通单跳与残余元数据合并去重</td>
+<td style="text-align:right">77</td>
+</tr>
+<tr>
+<td>仅按内容，另加双跳与远尾</td>
+<td style="text-align:right">79</td>
+</tr>
+<tr>
+<td>内容搜索与残余元数据合并去重</td>
+<td style="text-align:right">81</td>
+</tr>
+</tbody>
+</table></div>
+<p>多出来的 4 个目标来自 3 个双跳和 1 个反向远尾，不属于双窗口独有的收益。相同单跳范围内，普通法和加速法逐头得到相同的 74 条物理路径。标准候选末段试解从 2,584,576 次减至 80 次，换来了自编的语法、长度判断和缓存开销。两次运行的搜索记录时间合计分别约 1,714.4 秒和 25.3 秒，不含整盘扫头。它们并非隔离负载下的配对计时，不据此承诺用户机器的速度。<a href="%E5%AE%9E%E9%AA%8C/mask/">遮蔽实验</a> · <a href="%E5%AE%9E%E9%AA%8C/ext/remnants/residual.json">残余元数据</a></p>
+<p>再看其他错误。6 盘共 348 个连续读取失败的头，4 MiB 内单跳给出 289 条路径，281 个头包含原布局。对同样 348 个头另做双跳，161 条路径中只有 3 条是原布局。两种范围合并后，284 个头包含原布局，其中 277 个只有一个候选，7 个有多解，64 个仍未定位。对所有 450 条路径从原盘直接取字节核查，166 条内容正确却来自不同位置。因此程序保留物理路径，不因校验值或内容相同而擅自指定来源。</p>
+<h2 id="evidence4">四、双窗口到底新增了什么</h2>
+<p>DEFLATE 解压时，有些字节直接写在压缩数据里，有些靠“回头复制”得到。假如两个接法进入同一段压缩数据，它们带来的前 32 KiB 历史可能不同。双窗口用两本特殊字典各解一次，根据两个输出的组合判断后面哪些位置受历史影响，甚至指出复制自哪个历史字节。</p>
+<h3>位置编码不专属于异或公式</h3>
+<p>一个测试流让解压器逐一读取 32,768 个位置，再执行重叠复制，并输出全部 256 种字面量。直接用高低字节会有 128 个地址与字面量混淆。旧异或编码和“第二个编号跳过与第一个编号相等的值”均为零混淆。</p>
+<p>旧 RELIC 样本是一份 14 段 ZIP，含 6 个成员。最大成员的 7 段在长度筛选前有 62,208,000 种组合。只看解压后长度已剩 958 条，结合压缩长度仍为 958 条。两种编码的校验投影都与逐路径解压相符，最后各剩 1 条。探测次数、实际调用次数和计入的逻辑字节数也一样。<strong>从六千多万到 958 的减少来自长度，不是双窗口。</strong> <a href="%E5%AE%9E%E9%AA%8C/relic_compare.json">对照原始记录</a></p>
+<h3>只追踪差异，减少的工作很少</h3>
+<p>前 13 盘的 559 个接缝中，543 个适合单接缝检查，另 16 个在同一逻辑块内跨多个缺口。按原有对齐规则，保留至少 3 条不同完整历史、且后面存在可比较完整块的 342 组。它们来自 12 盘、267 个文件、232 种压缩内容。局部试验给定正确的块边界和前缀，只在接缝周围选历史，不是从整盘盲找文件。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>数据</th>
+<th style="text-align:right">局部组</th>
+<th style="text-align:right">完整历史</th>
+<th style="text-align:right">差异追踪早于普通标记结束</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开发样本</td>
+<td style="text-align:right">144</td>
+<td style="text-align:right">6,514</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>两张 OpenBSD 8.0 留出盘</td>
+<td style="text-align:right">38</td>
+<td style="text-align:right">385</td>
+<td style="text-align:right">6</td>
+</tr>
+<tr>
+<td>后续追加</td>
+<td style="text-align:right">160</td>
+<td style="text-align:right">8,332</td>
+<td style="text-align:right">11</td>
+</tr>
+<tr>
+<td>合计</td>
+<td style="text-align:right">342</td>
+<td style="text-align:right">15,231</td>
+<td style="text-align:right">27</td>
+</tr>
+</tbody>
+</table></div>
+<p>逐条比较 CRC、后继窗口和完整输出摘要。另用独立解压库重算全部输出以及每组所有真实历史对。留出盘只对最初冻结的第五阶段方案算留出，之后的新做法均属复测。</p>
+<p>按最后一个历史标记何时离开窗口来停止第二路解码，共处理 76,475,832 个字节。只追踪变化列后为 76,070,261 个字节，少 405,571 个，约 0.53%。各组 6 次轮转的耗时中位数相加，分别为 2,367.8 和 2,371.3 毫秒。直接标记法为 2,225.1 毫秒。旧 RELIC 的 75 组有 74 组能提前停止，说明在那一份材料上看到的优势很难推广。</p>
+<p>更简单的筛选也很强。仅就可在短窗口读到的尾部，长度能选对 138 组。允许再向后读最多 128 MiB，总共能唯一选对 258 组，但累计逻辑读取从约 32 MB 增至约 2.32 GB。未解决的 84 组对应 31 个文件，仍有 2,210 条历史。无法证明长度正确时必须回退，不能把零匹配直接解释为无解。<a href="%E5%AE%9E%E9%AA%8C/%E5%A4%8D%E6%A0%B8B/quota_review.py">长度对照</a></p>
+<h3>两个真实窗口代替不了两本专门设计的字典</h3>
+<p>把每个历史位置的候选字节分别按位求与、按位求或，再用两本结果字典解压。两个输出在某个位相同，说明全部输入历史在该位一致。只比较两条真实历史，即使这两条都给出 0，其余历史仍可能给出 1。</p>
+<p>对 342 组中所有 690,462 个组内历史对逐个核查。13 组所有输出原本就相同。余下 329 组中，即使事后挑选最好的一对，也只有 39 组能暴露全部变化字节，只有 1 组能暴露全部变化位。两本合成字典则和逐条完整解压的逐位结果一致。</p>
+<p>但这还没排除已知标记法。五种方法都产生相同的位范围。以每组五次轮转中位数相加，逐条普通解压为 8,590.1 毫秒，双字典范围法 465.4 毫秒，直接在解码器中沿引用同时传播上下界为 315.6 毫秒。<strong>双窗口的实际好处是能用标准接口，不是独占结果或必然最快。</strong> <a href="%E5%AE%9E%E9%AA%8C/bit16.json">位掩码程序与记录</a></p>
+<h2 id="evidence5">五、把最有希望的新方法放到整盘数据上</h2>
+<p>设想 gzip 末尾的展开长度不可信，CRC 仍在。此时不能拿正确长度先把候选筛到一条。从三张完好的困难盘上取第一次 4 MiB 单跳没解决的 14 个头，分别为 12、1、1 个。对这些已知头重新接尾。按压缩块结构找可能的尾段起点，称为“锚点”。不拿目标长度或目标 CRC 预选锚点。每条通过语法检查、到达同一锚点的路径都保留自己的前缀 CRC 和 32 KiB 历史。长度完好的原件只作对照与最终判分。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>来源</th>
+<th style="text-align:right">头与锚点组合</th>
+<th style="text-align:right">有可用历史的组</th>
+<th style="text-align:right">候选历史总数</th>
+<th style="text-align:right">真实锚所在组的历史数</th>
+<th style="text-align:right">完整窗口去重后</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fedora 11 KDE</td>
+<td style="text-align:right">2,652</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">375</td>
+<td style="text-align:right">36</td>
+<td style="text-align:right">19</td>
+</tr>
+<tr>
+<td>Fedora 12 Live</td>
+<td style="text-align:right">144</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">14,636</td>
+<td style="text-align:right">14,237</td>
+<td style="text-align:right">14,170</td>
+</tr>
+<tr>
+<td>Debian 10</td>
+<td style="text-align:right">78</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">165,191</td>
+<td style="text-align:right">165,191</td>
+<td style="text-align:right">3,465</td>
+</tr>
+<tr>
+<td>合计</td>
+<td style="text-align:right">2,874</td>
+<td style="text-align:right">17</td>
+<td style="text-align:right">180,202</td>
+<td style="text-align:right">179,464</td>
+<td style="text-align:right">17,654</td>
+</tr>
+</tbody>
+</table></div>
+<p>三个镜像各有一个头抵达这些非空组。每组共享尾段方案、直接标记法和普通逐条解压的 <strong>180,202 个有序 CRC 全部对应</strong>。普通解压累计展开 635,760,871,561 字节。每盘各一条路径命中目标 CRC，拼接出的三份压缩文件再与原盘核对，完整字节和解压摘要相符。在命中后另做一次测试：在内存中移除这三份文件的末 4 字节重新解压，三份都恢复原值；错误长度、错误 CRC 等负测未当成完整文件。</p>
+<p>这组结果有三道限制：</p>
+<ul>
+<li>普通的完整历史去重已经能在 Debian 上把 165,191 次变成 3,465 次。若进一步只比较实际用到的历史位置，则只剩 3,266 类。该尾段共使用了 <a href="%E8%A1%A5%E6%B5%8B25/adler.json">3,503 个历史位置</a>。相同历史仍需保留不同前缀的 CRC。</li>
+<li>原长度字段可靠时，这三份材料单靠展开长度也各自只剩一个接法。研究中的“不使用长度”是故意设置的故障条件。</li>
+<li>在 Debian 非空组中发现三个 CRC 相同但解压长度不同的校验值。例如候选编号 25,575 与 29,880 都得到 0xd477d930，展开长度分别为 101,946,745 和 103,823,849 字节。均非真目标 0xce8a5afd。检验通过只说明没有被这项检查排除。<a href="%E5%AE%9E%E9%AA%8C/noisize/deb_conflicts.json">原始候选冲突核验</a></li>
+</ul>
+<h3>继续改进后，能否在普通解码接口上少做一次预读</h3>
+<p>早期实现同时算 CRC 和不确定位要开四路解码。第二十阶段改为两路，每轮输出 16 KiB，边读边累计各历史位置的 CRC 贡献。第二十一阶段进一步把每个位置的贡献先换算到同一初始位置，等解码结束才一次性移到终点。投影函数本身不再接收准确的尾部长度、展开长度，只给数据起点、压缩输入上限和 16 MiB 输出上限。全部 17 组的终点、展开长度、逐路径 CRC 和逐位结果均与对照相符。外层找锚点仍需扫描，不能说整盘只读两次。</p>
+<p>第二十阶段在真实锚点的 4 次轮换中，使用相同的窄表，同时计算 CRC 和逐位上下界：</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>真实锚点</th>
+<th style="text-align:right">双窗口中位数，毫秒</th>
+<th style="text-align:right">单次直接标记，毫秒</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fedora 11</td>
+<td style="text-align:right">16.57</td>
+<td style="text-align:right">13.33</td>
+</tr>
+<tr>
+<td>Fedora 12</td>
+<td style="text-align:right">419.58</td>
+<td style="text-align:right">394.94</td>
+</tr>
+<tr>
+<td>Debian 10</td>
+<td style="text-align:right">4,074.00</td>
+<td style="text-align:right">4,036.18</td>
+</tr>
+</tbody>
+</table></div>
+<p>比较只计内核，未计建索引、生成历史或原盘读取。这里的“直接标记”用专用解码器传播 16 位来源号。两种实现都要读历史，双窗口未在这三个同表对照中取胜。第二十一阶段只重复两轮，快慢有互换，不作为速度定论。<a href="%E5%AE%9E%E9%AA%8C/noisize/">版本记录</a></p>
+<h3>连 CRC 也没有时，哪些字节可靠</h3>
+<p>先按历史来源数推算，再用 <a href="%E8%A1%A5%E6%B5%8B25/adler25.py">Python 标准库</a> 在三个真正的锚点上各用全零和全 0xff 字典实际复解。相比这项对照，新的候选集合位掩码总共只多判定 <strong>31 个完整字节</strong>，都来自 Fedora 11。若把部分确定的位也计入，该盘多判定 974,507 位。其余两盘增量为零。更大的问题是，没有校验时并不知道哪一个锚点正确。</p>
+<p>把同一头对应的所有非空组按“距离展开末端还有多少字节”对齐，只比较所有组都覆盖的区间：</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>盘</th>
+<th style="text-align:right">可疑锚点数</th>
+<th style="text-align:right">共同覆盖尾长，字节</th>
+<th style="text-align:right">跨锚点固定的完整字节</th>
+<th style="text-align:right">跨锚点固定位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fedora 11</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">89,607</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">2,997</td>
+</tr>
+<tr>
+<td>Fedora 12</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">1,331,618</td>
+<td style="text-align:right">3,065</td>
+<td style="text-align:right">982,253</td>
+</tr>
+<tr>
+<td>Debian 10</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">3,242,406</td>
+<td style="text-align:right">3,193,293</td>
+<td style="text-align:right">25,546,344</td>
+</tr>
+</tbody>
+</table></div>
+<p>这类结果只对当前候选集合和相对尾端位置成立。真实路径可能在范围外，不同接法的文件总长也会不同。不能把某一锚点内部的一致字节直接交给用户当恢复文件。</p>
+<h2 id="evidence6">六、一个决定应用价值的反例：最后一个坏扇区</h2>
+<p>把“丢掉末尾四个字节”换成更符合存储布局的问题：如果覆盖文件最后一字节的整块数据都读不到，还剩多少完整压缩流？按 534 份原始布局分别屏蔽最后一个 512 字节单元和 4 KiB 单元。给普通解压器正确的原始片段次序，从第一次遇到读不到的单元处停止。没有用补零冒充读出的数据。结果如下。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>丢失单元</th>
+<th style="text-align:right">压缩正文也受影响</th>
+<th style="text-align:right">只有文件尾受影响</th>
+<th style="text-align:right">CRC 完整且只缺部分长度</th>
+<th style="text-align:right">恰好只缺 4 字节长度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>512 字节</td>
+<td style="text-align:right">520</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>4 KiB</td>
+<td style="text-align:right">530</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">0</td>
+</tr>
+</tbody>
+</table></div>
+<p>后两列是“只有文件尾受影响”的子集。18 次正文完整的测试用普通解压就能重算尾部，压缩及解压摘要全部与原件一致。这是两种故障条件下的次数，不是 18 个独立文件。三个长尾成功案例在丢失最后 512 字节单元时分别缺 217、110 和 318 个文件字节，全部伤及压缩正文。<strong>因此，长度字段损坏实验不能证明能恢复末扇区损坏的文件。</strong> 单元对齐以镜像内地址 0 为基准，未模拟控制器重映射和物理坏块概率。<a href="%E5%AE%9E%E9%AA%8C/alignment.json">布局计算</a> · <a href="%E5%AE%9E%E9%AA%8C/sector23.json">实际屏蔽复解</a></p>
+<h2 id="evidence7">七、长度还剩一个字节，双窗口是否仍有用</h2>
+<p>上一轮把整个长度字段拿掉了，但第六节中保住 CRC 的样本都还剩一部分长度。gzip 按低位在前的顺序存放长度。从末尾损失一到三个字节时，可以先用剩下的低位筛选。我们回到第五节的三张盘，对每条路径先算前缀长度加共享尾长，再与仍然可见的低位逐字节比较。<strong>这仍是控制实验，三份原件并没有发生这样的自然故障。</strong></p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>保留的长度低位</th>
+<th style="text-align:right">通过长度筛选的路径</th>
+<th style="text-align:right">再核对 CRC 后</th>
+<th style="text-align:right">逐条重解需展开的尾部字节</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>无</td>
+<td style="text-align:right">180,202</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">635,760,871,561</td>
+</tr>
+<tr>
+<td>1 字节</td>
+<td style="text-align:right">1,515</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">5,077,683,134</td>
+</tr>
+<tr>
+<td>2 字节</td>
+<td style="text-align:right">368</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">1,196,399,593</td>
+</tr>
+<tr>
+<td>3 字节</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">16,163,809</td>
+</tr>
+<tr>
+<td>4 字节</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">12,921,403</td>
+</tr>
+</tbody>
+</table></div>
+<p>保留一个字节就能排除约 99.16% 的候选，不必先做 CRC 投影。但只看低位也会犯错。Debian 上有两条路径分别展开为 91,184,128 和 141,515,776 字节，相差 3 × 2²⁴，低三字节完全相同。前者 CRC 是 0xce8a5afd，与盘上相符；后者是 0xac23b3bd，被排除。两条路径接到了同一处尾部，差异来自不同的首段断点。</p>
+<p>独立复核用标准库从原盘文件头重放这 1,515 条路径，复用已解压的共同前缀，不使用轨迹内预存的历史字典或前缀校验。所有展开长度和校验值都与记录一致。其余路径在这次复核中只核对轨迹及校验向量，未再逐条解压。<a href="%E8%A1%A5%E6%B5%8B25/%E5%8E%9F%E7%9B%98%E5%A4%8D%E7%AE%97.py">路径与标准库重放</a> · <a href="%E8%A1%A5%E6%B5%8B25/%E6%91%98%E8%A6%81/results.json">筛选统计</a></p>
+<h3>剩下的候选用哪种方法算得快</h3>
+<p>下表以毫秒计。在筛选后还有候选的各组内，四种方法轮换次序，各跑四次，取各组中位数再求和。几种方法使用相同的剩余路径。普通法只输出 CRC，后两种另输出逐位一致性。直接标记和双窗口都使用窄表，且本次把已知的尾长当作输出上限。它不是第五节那项未知长度测试。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>剩余低位</th>
+<th style="text-align:right">完整历史去重后</th>
+<th style="text-align:right">逐条普通解压</th>
+<th style="text-align:right">去重后普通解压</th>
+<th style="text-align:right">双窗口</th>
+<th style="text-align:right">单遍直接标记</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 字节</td>
+<td style="text-align:right">96</td>
+<td style="text-align:right">14,513.53</td>
+<td style="text-align:right">1,375.59</td>
+<td style="text-align:right">147.54</td>
+<td style="text-align:right">108.64</td>
+</tr>
+<tr>
+<td>2 字节</td>
+<td style="text-align:right">46</td>
+<td style="text-align:right">3,409.82</td>
+<td style="text-align:right">443.00</td>
+<td style="text-align:right">85.31</td>
+<td style="text-align:right">59.03</td>
+</tr>
+<tr>
+<td>3 字节</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">43.17</td>
+<td style="text-align:right">48.03</td>
+<td style="text-align:right">79.01</td>
+<td style="text-align:right">52.71</td>
+</tr>
+</tbody>
+</table></div>
+<p>候选仍多时，共享计算仍有价值；只剩四条时，逐条解压反而更快。最关键的对照是最后两列：在三档汇总中，直接标记均比双窗口快，且校验和位范围相同。这里没有测出双窗口独有的速度或精度优势。</p>
+<p>实验计时从内存中已准备好的候选开始，不包括搜盘、轨迹生成和低位筛选。去重程序把 Python 分组、字节比较、校验合并、向量核验和进度输出都计入了耗时，其他三项只计本机库调用。计时没有隔离机器负载，因此不据此设定通用切换门槛。<a href="%E8%A1%A5%E6%B5%8B25/kernel.json">逐组原始计时</a> · <a href="%E8%A1%A5%E6%B5%8B25/compare25.py">对照程序</a></p>
+<h2 id="evidence8">八、三轮严格复核</h2>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>轮次</th>
+<th>用什么反驳</th>
+<th>结论与处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一，技术是否容易推导</td>
+<td>替换异或编码，查早期两次解压和逐位置标记，换用直接解码器</td>
+<td>宽主张未通过。撤回“异或不可替换”和“双窗口才能实现”的说法。</td>
+</tr>
+<tr>
+<td>二，计算是否可信</td>
+<td>读取原盘做摘要、普通法枚举、逐位逐候选核对、边界和故意错误</td>
+<td>限定范围内的结果通过。修复空输出、短存储块、容量不足、重复行与未完成结果也能过关等问题。把构造试验与真实文件分开。</td>
+</tr>
+<tr>
+<td>三，能否解决实际问题</td>
+<td>同内容不同布局，遮蔽元数据，撤掉长度，最后单元不可读，多锚点和 CRC 冲突</td>
+<td>多段搜索有用。无长度的计算成立，真实适用面仍窄。没有证据把关键增益归于双窗口。</td>
+</tr>
+</tbody>
+</table></div>
+<p>另一路程序重新解析了 21 份镜像的文件分配记录，复读 534 个目标，逐一核对位置、压缩和展开摘要。按文件系统分，ext4 有 301 个、ext3 有 163 个、FFS1 有 70 个。<a href="%E8%A1%A5%E6%B5%8B25/metadata.json">分配记录</a> · <a href="%E8%A1%A5%E6%B5%8B25/direct.json">内容复核</a></p>
+<p>前六张 Linux 盘的 450 条候选逐条核了实际压缩字节。第十六阶段独立重算 15,231 条历史及所有真实配对。第十七阶段另一次独立去尾复解抽查了 398 条。该抽查与后续的 1,515 条可能重叠，不能合并成独立样本数。复核包可重算记录，不能由历史结果替代一次新的原盘运行。</p>
+<p><strong>决策：</strong> 将多段搜索原型保留下来。涉及双窗口、CRC 投影和无长度处理的部分保留为技术研究记录。专利价值尚未证实，不提交现有宽方案，也不把这一轮包装成已经找到可授权的发明。</p>
+<a class="up" href="#top">返回页首 ↑</a></article><article id="patent"><div class="kicker">研究记录　/　02</div><h1>专利对照与技术交底</h1><details><summary>本篇目录</summary><a href="#patent0">1. 判断及其依据</a> <a href="#patent1">2. 怎样从已知技术推到这里</a> <a href="#patent2">3. 可复现的最窄技术方案</a> <a href="#patent3">4. 其他候选发明点为何被淘汰</a> <a href="#patent4">5. 研发取舍</a></details>
+<p><strong>审查对象：基于普通字节解压接口的碎片候选校验和不确定位标注。</strong> 本稿用于决定要不要继续投入申请，未提交专利。检索及实测截止 2026 年 12 月 14 日。</p>
+<h2 id="patent0">1. 判断及其依据</h2>
+<p>按<a href="https://www.cnipa.gov.cn/art/2020/11/23/art_524_171347.html" rel="noreferrer">《中华人民共和国专利法》第二十二条</a>，新颖性、创造性和实用性须分别判断。国家知识产权局<a href="https://www.cnipa.gov.cn/art/2025/11/14/art_99_202568.html" rel="noreferrer">第 84 号修改决定</a>强调按权利要求限定的整体评价，权利要求应写明对解决技术问题有贡献的技术特征。出人意料的技术效果能帮助论证创造性，并非唯一途径。下面的判断基于公开检索与工程证据，未作法律状态全量核验。</p>
+<ul>
+<li><strong>新颖性：未决。</strong> 本轮未找到单份文献同时写明“物理路径独立保留、两路字节探测、无需预知尾长的正向系数累计、逐位一致性和逐候选校验”。这一点只能说明本轮未查到，不能证明全球没有在先公开。</li>
+<li><strong>创造性：现有主张不通过内部立项审查。</strong> 最接近的碎片方案给了动机和场景，既有并行解压工作给了逐位置传播方法，既有校验工作给了贡献叠加办法。实测还找到了可交换的简单编码和能取得相同结果的单遍标记器。没有识别出足以支撑宽权利要求的、难以直接推导的协同效果。</li>
+<li><strong>工程实用性：限定通过。</strong> 有真实磁盘地址、只读检验和普通解压交叉核对。最实用的整盘多段搜索并不依赖双窗口。长度不可信、CRC 留存、许多候选恰好汇合时的独立需求，尚未通过自然损坏工单证明。没有按发行盘推算用户市场。</li>
+</ul>
+<h2 id="patent1">2. 怎样从已知技术推到这里</h2>
+<p>检索入口包括 Google Patents 的中外专利原文、国家知识产权局、RFC、论文及公开源代码。检索词交叉使用“压缩数据碎片重组、跨界距离、残余位、滑动窗口、字典恢复、校验贡献、状态复用”以及 file carving、DEFLATE preset dictionary、unknown context、symbol propagation、CRC contribution、reverse polynomial、incremental parsing。兼看权利要求、说明书实施例和实际源代码。未覆盖未公开申请、全部外语全文及所有同族，亦未进行实施自由分析。</p>
+<div class="grid"><table>
+<thead>
+<tr>
+<th>公开证据</th>
+<th>对本方案构成的具体挑战</th>
+<th>保留的窄区别</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://patents.google.com/patent/CN122309215B/zh#claims" rel="noreferrer">CN122309215B，权利要求 1、3、6、7</a>，对应 A 文本于 2026 年 6 月 30 日公开</td>
+<td>在物理边界保存窗口、码表和残余位，比较回引距离与本段已有输出，提取跨块明文并核验</td>
+<td>本案同时保留多个前缀，在共同尾段上按来源归并计算，校验状态与物理路径并不合并</td>
+</tr>
+<tr>
+<td><a href="https://patents.google.com/patent/WO2012026884A1/en#description" rel="noreferrer">WO2012026884A1，说明书第 00115 段、图 17 和 18</a></td>
+<td>JPEG 重组按剩余码位和组件类型归类以复用扫描。格式不同，但分组动机已存在</td>
+<td>DEFLATE 须区分入口位、当前码表、终块状态和可用历史量</td>
+</tr>
+<tr>
+<td><a href="https://stackoverflow.com/a/31102238" rel="noreferrer">Mark Adler，2015 年答复及程序</a></td>
+<td>使用两个假字典复解，按两次输出是否相同判断字节是否依赖历史。已经是双窗口</td>
+<td>全零、全一只能说明依赖性，不能直接给出历史位置或有限候选集合内的确定值</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/pdf/1905.07224#page=6" rel="noreferrer">Pugz，论文 VI-C，第 6 页</a>、<a href="https://arxiv.org/abs/2308.08955" rel="noreferrer">rapidgzip</a>、<a href="https://patents.google.com/patent/CN114116635B/zh" rel="noreferrer">CN114116635B</a></td>
+<td>前者明确用 32,768 个不同符号跟踪复制来源。并行解压中的未知历史传播和延后补全早已是研究问题</td>
+<td>本案把来源放在两个普通字节输出之间，无须把第三方解码器的输出改成宽符号</td>
+</tr>
+<tr>
+<td><a href="https://github.com/mxmlnkn/librapidarchive/blob/rapidgzip-v0.14.0/src/rapidgzip/gzip/deflate.hpp" rel="noreferrer">rapidgzip 定版代码</a>、<a href="https://github.com/telatin/gzfast/blob/f4a13ad7a4632e5d3bedd98d148caae578f2f5b9/src/gzfast/paths/marker.nim#L456-L460" rel="noreferrer">gzfast 标记代码</a></td>
+<td>记录历史依赖、在标记离开窗口时停止额外工作，是强于固定全程解码的对照</td>
+<td>对实际候选的差异列提前停止；新样本中额外工作量只少约 0.53%</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Crazykimwipe/zipcert/blob/d11a20de732683c6262758f4781e726ff333186b/src/zipcert/exhaustive.py#L132-L148" rel="noreferrer">ZipCert，固定代码版本</a>、<a href="https://github.com/Crazykimwipe/zipcert/blob/d11a20de732683c6262758f4781e726ff333186b/src/zipcert/feasibility.py" rel="noreferrer">同项目可行性判断</a></td>
+<td>将未知字节的重复引用对 CRC 的贡献异或到同一变量，按长度及语法筛除候选。其任务和未知量规模与本案不同</td>
+<td>本案处理原盘上已获得的候选窗口；顺着普通解压输出计算贡献，不生成按每个输出位置展开的 256 项表</td>
+</tr>
+<tr>
+<td><a href="https://patents.google.com/patent/US20200412649A1/en" rel="noreferrer">US20200412649A1</a>、<a href="https://github.com/madler/zlib/blob/v1.3.1/crc32.c" rel="noreferrer">zlib 校验合并源码</a></td>
+<td>用多项式移位更新或合并校验，免去再次处理未变载荷。前一项针对网络报文，并非磁盘重组</td>
+<td>本案在引用传播过程中才发现同一来源出现在哪些位置，且当前投影器不需要先知道尾长</td>
+</tr>
+<tr>
+<td><a href="https://ohmjs.org/pubs/sle2017/incremental-packrat-parsing.pdf#page=5" rel="noreferrer">增量 Packrat 解析</a>、<a href="https://www.rfc-editor.org/rfc/rfc9204.html#section-2.2.1" rel="noreferrer">RFC 9204 第 2.2.1 节</a></td>
+<td>前者复用未变化部分的解析，后者按外部字典达到要求来解除阻塞。不是同一格式的完整公开</td>
+<td>本案门槛来自对实际失败命令的分析，而非编码端预告。倒序和同键最大历史先行又消除了专有的计算优势</td>
+</tr>
+</tbody>
+</table></div>
+<p>适用于本案的最强组合意见是：从碎片边界恢复出发，技术人员面对大量前缀共享同一尾段时，会想到借用并行解压的标记回填；如果第三方库只输出字节，把一个宽标记拆成两个字节，是直接的接口适配；再把校验的线性贡献按标记合并，可免去重复输出。这个推导仍有工程工作量，但没有证据表明会碰到技术偏见或得到反常的效果。不同文献同时出现在表里，亦不能自动等同于单篇破坏新颖性。</p>
+<h2 id="patent2">3. 可复现的最窄技术方案</h2>
+<p><strong>输入条件。</strong> 已知若干物理拼接路径能到达同一条原始 DEFLATE 尾段的同一块起点。每条路径留存自己的原始地址、历史窗口和前缀校验状态。此处历史均为完整 32 KiB。短历史、未决码表或未对齐到同一逻辑块不能直接套用此接口。</p>
+<p><strong>输出。</strong> 每条路径一个候选 CRC，外加相对共同尾段每一位在全部候选中是否一致。接口不把探测字节当作恢复明文，也不会因 CRC 相等而删除某条物理路径。</p>
+<h3>3.1 两次普通解码怎样取到精确来源</h3>
+<p>历史位置从 0 起编号。令 p = i mod 256，h = floor(i / 256)，q = h + [h ≥ p]，方括号为条件成立时取 1。两本字典分别在位置 i 写入 p 和 q。因为跳过了与 p 相同的值，所有历史来源都在非对角线上。</p>
+<ul>
+<li>输出相等时，由字面量或其复制得到。若输出不同，位置为 i = p + 256 × (q − [q &gt; p])。</li>
+<li><a href="https://www.rfc-editor.org/rfc/rfc1951.html#section-3.2.3" rel="noreferrer">RFC 1951 第 3.2.3 节</a>允许重叠复制。复制按输出次序进行，复制来的字节仍有同一源头，因此上述标记可一直传播。</li>
+<li>仅在“不能查看压缩命令，只能观察某一位置的返回字节，且须辨别任一历史位置或任一字面量”的模型里，一次观测只有 256 种结果，无法区别 32,768 + 256 种来源。两次足够。这不是所有解码方法都需要两次的证明。自编解码器可以在一次解析中传播宽标记。</li>
+</ul>
+<h3>3.2 位置、位一致性和 CRC 同时计算</h3>
+<p>对每个历史位置，把所有实际窗口的该字节逐位求与得到下界、求或得到上界。字面量的上下界都是它自己；复制位置从对应的历史来源取上下界。两者异或为 1 的位才有分歧。这个结论源自 DEFLATE 只复制字节、不对复制内容做数值运算。它不保留不同位之间的联合取值关系。</p>
+<p>把候选尾段里来自历史的字节暂设为零，保留字面量，得到基准尾段 Z。令 T 是 CRC 差分在追加一个零字节时的线性移位，N 是尾段最终展开字节数，j 从 0 起。设 b(v) 表示一个字节 v 嵌入 32 位空间的低八位，C 为该路径的前缀 CRC。用反射 CRC-32 约定，可以把最终校验写成：</p>
+<pre><code class="language-text">CRC = CRC32(Z) XOR T^N [ C XOR XOR_j T^(−j) b(历史字节[source(j)]) ]
+</code></pre>
+<p>求和只遍历源自历史的位置。按来源先把各次出现的逆向权重异或起来，最后对每条路径查它自己的历史字节。常数项只在 CRC32(Z) 内保留一次。第二十一阶段从单位权重开始，每产生一个输出字节就更新一次逆移位；到结尾才知道 N，把共同移位统一做完。程序还验证移位复合恢复单位元。不需要在解码前填入正确的 N。</p>
+<ul>
+<li>每个活跃来源可以用一张 256 项表，也能把高低半字节拆为两张 16 项表。32 位表项使净查表空间从每源 1,024 字节降至 128 字节。不等于程序总内存降低八倍。第二十阶段以后才分别直接建立宽表或窄表。</li>
+<li>双探测每路按 16 KiB 推进，不再完整保存所有引用位置。仍需输入窗口、解码状态、上下界输出与候选记录。基准程序还把中间轨迹留在工作区做逐条核验；Debian 真锚这一组的轨迹就有 5,415,621,744 字节，不能称为整机恒定内存。</li>
+<li><a href="https://www.rfc-editor.org/rfc/rfc1952.html#section-2.3.1" rel="noreferrer">RFC 1952 第 2.3.1 节</a>的 ISIZE 是模 2³² 的长度。本轮在限定输出范围内运算，未验证大于 4 GiB 的成员。扫描器分别限制锚前及尾段展开不超过 256 MiB；当前投影器的尾段上限为 16 MiB，实测非空组最大 12,758,000 字节。超限时本实现应按不适用处理，未测试一般多成员归档。</li>
+<li>具体实现见<a href="%E5%AE%9E%E9%AA%8C/next/unknown21.cpp">未知尾长投影</a>、<a href="%E5%AE%9E%E9%AA%8C/next/fused20.cpp">双路与单路对照</a>、<a href="%E5%AE%9E%E9%AA%8C/next/erasure.py">独立末尾校验</a>。本轮省掉的是投影接口预填准确长度，并未省掉上游锚点发现和候选生成。</li>
+</ul>
+<h2 id="patent3">4. 其他候选发明点为何被淘汰</h2>
+<p><strong>把尾段长度反过来当门槛。</strong> 设尾部宣称总长为 L，公共尾段生成 R。令进入尾段的候选长度必须等于 L − R，和先缓存 R 再检查前缀长加 R 是否等于 L，是同一个约束。实测两种写法工作量相同。不是新的技术效果。</p>
+<p><strong>跨缝命令区间。</strong> 第九阶段在同一组 20,053,248 个可达候选上，把部分跨缝命令解析从 18,758,016 次降到 575 次，但缝后命令解析从 261,574,828 上升到 501,331,352。换成按活动残余码位分组，第十阶段已能用更少的总工作得到完全相同的物理结果。单个计数器下降掩盖了成本转移。</p>
+<p><strong>可用历史门槛及中断续跑。</strong> 固定物理页、入口位、码表和终块标记。若第 i 条命令引用距离为 dᵢ，之前本页已经生成 uᵢ 个字节，则至少要有 M = max(0, maxᵢ(dᵢ − uᵢ)) 个可用历史字节。此条件不保证字节内容或 CRC 正确。</p>
+<p>在 6 盘 348 个头、552,399,232 次双跳候选上，不缓存到缓存确实减少中间页解析，但只在短历史不够时挂起并从下一命令继续，较保存失败门槛后重头解析只少 528,518 条命令，约 0.033%。第十四阶段先按物理页分桶，只让同键最大可用历史先行。对 4 盘 344 个头，每个头的页内命令量都与续跑相同。倒序枚举时，这 344 个头甚至没有一次需要重新唤醒挂起点。方向性和调度足以解释收益。新的构造用例确实触发了连续两次暂停、刚好解禁和校验失败，不把“分支能跑”写成“该分支在真实盘上必要”。</p>
+<h2 id="patent4">5. 研发取舍</h2>
+<p>可写入后续技术交底的最窄组合是：同一物理尾段上的多个独立前缀，使用能设置历史字典及起始残余位的普通解码器，在正向双路探测时同时完成按来源的归一化 CRC 累计和不确定位标注，解码终点出现后再合并独立前缀校验。真正需要补证的是：在只能用普通接口的真实设备上，省下的资源是否足以抵消两次解码、历史输入和表空间，以及自然故障是否真的产生大量此类候选。</p>
+<p>在长度最低一个字节仍可用的对照中，普通比较把 180,202 条路径缩到 1,515 条。双窗口继续计算所需时间少于逐条解压，仍多于同等输出的单遍标记法。<a href="%E8%A1%A5%E6%B5%8B25/%E6%91%98%E8%A6%81/results.json">部分长度对照</a>和<a href="%E8%A1%A5%E6%B5%8B25/kernel.json">计时记录</a>说明，共享尾段能够节省重复计算，但把这个收益全部归到双窗口上缺少依据。</p>
+<p>本轮没有测到上述两个前提同时成立。缺少这些证据时，不把“可移植、无需定制解码器”扩大成“同类方法不能达到”。也不把已经查到的多段恢复收益写进与它无关的双窗口权利要求。</p>
+<a class="up" href="#top">返回页首 ↑</a></article><article id="home"><div class="kicker">研究记录　/　03</div><h1>在家怎么复验</h1><details><summary>本篇目录</summary><a href="#home0">一、本机直接跑</a> <a href="#home1">二、换一台电脑怎么办</a> <a href="#home2">三、复核关键数字</a> <a href="#home3">四、研究复现：从原盘重建候选历史</a></details>
+<p><strong>先做整盘，再做双窗口。</strong> 两项试验检验不同的事情。整盘验证“能不能找回原位置”，离线切片验证“双窗口到底做了什么”。这里的整盘是从发行盘解出的文件系统镜像，并非你电脑里的硬盘。</p>
+<h2 id="home0">一、本机直接跑</h2>
+<p>使用 Windows x64 和 64 位 Python。本次用的是 Python 3.12.10。先完整解压压缩包，或直接进入本机的“复核包”目录。程序不用管理员权限，不挂载分区，不启动盘内软件。两项家庭复验只用 Python 标准库及随包的本机程序。</p>
+<ol>
+<li><strong>双击「真实整盘复验.cmd」。</strong> 本机原目录旁的“外部E”保留了 3 GiB 的 Fedora 12 KDE 文件系统镜像。程序先核对镜像摘要，再扫描头部、搜索碎片，最后才打开答案清单。预期看到 9,815 个对齐标志，连续读取失败 20 个。四轮新增依次为 13、3、3、1。其中 <code>addfont.svgz</code> 应显示为四段。程序对每份文件核对物理段、压缩和解压长度、两份 SHA-256。计时受机器负载影响，不设“必须一分钟”的条件。</li>
+<li><strong>双击「双击复验.cmd」。</strong> 包内有 128 MiB 的 RELIC 测试盘切片。程序会用两种编码各重建一次同一份 14 段 ZIP，检查 6 个成员，并分别重解最大成员的 958 条候选。随后核查 75 组、822 条历史的位一致性。151 项几何边界、10 项续跑、36 项位掩码、32 项校验投影属于构造测试，不能算作新盘。</li>
+<li><strong>打开新生成的「本次复验」文件夹。</strong> 以“整盘”开头的 JSON 应有 <code>verified: true</code>，以“记录”开头的文件应有 <code>passed: true</code>。文件名含运行时间和进程号。失败时保留窗口错误信息，核对是否产生了本次的新文件，不能拿上一次记录代替。程序不把盘内文件解压到电脑上。</li>
+</ol>
+<p>如果双击没有启动，在复核包目录打开 PowerShell，逐行运行下面的命令。第一条先锁定原始实验版本并核对数字总表。不要加 Python 的优化开关，它会使部分检查失效。</p>
+<pre><code class="language-powershell">py -3.12 -B -X utf8 核对.py
+py -3.12 -B -X utf8 整盘复验.py
+py -3.12 -B -X utf8 复验.py
+</code></pre>
+<p>没有 <code>py</code> 启动器时，使用已安装的 64 位 Python 3.12，将 <code>py -3.12</code> 换成 <code>python</code>。若只想重算表格，可用 <code>py -3.12 -B 核对.py 核对新结果.json</code>，目标文件名须为新名字。程序会校验<a href="%E5%AE%9E%E9%AA%8C%E7%89%88%E6%9C%AC.json">版本清单</a>中的文件，再与<a href="%E6%95%B0%E5%AD%97%E6%80%BB%E8%A1%A8.json">数字总表</a>核对。哈希检查用于发现文件变化，本身不能证明实验设计正确。</p>
+<h2 id="home1">二、换一台电脑怎么办</h2>
+<p>离线切片可直接运行。它取自 <a href="https://github.com/jlerouge/relic-dataset/releases/tag/v1.0" rel="noreferrer">RELIC v1.0</a> 公开盘中从 1,152 MiB 开始、到 1,280 MiB 之前的一段，见<a href="https://github.com/jlerouge/relic-dataset/tree/cb7de624fb3c50f73e9a78e40111e3ca8a555a5c" rel="noreferrer">数据集与许可</a>。切片由已知范围选出，不是全盘盲测。</p>
+<p>整盘镜像未放进 ZIP。最快的做法是从原电脑上把下面的文件原名复制到脚本旁，或者把完整文件路径作为 <code>整盘复验.py</code> 的参数。镜像只读，不能把原始 ISO 直接改扩展名当作它。</p>
+<ul>
+<li>文件：<code>Fedora-12-x86_64-Live-KDE.img</code>，3,221,225,472 字节。</li>
+<li>SHA-256：<code>a2d97f633c0bbfc6e8821d882afae2671b6f3c4f8ee61d83c885558b5b538729</code>。</li>
+<li>也可从<a href="https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/12/Live/x86_64/" rel="noreferrer">发行版归档</a>重新获取。把<a href="%E5%AE%9E%E9%AA%8C/%E5%A4%96%E9%83%A8E/README_E.md">外部 E</a>目录复制到可写空目录，进入副本，准备 7-Zip 及 6 GB 可用空间，按下列两行取得镜像。下载约 718 MB，脚本核对发行版摘要再解出文件。镜像站变化可能使下载中断。若要重新生成文件系统清单，再按外部 E 的说明安装 pytsk3。</li>
+</ul>
+<pre><code class="language-powershell">py -3.12 -m pip install requests==2.34.2
+py -3.12 -B fed_e.py f12k
+</code></pre>
+<h2 id="home2">三、复核关键数字</h2>
+<p>在复核包根目录运行。以下几项只读归档记录，不会重新解出 21 份盘的文件。第一次运行时也可以先执行这些命令。</p>
+<pre><code class="language-powershell">py -3.12 -B 实验/四段18/verify18.py
+py -3.12 -B 实验/外部E/offline_e.py
+py -3.12 -B 实验/外部E/compare_e.py
+py -3.12 -B 补测25/partial25.py
+py -3.12 -B 补测25/compare25.py
+</code></pre>
+<p>最后两条分别从长度和 CRC 记录复算筛选数量，从计时记录复算中位数之和。第一个程序的统计中，<code>after_size</code> 依次表示保留最低的 0、1、2、3、4 个长度字节。总数应是 180,202、1,515、368、4、3。每档再核对 CRC 都留下三条。这里故意隐去部分长度，文件的原始布局没有改动。</p>
+<p>本机还可以独立执行 <code>py -3.12 -B 补测25/原盘复算.py</code>。程序按已给出的物理路径从三份原盘中的目标文件头重新解压，无需轨迹文件或自编解码器。预期重放 1,515 条，最终完整校验通过 3 条。这是已知路径的核对，不是重新搜索。若保留了全部 21 份镜像，运行 <code>py -3.12 -B 补测25/metadata25.py ..</code> 可直接核对 534 份原始分配记录及内容摘要。</p>
+<p>另外可看<a href="%E5%AE%9E%E9%AA%8C/%E5%9B%9B%E6%AE%B518/README_18.md">四段复跑方法</a>、<a href="%E5%AE%9E%E9%AA%8C/%E5%9F%BA%E7%BA%BFD/README_D.md">简单对照</a>、<a href="%E5%AE%9E%E9%AA%8C/%E7%8B%AC%E7%AB%8BA/README_A.md">独立 A</a>、<a href="%E5%AE%9E%E9%AA%8C/%E7%8B%AC%E7%AB%8BB/README.md">独立 B</a>、<a href="%E5%AE%9E%E9%AA%8C/%E5%A4%96%E9%83%A8C/README.md">外部 C</a>、<a href="%E5%AE%9E%E9%AA%8C/%E5%A4%96%E9%83%A8D/README.md">外部 D</a>。各脚本处理固定版本的公开测试材料，不能用它们的通过记录断言其他文件也能恢复。</p>
+<h2 id="home3">四、研究复现：从原盘重建候选历史</h2>
+<p>这部分不是日常验收所必需。它会占用大量临时空间。以 Debian 10 为例，从复核包目录打开 PowerShell。下例假定保留了原工作区的目录结构。先确认可用空间超过 25 GiB，输出放到新的临时目录。每行运行无报错再运行下一行。单个完整的 Debian 轨迹就超过 5 GB。不同版本或不同镜像之间不要混用缓存。</p>
+<pre><code class="language-powershell">$root=(Resolve-Path ..).Path
+$img=Join-Path $root '外部E/debian-10-generic-amd64-20220812-1105.img'
+$out=Join-Path $env:TEMP ('eb-'+[guid]::NewGuid().ToString('N'))
+New-Item -ItemType Directory $out
+$env:OMP_NUM_THREADS='3'
+py -3.12 -B 实验/next/seek.py $img "$out/one.json" 3
+py -3.12 -B 实验/next/bidirect.py $img "$out/one.json" "$out/chain.hits" "$out/long.json"
+py -3.12 -B 实验/next/resilient17.py $img "$out/one.json" "$out/chain.hits" "$out/deb" "$out/deb.json" 4 2
+py -3.12 -B 实验/next/project17.py $img "$out/deb.json" "$out/deb" "$out/deb_proj.json"
+py -3.12 -B 实验/next/fused20.py $img "$out/deb.json" "$out/deb" "$out/deb_fusion.json"
+py -3.12 -B 实验/next/unknown21.py $img "$out/deb.json" "$out/deb" "$out/deb_unknown.json"
+py -3.12 -B 实验/next/erasure.py $img "$out/deb.json" "$out/deb" "$out/deb_erase.json"
+py -3.12 -B 实验/next/combine22.py $img "$out/deb.json" "$out/deb" "$out/deb_merge.json"
+py -3.12 -B 实验/next/conflicts.py $img "$out/deb.json" "$out/deb" "$out/deb_conflicts.json"
+</code></pre>
+<p>在 <code>resilient17.py</code> 中，程序可以在同一轮因写入占用中断后使用已落盘的记录。实测中曾切换串行和并行程序，增加保存重试。未把中断时间拼成性能数字。要独立测量应从空目录重做。运行用到的 64 位本机库均随包提供，源代码在相应目录。</p>
+<p>要全部重做第 25 阶段，在同一输出目录另给 Fedora 11 KDE、Fedora 12 Live 各用独立的单跳文件和索引运行上述单跳与轨迹两步。镜像分别在原工作区的 <code>独立A/Fedora-11-x86_64-Live-KDE.img</code> 和 <code>外部C/Fedora-12-x86_64-Live.img</code>。轨迹子目录分别取名 <code>fed</code>、<code>f12</code>，与 <code>deb</code> 并列。临时目录存放候选的历史字节，不在分发包内。也可把下列命令的第二个位置参数换成原工作区已有的 <code>工作/trace17</code> 目录。</p>
+<pre><code class="language-powershell">py -3.12 -B 补测25/partial25.py $root $out "$out/short"
+py -3.12 -B 补测25/adler25.py $root $out "$out/adler.json"
+py -3.12 -B 补测25/compare25.py $root $out "$out/kernel.json"
+</code></pre>
+<p>另可用 <code>py -3.12 -B 补测25/tracecheck25.py $root $out</code> 从轨迹和原盘交叉检查。上面三项使用原盘和轨迹，分别复核长度筛选、标准库双字典检查、四种方法的轮转计时。比较时用候选数量、输出和摘要作为判断标准，耗时会随机器负载变化。</p>
+<a class="up" href="#top">返回页首 ↑</a></article></main></body></html>

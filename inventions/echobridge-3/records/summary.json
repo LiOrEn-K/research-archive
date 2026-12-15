@@ -1,0 +1,252 @@
+{
+ "ntfs-fragmented": {
+  "direct": [
+   8,
+   5,
+   0,
+   0,
+   [
+    "26283",
+    "68981",
+    "89007"
+   ]
+  ],
+  "split": [
+   8,
+   6,
+   1,
+   0,
+   [
+    "68981",
+    "89007"
+   ]
+  ],
+  "graph": [
+   8,
+   7,
+   2,
+   0,
+   [
+    "68981"
+   ]
+  ],
+  "union-direct": [
+   8,
+   8,
+   3,
+   0,
+   []
+  ],
+  "union-split": [
+   8,
+   8,
+   3,
+   0,
+   []
+  ],
+  "union-graph": [
+   8,
+   8,
+   3,
+   0,
+   []
+  ]
+ },
+ "ntfs-deleted": {
+  "direct": [
+   19,
+   18,
+   0,
+   0,
+   [
+    "87092"
+   ]
+  ],
+  "split": [
+   19,
+   18,
+   0,
+   0,
+   [
+    "87092"
+   ]
+  ],
+  "graph": [
+   19,
+   18,
+   0,
+   0,
+   [
+    "87092"
+   ]
+  ],
+  "union-direct": [
+   19,
+   19,
+   1,
+   0,
+   []
+  ],
+  "union-split": [
+   19,
+   19,
+   1,
+   0,
+   []
+  ],
+  "union-graph": [
+   19,
+   19,
+   1,
+   0,
+   []
+  ]
+ },
+ "ntfs-quickformat": {
+  "direct": [
+   18,
+   17,
+   0,
+   0,
+   [
+    "54632"
+   ]
+  ],
+  "split": [
+   18,
+   18,
+   1,
+   0,
+   []
+  ],
+  "graph": [
+   18,
+   18,
+   1,
+   0,
+   []
+  ],
+  "union-direct": [
+   18,
+   17,
+   0,
+   0,
+   [
+    "54632"
+   ]
+  ],
+  "union-split": [
+   18,
+   18,
+   1,
+   0,
+   []
+  ],
+  "union-graph": [
+   18,
+   18,
+   1,
+   0,
+   []
+  ]
+ },
+ "all": {
+  "direct": {
+   "exact": 40,
+   "frag": 0,
+   "unmatched": 0
+  },
+  "split": {
+   "exact": 42,
+   "frag": 2,
+   "unmatched": 0
+  },
+  "graph": {
+   "exact": 43,
+   "frag": 3,
+   "unmatched": 0
+  },
+  "union-direct": {
+   "exact": 44,
+   "frag": 4,
+   "unmatched": 0
+  },
+  "union-split": {
+   "exact": 45,
+   "frag": 5,
+   "unmatched": 0
+  },
+  "union-graph": {
+   "exact": 45,
+   "frag": 5,
+   "unmatched": 0
+  }
+ },
+ "dev-direct": {
+  "all": 15,
+  "fragmented": 14,
+  "exact": 1,
+  "frag": 0,
+  "unmatched": 0
+ },
+ "dev-split": {
+  "all": 15,
+  "fragmented": 14,
+  "exact": 15,
+  "frag": 14,
+  "unmatched": 0
+ },
+ "dev": {
+  "all": 15,
+  "fragmented": 14,
+  "exact": 15,
+  "frag": 14,
+  "unmatched": 0
+ },
+ "hold-direct": {
+  "all": 16,
+  "fragmented": 15,
+  "exact": 1,
+  "frag": 0,
+  "unmatched": 0
+ },
+ "hold-split": {
+  "all": 16,
+  "fragmented": 15,
+  "exact": 14,
+  "frag": 13,
+  "unmatched": 0
+ },
+ "hold": {
+  "all": 16,
+  "fragmented": 15,
+  "exact": 16,
+  "frag": 15,
+  "unmatched": 0
+ },
+ "first_hold_sha_only": {
+  "cnt": 12,
+  "frag": 11,
+  "unmatched": 0
+ },
+ "mode0": {
+  "seconds": 10.191178800014313,
+  "part_bytes": 0,
+  "replays": 958
+ },
+ "mode1": {
+  "seconds": 4.341429699969012,
+  "part_bytes": 281772150,
+  "replays": 1
+ },
+ "mode2": {
+  "seconds": 3.9211278000148013,
+  "part_bytes": 104070039,
+  "replays": 1
+ },
+ "mode3": {
+  "seconds": 3.840096649946645,
+  "part_bytes": 81630690,
+  "replays": 1
+ }
+}

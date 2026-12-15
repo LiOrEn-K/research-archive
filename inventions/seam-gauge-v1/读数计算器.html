@@ -1,0 +1,35 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'"><title>换向拼缝尺 · 读数表</title>
+<style>*{box-sizing:border-box}body{margin:0;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;color:#193341;background:#f1f5f5}main{max-width:860px;margin:auto;padding:26px 16px}h1{font-size:26px;margin:0}small{color:#547181}section{margin:16px 0;background:#fff;border:1px solid #d6e0e2;border-radius:14px;padding:18px}p{margin:6px 0 12px}h2{font-size:17px;margin:0 0 5px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+input{font:17px ui-monospace,monospace;width:43%;margin:3px 0;padding:10px 2px;text-align:center;border:1px solid #a8bec4;border-radius:6px;background:#fcfdfd;color:#0b3843}button{padding:10px 14px;background:#0d5c68;color:#fff;border:0;border-radius:6px;font-size:14px;cursor:pointer;margin:2px 4px 2px 0}button:disabled{background:#a1adae;cursor:default}button.alt{background:#e4ecee;color:#27505e}#result{font-size:21px;color:#075f4f;font-weight:700}.bad #result{color:#9c4214}#box{border-left:5px solid #12806d}#box.bad{border-color:#c36428}#meta{color:#415863}b{font-weight:650}.demo{color:#98440a;font-weight:700}summary{cursor:pointer}svg{display:block;width:100%;max-height:121px}#rows{margin:12px 0}.entry{border-top:1px solid #dce4e5;padding:10px 0}label{display:block} @media(max-width:500px){section{padding:12px}main{padding:16px 10px}input{width:46%}body{font-size:14px}}</style>
+<main><small>台架 01　 /　 M6 × 1.00　 /　 20 格</small><h1>换向拼缝尺 · 读数表</h1><p>先固定“左板”和“右板”的名称，量尺调头时不交换名称。每次读数都从复位叉确定的起点开始。</p>
+<section><svg viewBox="0 0 680 123" aria-label="左板支承和右板支承两种方向"><g fill="#dfeaec"><path d="M5 70H162V99H5ZM168 63H325V99H168ZM355 70H512V99H355ZM518 63H675V99H518Z"/></g><g fill="#126577"><path d="M19 24H259V43H19ZM42 40H51V70H42ZM96 40H105V70H96ZM421 24H661V43H421ZM629 40H638V63H629ZM575 40H584V63H575Z"/></g><g fill="#c46c28"><path d="M220 8H253V19H220ZM232 16H241V63H232ZM427 8H460V19H427ZM439 16H448V70H439Z"/></g><g font-size="16" fill="#203b47" text-anchor="middle"><text x="82" y="90">左支承</text><text x="246" y="90">右探测</text><text x="432" y="90">左探测</text><text x="595" y="90">右支承</text></g></svg>
+<div class=grid><b>左板放三脚</b><b>右板放三脚</b></div>
+<small>每格输入“整圈数”和“剩余格数”。不足一圈要填 0，剩余格数为 0–19，例如 4 圈 6 格对应 4.30 毫米。</small>
+<div id=rows></div>
+<button class=alt id=demo>载入演示读数</button><button id=clear class=alt>全部清空</button><button id=save disabled>保存本次结果</button> <span id=label class=demo></span></section>
+<section id=box><div id=result role=status></div><p id=meta></p><small>主结果是缝中心的外推高差，不代表缺口或毛刺的最高点。估计值保留到 0.01 毫米只是便于计算，不是仪器精度。</small></section>
+<details><summary>怎样判断该不该相信这个数？</summary><p>先在同一块平直硬板上复测，确认零值。每次压住后部圆孔，不压悬臂；同一纸条刚有轻微拖滞即停。始终顺时针逼近，过头则回到复位叉重做。若任一行程不在 1–9 毫米内，或检验残差超过 0.15 毫米，不给正式结果。残差通过也排除不了横向翘曲和共同偏差。</p>
+<p>按螺杆到缝的距离列出 66、77、16 三档。各档 H 为右支承行程减去左支承行程后除以 2。主值为 H66 和 H77 的平均；检验残差为 H66 − (1573 × H16 + 4100 × H77) / 5673。按原尺寸设计，不用于缩放打印件。</p></details></main>
+<script>'use strict';
+const $=id=>document.getElementById(id);const ds=[66,77,16];let data=null,demo=false;
+for(let d of ds){let s='<div class="entry"><b>'+d+' 毫米　'+(d===16?'近端核验槽':d===66?'主槽 A':'主槽 B')+'</b><div class="grid">';
+ for(let side of ['L','R']){s+='<div>';for(let k of ['n','t'])s+='<input type="number" inputmode="numeric" min=0 max='+(k==='n'?9:19)+' step=1 id="'+side+d+k+'" placeholder="'+(k==='n'?'整圈':'余格')+'" aria-label="'+d+'毫米'+(side==='L'?'左支承':'右支承')+(k==='n'?'整圈':'余格')+'"> ';s+='</div>'}
+ $('rows').insertAdjacentHTML('beforeend',s+'</div></div>')}
+const ins=[...document.querySelectorAll('input')];function show(){
+ $('save').disabled=true;data=null;$('box').className='';$('label').textContent=demo?'演示数据，请勿用作实测记录':'';$('meta').textContent='';
+ if(ins.some(x=>x.value==='')){$('result').textContent='还需填写 '+ins.filter(x=>x.value==='').length+' 个数';return;}
+ function err(t){$('box').className='bad';$('result').textContent=t}
+ if(ins.some(x=>!x.checkValidity()||!Number.isInteger(+x.value)))return err('请核对整圈数和余格数，均须为整数');
+ let h={},a={};for(let d of ds){const get=s=>+$(s+d+'n').value+ +$(s+d+'t').value/20;let l=get('L'),r=get('R');if(l<1||r<1||l>9||r>9)return err(d+' 毫米档超出试验行程，检查复位与圈数');h[d]=(r-l)/2;a[d]={左支承:l,右支承:r,半差:+h[d].toFixed(4)}}
+ const value=(h[66]+h[77])/2,e=h[66]-(1573*h[16]+4100*h[77])/5673;
+ $('meta').textContent=ds.map(d=>'H'+d+' = '+h[d].toFixed(3)).join('　')+'　残差 = '+e.toFixed(3)+' 毫米。';
+ if(Math.abs(e)>.150000001)return err('三档不一致，请清洁支脚、核对圈数后重测');
+ if(Math.abs(value)>1.5000001)return err('超出本版 ±1.50 毫米模拟区间，请用其他量具核对');
+ $('result').textContent=(Math.abs(value)<.1?'接近零，先复测':value>0?'右板较高':'左板较高')+'　'+(value>0?'+':'')+value.toFixed(2)+' 毫米';
+ data={来源:demo?'演示':'手工输入',单位:'mm',三档:a,右高为正:+value.toFixed(4),残差:+e.toFixed(5)};$('save').disabled=false}
+ins.forEach(i=>i.oninput=show);
+$('clear').onclick=()=>{demo=false;ins.forEach(i=>i.value='');show()};
+$('demo').onclick=()=>{demo=true;ins.forEach((i,j)=>i.value=[4,6,6,6,4,6,6,6,4,6,6,6][j]);show()};
+$('save').onclick=()=>{if(!data)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download=demo?'演示.json':'拼缝尺记录.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+show()
+</script></html>

@@ -1,0 +1,974 @@
+{
+  "all": {
+    "pair": {
+      "events": 24528,
+      "n4": 7369,
+      "n5": 7742,
+      "n6": 6868,
+      "n7": 2549,
+      "any_outside_pcm_events": 0,
+      "outside_mask": 0,
+      "any_above_half": 22448,
+      "any_above_40": 23652,
+      "any_plain_tail_events": 24528,
+      "sse": [
+        53664,
+        54179,
+        53839
+      ],
+      "changes": 116178
+    },
+    "packed": {
+      "events": 24528,
+      "n4": 7369,
+      "n5": 7742,
+      "n6": 6868,
+      "n7": 2549,
+      "any_outside_pcm_events": 22919,
+      "outside_mask": 24528,
+      "any_above_half": 0,
+      "any_above_40": 24418,
+      "any_plain_tail_events": 24528,
+      "sse": [
+        290945,
+        292675,
+        292195
+      ],
+      "changes": 531990
+    },
+    "bands": {
+      "events": 24528,
+      "n4": 7369,
+      "n5": 7742,
+      "n6": 6868,
+      "n7": 2549,
+      "any_outside_pcm_events": 19009,
+      "outside_mask": 24528,
+      "any_above_half": 0,
+      "any_above_40": 24422,
+      "any_plain_tail_events": 24528,
+      "sse": [
+        136129,
+        216985,
+        292195
+      ],
+      "changes": 392088
+    },
+    "four": {
+      "events": 24528,
+      "n4": 7369,
+      "n5": 7742,
+      "n6": 6868,
+      "n7": 2549,
+      "any_outside_pcm_events": 0,
+      "outside_mask": 0,
+      "any_above_half": 0,
+      "any_above_40": 0,
+      "any_plain_tail_events": 24528,
+      "sse": [
+        121341,
+        120670,
+        121611
+      ],
+      "changes": 236606
+    },
+    "intervals": [
+      161716,
+      24528,
+      9362
+    ],
+    "files": 48,
+    "filter_clips": 37,
+    "word": {
+      "sse": [
+        110850,
+        109907,
+        110107
+      ],
+      "changes": 211999,
+      "worst": 3,
+      "any_depth_worse": 14371,
+      "better": 13302,
+      "worse": 8638,
+      "same": 2588,
+      "tighter": 18520,
+      "file_better": 48,
+      "median_file": 0.09071469026790223,
+      "range_file": [
+        0.03980099502487562,
+        0.1487603305785124
+      ],
+      "adjacent_within_1s": 24479
+    },
+    "pcm": {
+      "sse": [
+        64438,
+        64885,
+        65026
+      ],
+      "changes": 142662,
+      "worst": 3,
+      "any_depth_worse": 7186,
+      "better": 21413,
+      "worse": 1837,
+      "same": 1278,
+      "tighter": 23001,
+      "file_better": 48,
+      "median_file": 0.4673299249088858,
+      "range_file": [
+        0.43628269337785197,
+        0.4921487603305785
+      ],
+      "adjacent_within_1s": 24479
+    },
+    "rapid": {
+      "sse": [
+        64943,
+        65426,
+        65142
+      ],
+      "changes": 143472,
+      "worst": 3,
+      "any_depth_worse": 7685,
+      "better": 21309,
+      "worse": 1961,
+      "same": 1258,
+      "tighter": 23059,
+      "file_better": 48,
+      "median_file": 0.4634688525561916,
+      "range_file": [
+        0.4397849462365591,
+        0.5157593123209169
+      ],
+      "adjacent_within_1s": 24479
+    },
+    "unlocked": {
+      "sse": [
+        94355,
+        98190,
+        99173
+      ],
+      "changes": 204158,
+      "worst": 3,
+      "any_depth_worse": 5038,
+      "better": 13982,
+      "worse": 2633,
+      "same": 7913,
+      "tighter": 15205,
+      "file_better": 48,
+      "median_file": 0.19583967949905143,
+      "range_file": [
+        0.10696517412935323,
+        0.2664756446991404
+      ],
+      "adjacent_within_1s": 24479
+    },
+    "safe": {
+      "sse": [
+        100552,
+        108547,
+        109533
+      ],
+      "changes": 213199,
+      "worst": 3,
+      "any_depth_worse": 0,
+      "better": 10809,
+      "worse": 0,
+      "same": 13719,
+      "tighter": 10809,
+      "file_better": 48,
+      "median_file": 0.12506033168701677,
+      "range_file": [
+        0.08287895310796074,
+        0.153737658674189
+      ],
+      "adjacent_within_1s": 24479
+    },
+    "ffmpeg": {
+      "four": [
+        47,
+        0,
+        0,
+        0
+      ],
+      "low_shibata": [
+        48,
+        48,
+        48,
+        3
+      ],
+      "none": [
+        46,
+        0,
+        0,
+        0
+      ],
+      "ours": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "shibata": [
+        47,
+        48,
+        48,
+        6
+      ],
+      "triangular": [
+        47,
+        0,
+        0,
+        0
+      ],
+      "triangular_hp": [
+        47,
+        0,
+        0,
+        0
+      ]
+    },
+    "short1or2": [
+      151281,
+      72863
+    ],
+    "compressor": [
+      137,
+      7,
+      46
+    ]
+  },
+  "C": {
+    "pair": {
+      "events": 12921,
+      "n4": 3363,
+      "n5": 4587,
+      "n6": 3877,
+      "n7": 1094,
+      "any_outside_pcm_events": 0,
+      "outside_mask": 0,
+      "any_above_half": 11460,
+      "any_above_40": 12352,
+      "any_plain_tail_events": 12921,
+      "sse": [
+        24707,
+        24891,
+        24655
+      ],
+      "changes": 53358
+    },
+    "packed": {
+      "events": 12921,
+      "n4": 3363,
+      "n5": 4587,
+      "n6": 3877,
+      "n7": 1094,
+      "any_outside_pcm_events": 12000,
+      "outside_mask": 12921,
+      "any_above_half": 0,
+      "any_above_40": 12843,
+      "any_plain_tail_events": 12921,
+      "sse": [
+        135651,
+        136488,
+        135124
+      ],
+      "changes": 247801
+    },
+    "bands": {
+      "events": 12921,
+      "n4": 3363,
+      "n5": 4587,
+      "n6": 3877,
+      "n7": 1094,
+      "any_outside_pcm_events": 9736,
+      "outside_mask": 12921,
+      "any_above_half": 0,
+      "any_above_40": 12841,
+      "any_plain_tail_events": 12921,
+      "sse": [
+        63796,
+        100949,
+        135124
+      ],
+      "changes": 182458
+    },
+    "four": {
+      "events": 12921,
+      "n4": 3363,
+      "n5": 4587,
+      "n6": 3877,
+      "n7": 1094,
+      "any_outside_pcm_events": 0,
+      "outside_mask": 0,
+      "any_above_half": 0,
+      "any_above_40": 0,
+      "any_plain_tail_events": 12921,
+      "sse": [
+        56600,
+        56166,
+        55990
+      ],
+      "changes": 109913
+    },
+    "intervals": [
+      89723,
+      12921,
+      5008
+    ],
+    "files": 24,
+    "filter_clips": 37,
+    "word": {
+      "sse": [
+        51254,
+        50986,
+        51267
+      ],
+      "changes": 98397,
+      "worst": 3,
+      "any_depth_worse": 7229,
+      "better": 6842,
+      "worse": 4442,
+      "same": 1637,
+      "tighter": 9363,
+      "file_better": 24,
+      "median_file": 0.08901433550547638,
+      "range_file": [
+        0.03980099502487562,
+        0.1487603305785124
+      ],
+      "adjacent_within_1s": 12896
+    },
+    "pcm": {
+      "sse": [
+        29981,
+        29842,
+        30082
+      ],
+      "changes": 66065,
+      "worst": 3,
+      "any_depth_worse": 3703,
+      "better": 10990,
+      "worse": 1073,
+      "same": 858,
+      "tighter": 11870,
+      "file_better": 24,
+      "median_file": 0.4690066894267665,
+      "range_file": [
+        0.43628269337785197,
+        0.4921487603305785
+      ],
+      "adjacent_within_1s": 12896
+    },
+    "rapid": {
+      "sse": [
+        30318,
+        30325,
+        30245
+      ],
+      "changes": 66732,
+      "worst": 3,
+      "any_depth_worse": 4003,
+      "better": 10931,
+      "worse": 1175,
+      "same": 815,
+      "tighter": 11897,
+      "file_better": 24,
+      "median_file": 0.46482117466965356,
+      "range_file": [
+        0.4397849462365591,
+        0.5149253731343284
+      ],
+      "adjacent_within_1s": 12896
+    },
+    "unlocked": {
+      "sse": [
+        43808,
+        45711,
+        45738
+      ],
+      "changes": 94922,
+      "worst": 3,
+      "any_depth_worse": 2426,
+      "better": 6855,
+      "worse": 1309,
+      "same": 4757,
+      "tighter": 7422,
+      "file_better": 24,
+      "median_file": 0.19765496286784634,
+      "range_file": [
+        0.10696517412935323,
+        0.23176761433868975
+      ],
+      "adjacent_within_1s": 12896
+    },
+    "safe": {
+      "sse": [
+        46688,
+        50525,
+        50349
+      ],
+      "changes": 99012,
+      "worst": 3,
+      "any_depth_worse": 0,
+      "better": 5187,
+      "worse": 0,
+      "same": 7734,
+      "tighter": 5187,
+      "file_better": 24,
+      "median_file": 0.12845951557872268,
+      "range_file": [
+        0.10338983050847457,
+        0.15226063829787234
+      ],
+      "adjacent_within_1s": 12896
+    },
+    "ffmpeg": {
+      "four": [
+        23,
+        0,
+        0,
+        0
+      ],
+      "low_shibata": [
+        24,
+        24,
+        24,
+        1
+      ],
+      "none": [
+        23,
+        0,
+        0,
+        0
+      ],
+      "ours": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "shibata": [
+        23,
+        24,
+        24,
+        0
+      ],
+      "triangular": [
+        23,
+        0,
+        0,
+        0
+      ],
+      "triangular_hp": [
+        23,
+        0,
+        0,
+        0
+      ]
+    },
+    "short1or2": [
+      85935,
+      42716
+    ],
+    "compressor": [
+      68,
+      4,
+      23
+    ]
+  },
+  "D": {
+    "pair": {
+      "events": 8766,
+      "n4": 3078,
+      "n5": 2354,
+      "n6": 2203,
+      "n7": 1131,
+      "any_outside_pcm_events": 0,
+      "outside_mask": 0,
+      "any_above_half": 8396,
+      "any_above_40": 8559,
+      "any_plain_tail_events": 8766,
+      "sse": [
+        22869,
+        23234,
+        23173
+      ],
+      "changes": 49847
+    },
+    "packed": {
+      "events": 8766,
+      "n4": 3078,
+      "n5": 2354,
+      "n6": 2203,
+      "n7": 1131,
+      "any_outside_pcm_events": 8292,
+      "outside_mask": 8766,
+      "any_above_half": 0,
+      "any_above_40": 8748,
+      "any_plain_tail_events": 8766,
+      "sse": [
+        122823,
+        124169,
+        124370
+      ],
+      "changes": 225194
+    },
+    "bands": {
+      "events": 8766,
+      "n4": 3078,
+      "n5": 2354,
+      "n6": 2203,
+      "n7": 1131,
+      "any_outside_pcm_events": 7120,
+      "outside_mask": 8766,
+      "any_above_half": 0,
+      "any_above_40": 8754,
+      "any_plain_tail_events": 8766,
+      "sse": [
+        57261,
+        92214,
+        124370
+      ],
+      "changes": 166226
+    },
+    "four": {
+      "events": 8766,
+      "n4": 3078,
+      "n5": 2354,
+      "n6": 2203,
+      "n7": 1131,
+      "any_outside_pcm_events": 0,
+      "outside_mask": 0,
+      "any_above_half": 0,
+      "any_above_40": 0,
+      "any_plain_tail_events": 8766,
+      "sse": [
+        51351,
+        51239,
+        51992
+      ],
+      "changes": 100359
+    },
+    "intervals": [
+      42885,
+      8766,
+      3294
+    ],
+    "files": 12,
+    "filter_clips": 0,
+    "word": {
+      "sse": [
+        47390,
+        46882,
+        46513
+      ],
+      "changes": 90217,
+      "worst": 3,
+      "any_depth_worse": 5541,
+      "better": 4900,
+      "worse": 3236,
+      "same": 630,
+      "tighter": 7028,
+      "file_better": 12,
+      "median_file": 0.09102915181334251,
+      "range_file": [
+        0.06411372207716855,
+        0.10932088540882397
+      ],
+      "adjacent_within_1s": 8754
+    },
+    "pcm": {
+      "sse": [
+        27332,
+        27862,
+        27683
+      ],
+      "changes": 60750,
+      "worst": 3,
+      "any_depth_worse": 2660,
+      "better": 7966,
+      "worse": 553,
+      "same": 247,
+      "tighter": 8490,
+      "file_better": 12,
+      "median_file": 0.4649289726630348,
+      "range_file": [
+        0.4458140363377271,
+        0.47442270686337396
+      ],
+      "adjacent_within_1s": 8754
+    },
+    "rapid": {
+      "sse": [
+        27522,
+        27893,
+        27670
+      ],
+      "changes": 60932,
+      "worst": 3,
+      "any_depth_worse": 2821,
+      "better": 7900,
+      "worse": 563,
+      "same": 303,
+      "tighter": 8502,
+      "file_better": 12,
+      "median_file": 0.4632468153289996,
+      "range_file": [
+        0.45252509160426957,
+        0.47771007055805004
+      ],
+      "adjacent_within_1s": 8754
+    },
+    "unlocked": {
+      "sse": [
+        40134,
+        41736,
+        42236
+      ],
+      "changes": 86540,
+      "worst": 3,
+      "any_depth_worse": 2031,
+      "better": 5542,
+      "worse": 1010,
+      "same": 2214,
+      "tighter": 6068,
+      "file_better": 12,
+      "median_file": 0.19398941253244437,
+      "range_file": [
+        0.18857912244574687,
+        0.2117151031471164
+      ],
+      "adjacent_within_1s": 8754
+    },
+    "safe": {
+      "sse": [
+        42726,
+        46069,
+        46839
+      ],
+      "changes": 90401,
+      "worst": 3,
+      "any_depth_worse": 0,
+      "better": 4407,
+      "worse": 0,
+      "same": 4359,
+      "tighter": 4407,
+      "file_better": 12,
+      "median_file": 0.12419298543711099,
+      "range_file": [
+        0.11106734935013785,
+        0.13318164580963215
+      ],
+      "adjacent_within_1s": 8754
+    },
+    "ffmpeg": {
+      "four": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "low_shibata": [
+        12,
+        12,
+        12,
+        2
+      ],
+      "none": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "ours": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "shibata": [
+        12,
+        12,
+        12,
+        5
+      ],
+      "triangular": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "triangular_hp": [
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    "short1or2": [
+      37596,
+      17408
+    ],
+    "compressor": [
+      36,
+      0,
+      12
+    ]
+  },
+  "E": {
+    "pair": {
+      "events": 2841,
+      "n4": 928,
+      "n5": 801,
+      "n6": 788,
+      "n7": 324,
+      "any_outside_pcm_events": 0,
+      "outside_mask": 0,
+      "any_above_half": 2592,
+      "any_above_40": 2741,
+      "any_plain_tail_events": 2841,
+      "sse": [
+        6088,
+        6054,
+        6011
+      ],
+      "changes": 12973
+    },
+    "packed": {
+      "events": 2841,
+      "n4": 928,
+      "n5": 801,
+      "n6": 788,
+      "n7": 324,
+      "any_outside_pcm_events": 2627,
+      "outside_mask": 2841,
+      "any_above_half": 0,
+      "any_above_40": 2827,
+      "any_plain_tail_events": 2841,
+      "sse": [
+        32471,
+        32018,
+        32701
+      ],
+      "changes": 58995
+    },
+    "bands": {
+      "events": 2841,
+      "n4": 928,
+      "n5": 801,
+      "n6": 788,
+      "n7": 324,
+      "any_outside_pcm_events": 2153,
+      "outside_mask": 2841,
+      "any_above_half": 0,
+      "any_above_40": 2827,
+      "any_plain_tail_events": 2841,
+      "sse": [
+        15072,
+        23822,
+        32701
+      ],
+      "changes": 43404
+    },
+    "four": {
+      "events": 2841,
+      "n4": 928,
+      "n5": 801,
+      "n6": 788,
+      "n7": 324,
+      "any_outside_pcm_events": 0,
+      "outside_mask": 0,
+      "any_above_half": 0,
+      "any_above_40": 0,
+      "any_plain_tail_events": 2841,
+      "sse": [
+        13390,
+        13265,
+        13629
+      ],
+      "changes": 26334
+    },
+    "intervals": [
+      29108,
+      2841,
+      1060
+    ],
+    "files": 12,
+    "filter_clips": 0,
+    "word": {
+      "sse": [
+        12206,
+        12039,
+        12327
+      ],
+      "changes": 23385,
+      "worst": 3,
+      "any_depth_worse": 1601,
+      "better": 1560,
+      "worse": 960,
+      "same": 321,
+      "tighter": 2129,
+      "file_better": 12,
+      "median_file": 0.0930108196361836,
+      "range_file": [
+        0.04034896401308615,
+        0.1294352823588206
+      ],
+      "adjacent_within_1s": 2829
+    },
+    "pcm": {
+      "sse": [
+        7125,
+        7181,
+        7261
+      ],
+      "changes": 15847,
+      "worst": 3,
+      "any_depth_worse": 823,
+      "better": 2457,
+      "worse": 211,
+      "same": 173,
+      "tighter": 2641,
+      "file_better": 12,
+      "median_file": 0.46804034557187835,
+      "range_file": [
+        0.44300666032350144,
+        0.4877561219390305
+      ],
+      "adjacent_within_1s": 2829
+    },
+    "rapid": {
+      "sse": [
+        7103,
+        7208,
+        7227
+      ],
+      "changes": 15808,
+      "worst": 3,
+      "any_depth_worse": 861,
+      "better": 2478,
+      "worse": 223,
+      "same": 140,
+      "tighter": 2660,
+      "file_better": 12,
+      "median_file": 0.4632325047151338,
+      "range_file": [
+        0.4540437678401522,
+        0.5157593123209169
+      ],
+      "adjacent_within_1s": 2829
+    },
+    "unlocked": {
+      "sse": [
+        10413,
+        10743,
+        11199
+      ],
+      "changes": 22696,
+      "worst": 3,
+      "any_depth_worse": 581,
+      "better": 1585,
+      "worse": 314,
+      "same": 942,
+      "tighter": 1715,
+      "file_better": 12,
+      "median_file": 0.1945732640473709,
+      "range_file": [
+        0.1666220198231985,
+        0.2664756446991404
+      ],
+      "adjacent_within_1s": 2829
+    },
+    "safe": {
+      "sse": [
+        11138,
+        11953,
+        12345
+      ],
+      "changes": 23786,
+      "worst": 3,
+      "any_depth_worse": 0,
+      "better": 1215,
+      "worse": 0,
+      "same": 1626,
+      "tighter": 1215,
+      "file_better": 12,
+      "median_file": 0.12063267885835074,
+      "range_file": [
+        0.08287895310796074,
+        0.153737658674189
+      ],
+      "adjacent_within_1s": 2829
+    },
+    "ffmpeg": {
+      "four": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "low_shibata": [
+        12,
+        12,
+        12,
+        0
+      ],
+      "none": [
+        11,
+        0,
+        0,
+        0
+      ],
+      "ours": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "shibata": [
+        12,
+        12,
+        12,
+        1
+      ],
+      "triangular": [
+        12,
+        0,
+        0,
+        0
+      ],
+      "triangular_hp": [
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    "short1or2": [
+      27750,
+      12739
+    ],
+    "compressor": [
+      33,
+      3,
+      11
+    ]
+  },
+  "blocks": {
+    "N": 393216,
+    "base": 2687129,
+    "relaxed": 2172861,
+    "local": 2153021,
+    "cycle": 2540663,
+    "safe": 2355655,
+    "harmed": 45362,
+    "greedy_missing": 34736,
+    "safe_improved": 94629,
+    "safe_missing": 0,
+    "safe_harmed": 0,
+    "n": 96,
+    "collision_blocks": 78,
+    "wins": 78
+  }
+}

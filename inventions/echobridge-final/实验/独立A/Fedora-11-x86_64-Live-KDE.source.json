@@ -1,0 +1,13 @@
+{
+ "image": "Fedora-11-x86_64-Live-KDE.img",
+ "image_sha256": "40edf7d886cb2c3c2b6b9a70a3e39ffc99478b29b4af6c33a2431f313a8d0e8a",
+ "size": 3221225472,
+ "source": "https://mirror.math.princeton.edu/pub/fedora-archive/fedora/linux/releases/11/Live/x86_64/Fedora-11-x86_64-Live-KDE.iso",
+ "official": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/11/Live/x86_64/Fedora-11-x86_64-Live-KDE.iso",
+ "archive_sha256": "4fdf952afb0d27887639140f6921ff58ba74f8d633b14414b095eb54b55df405",
+ "archive_bytes": 727095296,
+ "archive_manifest": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/11/Live/x86_64/Fedora-11-x86_64-Live-KDE-CHECKSUM",
+ "squash_path": "LiveOS/squashfs.img",
+ "inner_path": "LiveOS/ext3fs.img",
+ "squash_sha256": "fae80b7797a846d2237b619abbb8eb0c8ddaa387e089ba52b97db5463626e039"
+}

@@ -1,0 +1,623 @@
+{
+ "leaf_sha256": "3cc6c3b31826a5eaa04204991c7c28c0614c6af37db22c23f223085502d33fb8",
+ "inode_sha256": "2d0fd961d0bedda5111ccfca71c9abfa10311b87ff87a8ea7996c9b8b0e99e6c",
+ "volumes": [
+  {
+   "image": "Fedora-11-x86_64-Live-KDE.img",
+   "reference_sha256": "fef2ef7b1b5626da81d54cc89905600f66493fac470a2f6f7639251cd8a696e9",
+   "targets": 77,
+   "leaf": 2,
+   "inode": 77,
+   "both": 2,
+   "leaf_only": 0,
+   "inode_only": 75,
+   "neither": 0,
+   "leaf_outside": 0,
+   "inode_outside": 0,
+   "synthetic_rejections": 158,
+   "cases": [
+    {
+     "start": 58716160,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 131813376,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 670027776,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 792719360,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 796368896,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 801239040,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 801763328,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 802418688,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 803192832,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 837021696,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1203757056,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1205858304,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1207951360,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1209528320,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1209790464,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1210052608,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1215287296,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1216077824,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1216475136,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1216602112,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1216868352,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1218441216,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1218965504,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1219096576,
+     "segments": 3,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1219481600,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1220530176,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1228922880,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1248059392,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1248321536,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1248456704,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1248583680,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1248849920,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1249370112,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1249505280,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1249898496,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1258283008,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1259335680,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1260515328,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1260646400,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1260908544,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1261432832,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1262481408,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1263529984,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1264054272,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1264578560,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1269035008,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1356275712,
+     "segments": 23,
+     "leaf": true,
+     "inode": true,
+     "depth": 1,
+     "leaf_at": 1695657984
+    },
+    {
+     "start": 1887150080,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1887289344,
+     "segments": 4,
+     "leaf": true,
+     "inode": true,
+     "depth": 1,
+     "leaf_at": 1949237248
+    },
+    {
+     "start": 1889763328,
+     "segments": 3,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1892790272,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1893720064,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1893855232,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1946025984,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1952448512,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1975513088,
+     "segments": 3,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1976160256,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1976528896,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1977589760,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1979707392,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1981345792,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1981792256,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1986523136,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1987043328,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1988620288,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1988882432,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1990193152,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1993601024,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1993863168,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1994125312,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1997004800,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1997266944,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1997402112,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1997533184,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1997664256,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 1998581760,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 2107117568,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    }
+   ]
+  },
+  {
+   "image": "CentOS-6.1-x86_64-LiveCD.img",
+   "reference_sha256": "cc0f087006229e689d4ddea2850886460cbe1eff2a5eed14926ab44724b54019",
+   "targets": 2,
+   "leaf": 0,
+   "inode": 2,
+   "both": 0,
+   "leaf_only": 0,
+   "inode_only": 2,
+   "neither": 0,
+   "leaf_outside": 0,
+   "inode_outside": 0,
+   "synthetic_rejections": 4,
+   "cases": [
+    {
+     "start": 136441856,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 144334848,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    }
+   ]
+  },
+  {
+   "image": "Fedora-12-x86_64-Live.img",
+   "reference_sha256": "27b46d396617458f15de6a2a8b8f33176d29776afb9e1d720cedca9e5dfdb674",
+   "targets": 2,
+   "leaf": 0,
+   "inode": 2,
+   "both": 0,
+   "leaf_only": 0,
+   "inode_only": 2,
+   "neither": 0,
+   "leaf_outside": 0,
+   "inode_outside": 0,
+   "synthetic_rejections": 4,
+   "cases": [
+    {
+     "start": 1567485952,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    },
+    {
+     "start": 2084569088,
+     "segments": 2,
+     "leaf": false,
+     "inode": true,
+     "depth": 0
+    }
+   ]
+  }
+ ]
+}

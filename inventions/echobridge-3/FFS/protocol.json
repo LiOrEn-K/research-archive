@@ -1,0 +1,9 @@
+{
+ "bsdcheck_auto.py": "6f0dfc1e39a5ec0affbf6041c06ae9f46807fe68db692db47ce316d208cf8bb1",
+ "ffs_baseline.py": "fa83d4e58ad9c1d7fca5298274470ac0a12eb936f6a0dc095ecdd0515bde0244",
+ "ffs_extended.py": "0444bf3517bf78773b7ac9d6011afe8f8c600a9ce8fc463407c7dcbf039b07e5",
+ "grade.py": "2a777c6b09ea0a328d93a7f1eabb8c6f10e82ca3bf6bc6e502bd975a65b6456e",
+ "sector.py": "4ea225da45a7c8a0b12d08b672ad801903944483eee167e8f4b8af284bc89c49",
+ "timestamp_utc": "2026-12-14T10:50:24.092140+00:00",
+ "selection": "All aligned gzip header starts in the little-endian FFS1 partition. One 512-byte sector of the post-direct pointer table overwritten with FF at a time and restored. Score only official TGZ and bsd.rd inode positions in version subdirectory and active pointer sectors. Hold: 7.8 i386. Adjacent and alternate parent/group scans capped as in sector.py. Stored output hashed after EOF against external references; no extraction."
+}

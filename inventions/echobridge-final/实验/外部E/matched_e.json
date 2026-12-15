@@ -1,0 +1,226 @@
+[
+ {
+  "file": "disablefont.svgz",
+  "sha256": "edd0ce82e7a302a50d858f2803f55ce3b62212674d7f651386683378cb9ce20a",
+  "output_sha256": "9fa4db627ff53386ab1145719500c3b7b370cbc6c950ead1b3a25b80c1ea6a9a",
+  "image": "Fedora-12-x86_64-Live-KDE.img",
+  "runs": [
+   [
+    231112704,
+    32768
+   ],
+   [
+    231452672,
+    20480
+   ],
+   [
+    231649280,
+    2302
+   ]
+  ],
+  "inode": 76666,
+  "others": [
+   {
+    "image": "openSUSE-11.4-KDE-LiveCD-x86_64.img",
+    "runs": [
+     [
+      521310208,
+      49152
+     ],
+     [
+      521363456,
+      6398
+     ]
+    ],
+    "inode": 20545,
+    "same_bytes": true,
+    "same_output": true
+   },
+   {
+    "image": "openSUSE-12.2-KDE-LiveCD-x86_64.img",
+    "runs": [
+     [
+      2472587264,
+      49152
+     ],
+     [
+      2472640512,
+      6398
+     ]
+    ],
+    "inode": 39321,
+    "same_bytes": true,
+    "same_output": true
+   }
+  ]
+ },
+ {
+  "file": "addfont.svgz",
+  "sha256": "193f684ab2e093572b5fc981c98f983dea4006750262e6f684da260d66378068",
+  "output_sha256": "aca4ea764da54fa0539d1c18f20341867a3edc750d27634f8727d17ea71fda53",
+  "image": "Fedora-12-x86_64-Live-KDE.img",
+  "runs": [
+   [
+    230526976,
+    28672
+   ],
+   [
+    230674432,
+    12288
+   ],
+   [
+    230875136,
+    8192
+   ],
+   [
+    231104512,
+    6248
+   ]
+  ],
+  "inode": 76665,
+  "others": [
+   {
+    "image": "openSUSE-11.4-KDE-LiveCD-x86_64.img",
+    "runs": [
+     [
+      521248768,
+      49152
+     ],
+     [
+      521302016,
+      6248
+     ]
+    ],
+    "inode": 20544,
+    "same_bytes": true,
+    "same_output": true
+   },
+   {
+    "image": "openSUSE-12.2-KDE-LiveCD-x86_64.img",
+    "runs": [
+     [
+      2472525824,
+      49152
+     ],
+     [
+      2472579072,
+      6248
+     ]
+    ],
+    "inode": 39320,
+    "same_bytes": true,
+    "same_output": true
+   }
+  ]
+ },
+ {
+  "file": "enablefont.svgz",
+  "sha256": "bd5e01acd1a69aeb0b907960491c604e74dad265f35d70cf7c1758227faa0f20",
+  "output_sha256": "eaccd494c5ac86e57ee0b3517acdd0164ed088f2b40fd03318a6545987a25177",
+  "image": "Fedora-12-x86_64-Live-KDE.img",
+  "runs": [
+   [
+    231653376,
+    16384
+   ],
+   [
+    231968768,
+    28672
+   ],
+   [
+    232230912,
+    10194
+   ]
+  ],
+  "inode": 76667,
+  "others": [
+   {
+    "image": "openSUSE-11.4-KDE-LiveCD-x86_64.img",
+    "runs": [
+     [
+      521371648,
+      49152
+     ],
+     [
+      521424896,
+      6098
+     ]
+    ],
+    "inode": 20546,
+    "same_bytes": true,
+    "same_output": true
+   },
+   {
+    "image": "openSUSE-12.2-KDE-LiveCD-x86_64.img",
+    "runs": [
+     [
+      2472648704,
+      49152
+     ],
+     [
+      2472701952,
+      6098
+     ]
+    ],
+    "inode": 39322,
+    "same_bytes": true,
+    "same_output": true
+   }
+  ]
+ },
+ {
+  "file": "preferences-desktop-font-installer.svgz",
+  "sha256": "1880d475a7874ca4108ca9a00cb743cffdd69e5435c8f36aad6bdfeeda87e940",
+  "output_sha256": "d46bb0c4f27b92160b97103489d0bd1b2c21e7486fdbae47be589f73ef605e60",
+  "image": "Fedora-12-x86_64-Live-KDE.img",
+  "runs": [
+   [
+    215990272,
+    16384
+   ],
+   [
+    216190976,
+    12288
+   ],
+   [
+    216469504,
+    25463
+   ]
+  ],
+  "inode": 76563,
+  "others": [
+   {
+    "image": "openSUSE-11.4-KDE-LiveCD-x86_64.img",
+    "runs": [
+     [
+      1213177856,
+      49152
+     ],
+     [
+      1213231104,
+      4983
+     ]
+    ],
+    "inode": 50333,
+    "same_bytes": true,
+    "same_output": true
+   },
+   {
+    "image": "openSUSE-12.2-KDE-LiveCD-x86_64.img",
+    "runs": [
+     [
+      2458361856,
+      49152
+     ],
+     [
+      2458415104,
+      4983
+     ]
+    ],
+    "inode": 37901,
+    "same_bytes": true,
+    "same_output": true
+   }
+  ]
+ }
+]

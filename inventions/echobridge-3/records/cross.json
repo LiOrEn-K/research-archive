@@ -1,0 +1,2306 @@
+[
+ [
+  "77",
+  {
+   "paired_map_ns": 131225.0,
+   "direct_map_ns": 157187.5,
+   "name": "base77.tgz",
+   "pos": 642194,
+   "stop": 804007,
+   "n": 34321,
+   "history_bytes": 18455,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 498400,
+   "template_ns": 418000
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 141325.0,
+   "direct_map_ns": 161312.5,
+   "name": "base77.tgz",
+   "pos": 804007,
+   "stop": 964934,
+   "n": 34065,
+   "history_bytes": 18296,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 589000,
+   "template_ns": 434700
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 132512.5,
+   "direct_map_ns": 152837.5,
+   "name": "base77.tgz",
+   "pos": 964934,
+   "stop": 1125683,
+   "n": 34011,
+   "history_bytes": 18250,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 520800,
+   "template_ns": 409600
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 138362.5,
+   "direct_map_ns": 162475.0,
+   "name": "base77.tgz",
+   "pos": 1125683,
+   "stop": 1286529,
+   "n": 34145,
+   "history_bytes": 18319,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 531000,
+   "template_ns": 521300
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 139062.5,
+   "direct_map_ns": 164762.5,
+   "name": "base77.tgz",
+   "pos": 1286529,
+   "stop": 1448109,
+   "n": 34267,
+   "history_bytes": 18500,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 527500,
+   "template_ns": 485300
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 142650.0,
+   "direct_map_ns": 155550.0,
+   "name": "base77.tgz",
+   "pos": 1448109,
+   "stop": 1609493,
+   "n": 34195,
+   "history_bytes": 18484,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 566900,
+   "template_ns": 546900
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 134000.0,
+   "direct_map_ns": 153112.5,
+   "name": "base77.tgz",
+   "pos": 1609493,
+   "stop": 1771270,
+   "n": 34431,
+   "history_bytes": 18597,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 556900,
+   "template_ns": 463700
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 129750.0,
+   "direct_map_ns": 166425.0,
+   "name": "base77.tgz",
+   "pos": 1771270,
+   "stop": 1933025,
+   "n": 34271,
+   "history_bytes": 18566,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 480600,
+   "template_ns": 507100
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 321350.0,
+   "direct_map_ns": 232612.5,
+   "name": "comp77.tgz",
+   "pos": 544038,
+   "stop": 723861,
+   "n": 62819,
+   "history_bytes": 26179,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1274900,
+   "template_ns": 680800
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 291050.0,
+   "direct_map_ns": 224275.0,
+   "name": "comp77.tgz",
+   "pos": 723861,
+   "stop": 907356,
+   "n": 57963,
+   "history_bytes": 15438,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1110000,
+   "template_ns": 820800
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 333775.0,
+   "direct_map_ns": 250725.0,
+   "name": "comp77.tgz",
+   "pos": 907356,
+   "stop": 1092341,
+   "n": 57101,
+   "history_bytes": 23096,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1050800,
+   "template_ns": 731700
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 251950.0,
+   "direct_map_ns": 218075.0,
+   "name": "comp77.tgz",
+   "pos": 1092341,
+   "stop": 1270095,
+   "n": 53123,
+   "history_bytes": 19075,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1002000,
+   "template_ns": 646000
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 291500.0,
+   "direct_map_ns": 224900.0,
+   "name": "comp77.tgz",
+   "pos": 1270095,
+   "stop": 1452376,
+   "n": 53670,
+   "history_bytes": 13140,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1203400,
+   "template_ns": 676200
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 298575.0,
+   "direct_map_ns": 248787.5,
+   "name": "comp77.tgz",
+   "pos": 1452376,
+   "stop": 1634131,
+   "n": 62080,
+   "history_bytes": 21041,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1152900,
+   "template_ns": 813400
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 440812.5,
+   "direct_map_ns": 335437.5,
+   "name": "comp77.tgz",
+   "pos": 1634131,
+   "stop": 1848811,
+   "n": 185278,
+   "history_bytes": 8381,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1741600,
+   "template_ns": 1416400
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 258812.5,
+   "direct_map_ns": 210100.0,
+   "name": "comp77.tgz",
+   "pos": 1848811,
+   "stop": 2028301,
+   "n": 66339,
+   "history_bytes": 9533,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1242700,
+   "template_ns": 1152000
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 130787.5,
+   "direct_map_ns": 142050.0,
+   "name": "game77.tgz",
+   "pos": 579464,
+   "stop": 734122,
+   "n": 36844,
+   "history_bytes": 0,
+   "compared": 8,
+   "variants": 1,
+   "ordinary_ns": 555500,
+   "template_ns": 402900
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 317487.5,
+   "direct_map_ns": 234937.5,
+   "name": "game77.tgz",
+   "pos": 734122,
+   "stop": 912782,
+   "n": 49997,
+   "history_bytes": 20012,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1084500,
+   "template_ns": 703900
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 233750.0,
+   "direct_map_ns": 217062.5,
+   "name": "game77.tgz",
+   "pos": 912782,
+   "stop": 1085524,
+   "n": 41455,
+   "history_bytes": 14686,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1023100,
+   "template_ns": 613200
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 276275.0,
+   "direct_map_ns": 243862.5,
+   "name": "game77.tgz",
+   "pos": 1085524,
+   "stop": 1276344,
+   "n": 60505,
+   "history_bytes": 21084,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1186300,
+   "template_ns": 567300
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 418425.0,
+   "direct_map_ns": 298425.0,
+   "name": "game77.tgz",
+   "pos": 1276344,
+   "stop": 1497541,
+   "n": 70106,
+   "history_bytes": 44849,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1471200,
+   "template_ns": 992800
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 335450.0,
+   "direct_map_ns": 268025.0,
+   "name": "game77.tgz",
+   "pos": 1497541,
+   "stop": 1685019,
+   "n": 64702,
+   "history_bytes": 33870,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1221700,
+   "template_ns": 846000
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 315425.0,
+   "direct_map_ns": 252550.0,
+   "name": "game77.tgz",
+   "pos": 1685019,
+   "stop": 1868771,
+   "n": 57892,
+   "history_bytes": 32375,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1205200,
+   "template_ns": 914700
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 370812.5,
+   "direct_map_ns": 267287.5,
+   "name": "game77.tgz",
+   "pos": 1868771,
+   "stop": 2056973,
+   "n": 69598,
+   "history_bytes": 38006,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1315300,
+   "template_ns": 855800
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 587950.0,
+   "direct_map_ns": 424637.5,
+   "name": "man77.tgz",
+   "pos": 722441,
+   "stop": 973319,
+   "n": 105052,
+   "history_bytes": 86063,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1888500,
+   "template_ns": 1434600
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 609575.0,
+   "direct_map_ns": 459525.0,
+   "name": "man77.tgz",
+   "pos": 973319,
+   "stop": 1221625,
+   "n": 114335,
+   "history_bytes": 93767,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1799500,
+   "template_ns": 1564300
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 650575.0,
+   "direct_map_ns": 491987.5,
+   "name": "man77.tgz",
+   "pos": 1221625,
+   "stop": 1464105,
+   "n": 131465,
+   "history_bytes": 91834,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1972100,
+   "template_ns": 1744200
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 607062.5,
+   "direct_map_ns": 457950.0,
+   "name": "man77.tgz",
+   "pos": 1464105,
+   "stop": 1704595,
+   "n": 108905,
+   "history_bytes": 73610,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1862100,
+   "template_ns": 1435900
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 587150.0,
+   "direct_map_ns": 448687.5,
+   "name": "man77.tgz",
+   "pos": 1704595,
+   "stop": 1945897,
+   "n": 114563,
+   "history_bytes": 71195,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1929600,
+   "template_ns": 1434100
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 608650.0,
+   "direct_map_ns": 438012.5,
+   "name": "man77.tgz",
+   "pos": 1945897,
+   "stop": 2191874,
+   "n": 105534,
+   "history_bytes": 78084,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1910200,
+   "template_ns": 1421400
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 589662.5,
+   "direct_map_ns": 442825.0,
+   "name": "man77.tgz",
+   "pos": 2191874,
+   "stop": 2432095,
+   "n": 109840,
+   "history_bytes": 78192,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1924500,
+   "template_ns": 1652300
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 637812.5,
+   "direct_map_ns": 451775.0,
+   "name": "man77.tgz",
+   "pos": 2432095,
+   "stop": 2678635,
+   "n": 130002,
+   "history_bytes": 90926,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1962500,
+   "template_ns": 1822400
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 274325.0,
+   "direct_map_ns": 212537.5,
+   "name": "bsd.rd",
+   "pos": 530387,
+   "stop": 705601,
+   "n": 36194,
+   "history_bytes": 16322,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1013800,
+   "template_ns": 899300
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 299075.0,
+   "direct_map_ns": 226987.5,
+   "name": "bsd.rd",
+   "pos": 705601,
+   "stop": 886255,
+   "n": 40333,
+   "history_bytes": 19692,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1043300,
+   "template_ns": 629600
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 305562.5,
+   "direct_map_ns": 217887.5,
+   "name": "bsd.rd",
+   "pos": 886255,
+   "stop": 1062329,
+   "n": 36564,
+   "history_bytes": 18258,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 978700,
+   "template_ns": 600800
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 370275.0,
+   "direct_map_ns": 247312.5,
+   "name": "bsd.rd",
+   "pos": 1062329,
+   "stop": 1239626,
+   "n": 38273,
+   "history_bytes": 16980,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1130400,
+   "template_ns": 623500
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 296637.5,
+   "direct_map_ns": 254900.0,
+   "name": "bsd.rd",
+   "pos": 1239626,
+   "stop": 1421624,
+   "n": 42041,
+   "history_bytes": 21897,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1075800,
+   "template_ns": 698600
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 352237.5,
+   "direct_map_ns": 284912.5,
+   "name": "bsd.rd",
+   "pos": 1421624,
+   "stop": 1609725,
+   "n": 47351,
+   "history_bytes": 26361,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1161800,
+   "template_ns": 808200
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 318962.5,
+   "direct_map_ns": 243175.0,
+   "name": "bsd.rd",
+   "pos": 1609725,
+   "stop": 1789854,
+   "n": 41688,
+   "history_bytes": 20341,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1024700,
+   "template_ns": 589400
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 292450.0,
+   "direct_map_ns": 265912.5,
+   "name": "bsd.rd",
+   "pos": 1789854,
+   "stop": 1973262,
+   "n": 51626,
+   "history_bytes": 24447,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1106900,
+   "template_ns": 770900
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 344637.5,
+   "direct_map_ns": 276200.0,
+   "name": "xbase77.tgz",
+   "pos": 531971,
+   "stop": 723320,
+   "n": 54161,
+   "history_bytes": 28809,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1169200,
+   "template_ns": 989500
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 313125.0,
+   "direct_map_ns": 247712.5,
+   "name": "xbase77.tgz",
+   "pos": 723320,
+   "stop": 905019,
+   "n": 46234,
+   "history_bytes": 23361,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1112900,
+   "template_ns": 658000
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 273962.5,
+   "direct_map_ns": 231412.5,
+   "name": "xbase77.tgz",
+   "pos": 905019,
+   "stop": 1096167,
+   "n": 67433,
+   "history_bytes": 9977,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1126300,
+   "template_ns": 718800
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 381150.0,
+   "direct_map_ns": 263362.5,
+   "name": "xbase77.tgz",
+   "pos": 1096167,
+   "stop": 1289435,
+   "n": 75192,
+   "history_bytes": 50243,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1207900,
+   "template_ns": 875400
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 363037.5,
+   "direct_map_ns": 300962.5,
+   "name": "xbase77.tgz",
+   "pos": 1289435,
+   "stop": 1482863,
+   "n": 78397,
+   "history_bytes": 26735,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1150300,
+   "template_ns": 1012900
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 243125.0,
+   "direct_map_ns": 216362.5,
+   "name": "xbase77.tgz",
+   "pos": 1482863,
+   "stop": 1668272,
+   "n": 46842,
+   "history_bytes": 20704,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 953300,
+   "template_ns": 648900
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 241162.5,
+   "direct_map_ns": 227125.0,
+   "name": "xbase77.tgz",
+   "pos": 1668272,
+   "stop": 1850124,
+   "n": 42766,
+   "history_bytes": 15023,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 928500,
+   "template_ns": 684400
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 245887.5,
+   "direct_map_ns": 217400.0,
+   "name": "xbase77.tgz",
+   "pos": 1850124,
+   "stop": 2035027,
+   "n": 42470,
+   "history_bytes": 20203,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 896600,
+   "template_ns": 530800
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 84387.5,
+   "direct_map_ns": 83212.5,
+   "name": "xfont77.tgz",
+   "pos": 531947,
+   "stop": 664616,
+   "n": 20250,
+   "history_bytes": 3596,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 374300,
+   "template_ns": 273200
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 80212.5,
+   "direct_map_ns": 79050.0,
+   "name": "xfont77.tgz",
+   "pos": 664616,
+   "stop": 797701,
+   "n": 19256,
+   "history_bytes": 2057,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 334900,
+   "template_ns": 262200
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 78350.0,
+   "direct_map_ns": 76412.5,
+   "name": "xfont77.tgz",
+   "pos": 797701,
+   "stop": 929896,
+   "n": 18130,
+   "history_bytes": 1707,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 310800,
+   "template_ns": 160800
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 80637.5,
+   "direct_map_ns": 81875.0,
+   "name": "xfont77.tgz",
+   "pos": 929896,
+   "stop": 1062864,
+   "n": 18999,
+   "history_bytes": 1830,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 317100,
+   "template_ns": 164400
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 82337.5,
+   "direct_map_ns": 80037.5,
+   "name": "xfont77.tgz",
+   "pos": 1062864,
+   "stop": 1196201,
+   "n": 20741,
+   "history_bytes": 3434,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 316200,
+   "template_ns": 170700
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 78312.5,
+   "direct_map_ns": 77462.5,
+   "name": "xfont77.tgz",
+   "pos": 1196201,
+   "stop": 1328489,
+   "n": 18262,
+   "history_bytes": 1760,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 303900,
+   "template_ns": 147900
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 81662.5,
+   "direct_map_ns": 80737.5,
+   "name": "xfont77.tgz",
+   "pos": 1328489,
+   "stop": 1461684,
+   "n": 20787,
+   "history_bytes": 3675,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 308700,
+   "template_ns": 157800
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 83787.5,
+   "direct_map_ns": 80987.5,
+   "name": "xfont77.tgz",
+   "pos": 1461684,
+   "stop": 1595249,
+   "n": 19301,
+   "history_bytes": 2522,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 310500,
+   "template_ns": 151800
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 485600.0,
+   "direct_map_ns": 356000.0,
+   "name": "xshare77.tgz",
+   "pos": 720790,
+   "stop": 930619,
+   "n": 161249,
+   "history_bytes": 24201,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1944500,
+   "template_ns": 1225100
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 698212.5,
+   "direct_map_ns": 516362.5,
+   "name": "xshare77.tgz",
+   "pos": 930619,
+   "stop": 1154438,
+   "n": 197632,
+   "history_bytes": 127986,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 2000200,
+   "template_ns": 2123500
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 703912.5,
+   "direct_map_ns": 504862.5,
+   "name": "xshare77.tgz",
+   "pos": 1154438,
+   "stop": 1380549,
+   "n": 209052,
+   "history_bytes": 150303,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 2178200,
+   "template_ns": 2811400
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 567950.0,
+   "direct_map_ns": 431400.0,
+   "name": "xshare77.tgz",
+   "pos": 1380549,
+   "stop": 1591844,
+   "n": 147064,
+   "history_bytes": 51240,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1874800,
+   "template_ns": 1691000
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 858262.5,
+   "direct_map_ns": 607750.0,
+   "name": "xshare77.tgz",
+   "pos": 1591844,
+   "stop": 1821626,
+   "n": 280500,
+   "history_bytes": 244936,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 2444300,
+   "template_ns": 2934400
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 715412.5,
+   "direct_map_ns": 499875.0,
+   "name": "xshare77.tgz",
+   "pos": 1821626,
+   "stop": 2047830,
+   "n": 184853,
+   "history_bytes": 138176,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 2093600,
+   "template_ns": 2094300
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 638050.0,
+   "direct_map_ns": 490612.5,
+   "name": "xshare77.tgz",
+   "pos": 2047830,
+   "stop": 2275002,
+   "n": 150299,
+   "history_bytes": 84138,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 2027400,
+   "template_ns": 1797200
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 617137.5,
+   "direct_map_ns": 464037.5,
+   "name": "xshare77.tgz",
+   "pos": 2275002,
+   "stop": 2487012,
+   "n": 184933,
+   "history_bytes": 56184,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 2119500,
+   "template_ns": 2039700
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 505312.5,
+   "direct_map_ns": 353075.0,
+   "name": "xserv77.tgz",
+   "pos": 536529,
+   "stop": 771387,
+   "n": 88964,
+   "history_bytes": 71397,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1731200,
+   "template_ns": 1389200
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 165750.0,
+   "direct_map_ns": 164050.0,
+   "name": "xserv77.tgz",
+   "pos": 771387,
+   "stop": 928030,
+   "n": 58107,
+   "history_bytes": 9750,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 919300,
+   "template_ns": 668700
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 137312.5,
+   "direct_map_ns": 131675.0,
+   "name": "xserv77.tgz",
+   "pos": 928030,
+   "stop": 1060307,
+   "n": 31479,
+   "history_bytes": 1795,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 704800,
+   "template_ns": 391600
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 224187.5,
+   "direct_map_ns": 215587.5,
+   "name": "xserv77.tgz",
+   "pos": 1060307,
+   "stop": 1258335,
+   "n": 86499,
+   "history_bytes": 2337,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1074300,
+   "template_ns": 644600
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 331762.5,
+   "direct_map_ns": 259687.5,
+   "name": "xserv77.tgz",
+   "pos": 1258335,
+   "stop": 1453438,
+   "n": 98816,
+   "history_bytes": 75500,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1029000,
+   "template_ns": 1043100
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 269862.5,
+   "direct_map_ns": 212400.0,
+   "name": "xserv77.tgz",
+   "pos": 1453438,
+   "stop": 1638700,
+   "n": 57018,
+   "history_bytes": 26130,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1194200,
+   "template_ns": 754700
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 291300.0,
+   "direct_map_ns": 221850.0,
+   "name": "xserv77.tgz",
+   "pos": 1638700,
+   "stop": 1820617,
+   "n": 45792,
+   "history_bytes": 24047,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 973700,
+   "template_ns": 768900
+  }
+ ],
+ [
+  "77",
+  {
+   "paired_map_ns": 301225.0,
+   "direct_map_ns": 236125.0,
+   "name": "xserv77.tgz",
+   "pos": 1820617,
+   "stop": 2001836,
+   "n": 44953,
+   "history_bytes": 23138,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1056900,
+   "template_ns": 643800
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 122625.0,
+   "direct_map_ns": 130787.5,
+   "name": "base78.tgz",
+   "pos": 638955,
+   "stop": 800780,
+   "n": 34244,
+   "history_bytes": 18552,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 537700,
+   "template_ns": 407000
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 158237.5,
+   "direct_map_ns": 171625.0,
+   "name": "base78.tgz",
+   "pos": 800780,
+   "stop": 962299,
+   "n": 34048,
+   "history_bytes": 18363,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 458900,
+   "template_ns": 407600
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 122775.0,
+   "direct_map_ns": 128725.0,
+   "name": "base78.tgz",
+   "pos": 962299,
+   "stop": 1123848,
+   "n": 34378,
+   "history_bytes": 18623,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 474400,
+   "template_ns": 444700
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 125637.5,
+   "direct_map_ns": 153112.5,
+   "name": "base78.tgz",
+   "pos": 1123848,
+   "stop": 1284841,
+   "n": 33972,
+   "history_bytes": 18356,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 529300,
+   "template_ns": 459700
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 121962.5,
+   "direct_map_ns": 143562.5,
+   "name": "base78.tgz",
+   "pos": 1284841,
+   "stop": 1446149,
+   "n": 34124,
+   "history_bytes": 18368,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 529900,
+   "template_ns": 445200
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 146337.5,
+   "direct_map_ns": 157425.0,
+   "name": "base78.tgz",
+   "pos": 1446149,
+   "stop": 1607183,
+   "n": 33973,
+   "history_bytes": 18212,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 472300,
+   "template_ns": 515000
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 136025.0,
+   "direct_map_ns": 133812.5,
+   "name": "base78.tgz",
+   "pos": 1607183,
+   "stop": 1766838,
+   "n": 33787,
+   "history_bytes": 18184,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 768800,
+   "template_ns": 623800
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 123587.5,
+   "direct_map_ns": 135562.5,
+   "name": "base78.tgz",
+   "pos": 1766838,
+   "stop": 1927752,
+   "n": 33863,
+   "history_bytes": 18168,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 531100,
+   "template_ns": 334600
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 337212.5,
+   "direct_map_ns": 295287.5,
+   "name": "comp78.tgz",
+   "pos": 544840,
+   "stop": 724695,
+   "n": 62676,
+   "history_bytes": 25759,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1121300,
+   "template_ns": 639300
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 335237.5,
+   "direct_map_ns": 229612.5,
+   "name": "comp78.tgz",
+   "pos": 724695,
+   "stop": 908591,
+   "n": 57951,
+   "history_bytes": 19093,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1093900,
+   "template_ns": 737600
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 360100.0,
+   "direct_map_ns": 246137.5,
+   "name": "comp78.tgz",
+   "pos": 908591,
+   "stop": 1094245,
+   "n": 56889,
+   "history_bytes": 21004,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1102100,
+   "template_ns": 696900
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 264600.0,
+   "direct_map_ns": 206362.5,
+   "name": "comp78.tgz",
+   "pos": 1094245,
+   "stop": 1269324,
+   "n": 52037,
+   "history_bytes": 22161,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 905600,
+   "template_ns": 631100
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 324525.0,
+   "direct_map_ns": 217775.0,
+   "name": "comp78.tgz",
+   "pos": 1269324,
+   "stop": 1454422,
+   "n": 55346,
+   "history_bytes": 15027,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1320900,
+   "template_ns": 835900
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 324262.5,
+   "direct_map_ns": 253325.0,
+   "name": "comp78.tgz",
+   "pos": 1454422,
+   "stop": 1638119,
+   "n": 61475,
+   "history_bytes": 21007,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1295900,
+   "template_ns": 821300
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 495775.0,
+   "direct_map_ns": 362787.5,
+   "name": "comp78.tgz",
+   "pos": 1638119,
+   "stop": 1849777,
+   "n": 178100,
+   "history_bytes": 13142,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1982400,
+   "template_ns": 1894300
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 416587.5,
+   "direct_map_ns": 250250.0,
+   "name": "comp78.tgz",
+   "pos": 1849777,
+   "stop": 2041970,
+   "n": 92590,
+   "history_bytes": 24996,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1662600,
+   "template_ns": 1295500
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 171162.5,
+   "direct_map_ns": 165700.0,
+   "name": "game78.tgz",
+   "pos": 579240,
+   "stop": 734517,
+   "n": 37228,
+   "history_bytes": 0,
+   "compared": 8,
+   "variants": 1,
+   "ordinary_ns": 668900,
+   "template_ns": 582000
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 318850.0,
+   "direct_map_ns": 255175.0,
+   "name": "game78.tgz",
+   "pos": 734517,
+   "stop": 913568,
+   "n": 50039,
+   "history_bytes": 20517,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1201700,
+   "template_ns": 827200
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 276150.0,
+   "direct_map_ns": 195937.5,
+   "name": "game78.tgz",
+   "pos": 913568,
+   "stop": 1084589,
+   "n": 40791,
+   "history_bytes": 14289,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1395000,
+   "template_ns": 774600
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 319487.5,
+   "direct_map_ns": 234262.5,
+   "name": "game78.tgz",
+   "pos": 1084589,
+   "stop": 1275162,
+   "n": 60775,
+   "history_bytes": 20842,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1273800,
+   "template_ns": 713200
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 434625.0,
+   "direct_map_ns": 281900.0,
+   "name": "game78.tgz",
+   "pos": 1275162,
+   "stop": 1495920,
+   "n": 69995,
+   "history_bytes": 44737,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1370300,
+   "template_ns": 1327900
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 369612.5,
+   "direct_map_ns": 249662.5,
+   "name": "game78.tgz",
+   "pos": 1495920,
+   "stop": 1683281,
+   "n": 67415,
+   "history_bytes": 26929,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1355500,
+   "template_ns": 1103400
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 351375.0,
+   "direct_map_ns": 240300.0,
+   "name": "game78.tgz",
+   "pos": 1683281,
+   "stop": 1866295,
+   "n": 56125,
+   "history_bytes": 30791,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1671700,
+   "template_ns": 1170100
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 387812.5,
+   "direct_map_ns": 262275.0,
+   "name": "game78.tgz",
+   "pos": 1866295,
+   "stop": 2054545,
+   "n": 65800,
+   "history_bytes": 38651,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1273500,
+   "template_ns": 1309300
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 599762.5,
+   "direct_map_ns": 425275.0,
+   "name": "man78.tgz",
+   "pos": 722570,
+   "stop": 973422,
+   "n": 105031,
+   "history_bytes": 86016,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1779200,
+   "template_ns": 1227800
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 730662.5,
+   "direct_map_ns": 453787.5,
+   "name": "man78.tgz",
+   "pos": 973422,
+   "stop": 1221726,
+   "n": 114313,
+   "history_bytes": 94001,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1695400,
+   "template_ns": 1746000
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 751012.5,
+   "direct_map_ns": 587500.0,
+   "name": "man78.tgz",
+   "pos": 1221726,
+   "stop": 1464192,
+   "n": 131459,
+   "history_bytes": 91790,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1849100,
+   "template_ns": 2042700
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 624375.0,
+   "direct_map_ns": 480687.5,
+   "name": "man78.tgz",
+   "pos": 1464192,
+   "stop": 1704934,
+   "n": 109148,
+   "history_bytes": 73830,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 2282300,
+   "template_ns": 1904400
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 647962.5,
+   "direct_map_ns": 461437.5,
+   "name": "man78.tgz",
+   "pos": 1704934,
+   "stop": 1946229,
+   "n": 114555,
+   "history_bytes": 70988,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1735800,
+   "template_ns": 1434900
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 598137.5,
+   "direct_map_ns": 457175.0,
+   "name": "man78.tgz",
+   "pos": 1946229,
+   "stop": 2192182,
+   "n": 105535,
+   "history_bytes": 78011,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1883400,
+   "template_ns": 1588400
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 631225.0,
+   "direct_map_ns": 448700.0,
+   "name": "man78.tgz",
+   "pos": 2192182,
+   "stop": 2432651,
+   "n": 110373,
+   "history_bytes": 78788,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1689900,
+   "template_ns": 1513200
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 648375.0,
+   "direct_map_ns": 453437.5,
+   "name": "man78.tgz",
+   "pos": 2432651,
+   "stop": 2678983,
+   "n": 129508,
+   "history_bytes": 90320,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1806900,
+   "template_ns": 1626400
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 283237.5,
+   "direct_map_ns": 213062.5,
+   "name": "bsd.rd",
+   "pos": 530024,
+   "stop": 706224,
+   "n": 36414,
+   "history_bytes": 16578,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 985400,
+   "template_ns": 733900
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 327200.0,
+   "direct_map_ns": 224350.0,
+   "name": "bsd.rd",
+   "pos": 706224,
+   "stop": 885968,
+   "n": 40062,
+   "history_bytes": 19089,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1091500,
+   "template_ns": 829500
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 278150.0,
+   "direct_map_ns": 203787.5,
+   "name": "bsd.rd",
+   "pos": 885968,
+   "stop": 1061305,
+   "n": 36249,
+   "history_bytes": 17853,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 954700,
+   "template_ns": 668000
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 330200.0,
+   "direct_map_ns": 243012.5,
+   "name": "bsd.rd",
+   "pos": 1061305,
+   "stop": 1239674,
+   "n": 38703,
+   "history_bytes": 17424,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1014900,
+   "template_ns": 533800
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 294462.5,
+   "direct_map_ns": 243562.5,
+   "name": "bsd.rd",
+   "pos": 1239674,
+   "stop": 1421678,
+   "n": 41819,
+   "history_bytes": 21879,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1094800,
+   "template_ns": 566900
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 388325.0,
+   "direct_map_ns": 242462.5,
+   "name": "bsd.rd",
+   "pos": 1421678,
+   "stop": 1609309,
+   "n": 47630,
+   "history_bytes": 26420,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1271000,
+   "template_ns": 680200
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 314712.5,
+   "direct_map_ns": 216362.5,
+   "name": "bsd.rd",
+   "pos": 1609309,
+   "stop": 1789415,
+   "n": 41890,
+   "history_bytes": 20568,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 982700,
+   "template_ns": 732600
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 400337.5,
+   "direct_map_ns": 267662.5,
+   "name": "bsd.rd",
+   "pos": 1789415,
+   "stop": 1972724,
+   "n": 51115,
+   "history_bytes": 24015,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1041300,
+   "template_ns": 690600
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 338500.0,
+   "direct_map_ns": 253912.5,
+   "name": "xbase78.tgz",
+   "pos": 678999,
+   "stop": 869440,
+   "n": 53518,
+   "history_bytes": 27772,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1175600,
+   "template_ns": 772400
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 305575.0,
+   "direct_map_ns": 227350.0,
+   "name": "xbase78.tgz",
+   "pos": 869440,
+   "stop": 1052512,
+   "n": 44331,
+   "history_bytes": 23490,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1080600,
+   "template_ns": 719200
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 362650.0,
+   "direct_map_ns": 270112.5,
+   "name": "xbase78.tgz",
+   "pos": 1052512,
+   "stop": 1233416,
+   "n": 47895,
+   "history_bytes": 21235,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1385900,
+   "template_ns": 588900
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 524950.0,
+   "direct_map_ns": 357562.5,
+   "name": "xbase78.tgz",
+   "pos": 1233416,
+   "stop": 1443568,
+   "n": 90733,
+   "history_bytes": 54422,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1986600,
+   "template_ns": 966600
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 554537.5,
+   "direct_map_ns": 371112.5,
+   "name": "xbase78.tgz",
+   "pos": 1443568,
+   "stop": 1656632,
+   "n": 87490,
+   "history_bytes": 55127,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1592600,
+   "template_ns": 1324800
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 451387.5,
+   "direct_map_ns": 324687.5,
+   "name": "xbase78.tgz",
+   "pos": 1656632,
+   "stop": 1859093,
+   "n": 91736,
+   "history_bytes": 57786,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1789700,
+   "template_ns": 1187200
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 302275.0,
+   "direct_map_ns": 220825.0,
+   "name": "xbase78.tgz",
+   "pos": 1859093,
+   "stop": 2036608,
+   "n": 45044,
+   "history_bytes": 17812,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1179100,
+   "template_ns": 725100
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 350900.0,
+   "direct_map_ns": 246687.5,
+   "name": "xbase78.tgz",
+   "pos": 2036608,
+   "stop": 2217531,
+   "n": 58485,
+   "history_bytes": 26111,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1096400,
+   "template_ns": 719600
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 83087.5,
+   "direct_map_ns": 81087.5,
+   "name": "xfont78.tgz",
+   "pos": 531680,
+   "stop": 664296,
+   "n": 20265,
+   "history_bytes": 3609,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 394700,
+   "template_ns": 351900
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 88512.5,
+   "direct_map_ns": 77487.5,
+   "name": "xfont78.tgz",
+   "pos": 664296,
+   "stop": 797385,
+   "n": 19255,
+   "history_bytes": 2056,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 321000,
+   "template_ns": 297600
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 78725.0,
+   "direct_map_ns": 74500.0,
+   "name": "xfont78.tgz",
+   "pos": 797385,
+   "stop": 929657,
+   "n": 18127,
+   "history_bytes": 1707,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 316500,
+   "template_ns": 176600
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 95625.0,
+   "direct_map_ns": 102187.5,
+   "name": "xfont78.tgz",
+   "pos": 929657,
+   "stop": 1062590,
+   "n": 19000,
+   "history_bytes": 1829,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 347300,
+   "template_ns": 205700
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 83712.5,
+   "direct_map_ns": 76350.0,
+   "name": "xfont78.tgz",
+   "pos": 1062590,
+   "stop": 1195996,
+   "n": 20740,
+   "history_bytes": 3435,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 402900,
+   "template_ns": 191200
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 81525.0,
+   "direct_map_ns": 80350.0,
+   "name": "xfont78.tgz",
+   "pos": 1195996,
+   "stop": 1328220,
+   "n": 18265,
+   "history_bytes": 1761,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 318200,
+   "template_ns": 193800
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 81662.5,
+   "direct_map_ns": 75675.0,
+   "name": "xfont78.tgz",
+   "pos": 1328220,
+   "stop": 1461423,
+   "n": 20784,
+   "history_bytes": 3673,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 345800,
+   "template_ns": 184400
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 81200.0,
+   "direct_map_ns": 76037.5,
+   "name": "xfont78.tgz",
+   "pos": 1461423,
+   "stop": 1594993,
+   "n": 19289,
+   "history_bytes": 2510,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 333700,
+   "template_ns": 179200
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 499162.5,
+   "direct_map_ns": 351750.0,
+   "name": "xshare78.tgz",
+   "pos": 721115,
+   "stop": 930963,
+   "n": 161651,
+   "history_bytes": 23790,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1968400,
+   "template_ns": 1247600
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 715962.5,
+   "direct_map_ns": 564975.0,
+   "name": "xshare78.tgz",
+   "pos": 930963,
+   "stop": 1154262,
+   "n": 197087,
+   "history_bytes": 127469,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 2302300,
+   "template_ns": 2344000
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 740450.0,
+   "direct_map_ns": 511350.0,
+   "name": "xshare78.tgz",
+   "pos": 1154262,
+   "stop": 1380422,
+   "n": 209327,
+   "history_bytes": 150361,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 2092900,
+   "template_ns": 2418900
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 587925.0,
+   "direct_map_ns": 447700.0,
+   "name": "xshare78.tgz",
+   "pos": 1380422,
+   "stop": 1592006,
+   "n": 151498,
+   "history_bytes": 51516,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1934200,
+   "template_ns": 1733300
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 936662.5,
+   "direct_map_ns": 582950.0,
+   "name": "xshare78.tgz",
+   "pos": 1592006,
+   "stop": 1821443,
+   "n": 276156,
+   "history_bytes": 240331,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 2263900,
+   "template_ns": 2899000
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 703950.0,
+   "direct_map_ns": 543525.0,
+   "name": "xshare78.tgz",
+   "pos": 1821443,
+   "stop": 2047409,
+   "n": 187403,
+   "history_bytes": 140430,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 2516900,
+   "template_ns": 2300600
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 707562.5,
+   "direct_map_ns": 535237.5,
+   "name": "xshare78.tgz",
+   "pos": 2047409,
+   "stop": 2274828,
+   "n": 148384,
+   "history_bytes": 81670,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 2123800,
+   "template_ns": 2238500
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 689100.0,
+   "direct_map_ns": 536712.5,
+   "name": "xshare78.tgz",
+   "pos": 2274828,
+   "stop": 2486093,
+   "n": 183967,
+   "history_bytes": 55729,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1983900,
+   "template_ns": 1761500
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 554562.5,
+   "direct_map_ns": 376987.5,
+   "name": "xserv78.tgz",
+   "pos": 533814,
+   "stop": 768219,
+   "n": 88090,
+   "history_bytes": 71953,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1800800,
+   "template_ns": 1395800
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 172812.5,
+   "direct_map_ns": 169062.5,
+   "name": "xserv78.tgz",
+   "pos": 768219,
+   "stop": 925147,
+   "n": 59021,
+   "history_bytes": 8517,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 826200,
+   "template_ns": 655100
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 132187.5,
+   "direct_map_ns": 148212.5,
+   "name": "xserv78.tgz",
+   "pos": 925147,
+   "stop": 1057471,
+   "n": 31453,
+   "history_bytes": 2019,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 593000,
+   "template_ns": 603700
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 262937.5,
+   "direct_map_ns": 215150.0,
+   "name": "xserv78.tgz",
+   "pos": 1057471,
+   "stop": 1254410,
+   "n": 84692,
+   "history_bytes": 2411,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1338700,
+   "template_ns": 710500
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 367487.5,
+   "direct_map_ns": 269837.5,
+   "name": "xserv78.tgz",
+   "pos": 1254410,
+   "stop": 1449189,
+   "n": 98487,
+   "history_bytes": 74841,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1042400,
+   "template_ns": 1186900
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 292400.0,
+   "direct_map_ns": 245512.5,
+   "name": "xserv78.tgz",
+   "pos": 1449189,
+   "stop": 1635270,
+   "n": 58660,
+   "history_bytes": 28304,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1143400,
+   "template_ns": 978200
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 303850.0,
+   "direct_map_ns": 226125.0,
+   "name": "xserv78.tgz",
+   "pos": 1635270,
+   "stop": 1816406,
+   "n": 45204,
+   "history_bytes": 24072,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1048000,
+   "template_ns": 788600
+  }
+ ],
+ [
+  "78",
+  {
+   "paired_map_ns": 338925.0,
+   "direct_map_ns": 245350.0,
+   "name": "xserv78.tgz",
+   "pos": 1816406,
+   "stop": 1997835,
+   "n": 45438,
+   "history_bytes": 23837,
+   "compared": 8,
+   "variants": 8,
+   "ordinary_ns": 1095300,
+   "template_ns": 681200
+  }
+ ]
+]

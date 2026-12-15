@@ -1,0 +1,39 @@
+[
+  {
+    "name": "oxley_guitar01.flac",
+    "url": "https://archive.org/download/BrylieChristopherOxleyGuitar20180119/BrylieChristopherOxley_guitar_2018-01-19-01.flac",
+    "source": "Brylie Christopher Oxley recordings via Internet Archive",
+    "sha256": "17c7787e79d5b936e1efec4ff3016f0b8ce43395d702fa787827f73ec5f2fd10",
+    "license": "CC0 1.0",
+    "attribution": "Brylie Christopher Oxley: Brylie Christopher Oxley - guitar - 2018-01-19 (01)",
+    "license_source": "https://archive.org/details/BrylieChristopherOxleyGuitar20180119",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "archive_metadata": "https://archive.org/metadata/BrylieChristopherOxleyGuitar20180119",
+    "archive_sha1": "53e429d95208d7b82df4ed94ad678f468afaf1c2",
+    "bytes": 2608941,
+    "magic_hex": "664c6143",
+    "duration_s": 53.525896,
+    "sample_rate_hz": 44100,
+    "channels": 1,
+    "codec": "flac",
+    "bits_per_sample": 16
+  },
+  {
+    "name": "pollok_traffic.mp3",
+    "url": "https://archive.org/download/FieldRecordingOfTrafficOn/PollokParkWalk1.mp3",
+    "source": "awaycaboose field recordings via Internet Archive",
+    "sha256": "9081a5a20fd2aae840cf766d44d6eb674d71011d38f94eab9d4e80deb5c9d181",
+    "license": "CC0 1.0",
+    "attribution": "awaycaboose: pollokwalk1",
+    "license_source": "https://archive.org/details/FieldRecordingOfTrafficOn",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "archive_metadata": "https://archive.org/metadata/FieldRecordingOfTrafficOn",
+    "archive_sha1": "e56cf409aaa1c941a68f98317edb0ba04a329dfa",
+    "bytes": 2000936,
+    "magic_hex": "49443303",
+    "duration_s": 49.892426,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "codec": "mp3"
+  }
+]

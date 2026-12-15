@@ -1,0 +1,71 @@
+{
+ "image": "dom.dat",
+ "method": "pool",
+ "mode": 3,
+ "sec": 0.0027587999356910586,
+ "anchor_sec": 0.00023269990924745798,
+ "found": [
+  {
+   "footer": 313381725,
+   "changes": 1,
+   "adjusted": [
+    [
+     16257,
+     [
+      127
+     ]
+    ]
+   ],
+   "dup_keys": 0,
+   "start": 53637120,
+   "n": 27,
+   "sha": "c17a9d6c38809e546826b5fdf8e497822fbdec32bf3d58dbada4d862537a7d2c",
+   "size": 25459,
+   "runs": [
+    [
+     53637120,
+     16384
+    ],
+    [
+     313372672,
+     9075
+    ]
+   ]
+  },
+  {
+   "footer": 607232500,
+   "changes": 1,
+   "adjusted": [
+    [
+     3716,
+     [
+      380
+     ]
+    ]
+   ],
+   "dup_keys": 0,
+   "start": 606416896,
+   "n": 17,
+   "sha": "a476414f7ac77e75a917637e72f9375e16c78b428f54798d6018e3e5a031167a",
+   "size": 8714,
+   "runs": [
+    [
+     606416896,
+     4096
+    ],
+    [
+     607227904,
+     4618
+    ]
+   ]
+  },
+  {
+   "footer": 302746094,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "split directory"
+  }
+ ],
+ "graph": []
+}

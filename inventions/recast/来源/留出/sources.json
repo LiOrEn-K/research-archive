@@ -1,0 +1,14 @@
+{
+ "noble": [
+  "https://cloud-images.ubuntu.com/releases/noble/release-20261017/",
+  "ubuntu-24.04-server-cloudimg-amd64.img",
+  "SHA256SUMS",
+  "04e8f2461a16a44e78a370284471f29616cdd9baf1893df25807b71f985b6c94"
+ ],
+ "focal": [
+  "https://cloud-images.ubuntu.com/releases/focal/release-20250624/",
+  "ubuntu-20.04-server-cloudimg-amd64-disk-kvm.img",
+  "SHA256SUMS",
+  "32d6f5a1773c3c7e72b3c0dbbbac765e17befaf64f767712d1768406d643141d"
+ ]
+}

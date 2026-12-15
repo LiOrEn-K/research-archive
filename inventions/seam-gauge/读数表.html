@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';connect-src 'none'">
+<title>跨缝桥 3.1｜分向读数与复测</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#eff4f3;color:#193a42;font:16px/1.6 system-ui,'Microsoft YaHei',sans-serif}main{max-width:840px;margin:auto;padding:22px 14px}h1{font-size:25px;line-height:1.3;margin:6px 0 10px}h2{font-size:18px;margin:0 0 7px}p{margin:7px 0}section,details{padding:18px;background:white;margin:14px 0;border:1px solid #d2dfde;border-radius:11px}small,details{font-size:14px}small{color:#45636a}svg{display:block;width:100%;max-height:140px}label{display:block;margin:10px 0 2px;cursor:pointer}input[type=checkbox]{width:18px;height:18px;vertical-align:middle;accent-color:#066665}input[type=text]{width:100%;padding:9px 1px;border:1px solid #9bb8b8;border-radius:5px;font:17px ui-monospace,monospace;text-align:center}input:read-only{background:#e5efee}.col{display:grid;grid-template-columns:1fr 1fr;gap:12px}.item{display:grid;grid-template-columns:34% 66%;align-items:center;gap:0;padding:4px 2px}b{color:#0a6666}h3{margin:0 0 6px;font-size:16px}.item em{font-size:14px;font-style:normal;font-weight:600}#AA,#BB{padding:10px;background:#ecf5f3;border-radius:8px}#BB{background:#f3f0e7}.t{font-size:13px;color:#386060}button{background:#145e64;border:0;border-radius:6px;padding:11px;color:white;margin:5px 5px 0 0;font-size:14px;cursor:pointer}button.alt{background:#dfebeb;color:#0b5059}button:disabled{opacity:.45}summary{cursor:pointer;font-weight:650}#out{border-left:5px solid #0a6868}#out.warn{border-color:#b15b23}#result{font-size:20px;font-weight:700}#flag,.warn #result{color:#974317;font-weight:700}#why{white-space:pre-line;font-size:14px}#out p{overflow-wrap:anywhere}#meta{font-size:14px}.bar{margin:14px 0 0}.accent{color:#9b4c18;font-weight:bold}.note{font-size:14px;margin:10px 0 4px} @media(max-width:520px){main{padding:10px 8px}section,details{padding:11px}.col{gap:6px}#AA,#BB{padding:6px}.item em{font-size:13px}.item{grid-template-columns:33% 67%}h3{font-size:15px}button{padding:9px 8px;margin-right:3px}body{font-size:15px}}</style>
+<main><small>试制 3.1　 /　 量程试验 ±1.20 mm　 /　 不适用旧桥</small>
+<h1>看大圆孔，不按测针左右填列</h1>
+<p>板名始终不换。先做 A 列，再把桥在板面内转 180° 做 B 列。全程保持同一把表、同一装夹和校零状态。输入毫米绝对读数。</p>
+<section><svg viewBox="0 0 640 134" role="img" aria-label="A朝向，大孔在左。B朝向，大孔在右。E时大孔端短边对缝，桥全部在同一侧。">
+<g fill="#d0e9e6"><rect x="8" y="21" width="290" height="91" rx="4"/><rect x="342" y="21" width="290" height="91" rx="4"/></g>
+<g stroke="#17686d" stroke-width="3" stroke-dasharray="5 4"><path d="M75 23V111M116 23V111M140 23V111M205 23V111M565 23V111M524 23V111M500 23V111M435 23V111"/></g>
+<g stroke="#bc5417" stroke-width="4"><path d="M8 21V112M632 21V112"/></g><g fill="#0e515d"><circle cx="29" cy="92" r="10"/><circle cx="611" cy="41" r="10"/></g><g fill="#d07533"><rect x="89" y="30" width="13" height="73"/><rect x="538" y="30" width="13" height="73"/></g>
+<g text-anchor="middle" font-size="16" font-weight="bold" fill="#15393e"><text x="10" y="16">E</text><text x="75" y="16">N</text><text x="116" y="16">9</text><text x="140" y="16">21</text><text x="205" y="16">53</text><text x="630" y="16">E</text><text x="565" y="16">N</text><text x="524" y="16">9</text><text x="500" y="16">21</text><text x="435" y="16">53</text><text x="145" y="130">A　大孔在左</text><text x="484" y="130">B　大孔在右</text></g></svg>
+<p><b>N</b> 是测针靠大孔那边的槽。<b>E</b> 是大孔端短边的两肩连线对缝，不拿中央缺口的底对缝。E 时 A 朝向整桥在右板，B 朝向整桥在左板。N、E 各测两次，抬起重放，别照抄。</p>
+<label><input id="fit" type="checkbox"> 已查三球、表底两翼和测杆，抬起重放不松动。</label>
+<label><input id="room" type="checkbox"> 两侧各留出至少 150 mm，沿缝两头各有 55 mm，落点坚硬平整，已标缝中线和横断线。</label></section>
+<section><h2>1　前检 · 同一平板</h2><small>按 9 槽对准平板上的细线；两向各一次。读数接近 17.24 mm。不能用前检代替 E。</small><div class="col" id="pre"></div></section>
+<section><h2>2　工件 · 先完成整列 A</h2><div class="col"><div id="AA"><h3>A　大孔在左</h3><div class="t">9、21、53 针左<br>N、E 针右</div></div><div id="BB"><h3>B　大孔在右</h3><div class="t">9、21、53 针右<br>N、E 针左</div></div></div><p class="note">只抬起再落下，不在板面推行。每次核对两侧槽和横断线，手不能压住测杆。两列依次填入，不交换名称。</p></section>
+<section><h2>3　后检 · 回原平板</h2><div class="col" id="post"></div><div class="bar"><button id="demo" class="alt">看演示</button><button id="clear" class="alt">全部清空</button><button id="save" disabled>保存本轮</button></div><p id="flag"></p></section>
+<section id="out"><div id="result" role="status"></div><p id="why"></p><p id="meta"></p><small>右高为正。两种估计须同向且绝对值均高于 0.15、不超过 1.20 mm 才判方向。显示位数不是准确度。本表不测崩边或突起。装夹、落脚和读数有疑问时，保留原记录，重新开一轮。</small></section>
+<details><summary>检查内容与未覆盖情况</summary><p>平板两向差或前后均值变化不得超过 0.04 mm。N、E 重放差限 0.05 mm。三正档差残差限 0.06 mm；21、N、E 的均值残差限 0.04、0.04、0.06 mm。朝向差估计 c 限 0.035 mm，板侧差估计 f 限 0.05 mm。均为试验阈值。计算方法见手册。</p><p>通过只表示数据相容。沿缝换一条离开 8～10 mm 的线再测，保留两轮；均匀试件相差超过 0.10 mm 时先查落脚。两次都踩在同一颗碎屑上、板面在测点之间出现折角、错贴左右标记或工件局部受压，读数仍可能错误。</p></details>
+</main><script>'use strict';
+// All inputs: hundredths of a millimetre. Twice-the-difference units retain half-graduations.
+function calc(x){
+ if(!Array.isArray(x)||x.length!==18||x.some(v=>!Number.isSafeInteger(v)||v<0||v>2500))return {ok:false,why:['范围或输入格式异常']};
+ const [p,q,a,b,c,d,e,d2,e2,A,B,C,D,E,D2,E2,P,Q]=x,why=[];
+ if([p,q,P,Q].some(v=>v<1680||v>1770))why.push('平板深度偏离试验范围，检查三球、单位与校零。');
+ if(Math.abs(p-q)>4||Math.abs(P-Q)>4||Math.abs(p+q-P-Q)>8)why.push('平板前后检未通过，先检查装夹。');
+ if(x.slice(2,16).some(v=>Math.abs(4*v-p-q-P-Q)>520))why.push('工件读数超出平板均值 ±1.30 mm。');
+ for(let [i,j,t] of [[d,d2,'A 的 N'],[e,e2,'A 的 E'],[D,D2,'B 的 N'],[E,E2,'B 的 E']])if(Math.abs(i-j)>5)why.push(t+' 重放不一致。');
+ const a9=2*(a-A),a21=2*(b-B),a53=2*(c-C),n=D+D2-d-d2,o=E+E2-e-e2;
+ const k=13*a9-5*a53+8*n,j=112*(n-o)-29*(a9-a53);
+ const f=203*k-20*j,g=1624*(a9+a21)-203*k+9*j;
+ const s9=2*(a+A),s21=2*(b+B),s53=2*(c+C),sn=D+D2+d+d2,se=E+E2+e+e2;
+ const rd=77*a21-50*a9-27*a53,rt=11*s21-8*s9-3*s53,rn=11*sn-6*s9-5*s53,re=22*se-39*s53+17*s9;
+ if(Math.abs(rd)>924)why.push('三个正槽的读数差不相容。');
+ if(Math.abs(rt)>176)why.push('21 档均值异常。');
+ if(Math.abs(rn)>176)why.push('N 档均值异常。');
+ if(Math.abs(re)>528)why.push('E 同板均值异常，检查整桥是否落在同一块板。');
+ if(1000*Math.abs(g)>35*649600)why.push('朝向差过大，先查表底抬起、手压和转向。');
+ if(100*Math.abs(f)>5*649600)why.push('两种估计不符，检查同板落脚及表座。');
+ const ok=why.length===0;
+ const near=100*Math.abs(j)<=15*32480||100*Math.abs(k)<=15*3200;
+ const edge=10*Math.abs(j)>12*32480||10*Math.abs(k)>12*3200;
+ const show=ok&&!near&&!edge&&j*k>0;
+ return {ok,show,near,edge,why,j,k,h:j/32480,h4:k/3200,c:g/649600,f:f/649600,r:[rd/15400,rt/4400,rn/4400,re/8800]};
+}
+const $=s=>document.getElementById(s),labels=['9','21','53','N①','E①','N②','E②'];
+function one(pos,ix,label,title){$(pos).insertAdjacentHTML('beforeend','<label class="item"><em>'+label+'</em><input type="text" autocomplete="off" inputmode="decimal" placeholder="mm" maxlength="6" id="v'+ix+'" aria-label="'+title+'"></label>')}
+for(let m=0;m<2;m++){let s=m?'B':'A';one('pre',m,s,'前检'+s);labels.forEach((d,i)=>one(s+s,2+m*7+i,d,s+d));one('post',16+m,s,'后检'+s)}
+const ins=Array.from({length:18},(_,i)=>$('v'+i)),checks=[$('fit'),$('room')];let demo=false,record=null;
+function update(){
+ record=null;$('save').disabled=true;$('flag').textContent=demo?'演示锁定，清空后才可实测':'';$('why').textContent='';$('meta').textContent='';$('out').className='';
+ function err(s){$('out').className='warn';$('result').textContent=s}
+ const t=ins.map(i=>i.value.trim());
+ if(t.some(q=>q&&!/^[0-9]{1,2}(?:\.[0-9]{1,2})?$/.test(q)))return err('请输入毫米绝对读数，最多两位小数。');
+ if(t.some(q=>!q)){$('result').textContent='还差 '+t.filter(q=>!q).length+' 个读数，暂不判定';return}
+ if(!checks.every(i=>i.checked))return err('请先完成开头的两项实物检查。');
+ const v=calc(t.map(x=>Math.round(100*Number(x))));
+ const prefix=demo?'演示 · ':'';
+ if(!v.ok){err(prefix+'未通过，请保留本轮再复测');$('why').textContent=v.why.join('\n')}
+ else{
+ if(v.show)$('result').textContent=prefix+(v.h>0?'右板较高　+':'左板较高　')+v.h.toFixed(3)+' mm';
+ else err(prefix+(v.edge?'超出试验区间，另行核实':'接近零或方向不一致，不判高低'));
+ $('meta').textContent='同板修正值 '+v.h.toFixed(4)+'；四槽核对值 '+v.h4.toFixed(4)+'；朝向差 '+v.c.toFixed(4)+'；板侧差 '+v.f.toFixed(4)+' mm。'
+ }
+ if(!demo){record={版本:'3.1',时间:new Date().toISOString(),单位:'mm',实物检查:'两项均已勾选',读数:Object.fromEntries(ins.map((e,i)=>[e.getAttribute('aria-label'),t[i]])),计算:v,说明:'无效时不采用估值。h=j/32480；h4=k/3200。'};$('save').disabled=false}
+}
+ins.forEach(i=>i.oninput=update);checks.forEach(i=>i.onchange=update);
+$('clear').onclick=()=>{demo=false;ins.forEach(i=>{i.readOnly=false;i.value=''});checks.forEach(i=>{i.checked=i.disabled=false});update()};
+$('demo').onclick=()=>{if(!demo&&ins.some(i=>i.value)&&!confirm('演示会覆盖未保存的读数，确定吗？'))return;demo=true;ins.forEach((i,j)=>{i.value=[17.24,17.24,17.46,17.46,17.46,16.66,17.24,16.66,17.24,17.02,17.02,17.02,17.82,17.24,17.82,17.24,17.24,17.24][j].toFixed(2);i.readOnly=true});checks.forEach(i=>{i.disabled=i.checked=true});update()};
+$('save').onclick=()=>{update();if(!record||demo)return;let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(record,null,2)],{type:'application/json'}));a.download='跨缝桥实测_'+Date.now()+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+update()</script></html>

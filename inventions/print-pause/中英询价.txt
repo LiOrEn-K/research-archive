@@ -1,0 +1,5 @@
+询价文字（可直接转发）
+
+你好，想先做一块 PLA 配合试片，文件是 00_fit.stl，42 × 15 × 5.2 mm。请按附件方向和尺寸打印，试配 3 颗普通 M4 六角螺母，记录中槽能否轻松放入、坐平和防转，附照片和读数。请分别报试片、螺母、试配服务和选配压头 01_press.stl 的价格与交期。先报价、暂不开印。另请告知是否有原厂 Prusa i3 MK3S+ 单头 0.4 mm，以及能否承接自定义路径的上机前审查和暂停复位试验。
+
+Hello, please quote one PLA fit coupon (00_fit.stl, 42 × 15 × 5.2 mm), three regular M4 hex nuts and a fit check. Print at 100%, pockets up, 0.4 mm nozzle, 0.20 mm layers including the first, 3 perimeters, 4 top and bottom layers, 22% grid infill, no supports. Do not file the pockets. With the notched corner at the upper left, test the center pocket with each nut separately. Check that the nut seats flat without force and does not spin when a screw is gently started. Please provide photos, nut dimensions, and two depth readings at opposite sides of the nut face. Target: both readings at least 0.40 mm below the rim, with no more than 0.10 mm difference. Please quote 01_press.stl separately as an optional part. Quote only; do not start printing. Do you also have a stock single-extruder Original Prusa i3 MK3S+ with a 0.4 mm nozzle, and can you review custom motion instructions and test pause/resume?

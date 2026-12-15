@@ -1,0 +1,72 @@
+[
+ {
+  "name": "A01_piano",
+  "src": "A01_piano.mp3",
+  "src_sha": "7c71bbac82030adc91dc88cfe78e658bbcbc0ca4d7100bf85d825723a22a046f",
+  "pcm_sha": "727e0d9a1cbb654a02ec88cbccbe6bfbc6964d0a6f0bfe6a013b745386a18059",
+  "frames": 3426037
+ },
+ {
+  "name": "A02_band",
+  "src": "A02_band.mp3",
+  "src_sha": "314bc30bbf9a715cfb69c758aea25e9425a52f6f9d521387058279871184aa6c",
+  "pcm_sha": "20fa7f9aa99a016f5b4a77aa3cb390846e6af2dab9b40e6790818a35e0ee632e",
+  "frames": 20197181
+ },
+ {
+  "name": "A03_musicians",
+  "src": "A03_musicians.mp3",
+  "src_sha": "e8713d5a54d217bcc6f5432006c2261f6f8c5b65905b186c1de0bf9234f22113",
+  "pcm_sha": "a917f9b03dd2fa7396e07bd41678e6f1ab6125873da213d3289d89b20af36bfc",
+  "frames": 4612441
+ },
+ {
+  "name": "A04_jam",
+  "src": "A04_jam.mp3",
+  "src_sha": "a118fc894a5f26a800bb0904261434e7c1d4d0955828243fb77fddc1b6d80328",
+  "pcm_sha": "94e75a6fcc9abd7d38d56cab003fc643d515cbcda7f4d43993854a2f482bf3d0",
+  "frames": 969882
+ },
+ {
+  "name": "A05_guitar",
+  "src": "A05_guitar.mp3",
+  "src_sha": "35cbf8bc8a3fa6b46ca42b9d7eb96a79f2c1e54a85a922e8ef24b63017ec32b6",
+  "pcm_sha": "da6a8f7fe071412574962efcf0f92a01ae6acf3d5ac26d5ac70a9de0f5d22455",
+  "frames": 1883947
+ },
+ {
+  "name": "A06_birds",
+  "src": "A06_birds.mp3",
+  "src_sha": "ef0eee8e9f2dd7b3a3616c7619a27f451f924d96458ba28c1b7d380b0ad421a0",
+  "pcm_sha": "69b26b4ce0470262172ba29f136220e0b4e85edebbfc6432a7e9a5c2eb23b4c2",
+  "frames": 17585054
+ },
+ {
+  "name": "A07_lake",
+  "src": "A07_lake.mp3",
+  "src_sha": "99e7b2f295617fdd8aa51746dbe9eb946e39a1167f1d71d02b2f0805c52f6b33",
+  "pcm_sha": "e54ccd182056d88fc114539cc4bfa2e525494db4522cd096c56cd2f744992b4b",
+  "frames": 10770860
+ },
+ {
+  "name": "A08_thunderstorm",
+  "src": "A08_thunderstorm.mp3",
+  "src_sha": "c97d1b3a56366ddfa81b8bbb993aa1a4e6f98452846cf7c7afb583414e82aafb",
+  "pcm_sha": "659c8cdef614091b0dd67ee9eb857514ab66443def776e71894abc980c1686c0",
+  "frames": 10080470
+ },
+ {
+  "name": "A09_street",
+  "src": "A09_street.mp3",
+  "src_sha": "888a1c1cb8abac5e23ac878f6f557b43fface2a11a6cce48ac2cd7b632a451b7",
+  "pcm_sha": "781bd64c397db44f89729d08d660be03398fcef54550ce2af8ef26d614ab409f",
+  "frames": 9535739
+ },
+ {
+  "name": "A10_beach",
+  "src": "A10_beach.mp3",
+  "src_sha": "a9914f29ccb95a2e2355d688f8a36a591bdc7ca36c5fa7e012c9584edc03e62a",
+  "pcm_sha": "66ef2b647668d51a05774ac436403da44c41febf5213dbf2dd44e2964bcd6e6c",
+  "frames": 4875265
+ }
+]

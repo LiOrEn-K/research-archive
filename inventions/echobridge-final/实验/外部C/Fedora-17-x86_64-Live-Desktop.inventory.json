@@ -1,0 +1,23 @@
+{
+ "image": "Fedora-17-x86_64-Live-Desktop.img",
+ "image_sha256": "55155a5ce98a9683b43d4a211ac7af650d9473a96d28a16fa49e914d5fde124b",
+ "size": 4294967296,
+ "source": "https://mirror.math.princeton.edu/pub/fedora-archive/fedora/linux/releases/17/Live/x86_64/Fedora-17-x86_64-Live-Desktop.iso",
+ "official": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/17/Live/x86_64/Fedora-17-x86_64-Live-Desktop.iso",
+ "archive_sha256": "dfd19d677790fea6144bcf537cd031dfb0a50e6c56652c94bfc71ea7bb949f2c",
+ "archive_bytes": 676331520,
+ "archive_manifest": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/17/Live/x86_64/Fedora-17-x86_64-Live-CHECKSUM",
+ "squash_path": "LiveOS/squashfs.img",
+ "inner_path": "LiveOS/ext3fs.img",
+ "squash_sha256": "67008581b3188805a4ff60a69a1ce6183251b5069537cf381a646e6d76ec9ac1",
+ "fs": "ext4",
+ "partition": 0,
+ "fragment": 4096,
+ "entries": [],
+ "skipped": [],
+ "candidates": 607,
+ "missing_roots": [
+  "/lib"
+ ],
+ "scope": "active regular files in /boot, /usr, /lib, /opt; size>4096; gzip/ZIP magic; inode deduplication; fragmented; single gzip members or valid ZIP"
+}

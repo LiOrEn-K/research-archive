@@ -1,0 +1,48 @@
+{
+ "image": "Fedora-11-i686-Live.img",
+ "image_sha256": "885dee9ac1d33b97397e91d101f5dc7f8ea1970a3d46ad5a6c2720a2e2dbdc59",
+ "size": 3221225472,
+ "source": "https://mirror.math.princeton.edu/pub/fedora-archive/fedora/linux/releases/11/Live/i686/Fedora-11-i686-Live.iso",
+ "official": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/11/Live/i686/Fedora-11-i686-Live.iso",
+ "archive_sha256": "6bbb8842bfd64e948cccd4046394a1ab67a18f62e97c36133a8fe1a10c40cfcb",
+ "archive_bytes": 721569792,
+ "archive_manifest": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/11/Live/i686/Fedora-11-i686-Live-CHECKSUM",
+ "squash_path": "LiveOS/squashfs.img",
+ "inner_path": "LiveOS/ext3fs.img",
+ "squash_sha256": "57f64cd8fae9a08137bd24413403d358321314b84f8a0b70afaf05b3317870d2",
+ "fs": "ext4",
+ "partition": 0,
+ "fragment": 4096,
+ "entries": [
+  {
+   "logical_file": "/usr/share/man/man4/synaptics.4.gz",
+   "name": "synaptics.4.gz",
+   "inode": 75245,
+   "size": 7359,
+   "sha256": "f05c2bf09cd5b7798a91a8aeac89e7e28854da2402b07cd75e4932743a202f77",
+   "runs": [
+    [
+     1642852352,
+     4096
+    ],
+    [
+     1642934272,
+     3263
+    ]
+   ],
+   "indirect": [],
+   "format": "gzip",
+   "gaps": [
+    77824
+   ],
+   "head": "1f8b0800000000000203cd3d6b6fdbc6969f3dbf62602c507b2f2dc74efab8c1",
+   "trailer": "8030369c76680000",
+   "output_sha256": "b79ff31d684d2aa1a0dbed0a4766334df4b1a022dd83e9001dc1bf0f78694a43",
+   "output_size": 26742
+  }
+ ],
+ "skipped": [],
+ "candidates": 2659,
+ "missing_roots": [],
+ "scope": "active regular files in /boot, /usr, /lib, /opt; size>4096; gzip magic; inode deduplication; fragmented; single gzip members"
+}

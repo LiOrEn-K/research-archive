@@ -1,0 +1,89 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'"><title>换向拼缝尺 · 试验读数表 · 未经实物验证</title>
+<style>*{box-sizing:border-box}body{margin:0;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;color:#193341;background:#f1f5f5}main{max-width:860px;margin:auto;padding:26px 16px}h1{font-size:26px;margin:0}small{color:#547181}section{margin:16px 0;background:#fff;border:1px solid #d6e0e2;border-radius:14px;padding:18px}p{margin:6px 0 12px}h2{font-size:17px;margin:0 0 5px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+input{font:17px ui-monospace,monospace;width:43%;margin:3px 0;padding:10px 2px;text-align:center;border:1px solid #a8bec4;border-radius:6px;background:#fcfdfd;color:#0b3843}button{padding:10px 14px;background:#0d5c68;color:#fff;border:0;border-radius:6px;font-size:14px;cursor:pointer;margin:2px 4px 2px 0}button:disabled{background:#a1adae;cursor:default}button.alt{background:#e4ecee;color:#27505e}#result{font-size:21px;color:#075f4f;font-weight:700}.bad #result{color:#9c4214}#box{border-left:5px solid #12806d}#box.bad{border-color:#c36428}#meta{color:#415863}b{font-weight:650}.demo{display:block;margin-top:5px;color:#98440a;font-weight:700}summary{cursor:pointer}svg{display:block;width:100%;max-height:121px}#rows{margin:12px 0}.entry{border-top:1px solid #dce4e5;padding:10px 0}label{display:block} @media(max-width:500px){section{padding:12px}main{padding:16px 10px}input{width:46%}body{font-size:14px}}select{width:96%;border:1px solid #a8bec4;padding:8px 2px;background:white;border-radius:6px;color:#173c45;font:14px system-ui}input.gap{width:90%;font-size:16px}#fork{width:8em}summary{font-weight:650}small{font-size:.89em}.entry strong{font-size:14px;color:#115d6a}.reading{background:#eaf5f3;padding:8px 12px;border-radius:6px}.demo{color:#95400a}#ring{max-height:151px;margin:auto;max-width:530px}h2{font-size:18px}.hint{line-height:1.55;font-size:14px}.entry .grid{text-align:center}#meta{overflow-wrap:anywhere}.bad #meta{display:none}@media(max-width:400px){.grid{gap:5px}input.gap{width:97%}} </style>
+<main><small>样机验证用　/　每圈 20 格　/　尚未实物标定</small><h1>换向拼缝尺 · 试验读数</h1>
+<section><h2>先认方向，再数格</h2><p>从轮顶俯视，把尺身固定缺口当起点，<b>沿顺时针数到轮上零线</b>。不取较短那段。调头后仍用这个方向。整圈另计。</p>
+<svg id="ring" viewBox="0 0 436 148" role="img" aria-label="固定缺口在右，零线顺时针转过6格与18格的区别"><circle cx="106" cy="63" r="51" fill="#eff7f7" stroke="#a8c3c5"/><path d="M144.00 63.00 L156.00 63.00" stroke="#27505e" stroke-width="1.6"/><path d="M146.90 76.29 L153.55 78.45" stroke="#27505e" stroke-width="1.6"/><path d="M140.79 88.27 L146.45 92.39" stroke="#27505e" stroke-width="1.6"/><path d="M131.27 97.79 L135.39 103.45" stroke="#27505e" stroke-width="1.6"/><path d="M119.29 103.90 L121.45 110.55" stroke="#27505e" stroke-width="1.6"/><path d="M106.00 101.00 L106.00 113.00" stroke="#27505e" stroke-width="1.6"/><path d="M92.71 103.90 L90.55 110.55" stroke="#27505e" stroke-width="1.6"/><path d="M80.73 97.79 L76.61 103.45" stroke="#27505e" stroke-width="1.6"/><path d="M71.21 88.27 L65.55 92.39" stroke="#27505e" stroke-width="1.6"/><path d="M65.10 76.29 L58.45 78.45" stroke="#27505e" stroke-width="1.6"/><path d="M68.00 63.00 L56.00 63.00" stroke="#27505e" stroke-width="1.6"/><path d="M65.10 49.71 L58.45 47.55" stroke="#27505e" stroke-width="1.6"/><path d="M71.21 37.73 L65.55 33.61" stroke="#27505e" stroke-width="1.6"/><path d="M80.73 28.21 L76.61 22.55" stroke="#27505e" stroke-width="1.6"/><path d="M92.71 22.10 L90.55 15.45" stroke="#27505e" stroke-width="1.6"/><path d="M106.00 25.00 L106.00 13.00" stroke="#27505e" stroke-width="1.6"/><path d="M119.29 22.10 L121.45 15.45" stroke="#27505e" stroke-width="1.6"/><path d="M131.27 28.21 L135.39 22.55" stroke="#27505e" stroke-width="1.6"/><path d="M140.79 37.73 L146.45 33.61" stroke="#27505e" stroke-width="1.6"/><path d="M146.90 49.71 L153.55 47.55" stroke="#27505e" stroke-width="1.6"/><path d="M163.00 63.00 l10 -5 v10 z" fill="#125f6b"/><text x="176" y="67" font-size="11" fill="#125f6b">缺口</text><path d="M140.00 63.00 A34 34 0 0 1 99.44 96.36" fill="none" stroke="#b95125" stroke-width="2.8"/><path d="M95.49 95.34 L104.43 91.96 L103.89 101.94 z" fill="#b95125"/><path d="M101.67 76.31 L89.62 113.41" stroke="#b95125" stroke-width="3.2"/><text x="106" y="139" text-anchor="middle" font-size="15" fill="#1a4050" font-weight="bold">6 格</text><circle cx="330" cy="63" r="51" fill="#eff7f7" stroke="#a8c3c5"/><path d="M368.00 63.00 L380.00 63.00" stroke="#27505e" stroke-width="1.6"/><path d="M370.90 76.29 L377.55 78.45" stroke="#27505e" stroke-width="1.6"/><path d="M364.79 88.27 L370.45 92.39" stroke="#27505e" stroke-width="1.6"/><path d="M355.27 97.79 L359.39 103.45" stroke="#27505e" stroke-width="1.6"/><path d="M343.29 103.90 L345.45 110.55" stroke="#27505e" stroke-width="1.6"/><path d="M330.00 101.00 L330.00 113.00" stroke="#27505e" stroke-width="1.6"/><path d="M316.71 103.90 L314.55 110.55" stroke="#27505e" stroke-width="1.6"/><path d="M304.73 97.79 L300.61 103.45" stroke="#27505e" stroke-width="1.6"/><path d="M295.21 88.27 L289.55 92.39" stroke="#27505e" stroke-width="1.6"/><path d="M289.10 76.29 L282.45 78.45" stroke="#27505e" stroke-width="1.6"/><path d="M292.00 63.00 L280.00 63.00" stroke="#27505e" stroke-width="1.6"/><path d="M289.10 49.71 L282.45 47.55" stroke="#27505e" stroke-width="1.6"/><path d="M295.21 37.73 L289.55 33.61" stroke="#27505e" stroke-width="1.6"/><path d="M304.73 28.21 L300.61 22.55" stroke="#27505e" stroke-width="1.6"/><path d="M316.71 22.10 L314.55 15.45" stroke="#27505e" stroke-width="1.6"/><path d="M330.00 25.00 L330.00 13.00" stroke="#27505e" stroke-width="1.6"/><path d="M343.29 22.10 L345.45 15.45" stroke="#27505e" stroke-width="1.6"/><path d="M355.27 28.21 L359.39 22.55" stroke="#27505e" stroke-width="1.6"/><path d="M364.79 37.73 L370.45 33.61" stroke="#27505e" stroke-width="1.6"/><path d="M370.90 49.71 L377.55 47.55" stroke="#27505e" stroke-width="1.6"/><path d="M387.00 63.00 l10 -5 v10 z" fill="#125f6b"/><text x="400" y="67" font-size="11" fill="#125f6b">缺口</text><path d="M364.00 63.00 A34 34 0 1 1 354.92 39.87" fill="none" stroke="#b95125" stroke-width="2.8"/><path d="M357.51 43.02 L348.29 40.50 L354.60 32.74 z" fill="#b95125"/><path d="M341.33 54.77 L372.88 31.85" stroke="#b95125" stroke-width="3.2"/><text x="330" y="139" text-anchor="middle" font-size="15" fill="#1a4050" font-weight="bold">18 格，不是 2 格</text></svg><small>图中橙色长线是你画的轮上零线，刻线仅示意角度。零线与槽错开时，仍以复位时的零线为准。每次都从长边插叉、轻贴、抽叉再测。</small></section>
+<section><h2>两项独立记录</h2><svg viewBox="0 0 680 123" aria-label="左板支承和右板支承两种方向"><g fill="#dfeaec"><path d="M5 70H162V99H5ZM168 63H325V99H168ZM355 70H512V99H355ZM518 63H675V99H518Z"/></g><g fill="#126577"><path d="M19 24H259V43H19ZM42 40H51V70H42ZM96 40H105V70H96ZM421 24H661V43H421ZM629 40H638V63H629ZM575 40H584V63H575Z"/></g><g fill="#c46c28"><path d="M220 8H253V19H220ZM232 16H241V63H232ZM427 8H460V19H427ZM439 16H448V70H439Z"/></g><g font-size="16" fill="#203b47" text-anchor="middle"><text x="82" y="90">左支承</text><text x="246" y="90">右探测</text><text x="432" y="90">左探测</text><text x="595" y="90">右支承</text></g></svg>
+<p class="hint">固定两块板的左右名称。想象把缺口转到正右方，先看轮上零线指向哪一边，独立记录。不要从余格反推方向。接着记整圈和余格，再独立测量停点处轮底到尺身上表面的间隙，轻触量面，不能撑开。移开量尺再测间隙时，前后要确认轮没有转动。没有实测间隙时不报高差。</p>
+<label>复位叉实测厚度　<input id="fork" type="number" step="0.01" min="10.5" max="11.5" placeholder="实测值" inputmode="decimal" autocomplete="off"> mm</label>
+<small>用卡尺测同一把叉的承压部位。厚度和间隙以毫米填写，最多两位小数。切勿根据圈数反推填表。</small>
+<div id="rows"></div><button class="alt" id="demo">查看演示</button><button class="alt" id="clear">全部清空</button><button id="save" disabled>保存记录</button><span id="label" class="demo"></span></section>
+<section id="box"><div id="result" role="status"></div><p id="meta"></p>
+<small>试验用计算值保留四位小数，以免抄表改变极差；这不是仪器准确度。正号指右侧高。板面沿缝弯曲、探针摆动、错写板名、两套读数一起记错都可能漏检。</small></section>
+<details><summary>这张表怎么检查？</summary><p>每次的叉厚减间隙，与记录行程之差须不超过 0.10 mm。此限值及叉厚 10.50–11.50 mm 为试验筛查条件，未经实物校准。核对不过时重新独立测量，不要试填数字直到通过。</p>
+<p>支脚始终压稳；转轮、松手、拉纸分开操作。以左右支承的行程半差求 H，右减左；均值为 S。主值取 H66、H77 的平均。R = H66 − (1573 H16 + 4100 H77) / 5673，T = S66 − (11 S16 + 50 S77) / 61。|R| 和 |T| 分别不超过 0.15 mm，两者之和不超过 0.18 mm。行程限 1–9 mm，估计值限 ±1.50 mm。</p></details></main>
+<script>'use strict';
+function evaluate(reads){
+ const D={},P={},rows={};
+ for(const d of [66,77,16]){
+   const [l,r]=reads[d];
+   if(![l,r].every(x=>Number.isSafeInteger(x)&&x>=20&&x<=180))return {ok:false,why:d+' 毫米档超出试验行程（1–9 毫米），请查整圈数'};
+   D[d]=r-l;P[d]=r+l;
+   rows[d]={左支承:l/20,右支承:r/20,半差:(r-l)/40,均值:(r+l)/40};
+ }
+ const h=D[66]+D[77],x=5673*D[66]-1573*D[16]-4100*D[77],y=61*P[66]-11*P[16]-50*P[77];
+ const e=x/(40*5673),t=y/(40*61);
+ const obj={rows,e,t,h};
+ if(Math.abs(x)>6*5673||Math.abs(y)>6*61||5*(61*Math.abs(x)+5673*Math.abs(y))>36*5673*61)
+  return {...obj,ok:false,why:'三档不一致，请核对整圈、复位与对缝后重测'};
+ if(Math.abs(h)>120)return {...obj,ok:false,why:'超出本版 ±1.50 毫米模拟区间，请独立核对'};
+ return {...obj,ok:true,near:Math.abs(h)<8,value:h/80}
+}
+
+function sector(x){let k=x%20;return k===0?'R':k<10?'D':k===10?'L':'U'}
+function verify(reads,tf,gaps,marks){
+ if(!marks)return {ok:false,why:'缺少独立零线方位记录'};
+ if(!Number.isSafeInteger(tf)||tf<1050||tf>1150)return {ok:false,why:'查复位叉厚度及量具，要求 10.50–11.50 mm'};
+ for(const d of [66,77,16])for(let i=0;i<2;i++){
+  const g=gaps[d][i],u=reads[d][i];
+  if(marks[d]?.[i]!==sector(u))return {ok:false,why:d+' 档'+(i?'右':'左')+'支承：零线方位与余格不符，请重新观察，不取短弧'};
+  if(!Number.isSafeInteger(g)||g<=0||g>=tf||!Number.isSafeInteger(u)||Math.abs(tf-g-5*u)>10)
+    return {ok:false,why:d+' 档'+(i?'右':'左')+'支承：核对间隙、整圈和计格方向，重新测量'};
+ }
+ return evaluate(reads)
+}
+const $=id=>document.getElementById(id),ds=[66,77,16],sides=['L','R'];let demo=false,data=null;
+for(const d of ds){
+ let s='<div class="entry"><strong>'+d+' 毫米 · '+(d===16?'核验槽':d===66?'主槽 A':'主槽 B')+'</strong><div class="grid">';
+ for(const side of sides){
+  const tag=side==='L'?'左板放三脚':'右板放三脚';
+  s+='<div><b>'+tag+'</b><br>';
+  s+='<select aria-label="'+d+' '+tag+'零线指向" id="'+side+d+'dir"><option value="">零线方向</option><option value="R">正右</option><option value="D">下半圈</option><option value="L">正左</option><option value="U">上半圈</option></select><br>';
+  for(const [k,name] of [['n','整圈'],['t','余格'],['g','间隙 mm']]){
+   s+='<input aria-label="'+d+' '+tag+name+'" type="number" autocomplete="off" id="'+side+d+k+'" class="'+(k==='g'?'gap':'')+'" inputmode="'+(k==='g'?'decimal':'numeric')+'" min="0" step="'+(k==='g'?'0.01':'1')+'" max="'+(k==='g'?11.5:k==='n'?9:19)+'" placeholder="'+name+'"> ';
+  }
+  s+='</div>'
+ }
+ $('rows').insertAdjacentHTML('beforeend',s+'</div></div>')
+}
+const ins=[...document.querySelectorAll('input')],dirs=[...document.querySelectorAll('select')],all=[...ins,...dirs];
+function show(){
+ $('save').disabled=true;data=null;$('meta').textContent='';$('box').className='';$('label').textContent=demo?'演示数据已锁定，实测请点全部清空':'';
+ function err(x){$('box').className='bad';$('result').textContent=x}
+ if(ins.some(i=>i.validity.badInput))return err('检查输入格式');
+ if(all.some(i=>i.value==='')){$('result').textContent='还需填写 '+all.filter(i=>i.value==='').length+' 项，暂不出数';return}
+ if(ins.some(i=>!i.checkValidity()||!(i.id==='fork'||i.id.endsWith('g')?/^[0-9]+(?:[.][0-9]{1,2})?$/:/^[0-9]+$/).test(i.value)))return err('检查范围：圈数、余格为整数；厚度和间隙最多两位小数');
+ const val=id=>Number($(id).value),mm=id=>Math.round(100*val(id)),tf=mm('fork'),reads={},gaps={};
+ for(const d of ds){reads[d]=sides.map(s=>val(s+d+'n')*20+val(s+d+'t'));gaps[d]=sides.map(s=>mm(s+d+'g'))}
+ const marks=Object.fromEntries(ds.map(d=>[d,sides.map(s=>$(s+d+'dir').value)]));
+ const z=verify(reads,tf,gaps,marks);
+ if(!z.ok)return err(z.why);
+ const signed=(z.value>0?'+':'')+z.value.toFixed(4);
+ $('result').textContent=(demo?'演示 · ':'')+(z.near?'接近零，先复测':z.value>0?'右侧较高':'左侧较高')+'　'+signed+' mm';
+ $('meta').textContent='半差残差 R = '+z.e.toFixed(4)+' mm，均值残差 T = '+z.t.toFixed(4)+' mm。';
+ if(demo)return;
+ data={版本:'独立核查试验版',单位:'mm',叉厚:tf/100,支承顺序:['左','右'],零线方位:marks,总格数:reads,间隙:Object.fromEntries(ds.map(d=>[d,gaps[d].map(g=>g/100)])),三档:z.rows,右高为正:z.value,整数分子:z.h,分母:80,半差残差:z.e,均值残差:z.t,接近零:z.near,说明:'未标定。输入核对不表示实物合格。'};
+ $('save').disabled=false;
+}
+all.forEach(i=>i.oninput=show);dirs.forEach(i=>i.onchange=show);
+$('clear').onclick=()=>{demo=false;ins.forEach(i=>{i.readOnly=false;i.value=''});dirs.forEach(i=>{i.disabled=false;i.value=''});show()};
+$('demo').onclick=()=>{
+ if(!demo&&all.some(i=>i.value!=='')&&!confirm('演示会清空本轮数据，确定继续？'))return;
+ demo=true;$('fork').value='11.00';
+ for(const d of ds)for(const s of sides){const k=s+d;$(k+'dir').value=s==='L'?'D':'U';$(k+'dir').disabled=true;$(k+'n').value=5;$(k+'t').value=s==='L'?6:18;$(k+'g').value=s==='L'?'5.70':'5.10'}
+ ins.forEach(i=>i.readOnly=true);show()
+};
+$('save').onclick=()=>{show();if(!data||demo)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='试验记录.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+show();
+</script></html>

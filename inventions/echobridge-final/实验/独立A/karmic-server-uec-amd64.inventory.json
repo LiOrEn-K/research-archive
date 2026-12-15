@@ -1,0 +1,2174 @@
+{
+ "image": "karmic-server-uec-amd64.img",
+ "image_sha256": "c45c5cf2941a6b66f63b3496932321def06c77846fa2b787ce935e432b86c261",
+ "size": 2147483648,
+ "source": "https://cloud-images.ubuntu.com/releases/9.10/release/ubuntu-9.10-server-uec-amd64.tar.gz",
+ "archive_sha256": "82b0cd15d7a0181cf05bec7e501eb7d0e8c6a51f7e928e4fc908a4e7c075ff5f",
+ "archive_bytes": 194435848,
+ "archive_manifest": "https://cloud-images.ubuntu.com/releases/9.10/release/SHA256SUMS",
+ "fs": "ext3",
+ "partition": 0,
+ "fragment": 4096,
+ "entries": [
+  {
+   "logical_file": "/usr/share/man/man1/bash.1.gz",
+   "name": "bash.1.gz",
+   "inode": 60943,
+   "size": 75719,
+   "sha256": "d45a342e5e1fe1c53e345643edfbaa9db4c411553d05d59827d56850a942afb0",
+   "runs": [
+    [
+     1022636032,
+     49152
+    ],
+    [
+     1022689280,
+     26567
+    ]
+   ],
+   "indirect": [
+    [
+     1022685184,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ac5b7b73db4692ff3375f32926aa942c5d28464ab2b5",
+   "trailer": "8e29c0767b1c0400",
+   "package_md5": "6ff616450992fee608864cad178911cb",
+   "output_sha256": "a9d307c788048527e3e29f057bbfcfe3ef75783a972d6ebd2a2a6971f0a72950",
+   "output_size": 269435
+  },
+  {
+   "logical_file": "/usr/share/man/man1/screen.1.gz",
+   "name": "screen.1.gz",
+   "inode": 61337,
+   "size": 49508,
+   "sha256": "399aafb528231e50ddd32f23c7ccd473df1152763d18cc96d010b32a21006d5b",
+   "runs": [
+    [
+     1024770048,
+     49152
+    ],
+    [
+     1024823296,
+     356
+    ]
+   ],
+   "indirect": [
+    [
+     1024819200,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203edbd697f1357b62ffc9afd2976749a2b2991e4014808",
+   "trailer": "40839e5c27410200",
+   "package_md5": "dd73e68cbd8c0001841171bfaacdcc96",
+   "output_sha256": "12d03bd567663fda9820d70aa0a09d01793a50d71ba8e8bc876e2274c5578d79",
+   "output_size": 147751
+  },
+  {
+   "logical_file": "/usr/share/man/man1/rsync.1.gz",
+   "name": "rsync.1.gz",
+   "inode": 61329,
+   "size": 49166,
+   "sha256": "3471bd017d6c0cb22e8cbbb10bfb326bf317df5baa9373215f69fe17a00e5d1d",
+   "runs": [
+    [
+     1024663552,
+     49152
+    ],
+    [
+     1024716800,
+     14
+    ]
+   ],
+   "indirect": [
+    [
+     1024712704,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08084678434a02037273796e632e3100a457df8fda48127ef75f519a9705",
+   "trailer": "b1ac5ffddf660200",
+   "package_md5": "5305b192bfa9f2aaf5799765701231ba",
+   "output_sha256": "a818a4110a85043204ac4cddf1642a33f0cf44d1f940f9f8e906ee027acfbd57",
+   "output_size": 157407
+  },
+  {
+   "logical_file": "/usr/share/info/coreutils.info.gz",
+   "name": "coreutils.info.gz",
+   "inode": 36214,
+   "size": 183686,
+   "sha256": "a4e00ea3a1ab1a60d45e3a23e8632cd77251a9a5928f80b624a3addf5fc3919d",
+   "runs": [
+    [
+     589467648,
+     49152
+    ],
+    [
+     589520896,
+     134534
+    ]
+   ],
+   "indirect": [
+    [
+     589516800,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ecfd7b63db56922f8afe8f2f7131de9da19490b424db",
+   "trailer": "6b52892463160b00",
+   "package_md5": "80e7e3c80117896e937290801d894acc",
+   "output_sha256": "d80cc8bfd92026328da35983446a5243fbc68b757a6a4acef58aeeba227e7d10",
+   "output_size": 726627
+  },
+  {
+   "logical_file": "/usr/share/info/find.info.gz",
+   "name": "find.info.gz",
+   "inode": 36219,
+   "size": 86695,
+   "sha256": "23d10826a4329e2350753415dcee03e2dcca0482699cbbf40243a7274416e73b",
+   "runs": [
+    [
+     589709312,
+     49152
+    ],
+    [
+     589762560,
+     37543
+    ]
+   ],
+   "indirect": [
+    [
+     589758464,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ecfd6b63db56922e0a7fc79f7831eacea19490d4c576",
+   "trailer": "e65c5fd3d58f0400",
+   "package_md5": "d51e0f9c5a9a404a50b59438042e4b71",
+   "output_sha256": "ce5ebaf3e8a94e136acfdd425cb4f3ce4f630a481f8ab489cf1aac1f3011ade8",
+   "output_size": 298965
+  },
+  {
+   "logical_file": "/usr/share/info/wget.info.gz",
+   "name": "wget.info.gz",
+   "inode": 36235,
+   "size": 58663,
+   "sha256": "cc721bc85c4ce2c6589a88d687465a32cedbdf51d4329e988233d68f0894af67",
+   "runs": [
+    [
+     590098432,
+     49152
+    ],
+    [
+     590151680,
+     9511
+    ]
+   ],
+   "indirect": [
+    [
+     590147584,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203edbd7b731b579627b87f6ee04b6c0e6a7a40ba0150d4",
+   "trailer": "b8c14466e9d80200",
+   "package_md5": "f1b479c8755437dd6e9b644f66b4d674",
+   "output_sha256": "b2eabac870a0b80b06b7c0e81c30542dc28448b98e8904e7b387fbc09fbb55d2",
+   "output_size": 186601
+  },
+  {
+   "logical_file": "/usr/share/doc/vim-runtime/changelog.Debian.gz",
+   "name": "changelog.Debian.gz",
+   "inode": 58898,
+   "size": 79425,
+   "sha256": "26f6312a82837b8e3648ee86ce4fd222e6704585f3a5817fc1299496c244821a",
+   "runs": [
+    [
+     979345408,
+     49152
+    ],
+    [
+     979398656,
+     30273
+    ]
+   ],
+   "indirect": [
+    [
+     979394560,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5be972db5696feefa7b8e5b84a56b748612501b693",
+   "trailer": "d6205d870c370400",
+   "package_md5": "13ccc274cac709f32b905752feb2b96d",
+   "output_sha256": "45649aca985fb1ab2da3daffe10fa2230623cec2fec6dfc7c634f6a84328772a",
+   "output_size": 276236
+  },
+  {
+   "logical_file": "/usr/share/doc/vim-common/changelog.Debian.gz",
+   "name": "changelog.Debian.gz",
+   "inode": 58894,
+   "size": 79425,
+   "sha256": "26f6312a82837b8e3648ee86ce4fd222e6704585f3a5817fc1299496c244821a",
+   "runs": [
+    [
+     979234816,
+     49152
+    ],
+    [
+     979288064,
+     30273
+    ]
+   ],
+   "indirect": [
+    [
+     979283968,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5be972db5696feefa7b8e5b84a56b748612501b693",
+   "trailer": "d6205d870c370400",
+   "package_md5": "13ccc274cac709f32b905752feb2b96d",
+   "output_sha256": "45649aca985fb1ab2da3daffe10fa2230623cec2fec6dfc7c634f6a84328772a",
+   "output_size": 276236
+  },
+  {
+   "logical_file": "/usr/share/doc/sysvinit-utils/changelog.Debian.gz",
+   "name": "changelog.Debian.gz",
+   "inode": 58781,
+   "size": 51313,
+   "sha256": "545d9c52fb8ddd7e310bd6aa22d8c582a9d1230db2740d039efe72174816d19e",
+   "runs": [
+    [
+     977817600,
+     49152
+    ],
+    [
+     977870848,
+     2161
+    ]
+   ],
+   "indirect": [
+    [
+     977866752,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0808a636f94a02036368616e67656c6f672e44656269616e00ac5be9721b",
+   "trailer": "866f477e1c960200",
+   "package_md5": "fbb86a02de8f95d82d1d029ec11770b6",
+   "output_sha256": "970e63bd3da9bd591308b174066c3db348476ea8d26969c9e63a403ac16bafb4",
+   "output_size": 169500
+  },
+  {
+   "logical_file": "/usr/share/doc/sed/sedfaq.txt.gz",
+   "name": "sedfaq.txt.gz",
+   "inode": 58735,
+   "size": 56538,
+   "sha256": "9cba321a90bd96782a5d32a737f07603a24064f64bb7fff2ea7b0e22d088b378",
+   "runs": [
+    [
+     977068032,
+     49152
+    ],
+    [
+     977121280,
+     7386
+    ]
+   ],
+   "indirect": [
+    [
+     977117184,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0808e1e0694a02037365646661712e74787400c47dfb77dbc6f5e7effc2b",
+   "trailer": "b0219e2f8e7f0200",
+   "package_md5": "31d6a984706fa7ad059be9aba6ee29bf",
+   "output_sha256": "86fceae0e11203e4c82d8f10fac759a0775469b8012c0ba32f1ea5a7ca94fe05",
+   "output_size": 163726
+  },
+  {
+   "logical_file": "/usr/share/doc/rsyslog/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 58705,
+   "size": 75003,
+   "sha256": "9cdfc37a3257d5bb987c22642d561ab13533a5419ac68d3fbec2bfae137ee370",
+   "runs": [
+    [
+     976797696,
+     49152
+    ],
+    [
+     976850944,
+     25851
+    ]
+   ],
+   "indirect": [
+    [
+     976846848,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5beb72dcc695fecfa7e8b054654e8a332229599695",
+   "trailer": "bdecbd5184e20300",
+   "package_md5": "8cd113e11898642b72f62311a75444d2",
+   "output_sha256": "cc606ef7959faf2f15e4d08eeedcdf988aa9dfa0fd3165426820d53b538fb0e2",
+   "output_size": 254596
+  },
+  {
+   "logical_file": "/usr/share/doc/pm-utils/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 58072,
+   "size": 49506,
+   "sha256": "247a88a4ae85722c82a191a5c34ccda83274e634ec29898fd97598151aa43e19",
+   "runs": [
+    [
+     970297344,
+     49152
+    ],
+    [
+     970350592,
+     354
+    ]
+   ],
+   "indirect": [
+    [
+     970346496,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203e45a69931b4772fd6cfe8ab6ec08f920c0ba0fc48663",
+   "trailer": "135181a97f700200",
+   "package_md5": "db7d7960e51d3540d8c65586cc776c83",
+   "output_sha256": "7594c816e19356f5a39812b47cf00f7bba5c37fd57706586dd64054c36eeaf20",
+   "output_size": 159871
+  },
+  {
+   "logical_file": "/usr/share/doc/perl/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 58010,
+   "size": 882984,
+   "sha256": "2163d6dce2f8c7346551ddc0b0749a83df51d064d1ca5162ad981910628f770d",
+   "runs": [
+    [
+     969359360,
+     49152
+    ],
+    [
+     969412608,
+     833832
+    ]
+   ],
+   "indirect": [
+    [
+     969408512,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0808b12ac54a02036368616e67656c6f6700ec5cfd72db4692ff3b7c8a59",
+   "trailer": "c3c317b1ea2b3d00",
+   "package_md5": "94faa5cf4c88555e803ffe0f4b8293a5",
+   "output_sha256": "fa42eda0334ebe354d6898a2115d767877085d7185c8efac332ddf1d25fbc408",
+   "output_size": 4008938
+  },
+  {
+   "logical_file": "/usr/share/doc/openssh-client/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 57986,
+   "size": 65328,
+   "sha256": "111df4bc032390be65d195a3d7b55833f5e25a12be0e7223040f5272cdf49592",
+   "runs": [
+    [
+     969019392,
+     49152
+    ],
+    [
+     969072640,
+     16176
+    ]
+   ],
+   "indirect": [
+    [
+     969068544,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203b45b6d6fdb46b6fede5f31d70536f2c2a225eac58e8c",
+   "trailer": "28e5a5a512400300",
+   "package_md5": "4fb848f35158f1ba514f0007fc783587",
+   "output_sha256": "2a7134e0b55ee6853549f21171c1c475af03ca735626a63af382f3ab19785c8e",
+   "output_size": 213010
+  },
+  {
+   "logical_file": "/usr/share/doc/ncurses-bin/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 57932,
+   "size": 150156,
+   "sha256": "6b199fe2b2e73aa7806d3845d472b3768eb09352e3a92a089e5a8ef6f9069662",
+   "runs": [
+    [
+     968507392,
+     49152
+    ],
+    [
+     968560640,
+     101004
+    ]
+   ],
+   "indirect": [
+    [
+     968556544,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203bc5b6d6fdbc696fe5cff8a816e81d8ad284b7e899d14",
+   "trailer": "ddf089860d900600",
+   "package_md5": "cd9638dff56409d291c6b87a0c583e39",
+   "output_sha256": "695ccc5427fb66a7e0807cad0d999776f1dcf3a759fc1c1be5ba70646c3d9126",
+   "output_size": 430093
+  },
+  {
+   "logical_file": "/usr/share/doc/man-db/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 57847,
+   "size": 114899,
+   "sha256": "96344a4895bcac9e72d2512c0e6c05ebb759ffb2425e5f8a9797be63572da4ac",
+   "runs": [
+    [
+     967356416,
+     49152
+    ],
+    [
+     967409664,
+     65747
+    ]
+   ],
+   "indirect": [
+    [
+     967405568,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203b45ce972db4892fe6d3f4585a72324759010c143077b",
+   "trailer": "2783c3d51c260600",
+   "package_md5": "c9f3cf3a29f4da9c8c14502df028d026",
+   "output_sha256": "28f0ac825f2f9b0338070e3d2e8d68283e48fe555df01ae4892fab4b558a6855",
+   "output_size": 402972
+  },
+  {
+   "logical_file": "/usr/share/doc/libxml2/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 57747,
+   "size": 203660,
+   "sha256": "330b60559bb76a34fbdc595edfa13999909cb2931536c5cd13b32a64e85448df",
+   "runs": [
+    [
+     966225920,
+     49152
+    ],
+    [
+     966279168,
+     154508
+    ]
+   ],
+   "indirect": [
+    [
+     966275072,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203dc5c6b6ee34892fe3d758a041a83eaaeb165897a5816",
+   "trailer": "8626d31edb6c0b00",
+   "package_md5": "ce2c3b7427697fdb983a281e8762de03",
+   "output_sha256": "871b26d2d16958f0db7ce5b9dc3cd2fa39eb761b57a9b1f0dff924ddd81018b8",
+   "output_size": 748763
+  },
+  {
+   "logical_file": "/usr/share/doc/x11-common/changelog.Debian.old.gz",
+   "name": "changelog.Debian.old.gz",
+   "inode": 36192,
+   "size": 194817,
+   "sha256": "96e2d9e17ecde356e1cf047a57a35e49f5effb8e1bdc340e7358b6d1251d084a",
+   "runs": [
+    [
+     585043968,
+     49152
+    ],
+    [
+     585097216,
+     145665
+    ]
+   ],
+   "indirect": [
+    [
+     585093120,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08000000000002039c5be9721b3992fedf4f819dd90859db22c5fbd076cf",
+   "trailer": "9131636ea1060900",
+   "package_md5": "02822444319e9d5a6a293db6c31acd4f",
+   "output_sha256": "faba8ee108000951e2b498e3d988b06c511dc92e46ecc22df12dc0f440e744a6",
+   "output_size": 591521
+  },
+  {
+   "logical_file": "/usr/share/doc/w3m/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 58908,
+   "size": 69704,
+   "sha256": "9ceaa7a26e1a7bc9142bdd6ed991d8c01d304fcac5639dd4f32b9691420dfb69",
+   "runs": [
+    [
+     979521536,
+     49152
+    ],
+    [
+     979574784,
+     20552
+    ]
+   ],
+   "indirect": [
+    [
+     979570688,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203bc5be97be23893ff9cf92bf474bfcf04fa090473e4e0",
+   "trailer": "99d85048bf4a0400",
+   "package_md5": "9321516eba20ed51dd9aa730a7e4fc46",
+   "output_sha256": "59cc9bc9c15fc9b1d7382a0f07b66f01a0cb2a6c4d5d54306bbe206619c6b6b2",
+   "output_size": 281279
+  },
+  {
+   "logical_file": "/usr/share/doc/w3m/ja/HISTORY.gz",
+   "name": "HISTORY.gz",
+   "inode": 58915,
+   "size": 59087,
+   "sha256": "8b768c44d6c350657e7a9c2bba19d64562dc14247d57457b97a371a22557f212",
+   "runs": [
+    [
+     979628032,
+     49152
+    ],
+    [
+     979681280,
+     9935
+    ]
+   ],
+   "indirect": [
+    [
+     979677184,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203b47dfb571bd7b9e8cf577fc55ee4a6400e082430d85e",
+   "trailer": "a8d144179b550200",
+   "package_md5": "752e1078e1fcc310ec7caff153b54b63",
+   "output_sha256": "f4e0550716fab541e2ac5757943d05412c0ca5b1ea97cb3ad134787cc01dfd39",
+   "output_size": 152987
+  },
+  {
+   "logical_file": "/usr/share/doc/upstart/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 58864,
+   "size": 96659,
+   "sha256": "98e2f444187b37df200f3d30ae6b6a84b9f2d9040dc29ebe4944ef580fb5befe",
+   "runs": [
+    [
+     978833408,
+     49152
+    ],
+    [
+     978886656,
+     47507
+    ]
+   ],
+   "indirect": [
+    [
+     978882560,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ac5c6d73db4692fe4cfe8a29d65d59da2529d9d98d13",
+   "trailer": "a118fc56b99d0500",
+   "package_md5": "065d798d15ae2572fbc39e4aa9019a30",
+   "output_sha256": "7ea7cd5ebc48b57edf2ee4f9a9047dc680513bb5a7d7c3975529b00bea266bd5",
+   "output_size": 368057
+  },
+  {
+   "logical_file": "/usr/share/doc/upstart/changelog.nih.gz",
+   "name": "changelog.nih.gz",
+   "inode": 58865,
+   "size": 76147,
+   "sha256": "7013c1cf238e7350a1b904764931df9f80fae59335efc4906a5623944c997b47",
+   "runs": [
+    [
+     978935808,
+     49152
+    ],
+    [
+     978989056,
+     26995
+    ]
+   ],
+   "indirect": [
+    [
+     978984960,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ecfd69731b59b625887e267f855f757507990f44488a",
+   "trailer": "353e285e50aa0400",
+   "package_md5": "84ed3f46642f21ae1402e62050e4716c",
+   "output_sha256": "b3fe00899f27f1aab1d4be427f911621d7c808e6eeeef7ae8550bbe1dc8393cf",
+   "output_size": 305744
+  },
+  {
+   "logical_file": "/usr/share/doc/udev/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 58836,
+   "size": 51357,
+   "sha256": "1309e0e05f27ccaf1715d18ce265986be161926b776b40b3e839585050847bee",
+   "runs": [
+    [
+     978558976,
+     49152
+    ],
+    [
+     978612224,
+     2205
+    ]
+   ],
+   "indirect": [
+    [
+     978608128,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203a45beb72dbc692fecfa7985565cb973544f97a62aded",
+   "trailer": "420985233d990200",
+   "package_md5": "a8451ccc706f23ad2ae2383d53bd9a60",
+   "output_sha256": "a4e9fd606eeed3753d2dd28420e2a38ebfdaa986cf226c015e00d06a55475228",
+   "output_size": 170301
+  },
+  {
+   "logical_file": "/usr/share/doc/tar/changelog.1.gz",
+   "name": "changelog.1.gz",
+   "inode": 58789,
+   "size": 63336,
+   "sha256": "2c45fcac1bbdb0fcb08b50e68c8dbac89d93637fc788c4de1285c8d04ec0d0a3",
+   "runs": [
+    [
+     977932288,
+     49152
+    ],
+    [
+     977985536,
+     14184
+    ]
+   ],
+   "indirect": [
+    [
+     977981440,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203b45c5b73e2c8927e86d81f511b7b22c6ee00196cf76d",
+   "trailer": "a69730499b270300",
+   "package_md5": "456a3dafbf35ac6c22a4a18679bdf0b3",
+   "output_sha256": "7906527c5f37bdb7aa327b6a32f96a09d5878b8792b9fd8ce75da0e0bb884bfd",
+   "output_size": 206747
+  },
+  {
+   "logical_file": "/usr/share/doc/tar/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 58791,
+   "size": 96687,
+   "sha256": "d4e0514f0cee90f618f36ceef65dd6418d71e0200b60a22dce6d6c5fa9fa88c8",
+   "runs": [
+    [
+     978010112,
+     49152
+    ],
+    [
+     978063360,
+     47535
+    ]
+   ],
+   "indirect": [
+    [
+     978059264,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203b45c6b53db48d6fe8c7f452f5f02294b0192995c2a93",
+   "trailer": "35aa009849120500",
+   "package_md5": "50e999f69b95ecc280dff978509c1c04",
+   "output_sha256": "e1ab0623c2ebd25a8b084e51cfb34e79e2d4c365f32d63abd81bf2f65dc3e254",
+   "output_size": 332361
+  },
+  {
+   "logical_file": "/usr/share/doc/sudo/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 58772,
+   "size": 134497,
+   "sha256": "aa9d7ea3974149d2658e093fa7a073b984d60a1cf6e27b2b18bf7ed8141b6251",
+   "runs": [
+    [
+     977604608,
+     49152
+    ],
+    [
+     977657856,
+     85345
+    ]
+   ],
+   "indirect": [
+    [
+     977653760,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203a45b6173e24892fd3cf32b6a7b23aebb6731068ced36",
+   "trailer": "480cbb8c242f0700",
+   "package_md5": "5a2176c4ae6d73b13e1c976bd9d0682a",
+   "output_sha256": "f34651a7a6fbd62d4f19dad95a0c8321148a3da9524ef89a6b6795e872180936",
+   "output_size": 470820
+  },
+  {
+   "logical_file": "/usr/share/doc/strace/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 58760,
+   "size": 52652,
+   "sha256": "f08fac14a576e6550c2579d52e2f436fd06bc90029898bcfbe4cee1c60cc0e0d",
+   "runs": [
+    [
+     977494016,
+     49152
+    ],
+    [
+     977547264,
+     3500
+    ]
+   ],
+   "indirect": [
+    [
+     977543168,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ac5b7b53dbbab6ff1b3e854ef7ccd9b443dc2484403b",
+   "trailer": "25370cb201d10200",
+   "package_md5": "22b42dc42488af5ebf49441be39f285d",
+   "output_sha256": "55787f4f3854e622cbf906f47690551dedde55d577e7077bece93ceb3f53f91b",
+   "output_size": 184577
+  },
+  {
+   "logical_file": "/usr/share/doc/python2.6/NEWS.gz",
+   "name": "NEWS.gz",
+   "inode": 58669,
+   "size": 55137,
+   "sha256": "801dd587cd7cb48ef4000dfa67a886d7adf2d11e0d3bf8fed1daa7fb5b1f9a8e",
+   "runs": [
+    [
+     976461824,
+     49152
+    ],
+    [
+     976515072,
+     5985
+    ]
+   ],
+   "indirect": [
+    [
+     976510976,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203b5fd6b5b234996258c7ecf5fe143770d902d29744744",
+   "trailer": "bf5bf490a4420200",
+   "package_md5": "ca17150db7c7a51d108f3b1e9312deb8",
+   "output_sha256": "dd9a6820f9cea0c347648d2aa794c756a917840beb0e3f005fa91fb0f1df4e46",
+   "output_size": 148132
+  },
+  {
+   "logical_file": "/usr/share/doc/python-problem-report/changelog.Debian.gz",
+   "name": "changelog.Debian.gz",
+   "inode": 58493,
+   "size": 66820,
+   "sha256": "aa1b352999314a83b015c124399a3b8ff90471b476e3d5cbd6df3cabc425da99",
+   "runs": [
+    [
+     974520320,
+     49152
+    ],
+    [
+     974573568,
+     17668
+    ]
+   ],
+   "indirect": [
+    [
+     974569472,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ac5beb72db4696fe9fa76833a98d989020019222c524",
+   "trailer": "2a8dfc7408520300",
+   "package_md5": "81dee7291f222d64294dfded84d4c6b9",
+   "output_sha256": "d172f3c115e31689950289ac77feca7ad3a6f17a0cdd08e337407d0d84a36c78",
+   "output_size": 217608
+  },
+  {
+   "logical_file": "/usr/share/doc/python-dbus/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 58388,
+   "size": 78348,
+   "sha256": "43d70989113ecc725b78fc747f7798d4362b4f8d3d650497f172a93ccc1deba1",
+   "runs": [
+    [
+     973500416,
+     49152
+    ],
+    [
+     973553664,
+     29196
+    ]
+   ],
+   "indirect": [
+    [
+     973549568,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203bc5bd992dc46767de75764d00f124576295764a24256",
+   "trailer": "87ca5f92ddba0400",
+   "package_md5": "95d0765a5d9f7601e276b7be94e9d72c",
+   "output_sha256": "0f734399bbc5655369a11cef3656dd4cf02a4faf238fa796ec2f09843ea35ee9",
+   "output_size": 309981
+  },
+  {
+   "logical_file": "/usr/share/doc/ncurses-base/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 57929,
+   "size": 150156,
+   "sha256": "6b199fe2b2e73aa7806d3845d472b3768eb09352e3a92a089e5a8ef6f9069662",
+   "runs": [
+    [
+     968331264,
+     49152
+    ],
+    [
+     968384512,
+     101004
+    ]
+   ],
+   "indirect": [
+    [
+     968380416,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203bc5b6d6fdbc696fe5cff8a816e81d8ad284b7e899d14",
+   "trailer": "ddf089860d900600",
+   "package_md5": "cd9638dff56409d291c6b87a0c583e39",
+   "output_sha256": "695ccc5427fb66a7e0807cad0d999776f1dcf3a759fc1c1be5ba70646c3d9126",
+   "output_size": 430093
+  },
+  {
+   "logical_file": "/usr/share/doc/nano/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 57925,
+   "size": 117499,
+   "sha256": "497ad956ece735c342da71352ffb10ba84df5438e7891bf022ee3362f5f4c540",
+   "runs": [
+    [
+     968146944,
+     49152
+    ],
+    [
+     968200192,
+     68347
+    ]
+   ],
+   "indirect": [
+    [
+     968196096,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203d45cdb76db46967d8ebfa296e6c19287a42e769c5893",
+   "trailer": "de94a1f713d80500",
+   "package_md5": "60620e8027912d4068f1d175cb3d4e54",
+   "output_sha256": "2cce198d3ae773fd121397d27810aa3a64198db2cb5193ec5d7c22ef2c34fba0",
+   "output_size": 382995
+  },
+  {
+   "logical_file": "/usr/share/doc/manpages/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 57860,
+   "size": 125548,
+   "sha256": "53b0b436e27f4d3de9d293f158dfd82ce43de7ff83e6f0aa8e61f1d74a410e0c",
+   "runs": [
+    [
+     967614464,
+     49152
+    ],
+    [
+     967667712,
+     76396
+    ]
+   ],
+   "indirect": [
+    [
+     967663616,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203cc5be972dbc696fe8fa7e851d544524242a4446b7124",
+   "trailer": "c9bd621991480700",
+   "package_md5": "847744e26ce23e4da75cf1a62533252a",
+   "output_sha256": "b0c82062ddfaf6297fab8b0d2f3cec8ed9e0baedb45267f710de482c59e8ef74",
+   "output_size": 477329
+  },
+  {
+   "logical_file": "/usr/share/doc/lsof/00DIST.gz",
+   "name": "00DIST.gz",
+   "inode": 57804,
+   "size": 56486,
+   "sha256": "b5d8eaa11570d036499a869249ee41885279b073a26e1c1079cbcc1afba7ffc6",
+   "runs": [
+    [
+     966877184,
+     49152
+    ],
+    [
+     966930432,
+     7334
+    ]
+   ],
+   "indirect": [
+    [
+     966926336,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ac5b69731b37d2feacf915a87d3f44f252235eba72d5",
+   "trailer": "5ca24624d56e0200",
+   "package_md5": "6fa827087eeae558096902ef65b4fa4c",
+   "output_sha256": "0d12c250c052f8222fa0af50e2c0975d74803e9cc7388e9b5e8bc353208b6cc8",
+   "output_size": 159445
+  },
+  {
+   "logical_file": "/usr/share/doc/lsof/00FAQ.gz",
+   "name": "00FAQ.gz",
+   "inode": 57805,
+   "size": 99525,
+   "sha256": "872571ed9be22f4bcdab900040034508664db04fcd340db5cca8b4481910dbb1",
+   "runs": [
+    [
+     966938624,
+     49152
+    ],
+    [
+     966991872,
+     50373
+    ]
+   ],
+   "indirect": [
+    [
+     966987776,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ac5b7b73db3892ff9bfc141855ddc59e8d65ebe9c7cc",
+   "trailer": "f792a2cc25b80400",
+   "package_md5": "f106e8c894d62bfe02aba51b4351d673",
+   "output_sha256": "14ad791fbfd0e39d61bffa19f018ce2234214b34bdabec2c35279f2e47a9e0e2",
+   "output_size": 309285
+  },
+  {
+   "logical_file": "/usr/share/doc/linux-firmware/licenses/cx18/CX23418 Firmware Video Firmware Release Notes.pdf.gz",
+   "name": "CX23418 Firmware Video Firmware Release Notes.pdf.gz",
+   "inode": 57763,
+   "size": 91536,
+   "sha256": "44f54913388d8a1099585f39c5f910d94c032bd390b191993e4c2d751a395f47",
+   "runs": [
+    [
+     966520832,
+     49152
+    ],
+    [
+     966574080,
+     42384
+    ]
+   ],
+   "indirect": [
+    [
+     966569984,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ecfd03942ecb96308a966b956ddbb657d52adbb66d73",
+   "trailer": "0b6815e3c1ef0100",
+   "package_md5": "7c40d1897c7d9ba4e737c712938a3cba",
+   "output_sha256": "f6adf3016710eafaa2f893f16f00d6c229fd62fe6f65e8f1e2512c0c033aad35",
+   "output_size": 126913
+  },
+  {
+   "logical_file": "/usr/share/doc/libxapian15/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 57716,
+   "size": 245467,
+   "sha256": "2d69c63334e9c7e9f7725d95e215cd3fe6f61d85414dc6c8f3a425f60d6e9792",
+   "runs": [
+    [
+     965734400,
+     49152
+    ],
+    [
+     965787648,
+     196315
+    ]
+   ],
+   "indirect": [
+    [
+     965783552,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203c45cfb731b3792fe79fd57a0b83f58de88129f963597",
+   "trailer": "7edd16ba5ef60d00",
+   "package_md5": "0a3e302aa9993867436f10edc227c435",
+   "output_sha256": "93f6d559093398dd72dc296ff6249ece49c73f9f89f59cb93caf5eeeddd6f73b",
+   "output_size": 915038
+  },
+  {
+   "logical_file": "/usr/share/doc/libx11-6/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 57707,
+   "size": 62470,
+   "sha256": "b85b713cbe290102e0e5ea66d8781846abb7fb8d72ba88c9f1f0c985627aabda",
+   "runs": [
+    [
+     965533696,
+     49152
+    ],
+    [
+     965586944,
+     13318
+    ]
+   ],
+   "indirect": [
+    [
+     965582848,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203cc5be972dc4692feefa7a89023d6d2886c551550383a",
+   "trailer": "e896300564c30200",
+   "package_md5": "62229d91a3cb843296e9fc6f809e95cc",
+   "output_sha256": "ddd86f6d9c150c10da91636af0bf3877bc46a37edd2fce0a6908cceb690e1f58",
+   "output_size": 181092
+  },
+  {
+   "logical_file": "/usr/share/doc/libudev0/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 57685,
+   "size": 51357,
+   "sha256": "1309e0e05f27ccaf1715d18ce265986be161926b776b40b3e839585050847bee",
+   "runs": [
+    [
+     965287936,
+     49152
+    ],
+    [
+     965341184,
+     2205
+    ]
+   ],
+   "indirect": [
+    [
+     965337088,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203a45beb72dbc692fecfa7985565cb973544f97a62aded",
+   "trailer": "420985233d990200",
+   "package_md5": "a8451ccc706f23ad2ae2383d53bd9a60",
+   "output_sha256": "a4e9fd606eeed3753d2dd28420e2a38ebfdaa986cf226c015e00d06a55475228",
+   "output_size": 170301
+  },
+  {
+   "logical_file": "/usr/share/doc/libssl0.9.8/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 52822,
+   "size": 120234,
+   "sha256": "60a18502f9c5b1f4d8dff575f89c5744d6d7624d6bc086ba14029fd0aaa6c681",
+   "runs": [
+    [
+     888860672,
+     49152
+    ],
+    [
+     888913920,
+     71082
+    ]
+   ],
+   "indirect": [
+    [
+     888909824,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ac5b69731b4792fdae5f51c38d0d1236d03c75aec731",
+   "trailer": "9b572ec2db5a0500",
+   "package_md5": "f3d83bdf9db90f970b6f8a8ea450fb5a",
+   "output_sha256": "206ed961cc0333e3736ea27d09e4bdb810de91e5e3fcb6a22d7c64cc5e226775",
+   "output_size": 350939
+  },
+  {
+   "logical_file": "/usr/share/doc/libslang2/slang.txt.gz",
+   "name": "slang.txt.gz",
+   "inode": 52813,
+   "size": 78503,
+   "sha256": "aa6db42ee0c35661aa122953b8c70da63aa4fb721ecd694c8ddad716604ece7d",
+   "runs": [
+    [
+     888446976,
+     49152
+    ],
+    [
+     888500224,
+     29351
+    ]
+   ],
+   "indirect": [
+    [
+     888496128,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203e4fd69771b47962e0a7fd75f385fb2785c1668011049",
+   "trailer": "9412ccbf85050400",
+   "package_md5": "93c25f05c488d2c54ee6b1861d78e9a2",
+   "output_sha256": "5c7c76b7123cb94d0aa48e7e5e6c9e2f27fa2c49b2132e6ceac9639fd8bac0af",
+   "output_size": 263557
+  },
+  {
+   "logical_file": "/usr/share/doc/libpcre3/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 52767,
+   "size": 57090,
+   "sha256": "0bb5a0a357e00be3b9d11f143db0d0e494d17952e8523795701bf010f1bb9672",
+   "runs": [
+    [
+     887971840,
+     49152
+    ],
+    [
+     888025088,
+     7938
+    ]
+   ],
+   "indirect": [
+    [
+     888020992,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203b5fd6d7b1bc7b1358c7ec7af988de48e000900dff4ae",
+   "trailer": "a401dcebef6f0200",
+   "package_md5": "5eceeebf725df5411c788dbff970c953",
+   "output_sha256": "801492dae9b27e4da2c5023a042f82e86771060999905dd4358f597ad439a59a",
+   "output_size": 159727
+  },
+  {
+   "logical_file": "/usr/share/doc/libmpfr1ldbl/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 52706,
+   "size": 236882,
+   "sha256": "7ca84e703a0a385f72939025654957d3196dfbae3d21c4161db9426986ab7540",
+   "runs": [
+    [
+     887136256,
+     49152
+    ],
+    [
+     887189504,
+     187730
+    ]
+   ],
+   "indirect": [
+    [
+     887185408,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203e43d6b73db3892dff52b70bedab53d6bc922f5e66ce6",
+   "trailer": "62b366fbc55c1700",
+   "package_md5": "c61bb52bd00f4239b75f35d201876c7f",
+   "output_sha256": "a516608211c84ce3b6428591f6d22ee14549587faa861bd96ffdda0350ae9917",
+   "output_size": 1531077
+  },
+  {
+   "logical_file": "/usr/share/doc/libgnutls26/NEWS.gz",
+   "name": "NEWS.gz",
+   "inode": 52604,
+   "size": 55004,
+   "sha256": "8ceeceb67b65912b85370446bfd6596e47a7bf2444b76dd0ccc202dfe22b0451",
+   "runs": [
+    [
+     886108160,
+     49152
+    ],
+    [
+     886161408,
+     5852
+    ]
+   ],
+   "indirect": [
+    [
+     886157312,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5c6b53db48bafeae5fd1355ba7085358600284a152",
+   "trailer": "278a5f8420320300",
+   "package_md5": "4f9cf220df08df569606acaf0280d513",
+   "output_sha256": "e1e867494e49a239c9a18b6e3c3b3da0e502dbceada66675910ddc8fed63dd82",
+   "output_size": 209440
+  },
+  {
+   "logical_file": "/usr/share/doc/libglib2.0-0/ChangeLog.pre-2-0.gz",
+   "name": "ChangeLog.pre-2-0.gz",
+   "inode": 52590,
+   "size": 77308,
+   "sha256": "d52fa12bb4464128c2e78b1ef486a5785d02d4f43dc9c15b3b2c939c05ce0657",
+   "runs": [
+    [
+     885800960,
+     49152
+    ],
+    [
+     885854208,
+     28156
+    ]
+   ],
+   "indirect": [
+    [
+     885850112,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203b45b6b73dbc692fd4cfe8ab9ce5645cc8a3049512fde",
+   "trailer": "588b15cb1b9e0300",
+   "package_md5": "55f3ed7c4c50650c98158fcf43ccd92c",
+   "output_sha256": "1f781e989469faed9ae4c501200f64b9093370033c287444d811f5c3921b9661",
+   "output_size": 237083
+  },
+  {
+   "logical_file": "/usr/share/doc/libglib2.0-0/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 52596,
+   "size": 72610,
+   "sha256": "65d274e79e3042f628e5d56a4acae1eddc0540ee10d6ef394dd4fb4916dee2c3",
+   "runs": [
+    [
+     885972992,
+     49152
+    ],
+    [
+     886026240,
+     23458
+    ]
+   ],
+   "indirect": [
+    [
+     886022144,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ac5beb92d34896fecf53644cff6818b02baf4ac9cbce",
+   "trailer": "9fcc7b489c6f0400",
+   "package_md5": "e5c66e5f2024a527d5ce161f47567185",
+   "output_sha256": "5d65b987408691beed51c25558a5ac384cac230ececa269fd68b546a84aec083",
+   "output_size": 290716
+  },
+  {
+   "logical_file": "/usr/share/doc/libfreetype6/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 52547,
+   "size": 50038,
+   "sha256": "72e25854dae3b274a39a70bfa96c256567904520841f9a68127e9d0546da0d00",
+   "runs": [
+    [
+     885383168,
+     49152
+    ],
+    [
+     885436416,
+     886
+    ]
+   ],
+   "indirect": [
+    [
+     885432320,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5b5b53e348967ec6bf22637a220c35460603c565aa",
+   "trailer": "e62449fa33950200",
+   "package_md5": "9d2bf13241f2798823619d7f028f7460",
+   "output_sha256": "e0b73d6acd61ae2d8344a6ebeaae3eacfd503acc54c6a2fd37a9aaf8cd3c83d4",
+   "output_size": 169267
+  },
+  {
+   "logical_file": "/usr/share/doc/libc6/changelog.Debian.gz",
+   "name": "changelog.Debian.gz",
+   "inode": 52449,
+   "size": 132368,
+   "sha256": "ab5073169fa1eef3060f74327a9f9aead9c5b3620e7a1928460a0406fb1b7db0",
+   "runs": [
+    [
+     884506624,
+     49152
+    ],
+    [
+     884559872,
+     83216
+    ]
+   ],
+   "indirect": [
+    [
+     884555776,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203cc5ce972e34692fedf4f5161ffb0ba4d502478d3478c",
+   "trailer": "bb311def15260700",
+   "package_md5": "a0563e2023d5486a3df305ca302a8293",
+   "output_sha256": "91b3e1e0913ed7f68fad92da094b2c8c0603b15712df857cb658aac81ccf5e67",
+   "output_size": 468501
+  },
+  {
+   "logical_file": "/usr/share/doc/libc-bin/changelog.Debian.gz",
+   "name": "changelog.Debian.gz",
+   "inode": 52440,
+   "size": 132368,
+   "sha256": "ab5073169fa1eef3060f74327a9f9aead9c5b3620e7a1928460a0406fb1b7db0",
+   "runs": [
+    [
+     884273152,
+     49152
+    ],
+    [
+     884326400,
+     83216
+    ]
+   ],
+   "indirect": [
+    [
+     884322304,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203cc5ce972e34692fedf4f5161ffb0ba4d502478d3478c",
+   "trailer": "bb311def15260700",
+   "package_md5": "a0563e2023d5486a3df305ca302a8293",
+   "output_sha256": "91b3e1e0913ed7f68fad92da094b2c8c0603b15712df857cb658aac81ccf5e67",
+   "output_size": 468501
+  },
+  {
+   "logical_file": "/usr/share/doc/install-info/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 52348,
+   "size": 85226,
+   "sha256": "3b774add919a9b0312aaaf0dfb3ed89c955e8723284fac7f5598dfa2d37dddb1",
+   "runs": [
+    [
+     883515392,
+     49152
+    ],
+    [
+     883568640,
+     36074
+    ]
+   ],
+   "indirect": [
+    [
+     883564544,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ac5b6b73dbb6b6fd2cfd0a8cdb993a1d8996e447124d",
+   "trailer": "9dbaad78724a0400",
+   "package_md5": "c8635d960178413ea13d66be0bac2fbc",
+   "output_sha256": "28d814589032f8ac9425f649be6d67cd490ef936c839dcbfa3af774ba243401f",
+   "output_size": 281202
+  },
+  {
+   "logical_file": "/usr/share/doc/info/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 52326,
+   "size": 85226,
+   "sha256": "3b774add919a9b0312aaaf0dfb3ed89c955e8723284fac7f5598dfa2d37dddb1",
+   "runs": [
+    [
+     883216384,
+     49152
+    ],
+    [
+     883269632,
+     36074
+    ]
+   ],
+   "indirect": [
+    [
+     883265536,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ac5b6b73dbb6b6fd2cfd0a8cdb993a1d8996e447124d",
+   "trailer": "9dbaad78724a0400",
+   "package_md5": "c8635d960178413ea13d66be0bac2fbc",
+   "output_sha256": "28d814589032f8ac9425f649be6d67cd490ef936c839dcbfa3af774ba243401f",
+   "output_size": 281202
+  },
+  {
+   "logical_file": "/usr/share/doc/grub-common/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 52290,
+   "size": 167158,
+   "sha256": "3b296773447d0bfad890970d1a0216dad900be7cfa4b8383305a042e856caa33",
+   "runs": [
+    [
+     882806784,
+     49152
+    ],
+    [
+     882860032,
+     118006
+    ]
+   ],
+   "indirect": [
+    [
+     882855936,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5ceb721bc772fe0d3cc5c4711549855802bc99729c",
+   "trailer": "815d9e25a3dd0a00",
+   "package_md5": "da81d9643ffb46658d96c99fbe01881f",
+   "output_sha256": "0da9aa3d15c37bcd20ce3173ee5ddf9a638685e632cda6a418a4332bfded4253",
+   "output_size": 712099
+  },
+  {
+   "logical_file": "/usr/share/doc/groff-base/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 52281,
+   "size": 77652,
+   "sha256": "ec8d47b60a7cae738bdcbaadc5da4583cc3161f88e3d312341bf14f8439b6900",
+   "runs": [
+    [
+     882630656,
+     49152
+    ],
+    [
+     882683904,
+     28500
+    ]
+   ],
+   "indirect": [
+    [
+     882679808,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203b45beb72dbc692fe4d3ec5a43655945c2474736e8ad7",
+   "trailer": "a7ea986836290400",
+   "package_md5": "1aea8041013304f9f6b715ec9492b0a9",
+   "output_sha256": "63dab37291fd68c37787f1930c811de3f29e37732bef3d119aee21db4d47e1df",
+   "output_size": 272694
+  },
+  {
+   "logical_file": "/usr/share/doc/gnupg/changelog.g10.gz",
+   "name": "changelog.g10.gz",
+   "inode": 52252,
+   "size": 137163,
+   "sha256": "248592a43473f8669aa628bf02ded2aa571d5a35807ac043be34498de10572cf",
+   "runs": [
+    [
+     882155520,
+     49152
+    ],
+    [
+     882208768,
+     88011
+    ]
+   ],
+   "indirect": [
+    [
+     882204672,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ac5b6b73db4696fd4cfe8a1ee583a52c499394acd8a9",
+   "trailer": "a9ad7e3df52f0700",
+   "package_md5": "1457aa013ac7b3efed205ded9f1a3657",
+   "output_sha256": "aeb4c403c1fe87fb67b801c39c70fb4d7b23b7966e0b56b95167a59e26a8612f",
+   "output_size": 471029
+  },
+  {
+   "logical_file": "/usr/share/doc/gcc-4.4-base/changelog.Debian.gz",
+   "name": "changelog.Debian.gz",
+   "inode": 52229,
+   "size": 103389,
+   "sha256": "5055790cd6ce5d4c9dfda9127a0bd2711556773a692275a9979049372859142b",
+   "runs": [
+    [
+     881762304,
+     49152
+    ],
+    [
+     881815552,
+     54237
+    ]
+   ],
+   "indirect": [
+    [
+     881811456,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5ce973db4696ff9ebfa2b7f6432487a0d0b881c453",
+   "trailer": "55f52ba341900500",
+   "package_md5": "38751807e8bd2ad0a9405ebc9161a300",
+   "output_sha256": "e61fd2fcc65f93bcf144fcb4b72055446d0c4ab9267a64714523e7cbc90c4511",
+   "output_size": 364609
+  },
+  {
+   "logical_file": "/usr/share/doc/findutils/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 52217,
+   "size": 80822,
+   "sha256": "f5dc374819be1eaa39bcbdb7e658711930ae3fb14feb7953a82e3808318a309b",
+   "runs": [
+    [
+     881631232,
+     49152
+    ],
+    [
+     881684480,
+     31670
+    ]
+   ],
+   "indirect": [
+    [
+     881680384,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b08000000000002039c5beb6edb48b2fe2d3d45438385a58144df9d896730",
+   "trailer": "b8ed324745550400",
+   "package_md5": "c861b2f6fb83aa64a8085e6935ac087e",
+   "output_sha256": "f0354051c83400000f697099ba1808748ddda3ae9c6a0d66fe73a75da823d1eb",
+   "output_size": 283973
+  },
+  {
+   "logical_file": "/usr/share/doc/e2fsprogs/RELEASE-NOTES.gz",
+   "name": "RELEASE-NOTES.gz",
+   "inode": 52176,
+   "size": 77800,
+   "sha256": "be93f671b85a39de5b4e342f2b4f23f7f3b0e69b1d4ecf194032a1e22bcbf087",
+   "runs": [
+    [
+     881324032,
+     49152
+    ],
+    [
+     881377280,
+     28648
+    ]
+   ],
+   "indirect": [
+    [
+     881373184,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203bc5b6973e34692fd8e5f81687f6829829444ea5e8f27",
+   "trailer": "1fbe5bc263920300",
+   "package_md5": "4c2068567b3fd867d6b5caa6da4d3293",
+   "output_sha256": "587787e9a096f24ba475c44a2c748c9dc4a9cceb12bfee88069a403d8989e1dc",
+   "output_size": 234083
+  },
+  {
+   "logical_file": "/usr/share/doc/dpkg/changelog.Debian.gz",
+   "name": "changelog.Debian.gz",
+   "inode": 52168,
+   "size": 109389,
+   "sha256": "4f415750f2ea23098dd72df2ea3ecbb15fa2c79a9998870d1afb2cd96bb91349",
+   "runs": [
+    [
+     881074176,
+     49152
+    ],
+    [
+     881127424,
+     60237
+    ]
+   ],
+   "indirect": [
+    [
+     881123328,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5cdb721b47927df75754d00f223d6c1037822056e3",
+   "trailer": "b5e4c00e4c910500",
+   "package_md5": "6c2adde3835d41b1c31ee07a7bfce7e6",
+   "output_sha256": "50b808fa52f76e92a4b1f18c56ed8372aa476982b86529db6ab2659fafdbd7d3",
+   "output_size": 364876
+  },
+  {
+   "logical_file": "/usr/share/doc/dpkg/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 52169,
+   "size": 57365,
+   "sha256": "9f15410dc48296352bd772d7d03d2b75204255ebaf02eb5219ed9d05cf0ff31c",
+   "runs": [
+    [
+     881188864,
+     49152
+    ],
+    [
+     881242112,
+     8213
+    ]
+   ],
+   "indirect": [
+    [
+     881238016,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ac5ceb72db4696feafa7e89a3f13974da92f68a0c1f2",
+   "trailer": "1efa38420e700300",
+   "package_md5": "df2e4653f9b5a2dcbf53b702ea0bd64a",
+   "output_sha256": "259b092ce36e7ea1528f8a31d123b52f0bcc309e200bcb47a0e9e3b15b6849d3",
+   "output_size": 225294
+  },
+  {
+   "logical_file": "/usr/share/doc/coreutils/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 52082,
+   "size": 79536,
+   "sha256": "69fb11eb2b0ed84dde662f5174f1d7e60645e9bb50c0eeb13d96456e2d086e6c",
+   "runs": [
+    [
+     880287744,
+     49152
+    ],
+    [
+     880340992,
+     30384
+    ]
+   ],
+   "indirect": [
+    [
+     880336896,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203b45bd97223c7957d26bf2287a6a749050ae0da0b6d79",
+   "trailer": "61eac2f976de0300",
+   "package_md5": "9ffac26cff51ab1b7718b11a3582a862",
+   "output_sha256": "8a3012e5f23ff40f42a7f2a967fce258283f4682047372789888b3c8ffa07500",
+   "output_size": 253558
+  },
+  {
+   "logical_file": "/usr/share/doc/bash/CHANGES.gz",
+   "name": "CHANGES.gz",
+   "inode": 52007,
+   "size": 74394,
+   "sha256": "5f0e2bc1355f5344b03bda5a7c94ba03e7ffb7ee980af8eba8a20c41e85ac7f1",
+   "runs": [
+    [
+     879489024,
+     49152
+    ],
+    [
+     879542272,
+     25242
+    ]
+   ],
+   "indirect": [
+    [
+     879538176,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ccbd7d7f1bc7912dfc77fc29268ebc206d807ab193dd",
+   "trailer": "be010cd9dace0300",
+   "package_md5": "90d011ef915d016f448fd35fc5ec8425",
+   "output_sha256": "1860424178022d8300bbdb37567926daa8e370b44a41bf79b2ff1c99f1452292",
+   "output_size": 249562
+  },
+  {
+   "logical_file": "/usr/share/doc/apt/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 51979,
+   "size": 57173,
+   "sha256": "aaf5bf9ac807f01d5fdce7517bd562b7b27267a883078f0475321ae9755f016f",
+   "runs": [
+    [
+     879230976,
+     49152
+    ],
+    [
+     879284224,
+     8021
+    ]
+   ],
+   "indirect": [
+    [
+     879280128,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5beb721b4776feafa76873ab622226a0b9e01e6bcb",
+   "trailer": "5997397c8c010300",
+   "package_md5": "fcd73a68f99796b356964f563b800425",
+   "output_sha256": "beffb9871eb963858c10900812fe85b8482ce128b8b8079c7cb18fbf830f177a",
+   "output_size": 197004
+  },
+  {
+   "logical_file": "/usr/share/doc/apt-utils/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 51977,
+   "size": 57173,
+   "sha256": "aaf5bf9ac807f01d5fdce7517bd562b7b27267a883078f0475321ae9755f016f",
+   "runs": [
+    [
+     879165440,
+     49152
+    ],
+    [
+     879218688,
+     8021
+    ]
+   ],
+   "indirect": [
+    [
+     879214592,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5beb721b4776feafa76873ab622226a0b9e01e6bcb",
+   "trailer": "5997397c8c010300",
+   "package_md5": "fcd73a68f99796b356964f563b800425",
+   "output_sha256": "beffb9871eb963858c10900812fe85b8482ce128b8b8079c7cb18fbf830f177a",
+   "output_size": 197004
+  },
+  {
+   "logical_file": "/usr/share/doc/apt-transport-https/changelog.gz",
+   "name": "changelog.gz",
+   "inode": 51975,
+   "size": 57173,
+   "sha256": "aaf5bf9ac807f01d5fdce7517bd562b7b27267a883078f0475321ae9755f016f",
+   "runs": [
+    [
+     879099904,
+     49152
+    ],
+    [
+     879153152,
+     8021
+    ]
+   ],
+   "indirect": [
+    [
+     879149056,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800000000000203ec5beb721b4776feafa76873ab622226a0b9e01e6bcb",
+   "trailer": "5997397c8c010300",
+   "package_md5": "fcd73a68f99796b356964f563b800425",
+   "output_sha256": "beffb9871eb963858c10900812fe85b8482ce128b8b8079c7cb18fbf830f177a",
+   "output_size": 197004
+  },
+  {
+   "logical_file": "/boot/initrd.img-2.6.31-22-server",
+   "name": "initrd.img-2.6.31-22-server",
+   "inode": 16393,
+   "size": 3863437,
+   "sha256": "2d58845b6f4b1603b7071bbcf2a8fd9d3c04ef8bbc11f162cfb51ffbb08e74c6",
+   "runs": [
+    [
+     298037248,
+     49152
+    ],
+    [
+     298090496,
+     3814285
+    ]
+   ],
+   "indirect": [
+    [
+     298086400,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b080052d6754c00038c5b097c1445d6efdc770888800a1a10e41248420804",
+   "trailer": "adaad104000e9400",
+   "package_md5": null,
+   "output_sha256": "95523f96609aad51c1d4e2136acc19211d627694dcd436a633e615cf6208001b",
+   "output_size": 9702912
+  },
+  {
+   "logical_file": "/boot/initrd.img-2.6.31-307-ec2",
+   "name": "initrd.img-2.6.31-307-ec2",
+   "inode": 16394,
+   "size": 6598311,
+   "sha256": "c886ca6cea48b392bb3bcb202a0e131652345df3ffeecdb2881aeefd8cde37d3",
+   "runs": [
+    [
+     301907968,
+     49152
+    ],
+    [
+     301961216,
+     4194304
+    ],
+    [
+     306163712,
+     2354855
+    ]
+   ],
+   "indirect": [
+    [
+     301957120,
+     4096
+    ],
+    [
+     306155520,
+     4096
+    ],
+    [
+     306159616,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096,
+    8192
+   ],
+   "head": "1f8b0800a4d7754c0003945b097c1445d6efdc770888800a1a10e41248423882",
+   "trailer": "30d0028a00821c01",
+   "package_md5": null,
+   "output_sha256": "a2b156695e980956c2e94f862878f0620d840b4804964132623d497ced36beec",
+   "output_size": 18645504
+  },
+  {
+   "logical_file": "/boot/vmlinuz-2.6.31-307-ec2",
+   "name": "vmlinuz-2.6.31-307-ec2",
+   "inode": 16398,
+   "size": 3207534,
+   "sha256": "38c447fe259008726e6d37c0d8c2ff82787cad715734d943d9440e1591f9b40b",
+   "runs": [
+    [
+     312606720,
+     49152
+    ],
+    [
+     312659968,
+     3158382
+    ]
+   ],
+   "indirect": [
+    [
+     312655872,
+     4096
+    ]
+   ],
+   "format": "gzip",
+   "gaps": [
+    4096
+   ],
+   "head": "1f8b0800b97f6c4c0203ecdd7f7c14d5bdf8ffd9fc8080d149152c6d51b18616",
+   "trailer": "19685f2bc0edba00",
+   "package_md5": "477e5e03434644da0b7ab4503b5d4142",
+   "output_sha256": "4f2a5752145fdbfb6a3bac58d030cdea1d8907e4e295ab34fffbfd66978a1597",
+   "output_size": 12250560
+  }
+ ],
+ "skipped": [],
+ "candidates": 862,
+ "scope": "active regular files in /boot and /usr/share; size>4096; gzip/ZIP magic; inode deduplication; fragmented; single gzip members or valid ZIP"
+}

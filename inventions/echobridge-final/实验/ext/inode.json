@@ -1,0 +1,1619 @@
+{
+ "method": "inode",
+ "source_sha256": "b6fb335b7f441b09a603f7eeece0eabe73d42dcadef7a4e8eea37d73be0d3fa2",
+ "images": [
+  {
+   "image": "Fedora-11-x86_64-Live-KDE.img",
+   "image_sha256": "40edf7d886cb2c3c2b6b9a70a3e39ffc99478b29b4af6c33a2431f313a8d0e8a",
+   "operations": {
+    "inode_slots": 196608,
+    "allocated": 91647,
+    "regular": 77013,
+    "eligible": 29093,
+    "mapped": 29077,
+    "reject_hole or unsorted": 16,
+    "gzip_magic": 3366,
+    "strict_member": 3366,
+    "fragmented": 77
+   },
+   "fragmented": [
+    {
+     "pointer_record": 15816448,
+     "depth": 0,
+     "runs": [
+      [
+       1975513088,
+       4096
+      ],
+      [
+       1976008704,
+       32768
+      ],
+      [
+       1976135680,
+       7938
+      ]
+     ],
+     "size": 44802,
+     "output_size": 139481,
+     "sha256": "a6bb2153008b75d62540d9a73b078664127fc0d0d372c38656a9a9776ec313bb",
+     "output_sha256": "d3a53b0b26f6effd04ae45d1ce9ff64e1fa6605d29a25bcfd94d5f96ec8b04c3"
+    },
+    {
+     "pointer_record": 15817216,
+     "depth": 0,
+     "runs": [
+      [
+       1976160256,
+       12288
+      ],
+      [
+       1976446976,
+       204
+      ]
+     ],
+     "size": 12492,
+     "output_size": 33115,
+     "sha256": "6c72cb3f4e1df1540c01c9be1d4d2150bc3f9adccd5374d43cdb6e9e83191056",
+     "output_sha256": "7e6e4316bb58f9598e5727fc72ca368f0fc3cb3d8a79d0f4121fba041d5930ce"
+    },
+    {
+     "pointer_record": 15819776,
+     "depth": 0,
+     "runs": [
+      [
+       1976528896,
+       36864
+      ],
+      [
+       1977491456,
+       10542
+      ]
+     ],
+     "size": 47406,
+     "output_size": 135015,
+     "sha256": "1696a6309d818225a1e52a065196fb64e25c0a693533ffe92f4dd228acbc144f",
+     "output_sha256": "754d6a325c87f5a030f93817fc5e2cf4708bd3dfea11a6d1b197aed0d4f6c7c7"
+    },
+    {
+     "pointer_record": 15822080,
+     "depth": 0,
+     "runs": [
+      [
+       1977589760,
+       24576
+      ],
+      [
+       1978941440,
+       19924
+      ]
+     ],
+     "size": 44500,
+     "output_size": 199513,
+     "sha256": "2d099b807248ca35d1af957ba65acf5c3116add25efffb7ce08e3d914686b451",
+     "output_sha256": "4200f509c1f769f2131f609816cc0b1fcb63faa031715d38d358c02ab120aa77"
+    },
+    {
+     "pointer_record": 15836160,
+     "depth": 0,
+     "runs": [
+      [
+       1979707392,
+       4096
+      ],
+      [
+       1980411904,
+       6242
+      ]
+     ],
+     "size": 10338,
+     "output_size": 28549,
+     "sha256": "c755617daadb67515bc313f8681e69d2bc58ee12c0e35ea86c26f6d927831bf6",
+     "output_sha256": "3f4a34c063328b71c16b5817e51a68487810a201a5644479121bd01d45362d32"
+    },
+    {
+     "pointer_record": 15852544,
+     "depth": 0,
+     "runs": [
+      [
+       1981345792,
+       20480
+      ],
+      [
+       1981542400,
+       1063
+      ]
+     ],
+     "size": 21543,
+     "output_size": 66414,
+     "sha256": "f01795e64d115eedae5a0d3306688e62c95120fab81a531761aadd36bd493eda",
+     "output_sha256": "a45ee55d33beabf49f3d062edaedbb1f398d3434b15fcc7658178656e5b3e463"
+    },
+    {
+     "pointer_record": 15854592,
+     "depth": 0,
+     "runs": [
+      [
+       1981792256,
+       16384
+      ],
+      [
+       1985388544,
+       5370
+      ]
+     ],
+     "size": 21754,
+     "output_size": 64250,
+     "sha256": "42d1d00106eca4c4d1b928c2b1bc5368a99c53278e8fbd25b4c79ec636920e18",
+     "output_sha256": "b76795d23cf98d9e209df1ddc5fc53a0a9c42f6fc208b2e4e9a1f7513ac1136b"
+    },
+    {
+     "pointer_record": 15879168,
+     "depth": 0,
+     "runs": [
+      [
+       1986523136,
+       4096
+      ],
+      [
+       1986834432,
+       197
+      ]
+     ],
+     "size": 4293,
+     "output_size": 11409,
+     "sha256": "c86dfa5e95a7c7d302e7e85ee980fd2cd9128c121019ccb219186f0add3b494e",
+     "output_sha256": "759290474966d218c42ad30c35dd3ec749c963dc8e3eae2fc8b88a340bc3c156"
+    },
+    {
+     "pointer_record": 15888128,
+     "depth": 0,
+     "runs": [
+      [
+       1987043328,
+       8192
+      ],
+      [
+       1987760128,
+       3073
+      ]
+     ],
+     "size": 11265,
+     "output_size": 36336,
+     "sha256": "723926fccc2b9eff30b30e021a6213aa102ee4f8a8e83c308b2c27a2959a6dcb",
+     "output_sha256": "8cbd310ac84f54e1d57f8978b2c54f4dd43d614f0e0e6c90a34e5a2f3ea400c1"
+    },
+    {
+     "pointer_record": 15905024,
+     "depth": 0,
+     "runs": [
+      [
+       1988620288,
+       4096
+      ],
+      [
+       1988714496,
+       2517
+      ]
+     ],
+     "size": 6613,
+     "output_size": 16562,
+     "sha256": "69fb289c12ec421279b9ddc40e1a42fe0b87666edbdc436034f188ae99d3f335",
+     "output_sha256": "0d3e8cbe9bab3082ae9b80d2a447d9e107022e6d2aa624e551411dcee1ab7c2a"
+    },
+    {
+     "pointer_record": 15908096,
+     "depth": 0,
+     "runs": [
+      [
+       1988882432,
+       4096
+      ],
+      [
+       1989079040,
+       859
+      ]
+     ],
+     "size": 4955,
+     "output_size": 15489,
+     "sha256": "b4647b31d4c224a5112347a9c38e2006c0ff735a127aa705c92684d12bf306ad",
+     "output_sha256": "983dbac7aa88c9239f386196da97dd01256a213ed391b40cd10f8cedaff5dab1"
+    },
+    {
+     "pointer_record": 15926272,
+     "depth": 0,
+     "runs": [
+      [
+       1990193152,
+       4096
+      ],
+      [
+       1990942720,
+       50
+      ]
+     ],
+     "size": 4146,
+     "output_size": 10656,
+     "sha256": "2cd4a7b85647ee737d6ce3070171ae8740ac8fc92b75cd0543b1a986508f2a82",
+     "output_sha256": "6905531dbdd190106442fd35f441d7ffad3692f0c630ee9072f460f7ba6c3dfa"
+    },
+    {
+     "pointer_record": 15964928,
+     "depth": 0,
+     "runs": [
+      [
+       1993601024,
+       4096
+      ],
+      [
+       1993793536,
+       1575
+      ]
+     ],
+     "size": 5671,
+     "output_size": 27052,
+     "sha256": "c47dd4e1116d52791da40650e401da0d4c25d84f99ca560abd87da39b3ae3f18",
+     "output_sha256": "a35d6a5a301308923e17b3424c8ea1dd2b1b629bfc723940337acc070deef8f8"
+    },
+    {
+     "pointer_record": 15967232,
+     "depth": 0,
+     "runs": [
+      [
+       1993863168,
+       4096
+      ],
+      [
+       1993969664,
+       795
+      ]
+     ],
+     "size": 4891,
+     "output_size": 20532,
+     "sha256": "fc1fedb2a5d94a5f9659d4500a7595d2919272904f73c56ec03ebe06e6de15c8",
+     "output_sha256": "c4282d4b79481e6d778dd5808f96cb919abec3f6d030c55a9b7901e80b479c45"
+    },
+    {
+     "pointer_record": 15969280,
+     "depth": 0,
+     "runs": [
+      [
+       1994125312,
+       4096
+      ],
+      [
+       1994379264,
+       1713
+      ]
+     ],
+     "size": 5809,
+     "output_size": 25481,
+     "sha256": "5e995c8828d681b1ee486f5b879f8e59502203c83bd9aeda80fc3e6c6e9164bc",
+     "output_sha256": "443f34ad4d676e24ed757ad636384eea0f435b60411563bb2aca03a25bb672f6"
+    },
+    {
+     "pointer_record": 15973888,
+     "depth": 0,
+     "runs": [
+      [
+       1997004800,
+       8192
+      ],
+      [
+       1997213696,
+       958
+      ]
+     ],
+     "size": 9150,
+     "output_size": 50360,
+     "sha256": "f732bef54f3c11726e0423859c74faa6ba2933add9c6d58c5989554d22885688",
+     "output_sha256": "888e3bbb683041cad90d409fc5b6a877c072cbe3142ad9a907d9f03b0d7f0947"
+    },
+    {
+     "pointer_record": 15975168,
+     "depth": 0,
+     "runs": [
+      [
+       1997266944,
+       8192
+      ],
+      [
+       1997389824,
+       2192
+      ]
+     ],
+     "size": 10384,
+     "output_size": 60720,
+     "sha256": "beea3c2d46de04bb2704b5bad071eebfc53b899461d8e267dec6e081372a97e0",
+     "output_sha256": "3b4f8735b5ec0a570771356aa868ba39111503e3f94a29ad77215ce071e7c2eb"
+    },
+    {
+     "pointer_record": 15975680,
+     "depth": 0,
+     "runs": [
+      [
+       1997402112,
+       4096
+      ],
+      [
+       1997524992,
+       7009
+      ]
+     ],
+     "size": 11105,
+     "output_size": 68020,
+     "sha256": "88fd9313d739987d81f8a033dcc05f1c34057644d1cb753dcb1dd52338fb045f",
+     "output_sha256": "ff534244290ab33272c5e14b055633a4172fa067db4f24b7e75eadfae16396bf"
+    },
+    {
+     "pointer_record": 15975936,
+     "depth": 0,
+     "runs": [
+      [
+       1997533184,
+       4096
+      ],
+      [
+       1997606912,
+       7500
+      ]
+     ],
+     "size": 11596,
+     "output_size": 76508,
+     "sha256": "f9750a4976ee52ac014c3fcfc496adf7418e46b1b8720c35b7096ef0ac1c5449",
+     "output_sha256": "9bfbd288df52647fbd1ae0230be07afb51cd0e1fa25af1633756a36325ff9a00"
+    },
+    {
+     "pointer_record": 15977472,
+     "depth": 0,
+     "runs": [
+      [
+       1997664256,
+       4096
+      ],
+      [
+       1997750272,
+       3974
+      ]
+     ],
+     "size": 8070,
+     "output_size": 43811,
+     "sha256": "8611f15a4522b078db07cda226a24ef25ebb0a71efe43fe0c293b302f1cc15c2",
+     "output_sha256": "426d94268e3d34465f7ec15697571a24331dae64de444de54ecf0b069597310b"
+    },
+    {
+     "pointer_record": 15983360,
+     "depth": 0,
+     "runs": [
+      [
+       1998581760,
+       4096
+      ],
+      [
+       1999912960,
+       4727
+      ]
+     ],
+     "size": 8823,
+     "output_size": 50253,
+     "sha256": "0db72642b04552ec4b85b3eda4e0cd5a6046468e6389c8207b8484c63a565d39",
+     "output_sha256": "7ae9f968e68f947ea4532c27c1c4729c856849503fde4b6dece47cb092094f30"
+    },
+    {
+     "pointer_record": 16102144,
+     "depth": 0,
+     "runs": [
+      [
+       1203757056,
+       8192
+      ],
+      [
+       1204936704,
+       1197
+      ]
+     ],
+     "size": 9389,
+     "output_size": 92531,
+     "sha256": "e0b53dd1e38eb0eb8978578881c09016acc6700e3e3434fb96391c0d18d75bf8",
+     "output_sha256": "26d49dca04fb476b98126da97961de3d1e1f9fceecc43c7191de58e5c50480d1"
+    },
+    {
+     "pointer_record": 16121600,
+     "depth": 0,
+     "runs": [
+      [
+       1205858304,
+       4096
+      ],
+      [
+       1207255040,
+       8178
+      ]
+     ],
+     "size": 12274,
+     "output_size": 87472,
+     "sha256": "f0e51b6c933fc5a76469b23ccd766646b9d7a1bea295d23ad199269f58468dfd",
+     "output_sha256": "f97ef603d31448766bdbdcd771465a9910c19f15170c882b04c953636b10cc3d"
+    },
+    {
+     "pointer_record": 16135936,
+     "depth": 0,
+     "runs": [
+      [
+       1207951360,
+       8192
+      ],
+      [
+       1208991744,
+       2142
+      ]
+     ],
+     "size": 10334,
+     "output_size": 72862,
+     "sha256": "f01d37e807470052e53d76a28873adec2a216b0fad17e8fea26fb356122d7632",
+     "output_sha256": "425defc40aee052329ca7f9c979cf20ebc008e41468584565cae068d889c286e"
+    },
+    {
+     "pointer_record": 16138752,
+     "depth": 0,
+     "runs": [
+      [
+       1209528320,
+       4096
+      ],
+      [
+       1209683968,
+       11253
+      ]
+     ],
+     "size": 15349,
+     "output_size": 143484,
+     "sha256": "4cc4f3c38a7a6bab8c83b7d24ead1efa10ca84c0c9c0c76307034537f148b987",
+     "output_sha256": "6a0059b7ffec35ed5098e17d90f184f1df93c4f76a05fc0add59f2fc3127db32"
+    },
+    {
+     "pointer_record": 16140288,
+     "depth": 0,
+     "runs": [
+      [
+       1209790464,
+       4096
+      ],
+      [
+       1210011648,
+       6675
+      ]
+     ],
+     "size": 10771,
+     "output_size": 71315,
+     "sha256": "40dd1af211d57239fff3dae395e4691fd652c6a29b053d7a60af77cf76cbb66b",
+     "output_sha256": "8bb4ac0c90f432d4ca57218605d8cef55e8efc17745233bbc864d14271a4b669"
+    },
+    {
+     "pointer_record": 16141312,
+     "depth": 0,
+     "runs": [
+      [
+       1210052608,
+       4096
+      ],
+      [
+       1214791680,
+       4051
+      ]
+     ],
+     "size": 8147,
+     "output_size": 43066,
+     "sha256": "766829372dad4792663b432e0aa261a9011f77e5bc282c13676a16238c3cb40e",
+     "output_sha256": "4ad4a9bb760c1e9f5b326e04c4ae5a5adaffa904b06ff23c2a1af13ed81ad6e9"
+    },
+    {
+     "pointer_record": 16151296,
+     "depth": 0,
+     "runs": [
+      [
+       1215287296,
+       12288
+      ],
+      [
+       1215754240,
+       5327
+      ]
+     ],
+     "size": 17615,
+     "output_size": 150923,
+     "sha256": "cbb0527af9cc9573887ca98b178a10acc04d7a037ca27366207332f225af2c74",
+     "output_sha256": "80b002b2a1bbed1f3bcc07f6eda5496d20896ab0a6a86f6bbed6499c37395302"
+    },
+    {
+     "pointer_record": 16154880,
+     "depth": 0,
+     "runs": [
+      [
+       1216077824,
+       8192
+      ],
+      [
+       1216266240,
+       273
+      ]
+     ],
+     "size": 8465,
+     "output_size": 44455,
+     "sha256": "07c55bb4cff07bfc26a2af29e565d98b772b099c2ffccd75c548ac46eb2c3cf9",
+     "output_sha256": "08ad5b41ca0383c1c95fafbdda8705d674f080cd275c3df100db681bee5ecab1"
+    },
+    {
+     "pointer_record": 16158208,
+     "depth": 0,
+     "runs": [
+      [
+       1216475136,
+       4096
+      ],
+      [
+       1216561152,
+       1322
+      ]
+     ],
+     "size": 5418,
+     "output_size": 22076,
+     "sha256": "4f3ff8e774f610c7b5094ddac93c58f843d8cb1dfc2a36d3500385a0fb06df0b",
+     "output_sha256": "effe9b70e58ea7aa64737dca87a5bf8f8b24455f3bf1492bbc5510b4fda53937"
+    },
+    {
+     "pointer_record": 16159232,
+     "depth": 0,
+     "runs": [
+      [
+       1216602112,
+       8192
+      ],
+      [
+       1216831488,
+       2404
+      ]
+     ],
+     "size": 10596,
+     "output_size": 73323,
+     "sha256": "3be313229df2548b409bc25b3e553671b944e93ec0fdf14dcfbce0a754caa794",
+     "output_sha256": "659c06a0e6902e88ad218ca559aee833269a321a4e0fa7a7822c516029f0aa46"
+    },
+    {
+     "pointer_record": 16160256,
+     "depth": 0,
+     "runs": [
+      [
+       1216868352,
+       4096
+      ],
+      [
+       1217183744,
+       11418
+      ]
+     ],
+     "size": 15514,
+     "output_size": 144177,
+     "sha256": "f3278d5933e8286fa166bfe76638e0f26bcaa32837cd3e25992228b5e14772a2",
+     "output_sha256": "5dba94dd5461e8ee57bcb372fd61fce17155e1cc5a8b830447f463a724195076"
+    },
+    {
+     "pointer_record": 16164608,
+     "depth": 0,
+     "runs": [
+      [
+       1218441216,
+       4096
+      ],
+      [
+       1218555904,
+       5099
+      ]
+     ],
+     "size": 9195,
+     "output_size": 52973,
+     "sha256": "3ecbaa463d4ff3f4b6e48004d5527c4cf888b689f90949e4f3d73f31bbd46805",
+     "output_sha256": "6fa47c93b341a9a74c97e24397950c3d22af2d259052e9888e28e21a9002e1f2"
+    },
+    {
+     "pointer_record": 16166400,
+     "depth": 0,
+     "runs": [
+      [
+       1218965504,
+       4096
+      ],
+      [
+       1219072000,
+       8274
+      ]
+     ],
+     "size": 12370,
+     "output_size": 87775,
+     "sha256": "fa1b31a685e9dacf9671fef36b4beee294a3162d13544d7d1ca92e104f279a72",
+     "output_sha256": "4877b08cb3e4b1938ea63202ecf47be87e860962f835181d9143bd7adcfb316d"
+    },
+    {
+     "pointer_record": 16166912,
+     "depth": 0,
+     "runs": [
+      [
+       1219096576,
+       4096
+      ],
+      [
+       1219223552,
+       8192
+      ],
+      [
+       1219342336,
+       5027
+      ]
+     ],
+     "size": 17315,
+     "output_size": 140507,
+     "sha256": "2ac5de78738ae57b61826e079b622269638d313786240f2f6dcf661d2ec62b18",
+     "output_sha256": "18f92c8c09ecdf35eb6e4f929cfeb01e281baae25b3160f3bcb6483fce5522b1"
+    },
+    {
+     "pointer_record": 16167424,
+     "depth": 0,
+     "runs": [
+      [
+       1219481600,
+       12288
+      ],
+      [
+       1220509696,
+       5034
+      ]
+     ],
+     "size": 17322,
+     "output_size": 140513,
+     "sha256": "ee7a81490cfa28a512a4cf01a41accfdb4f81b3d8f598ce15f4940243f3145f3",
+     "output_sha256": "d79e63c2b22bb0ff3434e037462028536af34f00175c985745f0d7c76a46d976"
+    },
+    {
+     "pointer_record": 16167936,
+     "depth": 0,
+     "runs": [
+      [
+       1220530176,
+       12288
+      ],
+      [
+       1227169792,
+       226
+      ]
+     ],
+     "size": 12514,
+     "output_size": 92343,
+     "sha256": "4fa9ad9be43a19cffb020361613d96cf59d40c1ff6707cfbf25d5988dcdf4be6",
+     "output_sha256": "94a6d709f3febf8bec1c22897fde0ee7de61551f6ae92fb003770d9c5b06a4e8"
+    },
+    {
+     "pointer_record": 16203264,
+     "depth": 0,
+     "runs": [
+      [
+       1228922880,
+       8192
+      ],
+      [
+       1234100224,
+       8227
+      ]
+     ],
+     "size": 16419,
+     "output_size": 160225,
+     "sha256": "30ded377940c05b2a250e0651f42c008e0bc156be566f17bfeaba3bfc5328ef5",
+     "output_sha256": "c1fa1bf0437ac75a22af2a8485daaccae121ce97015088a85ab562d4d606bdd2"
+    },
+    {
+     "pointer_record": 16373760,
+     "depth": 0,
+     "runs": [
+      [
+       1248059392,
+       8192
+      ],
+      [
+       1248317440,
+       3157
+      ]
+     ],
+     "size": 11349,
+     "output_size": 67790,
+     "sha256": "e3f601e5d2f1c7b7c1a98edfbed0b15cb10a9e0fed778e4ebabb0213d7791962",
+     "output_sha256": "f52616d12b8909db2792612ae9bcaff839ecf8628c6cd371a475fd03da33489a"
+    },
+    {
+     "pointer_record": 16374016,
+     "depth": 0,
+     "runs": [
+      [
+       1248321536,
+       8192
+      ],
+      [
+       1248440320,
+       4078
+      ]
+     ],
+     "size": 12270,
+     "output_size": 73744,
+     "sha256": "f783dd189735acbd26e0133dd8971151dbbaa5eec4aa5b98f6c4b4d5a9c616e1",
+     "output_sha256": "ca7cafc9debe4836d002fba66fd0a3ff40a653e8bf7940e79e2f806e1c6494fa"
+    },
+    {
+     "pointer_record": 16374528,
+     "depth": 0,
+     "runs": [
+      [
+       1248456704,
+       4096
+      ],
+      [
+       1248575488,
+       8175
+      ]
+     ],
+     "size": 12271,
+     "output_size": 73744,
+     "sha256": "a7eb750f29df7335c6c252cfd3fecd0f9ea5e564621720beba389fb8b5cf4b27",
+     "output_sha256": "92fe00098b1297d4fd273400374fc1480c6142fabb4e892ed0db2ddd68f2d1a5"
+    },
+    {
+     "pointer_record": 16374784,
+     "depth": 0,
+     "runs": [
+      [
+       1248583680,
+       8192
+      ],
+      [
+       1248727040,
+       5188
+      ]
+     ],
+     "size": 13380,
+     "output_size": 95093,
+     "sha256": "8689d31e7acd3572eeac7a9d13fe15db46f627b6a34d2e3c4bba314dfbe9d912",
+     "output_sha256": "e236b37aac5319e32acc6a96ff4b23254076938449527c97858f80ee44d3ed43"
+    },
+    {
+     "pointer_record": 16376832,
+     "depth": 0,
+     "runs": [
+      [
+       1248849920,
+       4096
+      ],
+      [
+       1249288192,
+       11097
+      ]
+     ],
+     "size": 15193,
+     "output_size": 105412,
+     "sha256": "68eae051d7621fef3ef39bd6258f8f2c87c5308c1dd1f8180b766e24166b5949",
+     "output_sha256": "2f1ae479c31431da59b7b3b91e454b95694c59ebf1bef7cc9816531b7d50213f"
+    },
+    {
+     "pointer_record": 16378624,
+     "depth": 0,
+     "runs": [
+      [
+       1249370112,
+       8192
+      ],
+      [
+       1249452032,
+       2780
+      ]
+     ],
+     "size": 10972,
+     "output_size": 73872,
+     "sha256": "b05125d5b2d037a29c1ad673d6a649bf378ae2a09469717bc983a49157e26f37",
+     "output_sha256": "cd9dfdf6f17592b8316d30978c01b0f94c580160667b3da77f7852a999fb8b5b"
+    },
+    {
+     "pointer_record": 16379904,
+     "depth": 0,
+     "runs": [
+      [
+       1249505280,
+       4096
+      ],
+      [
+       1249583104,
+       5521
+      ]
+     ],
+     "size": 9617,
+     "output_size": 63917,
+     "sha256": "e73f8e21743328fa71e706f9d7e723df218cb505f32102650ff8fa17d97a965f",
+     "output_sha256": "7761a735ef9b5342e5a89ca0b9c6619f1fe8bcc95d4d7846e92807939d9ee124"
+    },
+    {
+     "pointer_record": 16382464,
+     "depth": 0,
+     "runs": [
+      [
+       1249898496,
+       4096
+      ],
+      [
+       1254174720,
+       5594
+      ]
+     ],
+     "size": 9690,
+     "output_size": 46272,
+     "sha256": "dc6e8d295b371cc74f4ef4ccbd233d6466b16cb1e205d6940484625dc87cea53",
+     "output_sha256": "1cfbc106353d06186c23b9ed1b245bda413eba55e929ad07b495563f4cab8996"
+    },
+    {
+     "pointer_record": 16445440,
+     "depth": 0,
+     "runs": [
+      [
+       1258283008,
+       8192
+      ],
+      [
+       1258913792,
+       2912
+      ]
+     ],
+     "size": 11104,
+     "output_size": 61622,
+     "sha256": "eb18bbe33642edc9315e4a85426fae854d7c4a752a994a6564e3062f0974c0a1",
+     "output_sha256": "59a167161d48df4705dbcd1402f8a1b2ec6d84ccd421d96c012b864480c4aab8"
+    },
+    {
+     "pointer_record": 16454400,
+     "depth": 0,
+     "runs": [
+      [
+       1259335680,
+       4096
+      ],
+      [
+       1260036096,
+       1261
+      ]
+     ],
+     "size": 5357,
+     "output_size": 28448,
+     "sha256": "1fab02bebcb615470309f45d49859c61aa10dc3d47cf4d838dbd705393229635",
+     "output_sha256": "9455245fc6812f196344f05254891880b36ccabe81b2bc4d97bd9eda9d13fd60"
+    },
+    {
+     "pointer_record": 16467200,
+     "depth": 0,
+     "runs": [
+      [
+       1260515328,
+       4096
+      ],
+      [
+       1260609536,
+       3577
+      ]
+     ],
+     "size": 7673,
+     "output_size": 65756,
+     "sha256": "4642644772e5cf7af0c3950d1baec9fcb34c8085329ebc74b7de51c8f2cfa7a9",
+     "output_sha256": "59a92e2ef48961cbf848186cf9fa307d7947e8f038ea8289db514f8f691c9bd2"
+    },
+    {
+     "pointer_record": 16468480,
+     "depth": 0,
+     "runs": [
+      [
+       1260646400,
+       4096
+      ],
+      [
+       1260851200,
+       4082
+      ]
+     ],
+     "size": 8178,
+     "output_size": 70863,
+     "sha256": "dc80ece0fb4ad3f2b2438336a5e6942f22b3207517abf243a726777f7ea553bb",
+     "output_sha256": "66a7c9ab6e600432c81efe005c99b56b27b452901c1d0ba2b45288b5ff59fc96"
+    },
+    {
+     "pointer_record": 16470272,
+     "depth": 0,
+     "runs": [
+      [
+       1260908544,
+       4096
+      ],
+      [
+       1261162496,
+       2876
+      ]
+     ],
+     "size": 6972,
+     "output_size": 51037,
+     "sha256": "e5de9d290b1b93b35cae07c7048c7da17fbb2cc6b08d0a5afd14e51a29f08681",
+     "output_sha256": "3acb1681803152077cdd3f95ff6fd506062a8a89fd02ac1a7f776b6a04a54be3"
+    },
+    {
+     "pointer_record": 16472320,
+     "depth": 0,
+     "runs": [
+      [
+       1261432832,
+       4096
+      ],
+      [
+       1261641728,
+       3373
+      ]
+     ],
+     "size": 7469,
+     "output_size": 61530,
+     "sha256": "f77bc7a0fcfced51daeae020854427fa726bba259cc5c505ec69472e09ae09ba",
+     "output_sha256": "55517262c78d17c3365216d62d0544e8b6afb9aa60ecb3c5f54c38b52d93a2ab"
+    },
+    {
+     "pointer_record": 16480000,
+     "depth": 0,
+     "runs": [
+      [
+       1262481408,
+       4096
+      ],
+      [
+       1263185920,
+       6106
+      ]
+     ],
+     "size": 10202,
+     "output_size": 70419,
+     "sha256": "0cec37b63acad043baeb597240eaaf360f163d2c120e70c9d31ee03bda6f36f8",
+     "output_sha256": "2c7160433b0e392d4c47ba6d7f3027e6add0efc21cdc0ea99085b91982d9a235"
+    },
+    {
+     "pointer_record": 16487424,
+     "depth": 0,
+     "runs": [
+      [
+       1263529984,
+       4096
+      ],
+      [
+       1263919104,
+       8052
+      ]
+     ],
+     "size": 12148,
+     "output_size": 93003,
+     "sha256": "2d5bb08d358e1bf67479af1b3ff21681b5f95b710a230c90f051064fd4573bca",
+     "output_sha256": "cc1b4e315dea9dfe40d23c2721618bda7406ce9ebc16b0fec1ca90599123d80a"
+    },
+    {
+     "pointer_record": 16490496,
+     "depth": 0,
+     "runs": [
+      [
+       1264054272,
+       4096
+      ],
+      [
+       1264451584,
+       2053
+      ]
+     ],
+     "size": 6149,
+     "output_size": 33898,
+     "sha256": "ec0675ca189b5dbab889b88294aeffbfe48fd4bb3b050acc116c4da395070343",
+     "output_sha256": "fa3da32eb3983588daa31c1d8eedec71ac3c44b786d80b40e705dd7297c54a37"
+    },
+    {
+     "pointer_record": 16494080,
+     "depth": 0,
+     "runs": [
+      [
+       1264578560,
+       4096
+      ],
+      [
+       1268989952,
+       6837
+      ]
+     ],
+     "size": 10933,
+     "output_size": 68032,
+     "sha256": "a61f582261a5b8f4b229501bc0faf450e186338ce91eb5636b5f74d0a34bfa04",
+     "output_sha256": "dabcfcfd41e8ec783bf885f089adabb66c220d44cb992748fa64ae11bf245849"
+    },
+    {
+     "pointer_record": 16495104,
+     "depth": 0,
+     "runs": [
+      [
+       1269035008,
+       4096
+      ],
+      [
+       1269198848,
+       6837
+      ]
+     ],
+     "size": 10933,
+     "output_size": 68032,
+     "sha256": "7c6afdbfa5e709c5af9c5b080520968c643828a99fa826a0ae1e3d4e03b1df7a",
+     "output_sha256": "83ca61f97ed71b560d3e0b2861bc15cd16529fc765c1238f290c1dba562be415"
+    },
+    {
+     "pointer_record": 17454336,
+     "depth": 1,
+     "runs": [
+      [
+       1356275712,
+       57344
+      ],
+      [
+       1356566528,
+       28672
+      ],
+      [
+       1356750848,
+       106496
+      ],
+      [
+       1357447168,
+       458752
+      ],
+      [
+       1358458880,
+       495616
+      ],
+      [
+       1359159296,
+       57344
+      ],
+      [
+       1359351808,
+       126976
+      ],
+      [
+       1359605760,
+       4096
+      ],
+      [
+       1359683584,
+       57344
+      ],
+      [
+       1359921152,
+       81920
+      ],
+      [
+       1360453632,
+       73728
+      ],
+      [
+       1360674816,
+       114688
+      ],
+      [
+       1360990208,
+       61440
+      ],
+      [
+       1363251200,
+       28672
+      ],
+      [
+       1363374080,
+       36864
+      ],
+      [
+       1363505152,
+       36864
+      ],
+      [
+       1363632128,
+       40960
+      ],
+      [
+       1363767296,
+       36864
+      ],
+      [
+       1363873792,
+       61440
+      ],
+      [
+       1364029440,
+       36864
+      ],
+      [
+       1364135936,
+       61440
+      ],
+      [
+       1364766720,
+       32768
+      ],
+      [
+       1669332992,
+       527501
+      ]
+     ],
+     "size": 2624653,
+     "output_size": 10919760,
+     "sha256": "84535c1476d0a6e07ac9c53aa9998878b2de630aecbcff0b72a6af1a49b0f879",
+     "output_sha256": "305e773b5dc4631ac0a6bb5ae57f448dfaf09ea08aa56fbc6ed5ba0aefcfca39"
+    },
+    {
+     "pointer_record": 19673344,
+     "depth": 0,
+     "runs": [
+      [
+       1946025984,
+       65536
+      ],
+      [
+       1948778496,
+       77025
+      ]
+     ],
+     "size": 142561,
+     "output_size": 810893,
+     "sha256": "18d55a0bb719569a19fe5ffd1cd44d7fa3df61ad896d404e74be70723b4f524a",
+     "output_sha256": "054eac0b528445893f5163210387b32cf736e2248dd93be4682afc3e3f58d67c"
+    },
+    {
+     "pointer_record": 19757568,
+     "depth": 0,
+     "runs": [
+      [
+       1952448512,
+       2097152
+      ],
+      [
+       1960837120,
+       648921
+      ]
+     ],
+     "size": 2746073,
+     "output_size": 11454322,
+     "sha256": "ad6de3988d912b6a0c8d49a6bca74033935d94d9826f6d15706eeb4fb2286b81",
+     "output_sha256": "c267b772b7456bc166e4e70a8ddd0381274861907aad264045cedd70a6d12460"
+    },
+    {
+     "pointer_record": 20837120,
+     "depth": 0,
+     "runs": [
+      [
+       2107117568,
+       24576
+      ],
+      [
+       2107252736,
+       4091
+      ]
+     ],
+     "size": 28667,
+     "output_size": 271558,
+     "sha256": "45619b1b5a90873bc42a0adfcfefcc2ae495e28e28427b792ddeca99a3b65082",
+     "output_sha256": "a6fc12015f3855507376254df5f1b109e2cdfdc11214317080d208acf268f82f"
+    },
+    {
+     "pointer_record": 21854976,
+     "depth": 0,
+     "runs": [
+      [
+       1892790272,
+       20480
+      ],
+      [
+       1892892672,
+       37227
+      ]
+     ],
+     "size": 57707,
+     "output_size": 156385,
+     "sha256": "252f7461a1c3f8eb70a96025285a5cba15a66c64db30952865f4826fc5abefeb",
+     "output_sha256": "81d7f770b3ce0f86599661e11a80277d3a7f2ffcfb28e8494336be3f8632a245"
+    },
+    {
+     "pointer_record": 21855232,
+     "depth": 1,
+     "runs": [
+      [
+       1887289344,
+       16384
+      ],
+      [
+       1887383552,
+       53248
+      ],
+      [
+       1889656832,
+       8192
+      ],
+      [
+       1889751040,
+       9936
+      ]
+     ],
+     "size": 87760,
+     "output_size": 168858,
+     "sha256": "d7fbaa741a2959dcf8432c174241da0bb6c7af631f32633c07c97152743d9e14",
+     "output_sha256": "20386a391666817bb3cc560751a96d7f871a9ff876384763289e3898897ae220"
+    },
+    {
+     "pointer_record": 21856768,
+     "depth": 0,
+     "runs": [
+      [
+       1889763328,
+       32768
+      ],
+      [
+       1889869824,
+       57344
+      ],
+      [
+       1890004992,
+       10486
+      ]
+     ],
+     "size": 100598,
+     "output_size": 163495,
+     "sha256": "345761b957091ad09e2f935555b7200cd9585684d6dd536e15c51b6f0057fe22",
+     "output_sha256": "5c1508669cac566334826ad85f99cf0fc7ecc947856c2afbc9f4ca19834b3fd6"
+    },
+    {
+     "pointer_record": 21860352,
+     "depth": 0,
+     "runs": [
+      [
+       1887150080,
+       24576
+      ],
+      [
+       1887248384,
+       40522
+      ]
+     ],
+     "size": 65098,
+     "output_size": 246921,
+     "sha256": "1e7d37b65143edf6d34e593d756ae8f1639b97ced6105ea5b9b2273457e8a0cc",
+     "output_sha256": "22323cc6604740638b259d38d94d206e397ac6f8ee4f425d5c1de285cf074c95"
+    },
+    {
+     "pointer_record": 21863936,
+     "depth": 0,
+     "runs": [
+      [
+       1893720064,
+       8192
+      ],
+      [
+       1893834752,
+       11045
+      ]
+     ],
+     "size": 19237,
+     "output_size": 226104,
+     "sha256": "98b4a799bcfbd0c9da86d5cfd4a20875781f76cd3ab562bf4eb9ef0c41ccc85c",
+     "output_sha256": "548d1f8fb24779a926b9b5e168245d3030a49e91e94224f159698ffb4145faa5"
+    },
+    {
+     "pointer_record": 21864448,
+     "depth": 0,
+     "runs": [
+      [
+       1893855232,
+       4096
+      ],
+      [
+       1893941248,
+       903
+      ]
+     ],
+     "size": 4999,
+     "output_size": 39886,
+     "sha256": "028c19f1034c3b6f7597f42a5bf7d01d09f7cdbe9e107fd15796a1f84eef9626",
+     "output_sha256": "65dcef2c5a2d95a39cf09e528d310553ec180526e48cae420663e12909ef38fc"
+    },
+    {
+     "pointer_record": 22231040,
+     "depth": 0,
+     "runs": [
+      [
+       58716160,
+       4096
+      ],
+      [
+       67706880,
+       4794
+      ]
+     ],
+     "size": 8890,
+     "output_size": 41675,
+     "sha256": "41e741c32f0d2a6f136aa461a590499e0bd0c02afea83d292437793504ee106e",
+     "output_sha256": "424c5f3182187ccd862e17ae79945ab993b690ec2af0ec6c6ce0f39b855fb757"
+    },
+    {
+     "pointer_record": 22785536,
+     "depth": 0,
+     "runs": [
+      [
+       131813376,
+       45056
+      ],
+      [
+       132009984,
+       17085
+      ]
+     ],
+     "size": 62141,
+     "output_size": 544175,
+     "sha256": "63c6eca778ba03826c78ddda28b40c49915b312bac192ed1382bede0a0736d2b",
+     "output_sha256": "07d51dfe329da772c285242f1e8742427d52f5338625f9a52794217381ba77e7"
+    },
+    {
+     "pointer_record": 24070912,
+     "depth": 0,
+     "runs": [
+      [
+       670027776,
+       12288
+      ],
+      [
+       670216192,
+       7342
+      ]
+     ],
+     "size": 19630,
+     "output_size": 117389,
+     "sha256": "674c42a74a9ed5f85c2a160d6842c201e7ceb0a172d648721b6243ae01b0b7af",
+     "output_sha256": "5c66a781347cd550e31bbc125f399edcb20e35ebbe5a4ec5ff43a931aac976d1"
+    },
+    {
+     "pointer_record": 24212224,
+     "depth": 0,
+     "runs": [
+      [
+       792719360,
+       4096
+      ],
+      [
+       795107328,
+       426
+      ]
+     ],
+     "size": 4522,
+     "output_size": 29417,
+     "sha256": "83ba7a634ca0d4fd7bf26b289c1453f2eaddf7107787160e9396473cdfaa5edd",
+     "output_sha256": "d0a82c7269432df0a5fc98af97e6d0a20d2ab4ba7f996e6f5d0e09181c831822"
+    },
+    {
+     "pointer_record": 24234496,
+     "depth": 0,
+     "runs": [
+      [
+       796368896,
+       24576
+      ],
+      [
+       796827648,
+       21173
+      ]
+     ],
+     "size": 45749,
+     "output_size": 186232,
+     "sha256": "5d374a5317652c918aed8d7b4617e09eb1c9d10514716bb316458cb448ea7d23",
+     "output_sha256": "c789d246e955227d2cf74217b0ba28798bda916d744eb82776638f9cb230d7a2"
+    },
+    {
+     "pointer_record": 24244992,
+     "depth": 0,
+     "runs": [
+      [
+       801239040,
+       4096
+      ],
+      [
+       801341440,
+       926
+      ]
+     ],
+     "size": 5022,
+     "output_size": 53627,
+     "sha256": "e70f578418db0ec7c54197b3b3bc4039f1393fd3b099fcfc554d888127550b88",
+     "output_sha256": "37d419d04fc0680bde165575b6c020c95515a7557b6894063edb517b61e5897b"
+    },
+    {
+     "pointer_record": 24250368,
+     "depth": 0,
+     "runs": [
+      [
+       801763328,
+       4096
+      ],
+      [
+       801845248,
+       4819
+      ]
+     ],
+     "size": 8915,
+     "output_size": 41686,
+     "sha256": "b06f367b266a51d4b5e55cd232cf8fe63c8a3fe10a2735845dac37b244aadb94",
+     "output_sha256": "7395a6dfabc5fba2879ab54e9194006f616ff27a725113e070e81758dd8edb6f"
+    },
+    {
+     "pointer_record": 24258304,
+     "depth": 0,
+     "runs": [
+      [
+       802418688,
+       4096
+      ],
+      [
+       802660352,
+       2821
+      ]
+     ],
+     "size": 6917,
+     "output_size": 83904,
+     "sha256": "da6ee6752d60fad572384464a2e421419b3038bc3194343335c56d0dd90b41b9",
+     "output_sha256": "41e0484d071a432792d8849ddf77727ef2de7655b752791025deb34323c96efd"
+    },
+    {
+     "pointer_record": 24265216,
+     "depth": 0,
+     "runs": [
+      [
+       803192832,
+       16384
+      ],
+      [
+       803291136,
+       6866
+      ]
+     ],
+     "size": 23250,
+     "output_size": 352638,
+     "sha256": "9ca090e5db2e090d4f94bc831943e8659010209271c7793a1bede67a1450dad3",
+     "output_sha256": "938c4ccf2d1d8b8c455e0922effb62b342eeb7f2b8fd03329249a2fe0579a866"
+    },
+    {
+     "pointer_record": 24313344,
+     "depth": 0,
+     "runs": [
+      [
+       837021696,
+       4096
+      ],
+      [
+       837099520,
+       954
+      ]
+     ],
+     "size": 5050,
+     "output_size": 24211,
+     "sha256": "a196da41db507f89352f3fb522e6d6de80fd9966cf3629b0d1d2fc6d9fac096f",
+     "output_sha256": "67cba3490c1ede7e87a8650b3eafa9a9f59d93555ea35ecf9861c11c5567585b"
+    }
+   ]
+  },
+  {
+   "image": "CentOS-6.1-x86_64-LiveCD.img",
+   "image_sha256": "5f0a69cad7bf7024f720dcab859cd877a3bd7125b282e4cde96a53ed23f3024f",
+   "operations": {
+    "inode_slots": 262144,
+    "allocated": 80116,
+    "regular": 61175,
+    "eligible": 29068,
+    "mapped": 29059,
+    "reject_hole or unsorted": 9,
+    "gzip_magic": 3845,
+    "strict_member": 3845,
+    "fragmented": 2
+   },
+   "fragmented": [
+    {
+     "pointer_record": 8914688,
+     "depth": 0,
+     "runs": [
+      [
+       136441856,
+       20480
+      ],
+      [
+       144326656,
+       5573
+      ]
+     ],
+     "size": 26053,
+     "output_size": 104309,
+     "sha256": "bf216230d8403db147d0faf690e7610e085da77c2d45219e730bf3bb8808b971",
+     "output_sha256": "808c8ece1262c23bb188cb56b5cc9db466303a518cac6bf06211161723ffe011"
+    },
+    {
+     "pointer_record": 8914944,
+     "depth": 0,
+     "runs": [
+      [
+       144334848,
+       8192
+      ],
+      [
+       144355328,
+       12601
+      ]
+     ],
+     "size": 20793,
+     "output_size": 66543,
+     "sha256": "65666ae65bb330994e1353459b8829ecc8a29feef71d041d8235fa081e7f6075",
+     "output_sha256": "c7e37226220c0a7894cb281760f4c9a4ba99196bbb27ff641a15b26874b83b27"
+    }
+   ]
+  },
+  {
+   "image": "Fedora-12-x86_64-Live.img",
+   "image_sha256": "510c7552c89faaea918ca97d534b9ec8aa2ed6d0017268aefe6b7eff7751d94b",
+   "operations": {
+    "inode_slots": 196608,
+    "allocated": 81270,
+    "regular": 63733,
+    "eligible": 27638,
+    "mapped": 27624,
+    "reject_hole or unsorted": 14,
+    "gzip_magic": 679,
+    "strict_member": 679,
+    "fragmented": 2
+   },
+   "fragmented": [
+    {
+     "pointer_record": 16553216,
+     "depth": 0,
+     "runs": [
+      [
+       2084569088,
+       8388608
+      ],
+      [
+       86102016,
+       2932846
+      ]
+     ],
+     "size": 11321454,
+     "output_size": 30872576,
+     "sha256": "1c2fe99f9a68f632ca9169681bcfd7ffe255a53252179eb224387c9241c84c4d",
+     "output_sha256": "6de0eba2495e8501b891516c9df6520312f33c1f954624265e2abd443fba9cc3"
+    },
+    {
+     "pointer_record": 18440192,
+     "depth": 0,
+     "runs": [
+      [
+       1567485952,
+       4096
+      ],
+      [
+       1567576064,
+       4034
+      ]
+     ],
+     "size": 8130,
+     "output_size": 30376,
+     "sha256": "6e5ea3590f81a5a1c2e4f3f7dba82bcfa69fa3bd2fed8be8544ffb2c876d40c3",
+     "output_sha256": "eaee4205588cdf1b957bc188a57e4ba4d3a61f420a1ab5612c4d259032b3ced1"
+    }
+   ]
+  }
+ ]
+}

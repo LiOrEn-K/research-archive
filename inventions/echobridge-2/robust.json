@@ -1,0 +1,1942 @@
+[
+ {
+  "project": "requests/2.32.5",
+  "layout": 0,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "new": {
+      "ms": 6.205,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 32.3163,
+      "calls": 3560,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 31.6666,
+      "calls": 3560,
+      "exact": true
+     },
+     "new": {
+      "ms": 6.1416,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 31.6913,
+      "calls": 3560,
+      "exact": true
+     },
+     "new": {
+      "ms": 6.1116,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "old": {
+      "ms": 27.5457,
+      "calls": 3560,
+      "exact": true
+     },
+     "new": {
+      "ms": 6.2531,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "requests/2.32.5",
+  "layout": 1,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "new": {
+      "ms": 8.0107,
+      "calls": 2,
+      "exact": true
+     },
+     "old": {
+      "ms": 41.4857,
+      "calls": 4630,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 40.8663,
+      "calls": 4630,
+      "exact": true
+     },
+     "new": {
+      "ms": 8.58,
+      "calls": 2,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 7.9792,
+      "calls": 2,
+      "exact": true
+     },
+     "old": {
+      "ms": 40.636,
+      "calls": 4630,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "new": {
+      "ms": 8.6339,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 35.6572,
+      "calls": 4630,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "urllib3/2.5.0",
+  "layout": 0,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "old": {
+      "ms": 33.0379,
+      "calls": 5340,
+      "exact": true
+     },
+     "new": {
+      "ms": 4.9579,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 5.4038,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 33.0978,
+      "calls": 5340,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 32.3884,
+      "calls": 5340,
+      "exact": true
+     },
+     "new": {
+      "ms": 5.0469,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "new": {
+      "ms": 5.2736,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 29.1034,
+      "calls": 5340,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "urllib3/2.5.0",
+  "layout": 1,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "old": {
+      "ms": 60.1656,
+      "calls": 6945,
+      "exact": true
+     },
+     "new": {
+      "ms": 10.3031,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 61.2484,
+      "calls": 6945,
+      "exact": true
+     },
+     "new": {
+      "ms": 10.2018,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 60.5157,
+      "calls": 6945,
+      "exact": true
+     },
+     "new": {
+      "ms": 10.0939,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "new": {
+      "ms": 10.7123,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 51.7153,
+      "calls": 6945,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "jinja2/3.1.6",
+  "layout": 0,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "new": {
+      "ms": 5.8936,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 69.9963,
+      "calls": 9968,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 6.0679,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 71.6815,
+      "calls": 9968,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 6.534,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 71.0786,
+      "calls": 9968,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "new": {
+      "ms": 5.915,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 65.006,
+      "calls": 9968,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "jinja2/3.1.6",
+  "layout": 1,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "new": {
+      "ms": 15.7852,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 170.734,
+      "calls": 12964,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 177.433,
+      "calls": 12964,
+      "exact": true
+     },
+     "new": {
+      "ms": 16.2394,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 15.9792,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 172.932,
+      "calls": 12964,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "new": {
+      "ms": 15.4553,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 137.772,
+      "calls": 12964,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "click/8.2.1",
+  "layout": 0,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "old": {
+      "ms": 1420.38,
+      "calls": 27768,
+      "exact": true
+     },
+     "new": {
+      "ms": 24.1623,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 1434.38,
+      "calls": 27768,
+      "exact": true
+     },
+     "new": {
+      "ms": 24.2912,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 27.2561,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 1421.2,
+      "calls": 27768,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "old": {
+      "ms": 324.36,
+      "calls": 27768,
+      "exact": true
+     },
+     "new": {
+      "ms": 10.3631,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "click/8.2.1",
+  "layout": 1,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "old": {
+      "ms": 1663.12,
+      "calls": 36114,
+      "exact": true
+     },
+     "new": {
+      "ms": 33.0657,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 1636.03,
+      "calls": 36114,
+      "exact": true
+     },
+     "new": {
+      "ms": 33.3371,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 33.3191,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 1736.79,
+      "calls": 36114,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "old": {
+      "ms": 2393.96,
+      "calls": 36114,
+      "exact": true
+     },
+     "new": {
+      "ms": 39.7721,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "rich/14.1.0",
+  "layout": 0,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "old": {
+      "ms": 565.51,
+      "calls": 32396,
+      "exact": true
+     },
+     "new": {
+      "ms": 14.4657,
+      "calls": 2,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 569.664,
+      "calls": 32396,
+      "exact": true
+     },
+     "new": {
+      "ms": 14.5277,
+      "calls": 2,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 552.579,
+      "calls": 32396,
+      "exact": true
+     },
+     "new": {
+      "ms": 13.9385,
+      "calls": 2,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "old": {
+      "ms": 417.425,
+      "calls": 32396,
+      "exact": true
+     },
+     "new": {
+      "ms": 13.0965,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "rich/14.1.0",
+  "layout": 1,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "old": {
+      "ms": 2541.49,
+      "calls": 42133,
+      "exact": true
+     },
+     "new": {
+      "ms": 36.4612,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 2620.52,
+      "calls": 42133,
+      "exact": true
+     },
+     "new": {
+      "ms": 37.5813,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 2593.34,
+      "calls": 42133,
+      "exact": true
+     },
+     "new": {
+      "ms": 36.9349,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "new": {
+      "ms": 43.1498,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 3616.57,
+      "calls": 42133,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "itsdangerous/2.2.0",
+  "layout": 0,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "new": {
+      "ms": 2.6633,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 2.7642,
+      "calls": 356,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 2.7753,
+      "calls": 356,
+      "exact": true
+     },
+     "new": {
+      "ms": 2.8084,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 2.666,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 2.7338,
+      "calls": 356,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": true,
+   "no_bpb": true,
+   "paired": [
+    {
+     "new": {
+      "ms": 3.8646,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 2.0471,
+      "calls": 356,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "itsdangerous/2.2.0",
+  "layout": 1,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "old": {
+      "ms": 3.8642,
+      "calls": 463,
+      "exact": true
+     },
+     "new": {
+      "ms": 3.8089,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 4.4892,
+      "calls": 463,
+      "exact": true
+     },
+     "new": {
+      "ms": 4.3885,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 3.3385,
+      "calls": 463,
+      "exact": true
+     },
+     "new": {
+      "ms": 3.3874,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": true,
+   "no_bpb": true,
+   "paired": [
+    {
+     "old": {
+      "ms": 2.6306,
+      "calls": 463,
+      "exact": true
+     },
+     "new": {
+      "ms": 4.8969,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "packaging/25.0",
+  "layout": 0,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "new": {
+      "ms": 6.5956,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 17.969,
+      "calls": 2136,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 17.8735,
+      "calls": 2136,
+      "exact": true
+     },
+     "new": {
+      "ms": 6.8818,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 6.3494,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 17.5286,
+      "calls": 2136,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "old": {
+      "ms": 14.9261,
+      "calls": 2136,
+      "exact": true
+     },
+     "new": {
+      "ms": 6.7795,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "packaging/25.0",
+  "layout": 1,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "new": {
+      "ms": 7.7781,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 21.8324,
+      "calls": 2778,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 7.7293,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 22.5732,
+      "calls": 2778,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 22.9861,
+      "calls": 2778,
+      "exact": true
+     },
+     "new": {
+      "ms": 7.8512,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "old": {
+      "ms": 19.7138,
+      "calls": 2778,
+      "exact": true
+     },
+     "new": {
+      "ms": 8.8738,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "pygments/2.19.2",
+  "layout": 0,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": []
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true
+  }
+ },
+ {
+  "project": "pygments/2.19.2",
+  "layout": 1,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": []
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": [],
+   "legacy": true,
+   "no_bpb": true
+  }
+ },
+ {
+  "project": "xlsxwriter/3.2.5",
+  "layout": 0,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": []
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": [],
+   "legacy": true,
+   "no_bpb": true
+  }
+ },
+ {
+  "project": "xlsxwriter/3.2.5",
+  "layout": 1,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": []
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": [],
+   "legacy": true,
+   "no_bpb": true
+  }
+ },
+ {
+  "project": "pypdf/5.9.0",
+  "layout": 0,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": []
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": [],
+   "legacy": true,
+   "no_bpb": true
+  }
+ },
+ {
+  "project": "pypdf/5.9.0",
+  "layout": 1,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": []
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": [],
+   "legacy": true,
+   "no_bpb": true
+  }
+ },
+ {
+  "project": "openpyxl/3.1.5",
+  "layout": 0,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "old": {
+      "ms": 12.8392,
+      "calls": 2136,
+      "exact": true
+     },
+     "new": {
+      "ms": 4.5383,
+      "calls": 2,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 13.4326,
+      "calls": 2136,
+      "exact": true
+     },
+     "new": {
+      "ms": 4.5241,
+      "calls": 2,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 12.8655,
+      "calls": 2136,
+      "exact": true
+     },
+     "new": {
+      "ms": 5.064,
+      "calls": 2,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "new": {
+      "ms": 3.745,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 11.3574,
+      "calls": 2136,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "openpyxl/3.1.5",
+  "layout": 1,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "new": {
+      "ms": 11.3635,
+      "calls": 7,
+      "exact": true
+     },
+     "old": {
+      "ms": 27.1632,
+      "calls": 2778,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 11.1146,
+      "calls": 7,
+      "exact": true
+     },
+     "old": {
+      "ms": 27.2547,
+      "calls": 2778,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 26.9826,
+      "calls": 2778,
+      "exact": true
+     },
+     "new": {
+      "ms": 10.8109,
+      "calls": 7,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "new": {
+      "ms": 9.9118,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 22.0826,
+      "calls": 2778,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "six/1.17.0",
+  "layout": 0,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "new": {
+      "ms": 4.0965,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 14.8394,
+      "calls": 2136,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 15.0559,
+      "calls": 2136,
+      "exact": true
+     },
+     "new": {
+      "ms": 3.9738,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 3.9541,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 15.2409,
+      "calls": 2136,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "old": {
+      "ms": 13.1029,
+      "calls": 2136,
+      "exact": true
+     },
+     "new": {
+      "ms": 4.4501,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "six/1.17.0",
+  "layout": 1,
+  "group": "study",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "new": {
+      "ms": 12.4557,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 33.6233,
+      "calls": 2778,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 12.6359,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 33.2248,
+      "calls": 2778,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 33.8879,
+      "calls": 2778,
+      "exact": true
+     },
+     "new": {
+      "ms": 12.3012,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "old": {
+      "ms": 25.7776,
+      "calls": 2778,
+      "exact": true
+     },
+     "new": {
+      "ms": 9.3432,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "pytz/2025.2",
+  "layout": 0,
+  "group": "reserved",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "new": {
+      "ms": 11.5299,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 331.763,
+      "calls": 23496,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 349.028,
+      "calls": 23496,
+      "exact": true
+     },
+     "new": {
+      "ms": 11.9464,
+      "calls": 1,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 349.612,
+      "calls": 23496,
+      "exact": true
+     },
+     "new": {
+      "ms": 12.2161,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "old": {
+      "ms": 269.123,
+      "calls": 23496,
+      "exact": true
+     },
+     "new": {
+      "ms": 11.3822,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "pytz/2025.2",
+  "layout": 1,
+  "group": "reserved",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "old": {
+      "ms": 1545.61,
+      "calls": 30558,
+      "exact": true
+     },
+     "new": {
+      "ms": 35.937,
+      "calls": 3,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 34.7996,
+      "calls": 3,
+      "exact": true
+     },
+     "old": {
+      "ms": 1509.66,
+      "calls": 30558,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 35.0885,
+      "calls": 3,
+      "exact": true
+     },
+     "old": {
+      "ms": 1563.83,
+      "calls": 30558,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "old": {
+      "ms": 2446.01,
+      "calls": 30558,
+      "exact": true
+     },
+     "new": {
+      "ms": 37.9361,
+      "calls": 5,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "pyparsing/3.2.3",
+  "layout": 0,
+  "group": "reserved",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": []
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": [],
+   "legacy": true,
+   "no_bpb": true
+  }
+ },
+ {
+  "project": "pyparsing/3.2.3",
+  "layout": 1,
+  "group": "reserved",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": []
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": [],
+   "legacy": true,
+   "no_bpb": true
+  }
+ },
+ {
+  "project": "sqlalchemy/2.0.43",
+  "layout": 0,
+  "group": "reserved",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": []
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": [],
+   "legacy": true,
+   "no_bpb": true
+  }
+ },
+ {
+  "project": "sqlalchemy/2.0.43",
+  "layout": 1,
+  "group": "reserved",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": []
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": [],
+   "legacy": true,
+   "no_bpb": true
+  }
+ },
+ {
+  "project": "python-dateutil/2.9.0.post0",
+  "layout": 0,
+  "group": "reserved",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": []
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": [],
+   "legacy": true,
+   "no_bpb": true
+  }
+ },
+ {
+  "project": "python-dateutil/2.9.0.post0",
+  "layout": 1,
+  "group": "reserved",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": []
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "joined"
+   ],
+   "failures": [],
+   "legacy": true,
+   "no_bpb": true
+  }
+ },
+ {
+  "project": "fsspec/2025.7.0",
+  "layout": 0,
+  "group": "reserved",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "new": {
+      "ms": 7.0516,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 134.49,
+      "calls": 12816,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 6.9892,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 150.204,
+      "calls": 12816,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 7.0333,
+      "calls": 1,
+      "exact": true
+     },
+     "old": {
+      "ms": 134.19,
+      "calls": 12816,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "old": {
+      "ms": 125.932,
+      "calls": 12816,
+      "exact": true
+     },
+     "new": {
+      "ms": 6.4573,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "fsspec/2025.7.0",
+  "layout": 1,
+  "group": "reserved",
+  "cat": "two_inside",
+  "original": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "paired": [
+    {
+     "new": {
+      "ms": 17.715,
+      "calls": 2,
+      "exact": true
+     },
+     "old": {
+      "ms": 336.653,
+      "calls": 16668,
+      "exact": true
+     }
+    },
+    {
+     "new": {
+      "ms": 17.3694,
+      "calls": 2,
+      "exact": true
+     },
+     "old": {
+      "ms": 302.514,
+      "calls": 16668,
+      "exact": true
+     }
+    },
+    {
+     "old": {
+      "ms": 299.7,
+      "calls": 16668,
+      "exact": true
+     },
+     "new": {
+      "ms": 27.1923,
+      "calls": 2,
+      "exact": true
+     }
+    }
+   ]
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "seam"
+   ],
+   "failures": [],
+   "legacy": false,
+   "no_bpb": true,
+   "paired": [
+    {
+     "old": {
+      "ms": 239.008,
+      "calls": 16668,
+      "exact": true
+     },
+     "new": {
+      "ms": 16.5963,
+      "calls": 1,
+      "exact": true
+     }
+    }
+   ]
+  }
+ },
+ {
+  "project": "platformdirs/4.4.0",
+  "layout": 0,
+  "group": "reserved",
+  "cat": "spills_to_next_member",
+  "original": {
+   "exact": true,
+   "methods": [
+    "one",
+    "one"
+   ],
+   "failures": []
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "one",
+    "one"
+   ],
+   "failures": [],
+   "legacy": true,
+   "no_bpb": true
+  }
+ },
+ {
+  "project": "platformdirs/4.4.0",
+  "layout": 1,
+  "group": "reserved",
+  "cat": "spills_to_next_member",
+  "original": {
+   "exact": true,
+   "methods": [
+    "one",
+    "one"
+   ],
+   "failures": []
+  },
+  "foreign": {
+   "exact": true,
+   "methods": [
+    "one",
+    "one"
+   ],
+   "failures": [],
+   "legacy": true,
+   "no_bpb": true
+  }
+ }
+]

@@ -1,0 +1,395 @@
+[
+  [
+    {
+      "project": "awscli",
+      "version": "1.38.28",
+      "file": "awscli-1.38.28-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/49/d6/a65c4e32796f01441fd0bd6da4be4335eb84404bab7215232cd9ed601ac3/awscli-1.38.28-py3-none-any.whl",
+      "size": 4661847,
+      "sha": "37238ab1527aefad4d4bd271b2b292cafd7e59b4cc31ef806106d33fd8eea0e0",
+      "time": "2025-04-04T19:37:57.189236Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.38.29",
+      "file": "awscli-1.38.29-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a9/5c/08876d651f641f9730be7839460ff3b53d00153b37a5ee1e0d61cc70e0a3/awscli-1.38.29-py3-none-any.whl",
+      "size": 4661848,
+      "sha": "a13c6a9c6a29b48a0b7bb2a0432a400aeabbac158f430a5bd6d1b5f717d441a8",
+      "time": "2025-04-07T19:49:01.079999Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.38.30",
+      "file": "awscli-1.38.30-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/de/0e/4ecd771fc3d8548b23a35b1cbb7dde9e39f848514b56028755f9680847b1/awscli-1.38.30-py3-none-any.whl",
+      "size": 4661868,
+      "sha": "58cbd45ccc4a09a317a782519fa052a7dd3f1d45b5337da7061d9a56f62b313e",
+      "time": "2025-04-08T22:22:45.589487Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.38.31",
+      "file": "awscli-1.38.31-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/6b/83/97f47194fe1037223148f80d00f9031bbb55210ebd0898fb638772da6981/awscli-1.38.31-py3-none-any.whl",
+      "size": 4661870,
+      "sha": "20838a852e8c83c22f33d36b422d27fc75dfaeec8d4face4caa5024cc30fd967",
+      "time": "2025-04-09T19:39:30.517199Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.38.32",
+      "file": "awscli-1.38.32-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ab/69/7f0f19a5713dccf1900a44de8a9753590a6ede93cde621c03728e775dc73/awscli-1.38.32-py3-none-any.whl",
+      "size": 4661876,
+      "sha": "07c4e5fe02218435d00258a43f8e2f32687276c5c8b3a57665d04fc268ad7866",
+      "time": "2025-04-10T21:34:56.905222Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.38.33",
+      "file": "awscli-1.38.33-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/99/53/6c384ee55184a827dd52c7b7b8934469c19bc15b60eabbed37d3abe051ca/awscli-1.38.33-py3-none-any.whl",
+      "size": 4661879,
+      "sha": "1c1c64e209313959e5e1ec149aed9b433ba327112409d60585f9230cc2f56163",
+      "time": "2025-04-11T19:29:05.085398Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.38.34",
+      "file": "awscli-1.38.34-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/17/98/291be10fdc55de76fd5e620922ab72552430d8335aa5fdc00e28df48439f/awscli-1.38.34-py3-none-any.whl",
+      "size": 4661873,
+      "sha": "90488d9c5754b23f7031b384d945c9d282279d9a3caeb66ecf119a7ac81215f6",
+      "time": "2025-04-14T19:26:05.490099Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.38.35",
+      "file": "awscli-1.38.35-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/1b/ac/d5cb8ac838830a99f19902de9446556a420b490bcfcc6b4206e1ee5df2ea/awscli-1.38.35-py3-none-any.whl",
+      "size": 4661957,
+      "sha": "9fe0b31a738e4e418aa9a6e3584648173abd3ee148125fc8c2e8893653c3b53f",
+      "time": "2025-04-16T19:37:39.057955Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.38.36",
+      "file": "awscli-1.38.36-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/3e/a7/16aee50e2428f71816b9fa8ae61f72d56dd9e780bc937748288f454ceb5c/awscli-1.38.36-py3-none-any.whl",
+      "size": 4661959,
+      "sha": "a9fec9f564d65c746fd7cf0c593a6e45d62cc38980812bfff13f3fedc6129f7b",
+      "time": "2025-04-17T19:23:21.959613Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.38.37",
+      "file": "awscli-1.38.37-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/5b/16/2967e0f4e7142bb9183cbe0793de42a7d17aa2b8e5e5b8369d69c0947322/awscli-1.38.37-py3-none-any.whl",
+      "size": 4661959,
+      "sha": "d277cd6f17b666a1ff4b26f91fe174016555e01247e9dc40c50a63189bdad0e9",
+      "time": "2025-04-18T19:21:37.447486Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.38.38",
+      "file": "awscli-1.38.38-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ca/52/c84d64bcf95248ed6a6744cebacfd414991c67007978abfe11117a8199ef/awscli-1.38.38-py3-none-any.whl",
+      "size": 4661959,
+      "sha": "1255c115108cf7d7612d66dc48a8db189b713d5a93a1fe9710d5005bc0e27230",
+      "time": "2025-04-21T19:27:10.413245Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.39.0",
+      "file": "awscli-1.39.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/30/2b/c7951d60bb5ddb3cbc96a0b0a380be9aef3c963ddd6ab236f018cc445c4c/awscli-1.39.0-py3-none-any.whl",
+      "size": 4661932,
+      "sha": "f55fbb5a632e802bf56bab0a7bbaff0e27e99caecc2ca10e12275c2589b4d8bd",
+      "time": "2025-04-22T21:08:12.619716Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.0",
+      "file": "awscli-1.40.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/96/1e/492122a0caad48b2a43745b5475767cbd5bc175850fb626981e9b13535f2/awscli-1.40.0-py3-none-any.whl",
+      "size": 4662221,
+      "sha": "ee7d49667178fc950a1493abb163d3f7b21eda93436d97a4da627525618b1760",
+      "time": "2025-04-23T19:22:16.456745Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.1",
+      "file": "awscli-1.40.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d2/f1/c66a2b2f3db2a9787dfd2d8b856e119db0d8e067cb5949079168ff2ec70f/awscli-1.40.1-py3-none-any.whl",
+      "size": 4662985,
+      "sha": "b645d18de1679eafb1368f471dc75b4b1899bd3ffe7e5c6d5187b778a27058ac",
+      "time": "2025-04-24T19:33:55.455306Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.2",
+      "file": "awscli-1.40.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d5/59/dd899d60bef8b4782ce9b093b924cd7d463bafbb66f6f14166d4b7c207af/awscli-1.40.2-py3-none-any.whl",
+      "size": 4662986,
+      "sha": "349c517303f440d0232b39a1f136a25139a8ca3ede3b6ef5f30e8a84bdf45ce0",
+      "time": "2025-04-25T19:22:32.711096Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.3",
+      "file": "awscli-1.40.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/1e/02/4bf93efbbda876952f756775f0a49117bc6880ac70df8b26801d691b881a/awscli-1.40.3-py3-none-any.whl",
+      "size": 4662986,
+      "sha": "faf6ad02d5d20e6e138fcc31a03de73b2ea473396c72da75516ece9bfc50d7bd",
+      "time": "2025-04-28T19:21:21.011750Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.4",
+      "file": "awscli-1.40.4-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/e5/9e/42252e7235262d7bb246ac1f8723a397e6ca59ed5b41dda2cd9d4b80aaca/awscli-1.40.4-py3-none-any.whl",
+      "size": 4662987,
+      "sha": "1e2458bfbbb84600eff5ef66bf1660d0e1ead1cd0075fbe4366a4e8151e0fc82",
+      "time": "2025-04-29T19:26:07.989913Z"
+    }
+  ],
+  [
+    {
+      "project": "awscli",
+      "version": "1.40.20",
+      "file": "awscli-1.40.20-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/24/d1/26dd2e536c9329a44dc405f0f22477c3ad823b880ab72a773fed1b3ca626/awscli-1.40.20-py3-none-any.whl",
+      "size": 4663003,
+      "sha": "e8b20034677205a08a3905956e03d1e0d82eb5ef85fb80f7f56b8de3a304ddca",
+      "time": "2025-05-21T19:28:03.942345Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.21",
+      "file": "awscli-1.40.21-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ec/ef/959c8a913f0be76d70f161d3a425ec9dad5b2ee42db3576b3aba09639edb/awscli-1.40.21-py3-none-any.whl",
+      "size": 4671477,
+      "sha": "3a03c2b122fdb4fb0f7ce23ef7ab4bff7c9335aa31a327cb983f259ecfeff2a9",
+      "time": "2025-05-22T19:24:53.423589Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.22",
+      "file": "awscli-1.40.22-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/0d/10/b1e39c877ea0d06a7305129b738ed7be6074ad6d90c7858c65d845fc8b45/awscli-1.40.22-py3-none-any.whl",
+      "size": 4671648,
+      "sha": "ad8c9afa0dd6e3f0044aa26954f23ba9ee69d5991a9358c0c46c940b150abd07",
+      "time": "2025-05-23T19:25:18.895112Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.23",
+      "file": "awscli-1.40.23-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/88/ab/f6727bef3a36e6f3f534e1f4396dff663debd6ae5d467f530d891ec8574d/awscli-1.40.23-py3-none-any.whl",
+      "size": 4671651,
+      "sha": "03c0413329e462d29a87762780a8e9afa1d566f29906821970401d5c953d31aa",
+      "time": "2025-05-27T21:26:12.541122Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.24",
+      "file": "awscli-1.40.24-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/0c/c2/60d01f51cff3ea52016ef72260f6ce42d8e56303fa35253be3d51e144ed6/awscli-1.40.24-py3-none-any.whl",
+      "size": 4671654,
+      "sha": "6dbd7baebd5e01cd983dc8a816dfaa09155ce1825099ee09fd2044ea60024a3e",
+      "time": "2025-05-28T19:26:39.357333Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.25",
+      "file": "awscli-1.40.25-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/5a/a2/c5e71e0c841db83e5f8e5a7aebbb38c4878180d4c5050197c87d2f72beb9/awscli-1.40.25-py3-none-any.whl",
+      "size": 4671670,
+      "sha": "e4fd76ebb279d30208dc792a964ddc7a6d25df008bfc3bc43b125438ac736fd7",
+      "time": "2025-05-29T19:31:24.439204Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.26",
+      "file": "awscli-1.40.26-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d6/5d/0166db8369d65cebc948b01a7d35c0e570e6ab7bf67c456ecc2110b3ca21/awscli-1.40.26-py3-none-any.whl",
+      "size": 4671670,
+      "sha": "a89b54432dc75dc2436eab6461a96f4cd94d0ca3bf443d0100b5da235372769f",
+      "time": "2025-05-30T19:32:33.750071Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.27",
+      "file": "awscli-1.40.27-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/51/74/1914fb701d350df91cdac9d31ead57ba1c0ecd4915048c90a60898b9cbad/awscli-1.40.27-py3-none-any.whl",
+      "size": 4671670,
+      "sha": "d1e1047cccd675b48ab215b4012c91673de73ba498f503fd6eda3de1a24995d7",
+      "time": "2025-06-02T19:29:24.460649Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.28",
+      "file": "awscli-1.40.28-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d6/33/ad953773d2bc34c7f2f7c6fe9241bcc5f568fe213a1d198003c5c71e4902/awscli-1.40.28-py3-none-any.whl",
+      "size": 4671666,
+      "sha": "bc2147ab960b9f5f478e9890d48affc9ec0fa58730de2e0a9b68f415cf55bc9a",
+      "time": "2025-06-03T19:22:52.578769Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.29",
+      "file": "awscli-1.40.29-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/0b/1c/5d3f224ab49ab240a041a29ebc1d3864cf919293ce9a7044401af2afd9e4/awscli-1.40.29-py3-none-any.whl",
+      "size": 4671664,
+      "sha": "77524e3d0f1f6d81b64d86de9b0d79557a0cd50b84ed2543cd79ccb43a4528e2",
+      "time": "2025-06-04T19:22:43.900647Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.30",
+      "file": "awscli-1.40.30-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d9/10/d295ea7e7f8e5f1fbae2eb7b031b8a0115834c445899c27cd24eb82b54b9/awscli-1.40.30-py3-none-any.whl",
+      "size": 4671666,
+      "sha": "9e35e3e04aac603a79f3ed4da0cd1e5b906e47cac76001c55d63422cf8c92b3f",
+      "time": "2025-06-05T19:44:41.451677Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.31",
+      "file": "awscli-1.40.31-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/eb/36/b8c31d539fe98dbfc473039ab0b3fa2be57d18ad5f359c955dbacdc179ae/awscli-1.40.31-py3-none-any.whl",
+      "size": 4671665,
+      "sha": "af35e759ccf88ee6f794447289fc4422b22eec1a07e940e7e3e4b8b637abcd9b",
+      "time": "2025-06-06T19:36:52.738723Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.40.32",
+      "file": "awscli-1.40.32-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d3/c5/978cf75b8b643590286eaabffe1cd6c2f9bdd2e3e18ab6386fc8f0930b5d/awscli-1.40.32-py3-none-any.whl",
+      "size": 4671798,
+      "sha": "8455a4cfcff30f94f594a62a5c304b3793048bd39d50cba4b5a4737d4a6686d2",
+      "time": "2025-06-09T19:24:08.167327Z"
+    }
+  ],
+  [
+    {
+      "project": "awscli",
+      "version": "1.42.30",
+      "file": "awscli-1.42.30-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/04/97/8b089d3e36eb9ec405732dd7d3be0a9e6e2eadda8f4ad12ac28f4f49754a/awscli-1.42.30-py3-none-any.whl",
+      "size": 4663621,
+      "sha": "bd139b2fc3dc1219b0c0c85babce1796e0226f26a778fdfd19598facc9ebdc4f",
+      "time": "2025-09-12T19:23:16.124938Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.42.31",
+      "file": "awscli-1.42.31-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d7/7b/9234f98261fae1e8db39d95f005fb950c59879c20f5fb57d0f1c3ff9db58/awscli-1.42.31-py3-none-any.whl",
+      "size": 4663620,
+      "sha": "a438de3486e1f5fa9e9f01975d34abe3faaa572349a57a24b9a188f1982ee06a",
+      "time": "2025-09-15T19:38:39.740058Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.42.32",
+      "file": "awscli-1.42.32-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a0/44/bbd4280764d78fdae30a604473b805f20153c11e2dd40844b535ae8c2972/awscli-1.42.32-py3-none-any.whl",
+      "size": 4663621,
+      "sha": "fb6763badc27d5470d5a4c6f604a38880b493432e58a94f67bc61259e06b6435",
+      "time": "2025-09-16T19:30:13.953615Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.42.33",
+      "file": "awscli-1.42.33-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/3b/ef/67c51832f977562f83c1ae9ec8283081822af8283dfefebbcf93ee086157/awscli-1.42.33-py3-none-any.whl",
+      "size": 4663618,
+      "sha": "8cbc294b0e83f001ec1efe3ffd89dd6179bbbcb439d39b96853e8861515bf6f4",
+      "time": "2025-09-17T19:36:49.688368Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.42.34",
+      "file": "awscli-1.42.34-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/58/e0/a445cd594d6916f91909c30cd1783c35eb4432b105907c382957090ef5ba/awscli-1.42.34-py3-none-any.whl",
+      "size": 4663620,
+      "sha": "5a4988860562584a18a024025fc99d85900abdcccb34f48a3b287383ed838c9a",
+      "time": "2025-09-18T19:28:04.515699Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.42.35",
+      "file": "awscli-1.42.35-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/89/e3/53af7bd9b3a0f52460e3e3df9a8b8200a777f2faa34d8fa7ebefc0dd4684/awscli-1.42.35-py3-none-any.whl",
+      "size": 4663621,
+      "sha": "ee96031833fef4519ca674a66a408a64555dec94e54cfcae77a1e416dba5026f",
+      "time": "2025-09-19T19:41:01.107826Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.42.36",
+      "file": "awscli-1.42.36-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ce/b9/eb55532152b295b2522c9e5b8ba2c233521cd810229fc7fb019d4de9d884/awscli-1.42.36-py3-none-any.whl",
+      "size": 4663620,
+      "sha": "0dd247906629c6f79979d5d8c1a06c0b0b41c7661524688526c424f7cb4cba30",
+      "time": "2025-09-22T19:26:09.560064Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.42.37",
+      "file": "awscli-1.42.37-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ca/29/292b936d11620ff2eca693110b9125f1adb1b790e78c1209d7fcae242708/awscli-1.42.37-py3-none-any.whl",
+      "size": 4663623,
+      "sha": "cf05dc09a3634e47c2f1e2a8f26aa0e01eae12b39398c143e3627b55726faa6a",
+      "time": "2025-09-23T19:29:45.897002Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.42.38",
+      "file": "awscli-1.42.38-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d7/bd/356d5f39c5b33daef7412674e67f719230a697688100ad36218da54fea8d/awscli-1.42.38-py3-none-any.whl",
+      "size": 4663622,
+      "sha": "2786d134f233798b094874b5b684c8cd37920b9398393375a41eef7dc5eb6d79",
+      "time": "2025-09-24T19:23:18.487708Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.42.39",
+      "file": "awscli-1.42.39-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/77/33/d6a466aeea214c09c488bebfadab4e9c2724122e5096f6165bd01d9cda0e/awscli-1.42.39-py3-none-any.whl",
+      "size": 4663621,
+      "sha": "2047f3fa423535106ecbec796a5767c3019063507688affb70a7c6043382933a",
+      "time": "2025-09-25T19:19:54.536992Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.42.40",
+      "file": "awscli-1.42.40-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/75/35/27510c2ce686d5827b403e4d3d656082d795be9a9af83ae675429964e068/awscli-1.42.40-py3-none-any.whl",
+      "size": 4663622,
+      "sha": "c27ca5c937cc6386ecc2e25cda6fc0fb545a15b13db1bdcbef5d003de6f92f99",
+      "time": "2025-09-26T19:23:41.703504Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.42.41",
+      "file": "awscli-1.42.41-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/be/ad/63c245efb6f10040dbb82158a617d43dc833f6bdbd6f94d7b99ea68842bc/awscli-1.42.41-py3-none-any.whl",
+      "size": 4663620,
+      "sha": "54da8dae98297c9bd4bd44cd09ee9ad05b2fdbce1c7e9bb41ce3fc97e1c72760",
+      "time": "2025-09-29T19:21:07.364351Z"
+    },
+    {
+      "project": "awscli",
+      "version": "1.42.42",
+      "file": "awscli-1.42.42-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/cc/a5/a99180d83879582ad1be9992cc856cf24e9de93f7bc214bc68ca08872e1e/awscli-1.42.42-py3-none-any.whl",
+      "size": 4663691,
+      "sha": "d33eaa041eeb0e91c3b350b6d642de7c60c7ec252895a89bf1077a4b0bc92c0c",
+      "time": "2025-09-30T19:28:09.095442Z"
+    }
+  ]
+]

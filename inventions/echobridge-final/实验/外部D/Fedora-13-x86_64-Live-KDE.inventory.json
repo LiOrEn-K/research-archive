@@ -1,0 +1,21 @@
+{
+ "image": "Fedora-13-x86_64-Live-KDE.img",
+ "image_sha256": "a874da7d8276640196bb3ec4a7fd74d90197973bc13643237494a357a608fe7a",
+ "size": 3221225472,
+ "source": "https://mirror.math.princeton.edu/pub/fedora-archive/fedora/linux/releases/13/Live/x86_64/Fedora-13-x86_64-Live-KDE.iso",
+ "official": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/13/Live/x86_64/Fedora-13-x86_64-Live-KDE.iso",
+ "archive_sha256": "789d7090d39230f0e9b16ed3276974223c120db3120c48e53fa95a6f1604c650",
+ "archive_bytes": 734003200,
+ "archive_manifest": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/13/Live/x86_64/Fedora-13-x86_64-Live-KDE-CHECKSUM",
+ "squash_path": "LiveOS/squashfs.img",
+ "inner_path": "LiveOS/ext3fs.img",
+ "squash_sha256": "bd9d75308067da46b9509b1f43bd9e39d25bf662947e538b59cc957738387d05",
+ "fs": "ext4",
+ "partition": 0,
+ "fragment": 4096,
+ "entries": [],
+ "skipped": [],
+ "candidates": 3710,
+ "missing_roots": [],
+ "scope": "active regular files in /boot, /usr, /lib, /opt; size>4096; gzip/ZIP magic; inode deduplication; fragmented; single gzip members or valid ZIP"
+}

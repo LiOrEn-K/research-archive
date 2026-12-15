@@ -1,0 +1,308 @@
+[
+  {
+    "id": "L4_arc3_24577_23",
+    "path": "samples/L4_arc3_24577_23.raw",
+    "sha": "463d426f229bc13204fefdc860d4dd21cafd5d3d565dbbee43b789fcc1d1fd0f",
+    "gap": 868864,
+    "size": 51741,
+    "crc": "c7778332",
+    "phase": 489
+  },
+  {
+    "id": "L4_arc7_49685_42",
+    "path": "samples/L4_arc7_49685_42.raw",
+    "sha": "b68019c2709bcb7e6cbf655d2acec33dc11c378c652eef4df4b4f355904e3ec0",
+    "gap": 1506816,
+    "size": 650447,
+    "crc": "f88fcebf",
+    "phase": 470
+  },
+  {
+    "id": "L5_arc3_10000_23",
+    "path": "samples/L5_arc3_10000_23.raw",
+    "sha": "da36533e1bb1d71cbc13ab29df401c873df246edbeb97ed61711c46f0c3463b8",
+    "gap": 470528,
+    "size": 51741,
+    "crc": "c7778332",
+    "phase": 489
+  },
+  {
+    "id": "L5_arc7_21938_42",
+    "path": "samples/L5_arc7_21938_42.raw",
+    "sha": "45f53a29c244746808cad9b848b3cb6d60b041a7404ef733ca72358177fcf3e7",
+    "gap": 1170944,
+    "size": 650447,
+    "crc": "f88fcebf",
+    "phase": 470
+  },
+  {
+    "id": "L4_D3_26231_5330",
+    "path": "samples/L4_D3_26231_5330.raw",
+    "sha": "c792c9b4571a2dc4814811d0872f5a12f36e324e08a59d1b38f79fd70c317b94",
+    "gap": 4096,
+    "size": 48050,
+    "crc": "cc6ff8c0",
+    "phase": 302
+  },
+  {
+    "id": "L4_D4_10000_5328",
+    "path": "samples/L4_D4_10000_5328.raw",
+    "sha": "faa232d2b51099b309fc2ce5620f98b882f8c48bbec88b68cb4f8e7c2af59f1e",
+    "gap": 3176448,
+    "size": 12607,
+    "crc": "26d6272d",
+    "phase": 304
+  },
+  {
+    "id": "L4_D7_57422_413736",
+    "path": "samples/L4_D7_57422_413736.raw",
+    "sha": "7384df66409e0c1b622cb2b749607d48220f0c67cc9d8e3470885036b7994f2d",
+    "gap": 2530304,
+    "size": 253619,
+    "crc": "a0c3eff6",
+    "phase": 472
+  },
+  {
+    "id": "L5_D3_10000_5330",
+    "path": "samples/L5_D3_10000_5330.raw",
+    "sha": "70a8f615d52713b5a5d63a1a3cd596d61603930b5f6f003f424500bad33d8831",
+    "gap": 2048,
+    "size": 48050,
+    "crc": "cc6ff8c0",
+    "phase": 302
+  },
+  {
+    "id": "L5_D5_10022_920",
+    "path": "samples/L5_D5_10022_920.raw",
+    "sha": "a53679c998acfbbe40848b334914743dd2da2133522269ccd8edab92b98808ca",
+    "gap": 12288,
+    "size": 29805,
+    "crc": "8e19e7a9",
+    "phase": 104
+  },
+  {
+    "id": "L5_D7_20055_413736",
+    "path": "samples/L5_D7_20055_413736.raw",
+    "sha": "bad6a3c16880ff8d2e160347f55d689a4a8f1f9ffebbe450f1fc34b3655fa9ac",
+    "gap": 1594368,
+    "size": 253619,
+    "crc": "a0c3eff6",
+    "phase": 472
+  },
+  {
+    "id": "L5_D4_24037_5328",
+    "path": "samples/L5_D4_24037_5328.raw",
+    "sha": "86075b1fab0c0ac46388201d2186361bc06978e951963aa890e62738c52fce33",
+    "gap": 2040320,
+    "size": 12607,
+    "crc": "26d6272d",
+    "phase": 304
+  },
+  {
+    "id": "L5_D7_39693_205691",
+    "path": "samples/L5_D7_39693_205691.raw",
+    "sha": "ae006efded00f4123176e4b00030735f8f9a49350d069c559fef7b8099dae473",
+    "gap": 841728,
+    "size": 308744,
+    "crc": "a0012284",
+    "phase": 133
+  },
+  {
+    "id": "L5_D7_39693_525833",
+    "path": "samples/L5_D7_39693_525833.raw",
+    "sha": "2a459d3e2cdeb783726637d188da5d823817a14c9ded2eee3bdead866938c737",
+    "gap": 842240,
+    "size": 209519,
+    "crc": "aadab707",
+    "phase": 503
+  },
+  {
+    "id": "L5_D6_56391_920",
+    "path": "samples/L5_D6_56391_920.raw",
+    "sha": "73ac613a727f35c4194b2ccdce7d04017d4224d9f3fab411d19609acb52aa57d",
+    "gap": 842752,
+    "size": 2248,
+    "crc": "ccb8ff32",
+    "phase": 104
+  },
+  {
+    "id": "L5_D6_56391_1801",
+    "path": "samples/L5_D6_56391_1801.raw",
+    "sha": "9e670e09733c36d2359567452fdd91915937ab0fab1d49b835f75008bf342630",
+    "gap": 844800,
+    "size": 4391,
+    "crc": "bfe58163",
+    "phase": 247
+  },
+  {
+    "id": "incident_05",
+    "path": "samples/incident_05.raw",
+    "sha": "4424e2f35fd19cebef83fa31e18e1e2feb5f715d646f351c6c663494b6ca07d5",
+    "gap": 1,
+    "size": 950,
+    "crc": "3d4fe509",
+    "phase": null
+  },
+  {
+    "id": "incident_10",
+    "path": "samples/incident_10.raw",
+    "sha": "5142bba906327da4ac5816f163d931c960339ab9cfd2e62ef11e5ed18a83602c",
+    "gap": 1,
+    "size": 958,
+    "crc": "7134b63c",
+    "phase": null
+  },
+  {
+    "id": "incident_11",
+    "path": "samples/incident_11.raw",
+    "sha": "6828357f82abe0c6219f9b63ed6fb54b8589d6ae0eac9a3c13462e7dd4e41464",
+    "gap": 1,
+    "size": 950,
+    "crc": "3aa68b29",
+    "phase": null
+  },
+  {
+    "id": "incident_12",
+    "path": "samples/incident_12.raw",
+    "sha": "bf16e320f8110cc424e8ebae07791fdef522fa158ffd748e854579969c61d286",
+    "gap": 1,
+    "size": 187,
+    "crc": "d0a75f65",
+    "phase": null
+  },
+  {
+    "id": "incident_13",
+    "path": "samples/incident_13.raw",
+    "sha": "0aeb72fef340b2580978a1aaa6d9d56d1db6d790d9b3a9f84d0e3d6cdc65926e",
+    "gap": 1,
+    "size": 5640,
+    "crc": "8963cad3",
+    "phase": null
+  },
+  {
+    "id": "incident_25",
+    "path": "samples/incident_25.raw",
+    "sha": "13a32af14850298d9f712232ff7680e6ba8e93bff735e9cb73b1d070cdc29a01",
+    "gap": 1,
+    "size": 658,
+    "crc": "3911975f",
+    "phase": null
+  },
+  {
+    "id": "incident_28",
+    "path": "samples/incident_28.raw",
+    "sha": "b7700a732f2eded46935ba6a4742f1ddd63937da2a1183579f2ac387bbc30bf2",
+    "gap": 1,
+    "size": 958,
+    "crc": "c88e1bd0",
+    "phase": null
+  },
+  {
+    "id": "incident_29",
+    "path": "samples/incident_29.raw",
+    "sha": "140994ad54ffdcaa66e0e1a5cb878ed4bbe8841666a79ce4f45de13a5c00476c",
+    "gap": 1,
+    "size": 950,
+    "crc": "b49ee6dc",
+    "phase": null
+  },
+  {
+    "id": "incident_31",
+    "path": "samples/incident_31.raw",
+    "sha": "4851e589b0cccd8570768253f574e44a35eca2bcb9e2a512bcea24af2c7f353f",
+    "gap": 1,
+    "size": 950,
+    "crc": "db6d7009",
+    "phase": null
+  },
+  {
+    "id": "incident_36",
+    "path": "samples/incident_36.raw",
+    "sha": "7f0fdd8742296ff422feced565190499af9f83402d37b0e1e48657034f4f2aae",
+    "gap": 1,
+    "size": 171,
+    "crc": "8ba47f17",
+    "phase": null
+  },
+  {
+    "id": "incident_49",
+    "path": "samples/incident_49.raw",
+    "sha": "86d29c01f9c17800e8a4b089f45e60b6898b21918bd1bf6796344a0d4f24d90e",
+    "gap": 1,
+    "size": 950,
+    "crc": "7db6a3f3",
+    "phase": null
+  },
+  {
+    "id": "incident_52",
+    "path": "samples/incident_52.raw",
+    "sha": "a923accc9ddfb8dccdac67963ea50791f1ece4e6c7315b05480bdc61cc8fc88f",
+    "gap": 1,
+    "size": 958,
+    "crc": "cf110502",
+    "phase": null
+  },
+  {
+    "id": "incident_54",
+    "path": "samples/incident_54.raw",
+    "sha": "0e51592e1b34b5ad0540557ed172de0d6541d31e1e8b4cd904d44cf45a59c73f",
+    "gap": 1,
+    "size": 171,
+    "crc": "f0ab95d4",
+    "phase": null
+  },
+  {
+    "id": "incident_55",
+    "path": "samples/incident_55.raw",
+    "sha": "cfd62067f31602b953f860104f570dcf59ae884b88ccea57fa581ef3093aa5f1",
+    "gap": 1,
+    "size": 197,
+    "crc": "2a500ef6",
+    "phase": null
+  },
+  {
+    "id": "incident_63",
+    "path": "samples/incident_63.raw",
+    "sha": "cd1379c61bc356aa37d9bb96f18e7dcf4701902c5c0020e5c48277a6de34f383",
+    "gap": 1,
+    "size": 181,
+    "crc": "8574dde8",
+    "phase": null
+  },
+  {
+    "id": "incident_65",
+    "path": "samples/incident_65.raw",
+    "sha": "5f377ca7a3961edfc69af157dfd4805068e83c2792a8fd1d489d5dba4cd87979",
+    "gap": 1,
+    "size": 292,
+    "crc": "156cf8bf",
+    "phase": null
+  },
+  {
+    "id": "incident_74",
+    "path": "samples/incident_74.raw",
+    "sha": "b5afa598d19f687af3556e9f12473b42e06194dd41a3cb34898daa2941932ea2",
+    "gap": 1,
+    "size": 171,
+    "crc": "91374957",
+    "phase": null
+  },
+  {
+    "id": "incident_76",
+    "path": "samples/incident_76.raw",
+    "sha": "b4cd1ed3aa30a63316fee30ae32c15044718ad7840def25cf84bce0d354d082c",
+    "gap": 1,
+    "size": 171,
+    "crc": "2cacf16f",
+    "phase": null
+  },
+  {
+    "id": "incident_85",
+    "path": "samples/incident_85.raw",
+    "sha": "3e0ff2462ccad95ba14e88e0789a9407edf98547c828a44072d6212ac0e08ec7",
+    "gap": 1,
+    "size": 303,
+    "crc": "6bf12a9b",
+    "phase": null
+  }
+]

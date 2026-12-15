@@ -1,0 +1,20 @@
+{
+ "source": "https://github.com/dfrws/dfrws2006-challenge",
+ "test_url": "https://www.dropbox.com/s/genp058scvl8hbp/dfrws-2006-challenge.zip?dl=1",
+ "answers_url": "https://www.dropbox.com/s/aqdsxy0juetbcym/dfrws-2006-challenge-files.zip?dl=1",
+ "dfrws06test.bin": {
+  "bytes": 42579900,
+  "sha256": "fffafba5a65ad37e069e1d7be82abf705d299cc9105aada3774da2a397bb9c4b",
+  "md5": "0427e3ae4c75279cb5421757fe8a07c1"
+ },
+ "dfrws06answers.bin": {
+  "bytes": 36784115,
+  "sha256": "5629d0ad5583bc2e51554a53d3d068c480fd81774bfccd73f3bf39ccbe13b8c8",
+  "md5": "1643db3ae22b24501e0cfb9ea1461ca7"
+ },
+ "dfrws.raw": {
+  "md5": "bd09d612fc8b3f92662b98f9456f2ada",
+  "sha256": "9d24547c9d8a17602ee5a8ecf960ff8cc2ee48575ffc127cd084b3b0a484d1dd",
+  "bytes": 49999872
+ }
+}

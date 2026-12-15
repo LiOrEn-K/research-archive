@@ -1,0 +1,13 @@
+{
+ "image": "Fedora-12-x86_64-Live.img",
+ "image_sha256": "510c7552c89faaea918ca97d534b9ec8aa2ed6d0017268aefe6b7eff7751d94b",
+ "size": 3221225472,
+ "source": "https://mirror.math.princeton.edu/pub/fedora-archive/fedora/linux/releases/12/Live/x86_64/Fedora-12-x86_64-Live.iso",
+ "official": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/12/Live/x86_64/Fedora-12-x86_64-Live.iso",
+ "archive_sha256": "f2e78358dc20eea0dbe8dfda2455c39de7de5eeb06aa21e1740f3e6bec194d47",
+ "archive_bytes": 687865856,
+ "archive_manifest": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/12/Live/x86_64/Fedora-12-x86_64-Live-CHECKSUM",
+ "squash_path": "LiveOS/squashfs.img",
+ "inner_path": "LiveOS/ext3fs.img",
+ "squash_sha256": "0571b34a276d1d198e2aea8efb286c005ab27af3252d8cf482eb59dbc931725e"
+}

@@ -1,0 +1,94 @@
+{
+ "source": "0995341886a335bb10e1e1bd2b2ab446cd32f02dbde3908d2eaa3294656d8bba",
+ "exe": "b887f45890153e972a88409c359492ad05cb409616b094abc4ee31055b9f5eb0",
+ "runner": "c25773d68130475d896fc8e05c7121308a4718efd7ecff489f7a740d87dc6e61",
+ "files": {
+  "sample00.json": "338cb3080c7fa55b5d9d967a3d98fd686aa77824fed6e61567a619ac27548ea5",
+  "sample01.json": "8696bdc1eeb378bbf2b24a5fd18977ea1b4f797983500593fecfcac97d14d64c",
+  "sample02.json": "5bf569e274c11b557a5a2e2ab04752b1775736e0684a58c0097e3ac65105e5a4",
+  "sample03.json": "ee43681d99690efdccabf645406578ef93dc15f3f0481297ffe159a75b7dc9ad",
+  "sample04.json": "2068057c9e59c19d985a81fab606ebdd886b052f2fe2cd530c643ae7a928658f",
+  "sample05.json": "ba1bc9ac19d84d30d8acbf1399c7bbbefec994291ba3508b2a0a2bcc78a7540f",
+  "sample06.json": "cba0b3f938fb98ff6a6ed729cc18c356cbb23062d05d7b78a4e727add4f064ae",
+  "sample07.json": "0842c835890f027290f79f8d9d5d566106712b9ef11706fb23695d655439ef2b",
+  "sample08.json": "b932955b3a50456e9243faa13897c50a70c65d217ca018889d0e389121b1103f",
+  "sample09.json": "26b9bc6c347a30f6a60d793a7a950e5a03a217df04e20a6165719f12117e55d0",
+  "sample10.json": "f5c557a4c95af517c02ccb60a72487646339351298f4f2cba07125b5e8a57b2a",
+  "sample11.json": "4f37a8574c29bd41fb1019be61023d6c893f651fb53b2cf6c56c536081bf0936",
+  "sample12.json": "f401c1f3ad02971c11d7d6d4dca4154dda4216ba6225699a4d608e646d55e8e9",
+  "sample13.json": "e2496948b69e6dc4cf4f7c097339bae93f9a6758a7a508d110c1bedd3fc56982",
+  "sample14.json": "0338bf26df1bde83fbf298af866f9f781928ee2194bc6428688785821bdf2e71",
+  "sample15.json": "29bbbcba42fcf2cb871df6d9369622dfcc684d3bb4e3f7152b84aaeb4edfef49",
+  "sample16.json": "aedcf1c4636e9eb06a507441cd07c17d96754c700e644f28357de58defb09d09",
+  "sample17.json": "d92f61b05bf7cefdf0574e99531b66cc426c05d75329147912c9e05ffa0963a8",
+  "sample18.json": "32f154693dbff6008e3d4009cdb80183d8e2c98b430f95e4ca80bd1dcab0048a",
+  "sample19.json": "07d647d33711177bfbd83558c40a1798abe53037e358f52d18c18304cbe1c073",
+  "sample20.json": "c79c78a9c382ca532f900f53ba3fa99fb8f8a6efdfbc5cd1335fa6dd49de3e32",
+  "sample21.json": "395a2a458502ee1321af511af264ff2985e0643a639549f280e02c0345d5d6c6",
+  "sample22.json": "6110fcb7530bd5d2e4b70d34a733056800fbb980c7c7dbe32a54669f0fa66c54",
+  "sample23.json": "8c2325f484a1aa04a8c2a960d3ab5beefd80e12915a8c4c9850471cf070d8cfb",
+  "sample24.json": "07457effd4b81fb750ee5bd4db510b5bcd60e5aa65ef04b10336a79e7fad08c1",
+  "sample25.json": "5da3429ceaa6fd6b8c2016fa116f7d8bbfbbe4910977bf81541b11df72c5c2f6",
+  "sample26.json": "9771698fc953bc2b2e76327d7cd5f74832c329dfd4c87c0152a5cc84529cd9d7",
+  "sample27.json": "5f68cb82e1d9b23dec3d82f2f2ed8f5cf95db8561e07483d008ebef8290a5d01",
+  "sample28.json": "d268d2f605bb5c0d7fd71394d3e9c1e05ca83e92e800e37cd8118d2061b4365b",
+  "sample29.json": "1781fa658dcb44a4754bb0ecad4d2ff75a18b2aa1e1f7f03dd3a656cec1bdfb6",
+  "sample30.json": "d68287762b40511d8e6f541b98d00a49672973ac5792ea6d7a94bbd18ecc5064",
+  "sample31.json": "10a2e02403243e40a8d6aa875b49a9bf89da1051028e6c6a4106d050ecabd242"
+ },
+ "image": "a2d97f633c0bbfc6e8821d882afae2671b6f3c4f8ee61d83c885558b5b538729",
+ "pos": 230526976,
+ "limits": [
+  16,
+  64,
+  262144
+ ],
+ "geometric": 146800640,
+ "metrics": {
+  "cuts": 7,
+  "first_jumps": 448,
+  "first_kept": 218,
+  "second_edges": 896,
+  "second_branches": 57344,
+  "third_edges": 211376,
+  "viable_trials": 13528064,
+  "selected_edges": 211376,
+  "tested": 13528064,
+  "consumed": 484401665536,
+  "emitted": 839947929748,
+  "accepted": 1
+ },
+ "hits": [
+  {
+   "runs": [
+    [
+     230526976,
+     28672
+    ],
+    [
+     230674432,
+     12288
+    ],
+    [
+     230875136,
+     8192
+    ],
+    [
+     231104512,
+     6248
+    ]
+   ],
+   "size": 55400,
+   "output_size": 129273,
+   "sha256": "193f684ab2e093572b5fc981c98f983dea4006750262e6f684da260d66378068",
+   "output_sha256": "aca4ea764da54fa0539d1c18f20341867a3edc750d27634f8727d17ea71fda53"
+  }
+ ],
+ "passed": true,
+ "earlier": [
+  0,
+  28
+ ],
+ "threads": 6,
+ "last_wall": 307.7558477000566
+}

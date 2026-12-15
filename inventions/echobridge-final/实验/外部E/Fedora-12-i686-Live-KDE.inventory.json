@@ -1,0 +1,100 @@
+{
+ "image": "Fedora-12-i686-Live-KDE.img",
+ "image_sha256": "ad39e312a513944dc835974b506e1aa5600547f84858d41d794cbf27c1555193",
+ "size": 3221225472,
+ "source": "https://mirror.math.princeton.edu/pub/fedora-archive/fedora/linux/releases/12/Live/i686/Fedora-12-i686-Live-KDE.iso",
+ "official": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/12/Live/i686/Fedora-12-i686-Live-KDE.iso",
+ "archive_sha256": "1bb64a4eedecf4730b47fcbb6c17b49d6deaccf7b00b17dd7b1091af57cf1c1e",
+ "archive_bytes": 714080256,
+ "archive_manifest": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/12/Live/i686/Fedora-12-i686-Live-KDE-CHECKSUM",
+ "squash_path": "LiveOS/squashfs.img",
+ "inner_path": "LiveOS/ext3fs.img",
+ "squash_sha256": "248da38f92aea7d4907e77dec2c65855663f85a85bb8f57260ff22271ad6d47c",
+ "fs": "ext4",
+ "partition": 0,
+ "fragment": 4096,
+ "entries": [
+  {
+   "logical_file": "/usr/share/icons/mono/scalable/actions/delquestion.svgz",
+   "name": "delquestion.svgz",
+   "inode": 78395,
+   "size": 4398,
+   "sha256": "09f62382eaa97ae7aeae25539f2ded8c4bdc2e9859e2d2fe849d74d02da654e9",
+   "runs": [
+    [
+     1858334720,
+     4096
+    ],
+    [
+     1858416640,
+     302
+    ]
+   ],
+   "indirect": [],
+   "format": "gzip",
+   "gaps": [
+    77824
+   ],
+   "head": "1f8b0808fff3ba41000364656c7175657374696f6e2e73766700b55a6b931b45",
+   "trailer": "046b73ec602f0000",
+   "output_sha256": "aa8c265e7e9ca7b3c35799fd312045bd1bf53f48bbd633b0c8405f4039c2371c",
+   "output_size": 12128
+  },
+  {
+   "logical_file": "/usr/share/icons/mono/scalable/actions/kbruch_exercise_compare.svgz",
+   "name": "kbruch_exercise_compare.svgz",
+   "inode": 78628,
+   "size": 5743,
+   "sha256": "1d01c8517b96ed370957e89232b080126666006c1fb43afb01091f10bfe0b3b6",
+   "runs": [
+    [
+     1863053312,
+     4096
+    ],
+    [
+     1863241728,
+     1647
+    ]
+   ],
+   "indirect": [],
+   "format": "gzip",
+   "gaps": [
+    184320
+   ],
+   "head": "1f8b08089f09c34100036b62727563685f65786572636973655f636f6d706172",
+   "trailer": "49bfb707796a0000",
+   "output_sha256": "64ba891125916030fa2d2d5ae43aef3547e775ff66b95f697946a0c900ae117b",
+   "output_size": 27257
+  },
+  {
+   "logical_file": "/boot/initramfs-2.6.31.5-127.fc12.i686.img",
+   "name": "initramfs-2.6.31.5-127.fc12.i686.img",
+   "inode": 49653,
+   "size": 10923089,
+   "sha256": "3fef4cca30260d1bf1f6c47200c5d45179c3ead5f2c70a52f4ff8e12f1c76de0",
+   "runs": [
+    [
+     1308622848,
+     8388608
+    ],
+    [
+     1367343104,
+     2534481
+    ]
+   ],
+   "indirect": [],
+   "format": "gzip",
+   "gaps": [
+    50331648
+   ],
+   "head": "1f8b080075a2f74a0203cc3a6d901cc5757d92907463089250305f81d6de4a3a",
+   "trailer": "181f679500f48501",
+   "output_sha256": "cc0f1f7402a7767e92f4da7345822a217767ef2838f03524d2721973ed33f8bd",
+   "output_size": 25555968
+  }
+ ],
+ "skipped": [],
+ "candidates": 1431,
+ "missing_roots": [],
+ "scope": "active regular files in /boot, /usr, /lib, /opt; size>4096; gzip magic; inode deduplication; fragmented; single gzip members"
+}

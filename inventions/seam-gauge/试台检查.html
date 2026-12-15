@@ -1,0 +1,41 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';connect-src 'none'">
+<title>V3.1｜试台过关检查</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#eff4f3;color:#193a42;font:16px/1.6 system-ui,'Microsoft YaHei',sans-serif}main{max-width:840px;margin:auto;padding:22px 14px}h1{font-size:25px;line-height:1.3;margin:6px 0 10px}h2{font-size:18px;margin:0 0 7px}p{margin:7px 0}section,details{padding:18px;background:white;margin:14px 0;border:1px solid #d2dfde;border-radius:11px}small,details{font-size:14px}small{color:#45636a}svg{display:block;width:100%;max-height:140px}label{display:block;margin:10px 0 2px;cursor:pointer}input[type=checkbox]{width:18px;height:18px;vertical-align:middle;accent-color:#066665}input[type=text]{width:100%;padding:9px 1px;border:1px solid #9bb8b8;border-radius:5px;font:17px ui-monospace,monospace;text-align:center}input:read-only{background:#e5efee}.col{display:grid;grid-template-columns:1fr 1fr;gap:12px}.item{display:grid;grid-template-columns:34% 66%;align-items:center;gap:0;padding:4px 2px}b{color:#0a6666}h3{margin:0 0 6px;font-size:16px}.item em{font-size:14px;font-style:normal;font-weight:600}#AA,#BB{padding:10px;background:#ecf5f3;border-radius:8px}#BB{background:#f3f0e7}.t{font-size:13px;color:#386060}button{background:#145e64;border:0;border-radius:6px;padding:11px;color:white;margin:5px 5px 0 0;font-size:14px;cursor:pointer}button.alt{background:#dfebeb;color:#0b5059}button:disabled{opacity:.45}summary{cursor:pointer;font-weight:650}#out{border-left:5px solid #0a6868}#out.warn{border-color:#b15b23}#result{font-size:20px;font-weight:700}#flag,.warn #result{color:#974317;font-weight:700}#why{white-space:pre-line;font-size:14px}#out p{overflow-wrap:anywhere}#meta{font-size:14px}.bar{margin:14px 0 0}.accent{color:#9b4c18;font-weight:bold}.note{font-size:14px;margin:10px 0 4px} @media(max-width:520px){main{padding:10px 8px}section,details{padding:11px}.col{gap:6px}#AA,#BB{padding:6px}.item em{font-size:13px}.item{grid-template-columns:33% 67%}h3{font-size:15px}button{padding:9px 8px;margin-right:3px}body{font-size:15px}}table{width:100%;table-layout:fixed;border-collapse:collapse}td,th{text-align:center;padding:4px;font-size:14px}th:first-child{width:14%}td input{min-width:0}h2{line-height:1.35}a{color:#125b62}</style>
+<main><small>跨缝桥 V3.1　/　先做 00_full_fit，不用主桥</small>
+<h1>试台过关了吗？</h1>
+<p>只适用于 44 × 76 mm 三脚试台。先断开试球与台面，再查表座、孔位和已知厚度。下列条件只决定是否值得打下一件，不是精度证书。</p>
+<section><h2>第一步　四项都要做到</h2>
+<label><input type="checkbox"> 试球居中，翻面前已把球取走，试台只用三个打印脚。</label>
+<label><input type="checkbox"> 表在平板上齐平置零，伸出时数值增大；扎带不挡按钮或滑块，测杆在 15～20 mm 往返不蹭孔。</label>
+<label><input type="checkbox"> 轻按两翼试拉薄纸，两翼都贴紧、三脚都着地。测量时已撤掉全部纸条，表座不翘。</label>
+<label><input type="checkbox"> 用独立量具量过硬片，平放只托针端，不碰三脚。</label></section>
+<section><h2>第二步　每次重新拿起再放稳</h2>
+<label class="item">片厚 t（mm）<input type="text" inputmode="decimal" autocomplete="off" placeholder="0.50 至 1.00" id="t" maxlength="6"></label>
+<p>填毫米绝对读数，不再清零。无片值接近 17.20；垫片后应变小。三列按先后填。</p>
+<table><thead><tr><th>轮</th><th>无片</th><th>垫片</th><th>撤片</th></tr></thead><tbody id="tr"></tbody></table>
+<p><small>平板值限 16.80～17.70 mm；所有无片和撤片值合并，极差 ≤0.04 mm。每轮减量与片厚之差 ≤0.05 mm。保留失败值。</small></p></section>
+<section id="out"><div id="result" role="status"></div><p id="why"></p><div id="meta"></div>
+<button id="save" disabled>保存试台记录</button><button id="clear" class="alt">清空</button></section>
+</main><script>'use strict';
+const $=id=>document.getElementById(id);
+for(let a=1;a<4;a++){$('tr').insertAdjacentHTML('beforeend','<tr><th>'+a+'</th>'+['无片','垫片','撤片'].map((tag,j)=>'<td><input type="text" inputmode="decimal" autocomplete="off" maxlength="6" id="a'+a+j+'" aria-label="第'+a+'轮'+tag+'"></td>').join('')+'</tr>')}
+const inp=[...document.querySelectorAll('input[type=text]')],chk=[...document.querySelectorAll('input[type=checkbox]')];let log;
+function run(){
+ log=null;$('save').disabled=true;$('out').className='warn';$('why').textContent='';$('meta').textContent='';
+ const v=inp.map(i=>i.value.trim()),set=m=>$('result').textContent=m;
+ if(v.some(s=>s&&!/^\d{1,2}(\.\d{1,2})?$/.test(s)))return set('毫米读数保留至多两位小数。');
+ if(v.some(s=>!s))return set('还缺 '+v.filter(s=>!s).length+' 个数，暂缓打主桥。');
+ let [t,...z]=v.map(i=>Math.round(Number(i)*100)),flat=z.filter((_,i)=>i%3!==1),span=Math.max(...flat)-Math.min(...flat),fail=[],data=[];
+ if(!chk.every(c=>c.checked))fail.push('四项实物检查未全部确认。');
+ if(t<50||t>100)fail.push('换成 0.50～1.00 mm 的硬片，实测其厚度。');
+ if(flat.some(m=>m<1680||m>1770))fail.push('平板值不在预期范围。查单位、清零、翘曲和试球。');
+ if(span>4)fail.push('六个平板值相差太大，查扎带、三脚或滑动阻力。');
+ for(let i=0;i<3;i++){let [a,b,c]=z.slice(3*i,3*i+3);data.push({轮次:i+1,无片:a/100,垫片:b/100,撤片:c/100,减量:(a-b)/100,误差:(a-b-t)/100,回差:(c-a)/100});if(Math.abs(a-b-t)>5)fail.push('第 '+(i+1)+' 轮减量偏差超限。查片厚、杆端和底座。')}
+ const ok=fail.length===0;if(ok)$('out').className='';set(ok?'试台过关，可以试打 01_bridge.stl。':'暂缓打主桥，先排查再测。');
+ $('why').textContent=fail.join('\n');$('meta').textContent='平板极差 '+(span/100).toFixed(2)+' mm；三轮减量分别为 '+data.map(r=>r.减量.toFixed(2)).join('、')+' mm。';
+ log={版本:'V3.1 三脚试台',时间:new Date().toISOString(),单位:'mm',实物选项:chk.map(c=>[c.parentElement.textContent.trim(),c.checked]),片厚:t/100,数据:data,极差:span/100,通过:ok,问题:fail};$('save').disabled=false
+}
+for(let el of [...inp,...chk])el.addEventListener('input',run);
+$('clear').onclick=()=>{if(inp.some(i=>i.value)&&!confirm('清空本次试台记录？'))return;inp.forEach(i=>i.value='');chk.forEach(c=>c.checked=false);run()};
+$('save').onclick=()=>{run();if(!log)return;let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(log,null,2)],{type:'application/json'}));a.download='试台_'+Date.now()+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+run()</script></html>

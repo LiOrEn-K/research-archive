@@ -1,0 +1,176 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>留行 S4｜试用、证据与技术交底</title><style>*{box-sizing:border-box}body{margin:0;background:#f6f7f3;font:16px/1.85 system-ui,Microsoft Yahei,sans-serif;color:#1d3c3c}header{background:#103d3a;color:white;padding:38px 0 44px}main,.inner{width:min(1024px,94%);margin:auto}b{font-size:clamp(26px,4.3vw,42px);line-height:1.35;display:block;margin:10px 0 22px}header small{letter-spacing:2px;color:#c5d8d5}header p{margin-top:-7px;max-width:800px}a{color:#006855;overflow-wrap:anywhere}header a{display:inline-block;color:#103d3a;background:#f7d886;text-decoration:none;border-radius:7px;font-weight:650;padding:9px 17px;margin:6px 10px 0 0}header a+a{background:#f5f7ed}header a:last-child{background:none;color:white;text-decoration:underline}article{margin:26px auto 46px;padding:clamp(17px,4vw,44px);background:white;border:1px solid #dce3dc;border-radius:13px}p,li{overflow-wrap:anywhere}li{margin:9px 0}ol,ul{padding-left:24px}h1{font-size:clamp(22px,3.8vw,32px);line-height:1.5;margin-top:0}h2{font-size:21px;line-height:1.4;border-top:1px solid #dedfd9;padding-top:24px;margin-top:32px}strong{color:#104d42}pre{background:#edf3f0;padding:16px;overflow:auto;border-radius:6px;line-height:1.6}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;min-width:740px;font-size:14px;line-height:1.65}th,td{padding:10px;border-bottom:1px solid #d0ded8;vertical-align:top}th{background:#185751;color:white;text-align:left}td:first-child{min-width:150px}tr:nth-child(2n){background:#f4f8f5}#r .scroll:nth-of-type(2) tr:last-child{font-weight:bold}article>a{font-size:14px} @media print{body,article{background:white}header,article>a{display:none}article{border:none;padding:0}h1,h2{break-after:avoid}table{min-width:0}tr{break-inside:avoid}.scroll,pre{overflow:visible}pre{white-space:pre-wrap}body{font-size:11pt}th{color:black}}</style></head><body><header id="top"><div class="inner"><small>留行 S4　/　试验记录　·　2026.12.13</small><b>看似一样的两张长图，差了整整一行。</b><p>一次补拍能不能排除错误拼法？用同一组截图试试 1120 和 797 两种高度，再与独立对照图逐像素比较。</p><a href="留行_S4.html" target="_blank">打开原型 ↗</a><a href="家庭试验台.html" target="_blank">家庭试验台 ↗</a><a href="#r">查看三轮复核 ↓</a></div></header><main><article id="intro"><h1>留行 S4｜在家验证一张长图有没有少一行</h1>
+<p><strong>先打开同目录的「留行_S4.html」，再打开「家庭试验台.html」。</strong> 用桌面 Chrome 双击打开即可。若下载了压缩包，请先解压。两页都可离线使用；不用装扩展、登录、购买零件或打印。</p>
+<h2>第一轮：用浏览器实际截出的图片试一次</h2>
+<ol>
+<li>默认显示「① 改高度消歧」。六张截图里有很多一模一样的记录。软件找到了两张都说得通的结果：一张高 2816 像素，另一张高 2832 像素。它们差一整条记录。此时保存键应为灰色。</li>
+<li>先点「对照：改到 1120 px」。窗口变大了，但两张结果仍分不开。再点「试建议高度 797 px」。出现绿色提示后，点「保存正文长图」。</li>
+<li>到家庭试验台，选「原型样例 ① 的独立对照图」，打开刚导出的 PNG。应显示 401 × 2816、1,129,216 个像素完全一致。比较的是解码后的颜色和透明度，不是文件大小或文件名。</li>
+<li>回到原型，试「② 多种拼法同图」：只要所有拼法得到的正文完全一样，就能保存。再试「③ 中间漏截」：应提示不能排除中间漏行，并锁定保存。这只是发现有风险，不是找回了缺失内容。</li>
+</ol>
+<p>若想手动导入，选择「家庭测试/原图」里的六张 PNG，按名称顺序排列并核对适用条件。只在提示补拍后再选「建议补拍797.png」；不要混入对照长图。两种补拍各自独立，末次操作会替换前一次。</p>
+<h2>第二轮：不靠内置样例，自己改变输入</h2>
+<p>家庭试验台的下半页用画布生成静态表格，并模拟一种滚动条。这里的模拟只用来检验算法，不计入浏览器截图成绩。</p>
+<ul>
+<li>把总行数从 1033 改成 902，末图起点保持 1990，点「重新出题」。把六张图逐张存入同一空文件夹，导入原型。此题的建议高度为 1030 像素，不是上一题的 797。</li>
+<li>在试验台填入该高度，点「保存补拍图」，在原型用「加入一张补拍图」导入。导出后，在试验台选择「下方自制题的底图」核对。比对完成前不要切换题目。</li>
+<li>勾选「故意漏截」再重新出题。在新文件夹保存六张图，重复导入。第三、四张之间漏了 74 像素，原型应锁定保存。如果结果不同，记录行数、起点、浏览器版本，保留原 PNG。</li>
+<li>还可以自由改变总行数和起点。有些题不需要补拍，有些题补拍一次仍然分不清。输出与底图不一致才是误拼；拒绝输出另记为没有恢复成功。</li>
+</ul>
+<h2>真正值得用的场景</h2>
+<p>例如，远程协作时，对方能提供静态检测记录的原始截图，也能再调一次窗口高度，但不能发出原始文件。接收者要判断连续多少条状态相同的记录被保留下来。对方若能导出原表或可靠地截取整页，优先用原功能，通常更省事。</p>
+<p>原型仅适配已测试的一类 Windows 桌面 Chrome 滚动区。第一张在页首，同宽同高，只向下滚动，建议每次留半屏。用 100% 缩放的原始不透明 PNG，只保留滚动区和完整右侧栏，不含窗口边框。右栏宽 15 像素，轨道上下各留 18 像素，滑块长度至少 24 像素且未被系统最小值钳住。每批 2 至 20 张。底层数据按整像素滚动。只恢复从首张到末张底部的覆盖范围。</p>
+<p>补拍时只改可视区高度，不改宽度，尽量不滚动。窗口变高后如果页面可能重新换行、增删内容，或有吸顶栏、悬浮按钮、虚拟列表、懒加载，就不要用结果来统计记录。即使眼前的内容没变，屏幕外发生重排也可能改变滚动条。手机长截图、聊天软件压缩图和任意浏览器主题不在验证范围内。</p>
+<p><strong>支出与时间。</strong> 已有电脑和 Chrome 时，运行这两页无需新增器材或付费服务。真正的成本是获取合格的截图和让对方配合一次补拍。没有测量人工耗时，也没有用户付费或节时方面的证据。</p>
+<a href="#top">返回顶部 ↑</a></article><article id="r"><h1>留行 S4｜技术交底与三轮复核</h1>
+<p>2026-12-13　研发候选，未申请。拟题：一种基于滚动条量化观测与补拍选高的截图复原方法</p>
+<h2>结论与需求</h2>
+<p>保留这个候选，理由是多一次测量能排除相差一整行的拼接结果，且在相同补拍预算、相同防错条件下，考虑补拍时可能发生的错位，比忽略错位的规划方法多恢复了 9 组。收益集中在重复记录，不在普通表格。尚无证据表明本方法能适配任意界面，或值得替代正常的整页导出。下文把技术效果和授权前景分开。</p>
+<p>典型用户只有对方发来的多张原图，没有网页结构、内部滚动量或源文件，但可以请对方再发一次截图。假如连续几十行都是“保持”，少一行也看不出断缝。<a href="https://pixpin.cn/blog/articles/scrolling-screenshot-troubleshooting/">PixPin 的故障排查</a>把重复区域列为匹配出错的原因。这说明问题存在，不说明发生率有多高。若能直接用 <a href="https://developer.chrome.com/docs/devtools/device-mode/">Chrome 整页截图</a>或原表导出，就不必多走这一步。</p>
+<h2>第一轮｜与现有技术正面比较</h2>
+<p>在公开专利全文、产品手册、开源项目及论文中，按滚动截屏、重复区域、滑块长度和位置、视口变化、量化反演、主动观测等中英文概念检索。下面列的是影响判断的证据，不代表检遍所有国家、数据库或尚未公开的申请。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>公开资料</th>
+<th>已经能做到什么</th>
+<th>对本方案的影响</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://patents.google.com/patent/EP3640804A1/en">EP3640804A1</a>；<a href="https://patents.google.com/patent/CN121187489A/zh">CN121187489A</a></td>
+<td>前者利用相邻截图位移向量拼接；后者用视图控件位置估计滚动距离和重复区</td>
+<td>“算位移、去重复、拼长图”已有依据。后者能获得本场景没有的控件位置</td>
+</tr>
+<tr>
+<td><a href="https://patents.google.com/patent/US9703462B2/en">US9703462B2</a>；<a href="https://lt900ed.github.io/receipt_factor/">画像結合工具的版本记录 3.2、3.21</a></td>
+<td>截图中的滚动条可以识别并提取参数；已有工具根据滚动条排序，还处理滑块长度不一的情况</td>
+<td>不主张首次识别滑块，也不把排序当成发明点</td>
+</tr>
+<tr>
+<td><a href="https://patents.google.com/patent/US20030107604A1/en">US20030107604A1</a>；<a href="https://patents.google.com/patent/CN113805984B/zh">CN113805984B</a></td>
+<td>前者说明调整窗口后按比例重绘滑块；后者通过浏览器接口改变视口、读取网页实际高度并截图</td>
+<td>“改高度再截一次”本身不足以支撑创造性</td>
+</tr>
+<tr>
+<td><a href="https://chromium.googlesource.com/chromium/src/+/5246ef8d724d69e63169a4ac8733a056738091bd/third_party/blink/renderer/core/scroll/scrollbar_theme.cc#189">Chromium 历史实现</a></td>
+<td>滑块长度和位置由滚动区尺寸、滚动距离及取整规则决定</td>
+<td>正向几何关系已知。这个历史版本并不证明所有浏览器的像素参数相同</td>
+</tr>
+<tr>
+<td><a href="https://usiena-air.unisi.it/handle/11365/1299434">Casini 等，量化测量下的自适应阈值</a>；<a href="https://proceedings.mlr.press/v33/javdani14.html">Javdani 等，面向决策的主动学习</a></td>
+<td>可针对不确定集合设计测量，也可按最终决策选择观测</td>
+<td>“主动再测”和“只区分结果”各自也有启示</td>
+</tr>
+</tbody></table></div>
+<p><strong>最不利的组合解释。</strong> 已有拼接工具会用滑块，浏览器公开了取整规律，调整视口又能改变滑块。工程师自然会想到换高度再量一次，还可能用主动观测方法挑选高度。因此，只把这些步骤串起来，创造性依据很弱。</p>
+<p>本次保留的窄区别是：<strong>先按输出图像分组，再把重复像素允许的误滚动反向带入补拍高度的选择，实际补拍后用新图检验这种误滚动。</strong> 只要另一个正文结果仍能解释观察，就不导出。换句话说，算法在要求用户补拍之前先问：“假如对方无意间滚过一条相同的记录，这次测量还有分辨力吗？”只看滑块分布或仅在最后加一道拦截，都没有取得相同的合计成绩。</p>
+<p><strong>专利判断：值得继续验证，创造性仍有实质争议。</strong> 所查资料中未定位到完整披露上述特定联系的一份文件，但几种公开技术仍有组合动机。实验说明该设计有技术作用，但多恢复几组仍不足以认定它具备创造性。<a href="https://www.cnipa.gov.cn/art/2020/11/23/art_524_171347.html">《专利法》第二十二条</a>区分新颖性、创造性和实用性。<a href="https://www.cnipa.gov.cn/art/2025/11/14/art_99_202568.html">国家知识产权局第84号令</a>要求整体评价技术方案。权利要求应当写明哪些技术特征带来了这种改进。申请前还需据实核对自然人对实质性特点的创造性贡献，委托实现或照步骤测试本身不等于完成发明。</p>
+<h2>第二轮｜技术实现、反例和修订</h2>
+<p><strong>输入与观测。</strong> 设可视区高度为 H，整页高度为 L，某张图的起点为 z，单位均为像素。原型适配上下各缩进 18 像素的轨道，长度 T = H − 36。从截图读取滑块长 B 和相对轨道顶端的首行 y。限定为滑块没有触发最小长度、正文固定且首图确实在页首的情况。</p>
+<pre><code>B = round(T × H / L)
+y = 0                                      当 z = 0
+y = max(1, floor(z × (T − B) / (L − H)))  当 z &gt; 0
+</code></pre>
+<p>这里的 18、15 像素栏宽及阈值来自适配的测试环境，不是通用常量。反演时在取整边界两侧留出 1/512 像素的数值余量。先由滑块长度的取整区间反推可能的整数 L，再由各帧滑块位置区间反推各自的 z。程序不读取页面代码、真实滚动位置或输出答案。</p>
+<p><strong>恢复候选正文。</strong> 对每个整数 L，按时间连接可能的截图位置。相邻原图须有不少于 32 个完全相同的重叠像素行，允许零移动。先按行哈希分组，同组再逐像素比较。若某个可能走到最后的分支重叠不足 32 行，即使有另一个分支看似完美，也停止。到达同一终点的不同路径只有在已经拼出的像素完全相同时才视作等价；有冲突的路径保留冲突标记。</p>
+<p><strong>选高与复验。</strong> 若有不同正文结果，程序在 max(240, H − 220) 至 min(1120, H + 360) 的整数高度内搜索，排除与 H 相差不到 8 的高度。对每个候选，预测滑块长度、位置可能落在哪些整数格。由末图与自身错开后的公共像素段，求出其余正文候选在误滚动时也能产生相同观测的范围。没有重叠的可能性不能用来排除另一种解释。</p>
+<p>对每个高度 h，G(h) 是预计所有读数都能唯一指向该正文的候选状态数。实现按下式评分，邻高无有效结果记 0。状态数不是成功概率，邻高项也不是同一批状态的交集。</p>
+<pre><code>10 G(h) + min{G(h−1), G(h), G(h+1)} − |h−H| / 1000
+</code></pre>
+<p>没有可分辨状态、超过计算上限或仍有缺口，就停止。补图到达后，先比较与末图的公共顶部，再枚举与新读数相容的其他起点，逐像素核对真实重叠。无论补图多高，最终正文都只取自原截图。若屏幕外的页面会重排，L 可能已经改变，此时即使顶部像素一样，也不应使用结果。</p>
+<p><strong>反例促成的修改。</strong> 初版 S1 在独立的开发组中只恢复 27/48。加入长度与位置的取整反演后，S2 达到 46/48，但逐对区间法也有 46/48，所以没有把这一点当成独有优势。S3 假设补拍不滚动：当 H=240、L=900、内容每 2 个像素重复，末图起点为 65，补拍高度 434 且起点误移到 63，旧方法会错误接受 63。S4 在该例不推荐这一高度，强制给它这张图也会因漂移风险而拒绝。</p>
+<p><strong>可重放的边界测试。</strong> “复测/边界.cjs”覆盖上述反例、零位移、预算截断和错配。程序另测了 2394 个两帧合成输入，接受 752 个，未观察到错放，513 个重叠不足的输入全部被拦截。对 332 组三帧小例另用正向枚举核对，算法放行的 154 组均与枚举一致，其中 2 组存在多路径同图。这些是指定参数的算法测试，不算作真实浏览器截图。</p>
+<h2>第三轮｜浏览器实际截图与对照</h2>
+<p>测试页由程序生成，Chrome 实际渲染并截成 PNG，每组 6 张。普通记录、长段连续重复、重复区两端有独特记录三类各 46 组。另造 30 组中间漏截。每种方法面对相同原图，最多增加一张补拍图。所有主对照都经过同一套防错检查。参考图从同一页面另设视口重新渲染得到。程序在决策之后，对准许导出的结果核对尺寸和解码后的全部像素。测试是受控实验，不是 168 位用户，也不是 168 个不同网站。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>组别</th>
+<th align="right">连续 / 漏截</th>
+<th align="right">不补拍</th>
+<th align="right">加高120</th>
+<th align="right">最大高度</th>
+<th align="right">只看长度</th>
+<th align="right">看长度和位置</th>
+<th align="right">按成图选高</th>
+<th align="right">S4</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>probes，开发压力组</td>
+<td align="right">60 / 12</td>
+<td align="right">24</td>
+<td align="right">34</td>
+<td align="right">37</td>
+<td align="right">39</td>
+<td align="right">41</td>
+<td align="right">40</td>
+<td align="right">46</td>
+</tr>
+<tr>
+<td>newset，变参数组</td>
+<td align="right">39 / 9</td>
+<td align="right">17</td>
+<td align="right">23</td>
+<td align="right">32</td>
+<td align="right">26</td>
+<td align="right">27</td>
+<td align="right">32</td>
+<td align="right">34</td>
+</tr>
+<tr>
+<td>confirm，追加组</td>
+<td align="right">39 / 9</td>
+<td align="right">25</td>
+<td align="right">31</td>
+<td align="right">34</td>
+<td align="right">36</td>
+<td align="right">35</td>
+<td align="right">35</td>
+<td align="right">36</td>
+</tr>
+<tr>
+<td>合计</td>
+<td align="right">138 / 30</td>
+<td align="right">66</td>
+<td align="right">88</td>
+<td align="right">103</td>
+<td align="right">101</td>
+<td align="right">103</td>
+<td align="right">107</td>
+<td align="right">116</td>
+</tr>
+</tbody></table></div>
+<p>表中除样本数外均为正确恢复组数。S4 正确恢复 116/138（84.1%），其中 66 组不必补拍，50 组通过补拍解决。另 22 组拒绝导出，其中 21 组有歧义，1 组仍有漂移风险。30 组漏截均被拦截。观察到的错误导出为 0，不能据此推导实际误差率为零。</p>
+<ul>
+<li>普通记录成功 46/46，混合记录 42/46，长段重复仅 28/46。与按成图选高但事先不考虑漂移的对照相比，新增的 9 组全部来自长段重复。强对照该类为 19/46。</li>
+<li>S4 并非每组都占优。压力组为 46/60，低于八成。追加组与只看长度的方法打平；在 probes/T41，只看长度反而成功，S4 未恢复。测试共享页面模板，未做跨设备、真实业务或人工耗时验证。</li>
+<li>如果强行假定补拍起点不动，按成图选高可放行 125 组，比 S4 多。但这种假定已被 65→63 的反例推翻，不能与带漂移检查的成绩混用。表中是自建基线，不是和商业产品实测排名。</li>
+</ul>
+<p><strong>样例①的原始证据。</strong> 六张图各为 416 × 826。去掉右栏后，宽 401。滑块长 39，六次首行依次为 18、38、58、68、89、113。两种可能的末图起点是 1990 和 2006。补拍高度 1120，滑块首行 148、长 73，仍剩两种成图。改为 797，首行 109、长 37，剩余 38 个状态全部对应同一张 401 × 2816 的图。这里仍不知道唯一的整页高度，也没有把整页 16528 像素误报为全部恢复。</p>
+<p><strong>核算修订。</strong> 旧计分表按对象属性插入顺序写行，遇到歧义样本时可能互换带防错检查和不带检查的两列。现版按固定表头取值，要求应有的补拍文件存在。上表来自修订后重新读取三组原始 PNG 的结果。家庭试验台和原型另经浏览器点击、保存、读回、错图及漏截检测。下载事件曾在 5 至 6 秒等待内超时，改用 30 秒等待上限后完整复跑通过；没有改动待验程序。</p>
+<h2>向申请文件转化时保留什么</h2>
+<p>建议写清楚三个步骤之间的联系。从原始图像联合反演量化区间，构建标有覆盖风险的候选路径，按输出像素归类。利用末图的自重叠范围模拟不同补拍起点，选取能区分不同成图的视口高度。取得补拍观测后再检验其他可能的起点，最后只从原帧输出唯一正文。硬编码的像素值、界面配色和按钮不是核心贡献。</p>
+<p>仍值得继续验证的是：在真实静态表格中，能否稳定获取合格的原始图片，以及操作员按建议高度补拍一次的代价。若无法稳定匹配轨道、需反复调整窗口，或对方原本就可导出表格，实际价值会显著下降。本次保留的是可复验的窄技术方案，不是已经完成市场与授权验证的产品。</p>
+<a href="#top">返回顶部 ↑</a></article><article id="repeat"><h1>用源代码复测</h1>
+<p>只体验原型和家庭试验台无需安装这些依赖。下面用于重新产生测试截图，需 Windows 桌面环境、Node.js、Chrome、Playwright 和 pngjs。此次使用 Node.js 26.13.0、Playwright 1.62.1、pngjs 7.0.0，以及 Chrome 158.0.8127.109。其他版本的滚动条可能不同；没有经典 15 像素右栏时，脚本会停止。机器字体和屏幕渲染也可能影响读数。</p>
+<p>解压后，将“复测”复制到新的工作文件夹，在该副本中打开 PowerShell。首条只依赖 Node.js。重新采集的四个目录必须事先不存在或为空。命令不访问任何业务页面，浏览器只加载程序内的测试表格。</p>
+<pre><code class="language-powershell">node .\边界.cjs
+npm install --no-save playwright@1.62.1 pngjs@7.0.0
+node .\capture.cjs .\raw60
+node .\bench.cjs .\raw60 .\复核60.csv
+foreach ($x in &#39;probes&#39;,&#39;newset&#39;,&#39;confirm&#39;) {
+  node &quot;.\$x.cjs&quot; &quot;.\raw_$x&quot;
+  if ($LASTEXITCODE) { throw &quot;采集失败 $x&quot; }
+  node .\score.cjs &quot;.\raw_$x&quot; &quot;.\复核_$x.csv&quot;
+  if ($LASTEXITCODE) { throw &quot;计分失败 $x&quot; }
+}
+</code></pre>
+<ul>
+<li>“首轮60.csv”为早期开发数据，C 正确、E 错误、R 拒绝；full 是 S1，local 是逐对区间法，S2 是第二版。不并入后面三份成绩。</li>
+<li>三份同名 CSV 由 score.cjs 输出。按文件名和 id 一起定位，例如 probes/T26。base 不补拍，fixed 增加 120 像素，largest 为原高加 360 且不超过 1120。scale 按滑块长度的分组大小平方和选高；pos 按滑块长度与位置的联合分组大小平方和选高，均取较小者。</li>
+<li>smart 按成图区分选高，假设补拍不移动；S4 在计算建议高度时就考虑像素重复引起的错位。两者在最终判断时都执行 guard。plan、S4h 是建议高度；没有建议时为空。</li>
+<li>正式结果看不带 0 后缀的列。带 0 后缀的列仅供分析，表示跳过最后的错位复验。pass 表示允许输出；gap 是可能有缺口，ambiguous 是有多个图像结果，drift 是起点错位风险。漏截图被接受或输出像素与参考图不同，计分程序会报错。</li>
+<li>核心算法在 core.cjs，网页内嵌同一源代码。测试输入由脚本生成；网页样例和家庭测试文件可以直接用，压缩包没有重复存放全部采集截图。</li>
+</ul>
+<a href="#top">返回顶部 ↑</a></article></main></body></html>

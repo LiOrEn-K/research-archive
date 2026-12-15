@@ -1,0 +1,53 @@
+{
+ "image": "debian-10-generic-amd64-20220812-1105.img",
+ "image_sha256": "d8885f6baddd42e2b2788fb5fbb83f7a9d97b0385418d40979b7c3450d5c2505",
+ "size": 2013249024,
+ "source": "https://cloud.debian.org/images/cloud/buster/20220812-1105/debian-10-generic-amd64-20220812-1105.tar.xz",
+ "archive_sha256": "5e909354026e5199e23806f87ef08d2cc2ef102116731bd14fcaa0b9219974fd",
+ "archive_bytes": 191552204,
+ "archive_manifest": "https://cloud.debian.org/images/cloud/buster/20220812-1105/SHA512SUMS",
+ "published": {
+  "sha512": "049c6b3c319367885e3dc4583d6e08f1b5f0ed971d0972049cc75ff6727d7552461afd79b7f0a460586d4745c1a1c646ad4d22e2697cb278d84e51926bc2e70a"
+ },
+ "disk_sha512": "da865d99092e7a72a0e80748690521e44b322dded064dbf6cb780dbc23727192e33f7c6febca841c3a52d6ad23cf267b6edc34b03d4af35d1b92693805d3c4d6",
+ "disk_bytes": 2147483648,
+ "member": "disk.raw",
+ "start_byte": 134217728,
+ "fs": "ext4",
+ "partition": 0,
+ "fragment": 4096,
+ "entries": [
+  {
+   "logical_file": "/boot/initrd.img-4.19.0-21-amd64",
+   "name": "initrd.img-4.19.0-21-amd64",
+   "inode": 544,
+   "size": 26451262,
+   "sha256": "1d9a0b4c07319556a7e4dc6d8d46e98f6820a3bfd0c23dbc8e70c2adcff0c702",
+   "runs": [
+    [
+     1493172224,
+     25165824
+    ],
+    [
+     1485574144,
+     1285438
+    ]
+   ],
+   "indirect": [],
+   "format": "gzip",
+   "gaps": [
+    -32763904
+   ],
+   "head": "1f8b0800d9d6f5620003bc3bcb6e1cc77603dbf7deb017596591dc45521ed216",
+   "trailer": "fd5a8ace005c6f05",
+   "output_sha256": "a13fa1cb1e98ce34417bd3b1ca19a2dd087b68efc75d27b6df83f3376419c00e",
+   "output_size": 91184128
+  }
+ ],
+ "skipped": [],
+ "candidates": 924,
+ "missing_roots": [
+  "/lib"
+ ],
+ "scope": "active regular files in /boot, /usr, /lib, /opt; size>4096; gzip magic; inode deduplication; fragmented; single gzip members"
+}

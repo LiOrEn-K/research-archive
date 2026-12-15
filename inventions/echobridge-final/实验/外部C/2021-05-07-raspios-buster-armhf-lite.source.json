@@ -1,0 +1,9 @@
+{
+ "image": "2021-05-07-raspios-buster-armhf-lite.img",
+ "image_sha256": "9d2485810baf4b9a77ad5430007e0b988b86b6c9f025a5976f84924899c6a0b6",
+ "size": 1874853888,
+ "source": "https://downloads.raspberrypi.com/raspios_lite_armhf/images/raspios_lite_armhf-2021-05-28/2021-05-07-raspios-buster-armhf-lite.zip",
+ "archive_sha256": "c5dad159a2775c687e9281b1a0e586f7471690ae28f2f2282c90e7d59f64273c",
+ "archive_bytes": 465662909,
+ "archive_manifest": "https://downloads.raspberrypi.com/raspios_lite_armhf/images/raspios_lite_armhf-2021-05-28/2021-05-07-raspios-buster-armhf-lite.zip.sha256"
+}

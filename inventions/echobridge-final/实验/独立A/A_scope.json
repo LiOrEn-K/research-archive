@@ -1,0 +1,45 @@
+{
+ "N": {
+  "roots": [
+   "/amd64/binary/sets"
+  ],
+  "candidates": 17,
+  "format_runs": {
+   "gzip:1": 1,
+   "gzip:2": 14,
+   "gzip:3": 2
+  },
+  "fragmented": 16
+ },
+ "U": {
+  "roots": [
+   "/usr/share",
+   "/boot"
+  ],
+  "candidates": 862,
+  "format_runs": {
+   "gzip:1": 795,
+   "gzip:2": 66,
+   "gzip:3": 1
+  },
+  "fragmented": 67
+ },
+ "F": {
+  "roots": [
+   "/lib",
+   "/usr",
+   "/boot",
+   "/opt"
+  ],
+  "candidates": 3382,
+  "format_runs": {
+   "gzip:1": 3289,
+   "gzip:2": 72,
+   "gzip:23": 1,
+   "gzip:3": 3,
+   "gzip:4": 1,
+   "zip:1": 16
+  },
+  "fragmented": 77
+ }
+}

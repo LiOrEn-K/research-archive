@@ -1,0 +1,32 @@
+{
+ "version": "1.3.2",
+ "limits": [
+  16,
+  64,
+  262144
+ ],
+ "modulus": 32,
+ "r": 4,
+ "hits": [],
+ "metrics": {
+  "cuts": 7,
+  "first_jumps": 448,
+  "first_kept": 218,
+  "second_edges": 896,
+  "second_branches": 57344,
+  "third_edges": 211376,
+  "viable_trials": 13528064,
+  "selected_edges": 6128,
+  "tested": 392192,
+  "consumed": 13844783204,
+  "emitted": 22613872428,
+  "accepted": 0
+ },
+ "seconds": 51.07161660003476,
+ "pos": 230526976,
+ "band": "851da682f2ae788cb01dec9555e63b6cca3ffd7e2803670a080c5fded4261f93",
+ "source": "0995341886a335bb10e1e1bd2b2ab446cd32f02dbde3908d2eaa3294656d8bba",
+ "exe": "b887f45890153e972a88409c359492ad05cb409616b094abc4ee31055b9f5eb0",
+ "geometric": 4587520,
+ "passed": true
+}

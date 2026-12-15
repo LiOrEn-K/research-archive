@@ -1,0 +1,773 @@
+{
+ "original": {
+  "files": 418,
+  "compressed": 367,
+  "decoded": 344,
+  "gaps": 559,
+  "segments": {
+   "2": 378,
+   "3": 17,
+   "4": 12,
+   "5": 2,
+   "6": 1,
+   "7": 1,
+   "8": 3,
+   "16": 1,
+   "17": 1,
+   "19": 1,
+   "23": 1
+  }
+ },
+ "addition": {
+  "files": 116,
+  "compressed": 116,
+  "decoded": 116,
+  "gaps": 121,
+  "segments": {
+   "2": 112,
+   "3": 3,
+   "4": 1
+  }
+ },
+ "combined": {
+  "files": 534,
+  "compressed": 471,
+  "decoded": 448,
+  "gaps": 680,
+  "segments": {
+   "2": 490,
+   "3": 20,
+   "4": 13,
+   "5": 2,
+   "6": 1,
+   "7": 1,
+   "8": 3,
+   "16": 1,
+   "17": 1,
+   "19": 1,
+   "23": 1
+  }
+ },
+ "overlapping_sha256": 12,
+ "overlapping_output_sha256": 12,
+ "same_compressed_new_layout": [
+  {
+   "added": {
+    "image": "Fedora-11-i686-Live-KDE.inventory.json",
+    "inode": 55182,
+    "runs": [
+     [
+      2094002176,
+      4096
+     ],
+     [
+      2094157824,
+      6238
+     ]
+    ],
+    "sha256": "f01d37e807470052e53d76a28873adec2a216b0fad17e8fea26fb356122d7632",
+    "output_sha256": "425defc40aee052329ca7f9c979cf20ebc008e41468584565cae068d889c286e"
+   },
+   "old": [
+    {
+     "image": "Fedora-11-x86_64-Live-KDE.inventory.json",
+     "inode": 59432,
+     "runs": [
+      [
+       1207951360,
+       8192
+      ],
+      [
+       1208991744,
+       2142
+      ]
+     ],
+     "sha256": "f01d37e807470052e53d76a28873adec2a216b0fad17e8fea26fb356122d7632",
+     "output_sha256": "425defc40aee052329ca7f9c979cf20ebc008e41468584565cae068d889c286e"
+    }
+   ]
+  },
+  {
+   "added": {
+    "image": "Fedora-11-i686-Live-KDE.inventory.json",
+    "inode": 90659,
+    "runs": [
+     [
+      920621056,
+      28672
+     ],
+     [
+      920723456,
+      17077
+     ]
+    ],
+    "sha256": "5d374a5317652c918aed8d7b4617e09eb1c9d10514716bb316458cb448ea7d23",
+    "output_sha256": "c789d246e955227d2cf74217b0ba28798bda916d744eb82776638f9cb230d7a2"
+   },
+   "old": [
+    {
+     "image": "Fedora-11-x86_64-Live-KDE.inventory.json",
+     "inode": 91067,
+     "runs": [
+      [
+       796368896,
+       24576
+      ],
+      [
+       796827648,
+       21173
+      ]
+     ],
+     "sha256": "5d374a5317652c918aed8d7b4617e09eb1c9d10514716bb316458cb448ea7d23",
+     "output_sha256": "c789d246e955227d2cf74217b0ba28798bda916d744eb82776638f9cb230d7a2"
+    }
+   ]
+  },
+  {
+   "added": {
+    "image": "Fedora-11-i686-Live-KDE.inventory.json",
+    "inode": 90721,
+    "runs": [
+     [
+      763224064,
+      8192
+     ],
+     [
+      763449344,
+      723
+     ]
+    ],
+    "sha256": "b06f367b266a51d4b5e55cd232cf8fe63c8a3fe10a2735845dac37b244aadb94",
+    "output_sha256": "7395a6dfabc5fba2879ab54e9194006f616ff27a725113e070e81758dd8edb6f"
+   },
+   "old": [
+    {
+     "image": "Fedora-11-x86_64-Live-KDE.inventory.json",
+     "inode": 91129,
+     "runs": [
+      [
+       801763328,
+       4096
+      ],
+      [
+       801845248,
+       4819
+      ]
+     ],
+     "sha256": "b06f367b266a51d4b5e55cd232cf8fe63c8a3fe10a2735845dac37b244aadb94",
+     "output_sha256": "7395a6dfabc5fba2879ab54e9194006f616ff27a725113e070e81758dd8edb6f"
+    }
+   ]
+  },
+  {
+   "added": {
+    "image": "Fedora-12-x86_64-Live-KDE.inventory.json",
+    "inode": 78628,
+    "runs": [
+     [
+      980500480,
+      49152
+     ],
+     [
+      980619264,
+      17364
+     ]
+    ],
+    "sha256": "88884b1aa75049a13ea22c5f3d71af1e3233a00631643c7c3fbbcca9819b5da4",
+    "output_sha256": "15741bec9e6246245c9c66e8058ae948fdfc27ad75eb1fc2068a6ee6c330e7c6"
+   },
+   "old": [
+    {
+     "image": "openSUSE-11.4-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 21063,
+     "runs": [
+      [
+       535703552,
+       49152
+      ],
+      [
+       535756800,
+       17364
+      ]
+     ],
+     "sha256": "88884b1aa75049a13ea22c5f3d71af1e3233a00631643c7c3fbbcca9819b5da4",
+     "output_sha256": "15741bec9e6246245c9c66e8058ae948fdfc27ad75eb1fc2068a6ee6c330e7c6"
+    },
+    {
+     "image": "openSUSE-12.2-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 39374,
+     "runs": [
+      [
+       2473123840,
+       49152
+      ],
+      [
+       2473177088,
+       17364
+      ]
+     ],
+     "sha256": "88884b1aa75049a13ea22c5f3d71af1e3233a00631643c7c3fbbcca9819b5da4",
+     "output_sha256": "15741bec9e6246245c9c66e8058ae948fdfc27ad75eb1fc2068a6ee6c330e7c6"
+    }
+   ]
+  },
+  {
+   "added": {
+    "image": "Fedora-12-x86_64-Live-KDE.inventory.json",
+    "inode": 76666,
+    "runs": [
+     [
+      231112704,
+      32768
+     ],
+     [
+      231452672,
+      20480
+     ],
+     [
+      231649280,
+      2302
+     ]
+    ],
+    "sha256": "edd0ce82e7a302a50d858f2803f55ce3b62212674d7f651386683378cb9ce20a",
+    "output_sha256": "9fa4db627ff53386ab1145719500c3b7b370cbc6c950ead1b3a25b80c1ea6a9a"
+   },
+   "old": [
+    {
+     "image": "openSUSE-11.4-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 20545,
+     "runs": [
+      [
+       521310208,
+       49152
+      ],
+      [
+       521363456,
+       6398
+      ]
+     ],
+     "sha256": "edd0ce82e7a302a50d858f2803f55ce3b62212674d7f651386683378cb9ce20a",
+     "output_sha256": "9fa4db627ff53386ab1145719500c3b7b370cbc6c950ead1b3a25b80c1ea6a9a"
+    },
+    {
+     "image": "openSUSE-12.2-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 39321,
+     "runs": [
+      [
+       2472587264,
+       49152
+      ],
+      [
+       2472640512,
+       6398
+      ]
+     ],
+     "sha256": "edd0ce82e7a302a50d858f2803f55ce3b62212674d7f651386683378cb9ce20a",
+     "output_sha256": "9fa4db627ff53386ab1145719500c3b7b370cbc6c950ead1b3a25b80c1ea6a9a"
+    }
+   ]
+  },
+  {
+   "added": {
+    "image": "Fedora-12-x86_64-Live-KDE.inventory.json",
+    "inode": 76665,
+    "runs": [
+     [
+      230526976,
+      28672
+     ],
+     [
+      230674432,
+      12288
+     ],
+     [
+      230875136,
+      8192
+     ],
+     [
+      231104512,
+      6248
+     ]
+    ],
+    "sha256": "193f684ab2e093572b5fc981c98f983dea4006750262e6f684da260d66378068",
+    "output_sha256": "aca4ea764da54fa0539d1c18f20341867a3edc750d27634f8727d17ea71fda53"
+   },
+   "old": [
+    {
+     "image": "openSUSE-11.4-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 20544,
+     "runs": [
+      [
+       521248768,
+       49152
+      ],
+      [
+       521302016,
+       6248
+      ]
+     ],
+     "sha256": "193f684ab2e093572b5fc981c98f983dea4006750262e6f684da260d66378068",
+     "output_sha256": "aca4ea764da54fa0539d1c18f20341867a3edc750d27634f8727d17ea71fda53"
+    },
+    {
+     "image": "openSUSE-12.2-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 39320,
+     "runs": [
+      [
+       2472525824,
+       49152
+      ],
+      [
+       2472579072,
+       6248
+      ]
+     ],
+     "sha256": "193f684ab2e093572b5fc981c98f983dea4006750262e6f684da260d66378068",
+     "output_sha256": "aca4ea764da54fa0539d1c18f20341867a3edc750d27634f8727d17ea71fda53"
+    }
+   ]
+  },
+  {
+   "added": {
+    "image": "Fedora-12-x86_64-Live-KDE.inventory.json",
+    "inode": 76667,
+    "runs": [
+     [
+      231653376,
+      16384
+     ],
+     [
+      231968768,
+      28672
+     ],
+     [
+      232230912,
+      10194
+     ]
+    ],
+    "sha256": "bd5e01acd1a69aeb0b907960491c604e74dad265f35d70cf7c1758227faa0f20",
+    "output_sha256": "eaccd494c5ac86e57ee0b3517acdd0164ed088f2b40fd03318a6545987a25177"
+   },
+   "old": [
+    {
+     "image": "openSUSE-11.4-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 20546,
+     "runs": [
+      [
+       521371648,
+       49152
+      ],
+      [
+       521424896,
+       6098
+      ]
+     ],
+     "sha256": "bd5e01acd1a69aeb0b907960491c604e74dad265f35d70cf7c1758227faa0f20",
+     "output_sha256": "eaccd494c5ac86e57ee0b3517acdd0164ed088f2b40fd03318a6545987a25177"
+    },
+    {
+     "image": "openSUSE-12.2-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 39322,
+     "runs": [
+      [
+       2472648704,
+       49152
+      ],
+      [
+       2472701952,
+       6098
+      ]
+     ],
+     "sha256": "bd5e01acd1a69aeb0b907960491c604e74dad265f35d70cf7c1758227faa0f20",
+     "output_sha256": "eaccd494c5ac86e57ee0b3517acdd0164ed088f2b40fd03318a6545987a25177"
+    }
+   ]
+  },
+  {
+   "added": {
+    "image": "Fedora-12-x86_64-Live-KDE.inventory.json",
+    "inode": 76668,
+    "runs": [
+     [
+      232243200,
+      16384
+     ],
+     [
+      232333312,
+      38834
+     ]
+    ],
+    "sha256": "2e39bee93ee09fb14e576a89a7cad3c20bf22478e7261445d4d1f6d2eb57006c",
+    "output_sha256": "cc103370b0d39a2e34538da3276a3935684d1cb8f850a3abe8bf41244ffe3cf7"
+   },
+   "old": [
+    {
+     "image": "openSUSE-11.4-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 20543,
+     "runs": [
+      [
+       521187328,
+       49152
+      ],
+      [
+       521240576,
+       6066
+      ]
+     ],
+     "sha256": "2e39bee93ee09fb14e576a89a7cad3c20bf22478e7261445d4d1f6d2eb57006c",
+     "output_sha256": "cc103370b0d39a2e34538da3276a3935684d1cb8f850a3abe8bf41244ffe3cf7"
+    },
+    {
+     "image": "openSUSE-12.2-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 39323,
+     "runs": [
+      [
+       2472710144,
+       49152
+      ],
+      [
+       2472763392,
+       6066
+      ]
+     ],
+     "sha256": "2e39bee93ee09fb14e576a89a7cad3c20bf22478e7261445d4d1f6d2eb57006c",
+     "output_sha256": "cc103370b0d39a2e34538da3276a3935684d1cb8f850a3abe8bf41244ffe3cf7"
+    }
+   ]
+  },
+  {
+   "added": {
+    "image": "Fedora-12-x86_64-Live-KDE.inventory.json",
+    "inode": 70376,
+    "runs": [
+     [
+      1979711488,
+      2097152
+     ],
+     [
+      2090860544,
+      648921
+     ]
+    ],
+    "sha256": "ad6de3988d912b6a0c8d49a6bca74033935d94d9826f6d15706eeb4fb2286b81",
+    "output_sha256": "c267b772b7456bc166e4e70a8ddd0381274861907aad264045cedd70a6d12460"
+   },
+   "old": [
+    {
+     "image": "Fedora-11-x86_64-Live-KDE.inventory.json",
+     "inode": 73579,
+     "runs": [
+      [
+       1952448512,
+       2097152
+      ],
+      [
+       1960837120,
+       648921
+      ]
+     ],
+     "sha256": "ad6de3988d912b6a0c8d49a6bca74033935d94d9826f6d15706eeb4fb2286b81",
+     "output_sha256": "c267b772b7456bc166e4e70a8ddd0381274861907aad264045cedd70a6d12460"
+    }
+   ]
+  },
+  {
+   "added": {
+    "image": "Fedora-12-x86_64-Live-KDE.inventory.json",
+    "inode": 83237,
+    "runs": [
+     [
+      1251078144,
+      4096
+     ],
+     [
+      1251164160,
+      4034
+     ]
+    ],
+    "sha256": "6e5ea3590f81a5a1c2e4f3f7dba82bcfa69fa3bd2fed8be8544ffb2c876d40c3",
+    "output_sha256": "eaee4205588cdf1b957bc188a57e4ba4d3a61f420a1ab5612c4d259032b3ced1"
+   },
+   "old": [
+    {
+     "image": "Fedora-12-x86_64-Live.gzip-ref.json",
+     "inode": 68433,
+     "runs": [
+      [
+       1567485952,
+       4096
+      ],
+      [
+       1567576064,
+       4034
+      ]
+     ],
+     "sha256": "6e5ea3590f81a5a1c2e4f3f7dba82bcfa69fa3bd2fed8be8544ffb2c876d40c3",
+     "output_sha256": "eaee4205588cdf1b957bc188a57e4ba4d3a61f420a1ab5612c4d259032b3ced1"
+    }
+   ]
+  },
+  {
+   "added": {
+    "image": "Fedora-12-x86_64-Live-KDE.inventory.json",
+    "inode": 81065,
+    "runs": [
+     [
+      1115680768,
+      4096
+     ],
+     [
+      1115922432,
+      15534
+     ]
+    ],
+    "sha256": "674c42a74a9ed5f85c2a160d6842c201e7ceb0a172d648721b6243ae01b0b7af",
+    "output_sha256": "5c66a781347cd550e31bbc125f399edcb20e35ebbe5a4ec5ff43a931aac976d1"
+   },
+   "old": [
+    {
+     "image": "Fedora-11-x86_64-Live-KDE.inventory.json",
+     "inode": 90428,
+     "runs": [
+      [
+       670027776,
+       12288
+      ],
+      [
+       670216192,
+       7342
+      ]
+     ],
+     "sha256": "674c42a74a9ed5f85c2a160d6842c201e7ceb0a172d648721b6243ae01b0b7af",
+     "output_sha256": "5c66a781347cd550e31bbc125f399edcb20e35ebbe5a4ec5ff43a931aac976d1"
+    }
+   ]
+  },
+  {
+   "added": {
+    "image": "Fedora-12-x86_64-Live-KDE.inventory.json",
+    "inode": 76563,
+    "runs": [
+     [
+      215990272,
+      16384
+     ],
+     [
+      216190976,
+      12288
+     ],
+     [
+      216469504,
+      25463
+     ]
+    ],
+    "sha256": "1880d475a7874ca4108ca9a00cb743cffdd69e5435c8f36aad6bdfeeda87e940",
+    "output_sha256": "d46bb0c4f27b92160b97103489d0bd1b2c21e7486fdbae47be589f73ef605e60"
+   },
+   "old": [
+    {
+     "image": "openSUSE-11.4-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 50333,
+     "runs": [
+      [
+       1213177856,
+       49152
+      ],
+      [
+       1213231104,
+       4983
+      ]
+     ],
+     "sha256": "1880d475a7874ca4108ca9a00cb743cffdd69e5435c8f36aad6bdfeeda87e940",
+     "output_sha256": "d46bb0c4f27b92160b97103489d0bd1b2c21e7486fdbae47be589f73ef605e60"
+    },
+    {
+     "image": "openSUSE-12.2-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 37901,
+     "runs": [
+      [
+       2458361856,
+       49152
+      ],
+      [
+       2458415104,
+       4983
+      ]
+     ],
+     "sha256": "1880d475a7874ca4108ca9a00cb743cffdd69e5435c8f36aad6bdfeeda87e940",
+     "output_sha256": "d46bb0c4f27b92160b97103489d0bd1b2c21e7486fdbae47be589f73ef605e60"
+    }
+   ]
+  }
+ ],
+ "eligible_triples": [
+  {
+   "added": {
+    "image": "Fedora-12-x86_64-Live-KDE.inventory.json",
+    "inode": 76666,
+    "runs": [
+     [
+      231112704,
+      32768
+     ],
+     [
+      231452672,
+      20480
+     ],
+     [
+      231649280,
+      2302
+     ]
+    ],
+    "sha256": "edd0ce82e7a302a50d858f2803f55ce3b62212674d7f651386683378cb9ce20a",
+    "output_sha256": "9fa4db627ff53386ab1145719500c3b7b370cbc6c950ead1b3a25b80c1ea6a9a"
+   },
+   "overlap_in_original": [
+    {
+     "image": "openSUSE-11.4-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 20545,
+     "runs": [
+      [
+       521310208,
+       49152
+      ],
+      [
+       521363456,
+       6398
+      ]
+     ],
+     "sha256": "edd0ce82e7a302a50d858f2803f55ce3b62212674d7f651386683378cb9ce20a",
+     "output_sha256": "9fa4db627ff53386ab1145719500c3b7b370cbc6c950ead1b3a25b80c1ea6a9a"
+    },
+    {
+     "image": "openSUSE-12.2-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 39321,
+     "runs": [
+      [
+       2472587264,
+       49152
+      ],
+      [
+       2472640512,
+       6398
+      ]
+     ],
+     "sha256": "edd0ce82e7a302a50d858f2803f55ce3b62212674d7f651386683378cb9ce20a",
+     "output_sha256": "9fa4db627ff53386ab1145719500c3b7b370cbc6c950ead1b3a25b80c1ea6a9a"
+    }
+   ]
+  },
+  {
+   "added": {
+    "image": "Fedora-12-x86_64-Live-KDE.inventory.json",
+    "inode": 76667,
+    "runs": [
+     [
+      231653376,
+      16384
+     ],
+     [
+      231968768,
+      28672
+     ],
+     [
+      232230912,
+      10194
+     ]
+    ],
+    "sha256": "bd5e01acd1a69aeb0b907960491c604e74dad265f35d70cf7c1758227faa0f20",
+    "output_sha256": "eaccd494c5ac86e57ee0b3517acdd0164ed088f2b40fd03318a6545987a25177"
+   },
+   "overlap_in_original": [
+    {
+     "image": "openSUSE-11.4-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 20546,
+     "runs": [
+      [
+       521371648,
+       49152
+      ],
+      [
+       521424896,
+       6098
+      ]
+     ],
+     "sha256": "bd5e01acd1a69aeb0b907960491c604e74dad265f35d70cf7c1758227faa0f20",
+     "output_sha256": "eaccd494c5ac86e57ee0b3517acdd0164ed088f2b40fd03318a6545987a25177"
+    },
+    {
+     "image": "openSUSE-12.2-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 39322,
+     "runs": [
+      [
+       2472648704,
+       49152
+      ],
+      [
+       2472701952,
+       6098
+      ]
+     ],
+     "sha256": "bd5e01acd1a69aeb0b907960491c604e74dad265f35d70cf7c1758227faa0f20",
+     "output_sha256": "eaccd494c5ac86e57ee0b3517acdd0164ed088f2b40fd03318a6545987a25177"
+    }
+   ]
+  },
+  {
+   "added": {
+    "image": "Fedora-12-x86_64-Live-KDE.inventory.json",
+    "inode": 76563,
+    "runs": [
+     [
+      215990272,
+      16384
+     ],
+     [
+      216190976,
+      12288
+     ],
+     [
+      216469504,
+      25463
+     ]
+    ],
+    "sha256": "1880d475a7874ca4108ca9a00cb743cffdd69e5435c8f36aad6bdfeeda87e940",
+    "output_sha256": "d46bb0c4f27b92160b97103489d0bd1b2c21e7486fdbae47be589f73ef605e60"
+   },
+   "overlap_in_original": [
+    {
+     "image": "openSUSE-11.4-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 50333,
+     "runs": [
+      [
+       1213177856,
+       49152
+      ],
+      [
+       1213231104,
+       4983
+      ]
+     ],
+     "sha256": "1880d475a7874ca4108ca9a00cb743cffdd69e5435c8f36aad6bdfeeda87e940",
+     "output_sha256": "d46bb0c4f27b92160b97103489d0bd1b2c21e7486fdbae47be589f73ef605e60"
+    },
+    {
+     "image": "openSUSE-12.2-KDE-LiveCD-x86_64.inventory.json",
+     "inode": 37901,
+     "runs": [
+      [
+       2458361856,
+       49152
+      ],
+      [
+       2458415104,
+       4983
+      ]
+     ],
+     "sha256": "1880d475a7874ca4108ca9a00cb743cffdd69e5435c8f36aad6bdfeeda87e940",
+     "output_sha256": "d46bb0c4f27b92160b97103489d0bd1b2c21e7486fdbae47be589f73ef605e60"
+    }
+   ]
+  }
+ ]
+}

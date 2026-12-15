@@ -1,0 +1,22 @@
+{
+ "image": "BBB-eMMC-flasher-2013.09.04.img",
+ "image_sha256": "6a0ac6e3233546924c663f0d96584efa28fd3e3b767f509c2b62dea8c0cb83a8",
+ "size": 3577996800,
+ "source": "https://files.beagle.cc/file/beagleboard-public-2021/images/BBB-eMMC-flasher-2013.09.04.img.xz",
+ "official": "https://www.beagleboard.org/distros/angstrom-distribution-beaglebone-black-2gb-emmc-2013-09-04",
+ "archive_sha256": "a38e67bd2129baadb45959b35f42d4f35a889fd5ce6fd81df8f2333566f53472",
+ "archive_bytes": 373850348,
+ "archive_manifest": "https://files.beagle.cc/file/beagleboard-public-2021/images/BBB-eMMC-flasher-2013.09.04.img.xz.sha256sum",
+ "disk_bytes": 3657433088,
+ "start_byte": 74027520,
+ "fs": "ext4",
+ "partition": 0,
+ "fragment": 4096,
+ "entries": [],
+ "skipped": [],
+ "candidates": 1,
+ "missing_roots": [
+  "/opt"
+ ],
+ "scope": "active regular files in /boot, /usr, /lib, /opt; size>4096; gzip magic; inode deduplication; fragmented; single gzip members"
+}

@@ -1,0 +1,20 @@
+查新工作底稿　｜　检索截至 2026-12-11
+
+目标是决定是否值得做样机，不是出具法律意见。检索覆盖 Google Patents 中、英及日文专利的英文页面、高校公开材料、厂商手册、公开源码与论文。没有完成 CNIPA 专业库、Espacenet 和全球同族的全面交叉检索。以下按概念列出可重跑的检索式；不是查全率或命中数量承诺。
+
+中文：
+热敏 打印头 坏点 条形码 空白 移位 规避
+条形码 打印 坏点 变更 编码 码集 切换 校验 失效
+条码 打印 缺陷 检测 条码校验 打印头 
+英文：
+"barcode" "defective" thermal printhead shift white space dot
+"Code 128" "dead dots" checksum printer encoding
+"barcode" "alternative encoding" defective print head
+"Code 128" optimal encoding dynamic programming checksum
+"thermal printer" "barcode" failed heating element printhead defect 2025 2026
+
+决策记录
+已排除“首次移动条码避开坏点”（US8662615B2、EP3950360B1）与“首次优化 Code 128 长度”（ZXing、Zint）。EP0605122A2 已有按故障替换图案，故不能泛称首次改变打印图样。JP4550262B2 还讨论了从读码端识别故障点的影响。EP4575887A1 和二维码分段研究提示，控制条码内部图样本身也并不新。
+剩余候选是把校验槽的禁印列转化为可行的余数集合，再将该集合逐码位反向传回等长编码状态，并以原位置输出驱动点阵。若后续找到一篇文献已明确披露这条组合，终止该项宽保护主张。若多篇文献容易组合，则重点对比最强的带记忆化前向求解器，保留真实的耗时、内存、误差、实物等级对照，再决定是否提交。
+ 
+交底书中的高校、专利与标准链接可直接打开。补充材料按原始网址收录于“文献链接.csv”。

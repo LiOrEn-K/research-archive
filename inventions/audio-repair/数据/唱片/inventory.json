@@ -1,0 +1,86 @@
+[
+ {
+  "name": "D01_march",
+  "src": "D01_march.mp3",
+  "src_sha": "8405193b6f002605e60f39d1f286282b9f83c203f2137ff245dbb001802af8d7",
+  "pcm_sha": "02f73c47f6ae502f8547135ae3f99563c64164c6c0c8e4108a6f84f7ab8906f8",
+  "frames": 7310426
+ },
+ {
+  "name": "D02_susie",
+  "src": "D02_susie.mp3",
+  "src_sha": "da9908ada71529bcaed1c3ad7df3c21475131fc49c7dd38305399f1f5eca18c7",
+  "pcm_sha": "46a7e3d1d7aabfbee17691a57dc3f952113b378d6876dc146009cf1da672f4b0",
+  "frames": 5269493
+ },
+ {
+  "name": "D03_pilsen",
+  "src": "D03_pilsen.mp3",
+  "src_sha": "281da910f74f530c63735cf7050e2b5a5c58c263e8b2ca62153dda892300b5eb",
+  "pcm_sha": "43fc085820514482f6dd9aed6418d2e561797ab4d27333e1f1bfed42c31cd566",
+  "frames": 5244509
+ },
+ {
+  "name": "D04_banjo",
+  "src": "D04_banjo.mp3",
+  "src_sha": "73858cd8d0a6e57df9deeccc718b1775a2d36319e0029372960553fec6fc6f3a",
+  "pcm_sha": "aa978fdfae2e29909bd06581455fb95b67607ebc124e69bbc624db7abbca9297",
+  "frames": 7583281
+ },
+ {
+  "name": "D05_firstborn",
+  "src": "D05_firstborn.mp3",
+  "src_sha": "10ecbedfbe23f821e9f7c553132cb61f7969c57c285271386636171a25b90d07",
+  "pcm_sha": "536221aff6f992d81bc50cc34c56899e9a6bfbe4e72f3b8dddbe44cc079a8cdc",
+  "frames": 5041069
+ },
+ {
+  "name": "D06_mutterherz",
+  "src": "D06_mutterherz.mp3",
+  "src_sha": "95471cfa38b4b411c7ebb9580f980d768ee796dfc3bd168f94fb9c7630563ae3",
+  "pcm_sha": "64507365d3bebdf15dc071d35ba641418793e8ba1e7183b847b4138450c63790",
+  "frames": 8277691
+ },
+ {
+  "name": "D07_jay",
+  "src": "D07_jay.mp3",
+  "src_sha": "f991e91fe24c59ec1d3c12c74b00353eeef573b422fe943f73893678b33224dc",
+  "pcm_sha": "b069d0943c65ed2a89d4d2a20026f703e5d94413e5e7ada74cad657118d0464f",
+  "frames": 7625065
+ },
+ {
+  "name": "D08_cornet",
+  "src": "D08_cornet.mp3",
+  "src_sha": "c2b2cbf04504b94dec337f1226f504d53b77e224fe29b9112a7a464f18666180",
+  "pcm_sha": "2f7a2df80867670482e2f70e353c8c6815f3d5352df535ce6e8e38b3b9e64d98",
+  "frames": 7695378
+ },
+ {
+  "name": "D09_entreaty",
+  "src": "D09_entreaty.mp3",
+  "src_sha": "eac804fb97c6ea7314912894158eee1de752e02585d621eb3e2c3cfda22a3499",
+  "pcm_sha": "d51aa01c11c9caf258a9fd47c148ce412b22db53e46ce1dd2b6614b34d64ced1",
+  "frames": 9630381
+ },
+ {
+  "name": "D10_turkey",
+  "src": "D10_turkey.mp3",
+  "src_sha": "5c1baa95d1f68ca5d6199bd69bcb342c7ff1b012e1a5e89556071c33819e98a7",
+  "pcm_sha": "7808e1f84e767452d1b9d4332eea8e4b0d16d87ca240eec961a38d4d666e3ded",
+  "frames": 8214598
+ },
+ {
+  "name": "D11_money",
+  "src": "D11_money.mp3",
+  "src_sha": "5c074cfc4e04ee8b0c09d226c619780335a060dc612fc7d2d4b7436fc528dad7",
+  "pcm_sha": "cabec9343d55ad4524791dfbefea130be5efcc2db6d28c71a2ce31b5e09ea6b0",
+  "frames": 5517733
+ },
+ {
+  "name": "D12_grocery",
+  "src": "D12_grocery.mp3",
+  "src_sha": "685f165704d656b45f3cf961326ee69d9a9e231e3e6a752d1c956cdd841bfc29",
+  "pcm_sha": "c984b8bf8c5cae4c0b0966bca2c6a6e10c174ae91896bee278ddad20e6a64983",
+  "frames": 7538064
+ }
+]

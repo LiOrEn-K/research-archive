@@ -1,0 +1,28 @@
+{
+ "version": "S3 settle / 2026-12-15",
+ "任务": "每一个4倍时刻起算的连续19200时刻窗，输出绝对值峰和最早位置的无损游程，短录音取全部。两份全新外测先行，另20份仅作回归。",
+ "主要": "R23 混合和 R24 低完整卷积数为主，分别考察 R12、13 无二次结算；R25、26 无共享臂；R27、28 无饱和；R29、30 直接13样本和；R5/6 两次实际探测；R17/18 一次实际；R2/R10 双端。全部参数按脚本。零值的最早位置用游程起点自变量表示，存为−1。",
+ "判据": "所有模式每个位置和全卷积一致。R23/R24 相对各自不结算的模式的完整点积数均不增，重点看能否严格下降。两份新留出分别列出。计时交错5次取中位再求和，含复制、分配、事件生成及必要扩容重试，排除解码与独立参考；调用数指一次成功内核，其他代价单列。",
+ "pins": {
+  "bench.py": "d17bf88916666d37f69bf4baffee4da06e2aca2a2ec5fd9934ae2b7ff0ae80e0",
+  "driver.py": "a4eab3b9ad1b0f1b5b95d84e25a2e37b3d02ebb47cdcb015afbc36e3d5e1d333",
+  "flow.cpp": "c2d0087c10279296c14f969373c35a0b9ffff10bada74cbda475913262baf7c1",
+  "flow.dll": "c4cc27562b329ccc66c73afcc005e90f6569a281c322f8ae23de44ebb5eeddbd",
+  "freeze.json": "ea6892d68aa5fc1328e5a4867aa79534e0429d4c1d2ca7f7c094440dd4ea2f5a",
+  "gate.cpp": "7e26a48fb7102f49764159dcf3f2419d7323eca12693691fb07574cabdcfd682",
+  "gate.dll": "bb5e05aaef4c0238e91d76651fc943729b26279d7de39ac5148788b64e0c1ead",
+  "protocol.json": "2bcd98cc8f8ec865eed9d82e38be079e73bac34a31a4431b54044d7f91b7a364",
+  "rolling.py": "d68bb427a4a1e1caa622de213edec37c244f6a3b2095da0a04c9095175f778be",
+  "rolling_bench.py": "d14cd120d977bc05616180fc05465abb07657aa9c7a9779df852356a85040254",
+  "settle.cpp": "1a53191a5ade22970a817e1b65cc913f09cdf27217fb72327889c8699ee592d0",
+  "settle.dll": "5f4a379883c8963962b15040f6f78186495495d9a5f4c83fa7d8a8dd664dbfce",
+  "settle.py": "cbbf32dfb7fa21e74d3ee1cebc714a33c2cc0ed434cc55db122c10e1ff5782ea",
+  "settle_bench.py": "74f7d93b97b6932ce38e532ceac0a36a4e78d57584b38f2d11014b7c3c599cd6",
+  "交叉留出.json": "9fa5e0021f1e47ad22568c80539f5b28301554a609f49bc2c1093257276cbc16",
+  "外测.jsonl": "877396495caac303c151e3b4d68d3e5b590dba9019212f2d7fe4a1d0c147568c",
+  "滑窗实测.jsonl": "103dcdcce27c3159cbad12b3d5969ef7b0c36875e007cdb3284708f1e5bf1595",
+  "滑窗留出.json": "e1ab07a7ff006a573af3cb3497698bbae3c665589d9fada4086ed0bd3f81760f",
+  "节目留出.json": "e32f9c62638574b63d19a50874477bb7e5f8086c747f6737dbba896544521072",
+  "音频留出.json": "f38ce317325307ed692579843a504cb21d39972c661485e964dd1496146e9cdc"
+ }
+}

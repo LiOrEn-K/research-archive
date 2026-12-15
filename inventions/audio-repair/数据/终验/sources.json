@@ -1,0 +1,667 @@
+{
+  "version": 1,
+  "created_at_utc": "2026-12-15T03:43:11+00:00",
+  "source": "Freesound",
+  "audio_version": "从 Freesound 作品发布页获取高质量 MP3 预览，仅更改本地文件名。作品标题中的扩展名指上传者的命名，不代表所下载文件的编码。",
+  "selection": "R10 终验。按上传者说明和许可预选乐器演奏、语音及环境录音各 4 条，下载前固定作品编号。未试听或分析波形、频谱、响度及算法结果。",
+  "verification": "逐条核对发布页的署名、标题、直链、许可、时长和声道。与此前 112 份源文件对照，未见相同公开署名或 SHA-256。未核验署名人的现实身份或采集过程。文件参数由 ffprobe 读取。",
+  "baseline_sha256": {
+    "../../定稿/证据/manifest.json": "ed3771e7fe56d13b601b8eb74c7c93cfe137b271a4a0e6fc583645708e8eea73",
+    "../../定稿/证据/fresh_sources.json": "e1f4079870723826c7544cdc4bfc5e757067c10642f1239904ba92c34ca42dd7",
+    "../../定稿/证据/music.json": "be22eaaeab836bb62f9753f59481933405d975d1e3fb872ed1af16be9d3d7720",
+    "../../定稿/证据/other.json": "e24e23257574bff6e3e653a0b72cced0a7ac73acbf0d4ac1243a2d53c7e22bda",
+    "../新样本/manifest.json": "0cb8f782b86fad23aaa2cc37c339fa469eb13049417c4bb04e3bc6f608de7ec6",
+    "../外验/manifest.json": "5b08abf5866034bd4dcd3e25f9b14f8cbdfeb55e5b8aa4323829ed201d98fc3a"
+  },
+  "ffprobe_version": "ffprobe version 9.0.1-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+  "file_count": 12,
+  "total_bytes": 18618612,
+  "group_counts": {
+    "music": 4,
+    "speech_vocal": 4,
+    "field": 4
+  },
+  "license_counts": {
+    "CC0 1.0": 6,
+    "CC BY 4.0": 5,
+    "CC BY 3.0": 1
+  },
+  "channel_counts": {
+    "2": 8,
+    "1": 4
+  },
+  "sample_rate_counts": {
+    "48000": 4,
+    "44100": 8
+  },
+  "duration_s_range": [
+    21.323039,
+    147.586032
+  ],
+  "files": [
+    {
+      "title": "violin improv.wav",
+      "artist": "christopherbrooks",
+      "source_url": "https://freesound.org/people/christopherbrooks/sounds/276887/",
+      "url": "https://cdn.freesound.org/previews/276/276887_5315012-hq.mp3",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_duration_s": 36.75,
+      "source_channels": "Stereo",
+      "category": "家中录制的小提琴即兴（上传者添加了混响）",
+      "id": "E01_violin",
+      "group": "music",
+      "filename": "E01_violin.mp3",
+      "source_filename": "276887_5315012-hq.mp3",
+      "source_id": "276887",
+      "license": "CC0 1.0",
+      "sha256": "ea43b25e0126379955480deb9e8b6f29307f1bfce6d1428c29a8642c73b50fd3",
+      "bytes": 850464,
+      "duration_s": 36.75,
+      "sample_rate_hz": 48000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "container_duration_s": 36.75,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "36.750000",
+            "bit_rate": "184924",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "36.750000",
+          "size": "850464"
+        }
+      },
+      "retrieved_at_utc": "2026-12-15T03:41:57+00:00",
+      "attribution": "violin improv.wav (Freesound #276887) by christopherbrooks. https://freesound.org/people/christopherbrooks/sounds/276887/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "title": "ST Slide guitar blues riff 2.wav",
+      "artist": "juskiddink",
+      "source_url": "https://freesound.org/people/juskiddink/sounds/58493/",
+      "url": "https://cdn.freesound.org/previews/58/58493_649468-hq.mp3",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_duration_s": 30.5548,
+      "source_channels": "Stereo",
+      "category": "原声吉他滑棒演奏",
+      "id": "E02_slide",
+      "group": "music",
+      "filename": "E02_slide.mp3",
+      "source_filename": "58493_649468-hq.mp3",
+      "source_id": "58493",
+      "license": "CC BY 4.0",
+      "sha256": "011d1781fe055eb6df886a5a2c055ee65644c8c7fa12963f8f5da04ec9ff2a5a",
+      "bytes": 698928,
+      "duration_s": 30.554785,
+      "sample_rate_hz": 44100,
+      "sample_rate": 44100,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "container_duration_s": 30.554785,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "30.554785",
+            "bit_rate": "182790",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "30.554785",
+          "size": "698928"
+        }
+      },
+      "retrieved_at_utc": "2026-12-15T03:41:55+00:00",
+      "attribution": "ST Slide guitar blues riff 2.wav (Freesound #58493) by juskiddink. https://freesound.org/people/juskiddink/sounds/58493/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "title": "alto saxophone solo",
+      "artist": "iluppai",
+      "source_url": "https://freesound.org/people/iluppai/sounds/180451/",
+      "url": "https://cdn.freesound.org/previews/180/180451_1558892-hq.mp3",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_duration_s": 105.47,
+      "source_channels": "Stereo",
+      "category": "中音萨克斯独奏",
+      "id": "E03_sax",
+      "group": "music",
+      "filename": "E03_sax.mp3",
+      "source_filename": "180451_1558892-hq.mp3",
+      "source_id": "180451",
+      "license": "CC0 1.0",
+      "sha256": "c8e68a7c013222100da0cf24296dd4f90a8285c5fb416268e1908f34285ad898",
+      "bytes": 2517783,
+      "duration_s": 105.470408,
+      "sample_rate_hz": 44100,
+      "sample_rate": 44100,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "container_duration_s": 105.470408,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "105.470408",
+            "bit_rate": "190906",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "105.470408",
+          "size": "2517783"
+        }
+      },
+      "retrieved_at_utc": "2026-12-15T03:42:19+00:00",
+      "attribution": "alto saxophone solo (Freesound #180451) by iluppai. https://freesound.org/people/iluppai/sounds/180451/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "title": "saximpov_rhythm_changes.aiff",
+      "artist": "emirdemirel",
+      "source_url": "https://freesound.org/people/emirdemirel/sounds/416063/",
+      "url": "https://cdn.freesound.org/previews/416/416063_6803295-hq.mp3",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_duration_s": 110.799,
+      "source_channels": "Mono",
+      "category": "萨克斯、鼓、低音提琴与电吉他合奏",
+      "id": "E04_quartet",
+      "group": "music",
+      "filename": "E04_quartet.mp3",
+      "source_filename": "416063_6803295-hq.mp3",
+      "source_id": "416063",
+      "license": "CC0 1.0",
+      "sha256": "dce1c61b86dae6b2fbaca93c653da68c82ba39ffaf6acd3b1c7d90348142e5cd",
+      "bytes": 2540639,
+      "duration_s": 110.798617,
+      "sample_rate_hz": 44100,
+      "sample_rate": 44100,
+      "channels": 1,
+      "channel_layout": "mono",
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "container_duration_s": 110.798617,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 1,
+            "channel_layout": "mono",
+            "bits_per_sample": 0,
+            "duration": "110.798617",
+            "bit_rate": "183377",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "110.798617",
+          "size": "2540639"
+        }
+      },
+      "retrieved_at_utc": "2026-12-15T03:42:19+00:00",
+      "attribution": "saximpov_rhythm_changes.aiff (Freesound #416063) by emirdemirel. https://freesound.org/people/emirdemirel/sounds/416063/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "title": "goodbye.wav",
+      "artist": "Intimidated",
+      "source_url": "https://freesound.org/people/Intimidated/sounds/61572/",
+      "url": "https://cdn.freesound.org/previews/61/61572_47306-hq.mp3",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_duration_s": 21.323,
+      "source_channels": "Stereo",
+      "category": "英语告别语",
+      "id": "E05_farewell",
+      "group": "speech_vocal",
+      "filename": "E05_farewell.mp3",
+      "source_filename": "61572_47306-hq.mp3",
+      "source_id": "61572",
+      "license": "CC BY 4.0",
+      "sha256": "e69909aa70de4a647d60037d45e7fe683a0a8bbf02bdc70617e31f56540d3e6e",
+      "bytes": 484066,
+      "duration_s": 21.323039,
+      "sample_rate_hz": 44100,
+      "sample_rate": 44100,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "container_duration_s": 21.323039,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "21.323039",
+            "bit_rate": "181229",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "21.323039",
+          "size": "484066"
+        }
+      },
+      "retrieved_at_utc": "2026-12-15T03:42:02+00:00",
+      "attribution": "goodbye.wav (Freesound #61572) by Intimidated. https://freesound.org/people/Intimidated/sounds/61572/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "title": "i_am.wav",
+      "artist": "tim.kahn",
+      "source_url": "https://freesound.org/people/tim.kahn/sounds/74890/",
+      "url": "https://cdn.freesound.org/previews/74/74890_7037-hq.mp3",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_duration_s": 66.5832,
+      "source_channels": "Mono",
+      "category": "朗诵约翰·克莱尔的诗",
+      "id": "E06_poem",
+      "group": "speech_vocal",
+      "filename": "E06_poem.mp3",
+      "source_filename": "74890_7037-hq.mp3",
+      "source_id": "74890",
+      "license": "CC BY 4.0",
+      "sha256": "5589c7b6bed617a9391124c36709bd3a4aa55f0f36fdbe68d2f33b4c68002a5e",
+      "bytes": 1553039,
+      "duration_s": 66.58322,
+      "sample_rate_hz": 44100,
+      "sample_rate": 44100,
+      "channels": 1,
+      "channel_layout": "mono",
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "container_duration_s": 66.58322,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 1,
+            "channel_layout": "mono",
+            "bits_per_sample": 0,
+            "duration": "66.583220",
+            "bit_rate": "186517",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "66.583220",
+          "size": "1553039"
+        }
+      },
+      "retrieved_at_utc": "2026-12-15T03:42:18+00:00",
+      "attribution": "i_am.wav (Freesound #74890) by tim.kahn. https://freesound.org/people/tim.kahn/sounds/74890/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "title": "wolvesareback.mp3",
+      "artist": "alphahog",
+      "source_url": "https://freesound.org/people/alphahog/sounds/54930/",
+      "url": "https://cdn.freesound.org/previews/54/54930_502866-hq.mp3",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_duration_s": 46.7733,
+      "source_channels": "Mono",
+      "category": "英语生态解说（Mike Vendetti）",
+      "id": "E07_narration",
+      "group": "speech_vocal",
+      "filename": "E07_narration.mp3",
+      "source_filename": "54930_502866-hq.mp3",
+      "source_id": "54930",
+      "license": "CC BY 3.0",
+      "sha256": "9df029d849dbf0147e78727e2129a8ede8ba9ea0b527d2f6b37e675c5e4d2928",
+      "bytes": 1097796,
+      "duration_s": 46.760249,
+      "sample_rate_hz": 44100,
+      "sample_rate": 44100,
+      "channels": 1,
+      "channel_layout": "mono",
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "container_duration_s": 46.760249,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 1,
+            "channel_layout": "mono",
+            "bits_per_sample": 0,
+            "duration": "46.760249",
+            "bit_rate": "187612",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "46.760249",
+          "size": "1097796"
+        }
+      },
+      "retrieved_at_utc": "2026-12-15T03:42:18+00:00",
+      "attribution": "wolvesareback.mp3 (Freesound #54930) by alphahog. Narration: Mike Vendetti. https://freesound.org/people/alphahog/sounds/54930/ (CC BY 3.0, https://creativecommons.org/licenses/by/3.0/)."
+    },
+    {
+      "title": "Sound Memories - Procesión, Sardanas, Coros.wav",
+      "artist": "barcelonetasonora",
+      "source_url": "https://freesound.org/people/barcelonetasonora/sounds/188362/",
+      "url": "https://cdn.freesound.org/previews/188/188362_3429777-hq.mp3",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_duration_s": 147.586,
+      "source_channels": "Stereo",
+      "category": "巴塞罗那街坊口述与演唱",
+      "id": "E08_memories",
+      "group": "speech_vocal",
+      "filename": "E08_memories.mp3",
+      "source_filename": "188362_3429777-hq.mp3",
+      "source_id": "188362",
+      "license": "CC BY 4.0",
+      "sha256": "5fbb423e4b8c805703c248c6616abd393d5c309dbfd170ad8cc7508806bbe1bd",
+      "bytes": 3454269,
+      "duration_s": 147.586032,
+      "sample_rate_hz": 44100,
+      "sample_rate": 44100,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "container_duration_s": 147.586032,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "147.586032",
+            "bit_rate": "187200",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "147.586032",
+          "size": "3454269"
+        }
+      },
+      "retrieved_at_utc": "2026-12-15T03:43:04+00:00",
+      "attribution": "Sound Memories - Procesión, Sardanas, Coros.wav (Freesound #188362) by barcelonetasonora. https://freesound.org/people/barcelonetasonora/sounds/188362/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "title": "Namdaemun street market, Seoul, Korea",
+      "artist": "dikolson",
+      "source_url": "https://freesound.org/people/dikolson/sounds/405399/",
+      "url": "https://cdn.freesound.org/previews/405/405399_865981-hq.mp3",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_duration_s": 36.7041,
+      "source_channels": "Stereo",
+      "category": "首尔南大门市场",
+      "id": "E09_market",
+      "group": "field",
+      "filename": "E09_market.mp3",
+      "source_filename": "405399_865981-hq.mp3",
+      "source_id": "405399",
+      "license": "CC0 1.0",
+      "sha256": "983cc78d747173a0bdc18399151585ba0c588066d9a37eb91c678db60b6d3be7",
+      "bytes": 859276,
+      "duration_s": 36.704127,
+      "sample_rate_hz": 44100,
+      "sample_rate": 44100,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "container_duration_s": 36.704127,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "44100",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "36.704127",
+            "bit_rate": "187031",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "36.704127",
+          "size": "859276"
+        }
+      },
+      "retrieved_at_utc": "2026-12-15T03:42:30+00:00",
+      "attribution": "Namdaemun street market, Seoul, Korea (Freesound #405399) by dikolson. https://freesound.org/people/dikolson/sounds/405399/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "title": "Harzmountain stream.WAV",
+      "artist": "inchadney",
+      "source_url": "https://freesound.org/people/inchadney/sounds/20204/",
+      "url": "https://cdn.freesound.org/previews/20/20204_28867-hq.mp3",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_duration_s": 121.515,
+      "source_channels": "Stereo",
+      "category": "德国哈尔茨山林溪",
+      "id": "E10_river",
+      "group": "field",
+      "filename": "E10_river.mp3",
+      "source_filename": "20204_28867-hq.mp3",
+      "source_id": "20204",
+      "license": "CC BY 4.0",
+      "sha256": "eb09e8c1614b929e1ac957c4ef6392f3744f6154872db84da9aaf1fa8163a8f7",
+      "bytes": 2847552,
+      "duration_s": 121.514667,
+      "sample_rate_hz": 48000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "container_duration_s": 121.514667,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "121.514667",
+            "bit_rate": "187401",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "121.514667",
+          "size": "2847552"
+        }
+      },
+      "retrieved_at_utc": "2026-12-15T03:42:57+00:00",
+      "attribution": "Harzmountain stream.WAV (Freesound #20204) by inchadney. https://freesound.org/people/inchadney/sounds/20204/ (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "title": "Morning Docks.WAV",
+      "artist": "nathanaellentz",
+      "source_url": "https://freesound.org/people/nathanaellentz/sounds/342156/",
+      "url": "https://cdn.freesound.org/previews/342/342156_2781294-hq.mp3",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_duration_s": 50.05,
+      "source_channels": "Mono",
+      "category": "圣迭戈清晨码头",
+      "id": "E11_dock",
+      "group": "field",
+      "filename": "E11_dock.mp3",
+      "source_filename": "342156_2781294-hq.mp3",
+      "source_id": "342156",
+      "license": "CC0 1.0",
+      "sha256": "74ccae762c4a57d655e05e95b8a9e073cfcd4cf8d29b137f6156fe1904cf05bf",
+      "bytes": 1124592,
+      "duration_s": 50.05,
+      "sample_rate_hz": 48000,
+      "sample_rate": 48000,
+      "channels": 1,
+      "channel_layout": "mono",
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "container_duration_s": 50.05,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 1,
+            "channel_layout": "mono",
+            "bits_per_sample": 0,
+            "duration": "50.050000",
+            "bit_rate": "179619",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "50.050000",
+          "size": "1124592"
+        }
+      },
+      "retrieved_at_utc": "2026-12-15T03:42:35+00:00",
+      "attribution": "Morning Docks.WAV (Freesound #342156) by nathanaellentz. https://freesound.org/people/nathanaellentz/sounds/342156/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/)."
+    },
+    {
+      "title": "Subway Station Amb 04.wav",
+      "artist": "swelltoe77",
+      "source_url": "https://freesound.org/people/swelltoe77/sounds/160529/",
+      "url": "https://cdn.freesound.org/previews/160/160529_764466-hq.mp3",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_duration_s": 25.9747,
+      "source_channels": "Stereo",
+      "category": "纽约地铁列车到站",
+      "id": "E12_metro",
+      "group": "field",
+      "filename": "E12_metro.mp3",
+      "source_filename": "160529_764466-hq.mp3",
+      "source_id": "160529",
+      "license": "CC0 1.0",
+      "sha256": "f272a9cee642ffe9acf0cb61af1fd46b958ac7e4576e802f90d43eeee162e3d6",
+      "bytes": 590208,
+      "duration_s": 25.974667,
+      "sample_rate_hz": 48000,
+      "sample_rate": 48000,
+      "channels": 2,
+      "channel_layout": "stereo",
+      "codec": "mp3",
+      "bits_per_sample": null,
+      "container_duration_s": 25.974667,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "duration": "25.974667",
+            "bit_rate": "181491",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "25.974667",
+          "size": "590208"
+        }
+      },
+      "retrieved_at_utc": "2026-12-15T03:42:39+00:00",
+      "attribution": "Subway Station Amb 04.wav (Freesound #160529) by swelltoe77. https://freesound.org/people/swelltoe77/sounds/160529/ (CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/)."
+    }
+  ]
+}

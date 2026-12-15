@@ -1,0 +1,10379 @@
+{
+ "version": "f838db3de90ccd782cbd1a3e7b5c96007ec9c5943c237a8d8694fcae68d74308",
+ "zlib": "1.3.2",
+ "summary": {
+  "cases": 102,
+  "grid": 122386,
+  "target_present": 98,
+  "negative": 4,
+  "joined_good": 102,
+  "legacy_good": 4,
+  "header_active": 102,
+  "coverage_steps_96": 15,
+  "error": 0,
+  "coverage_steps_128": 16,
+  "coverage_steps_250": 15,
+  "coverage_steps_512": 14,
+  "coverage_steps_64": 14,
+  "coverage_steps_67": 14,
+  "coverage_steps_83": 14
+ },
+ "logs": [
+  {
+   "id": 301,
+   "seed": 881422,
+   "sha256": "a959e76636b4949f956e40e5af348b0630615cc63c088009c7822223a432f389",
+   "bytes": 3292,
+   "n": 3992,
+   "crc": "4a28dcd7",
+   "gap": 480,
+   "step": 96,
+   "phase": 56,
+   "blocks": [
+    [
+     2,
+     0,
+     194,
+     8084
+    ],
+    [
+     2,
+     8084,
+     8264,
+     13243
+    ],
+    [
+     1,
+     13243,
+     13246,
+     13277
+    ],
+    [
+     2,
+     13277,
+     13508,
+     22490
+    ]
+   ],
+   "target": 3,
+   "tags": "DDFD",
+   "intended": [
+    632,
+    96,
+    1688
+   ],
+   "grid": 1624,
+   "oracle": [
+    [
+     632,
+     96,
+     1688
+    ]
+   ],
+   "joined": {
+    "triples": 1624,
+    "htries": 23,
+    "htests": 1,
+    "hops": 1504,
+    "left_trials": 28,
+    "middle_ops": 2252,
+    "reuse": 24,
+    "groups": 8,
+    "splits": 9,
+    "right_trials": 24,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1489,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4396,
+    "hits": [
+     [
+      632,
+      96,
+      1688
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1624,
+    "left_trials": 28,
+    "middle_ops": 2252,
+    "reuse": 24,
+    "groups": 8,
+    "splits": 9,
+    "right_trials": 24,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1489,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.31,
+    "hits": []
+   }
+  },
+  {
+   "id": 302,
+   "seed": 881423,
+   "sha256": "dce0616e9c6c918a462d06e052a2047ab1283f6a1e52f2b86a5eaf383c2f1f8b",
+   "bytes": 5078,
+   "n": 5102,
+   "crc": "002b20e6",
+   "gap": 640,
+   "step": 128,
+   "phase": 99,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     12104
+    ],
+    [
+     2,
+     12104,
+     12379,
+     19563
+    ],
+    [
+     2,
+     19563,
+     19805,
+     24578
+    ],
+    [
+     2,
+     24578,
+     24842,
+     30254
+    ],
+    [
+     2,
+     30254,
+     30498,
+     35504
+    ]
+   ],
+   "target": 4,
+   "tags": "SDDDD",
+   "intended": [
+    1123,
+    384,
+    3811
+   ],
+   "grid": 2244,
+   "oracle": [
+    [
+     1123,
+     384,
+     3811
+    ]
+   ],
+   "joined": {
+    "triples": 2244,
+    "htries": 8,
+    "htests": 12,
+    "hops": 858,
+    "left_trials": 48,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 12,
+    "right_trials": 17,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 3002,
+    "zlib": 12,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.6654,
+    "hits": [
+     [
+      1123,
+      384,
+      3811
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 2244,
+    "left_trials": 48,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 12,
+    "right_trials": 17,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 3002,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.34,
+    "hits": []
+   }
+  },
+  {
+   "id": 303,
+   "seed": 881424,
+   "sha256": "64d82af7bce606051adadcdf1804021c2b13607be7a96608c1711c9cd3faae75",
+   "bytes": 3778,
+   "n": 4833,
+   "crc": "fde8c93f",
+   "gap": 512,
+   "step": 128,
+   "phase": 66,
+   "blocks": [
+    [
+     2,
+     0,
+     189,
+     6085
+    ],
+    [
+     2,
+     6085,
+     6358,
+     15951
+    ],
+    [
+     2,
+     15951,
+     16167,
+     19981
+    ],
+    [
+     2,
+     19981,
+     20183,
+     26127
+    ]
+   ],
+   "target": 3,
+   "tags": "DDDD",
+   "intended": [
+    66,
+    128,
+    2498
+   ],
+   "grid": 975,
+   "oracle": [
+    [
+     66,
+     128,
+     2498
+    ]
+   ],
+   "joined": {
+    "triples": 975,
+    "htries": 11,
+    "htests": 1,
+    "hops": 869,
+    "left_trials": 60,
+    "middle_ops": 6590,
+    "reuse": 49,
+    "groups": 15,
+    "splits": 30,
+    "right_trials": 29,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 3911,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5299,
+    "hits": [
+     [
+      66,
+      128,
+      2498
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 975,
+    "left_trials": 60,
+    "middle_ops": 6590,
+    "reuse": 49,
+    "groups": 15,
+    "splits": 30,
+    "right_trials": 29,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 3911,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3706,
+    "hits": []
+   }
+  },
+  {
+   "id": 304,
+   "seed": 881425,
+   "sha256": "4397b799597d69b958514d93903685a1d71d417a34c4c8f3a786d1c85d5a480d",
+   "bytes": 2773,
+   "n": 2897,
+   "crc": "1b03ede9",
+   "gap": 750,
+   "step": 250,
+   "phase": 132,
+   "blocks": [
+    [
+     2,
+     0,
+     191,
+     6820
+    ],
+    [
+     2,
+     6820,
+     7059,
+     16184
+    ]
+   ],
+   "target": 1,
+   "tags": "DD",
+   "intended": [
+    382,
+    250,
+    882
+   ],
+   "grid": 56,
+   "oracle": [
+    [
+     382,
+     250,
+     882
+    ]
+   ],
+   "joined": {
+    "triples": 56,
+    "htries": 2,
+    "htests": 1,
+    "hops": 1543,
+    "left_trials": 4,
+    "middle_ops": 909,
+    "reuse": 2,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.305,
+    "hits": [
+     [
+      382,
+      250,
+      882
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 56,
+    "left_trials": 4,
+    "middle_ops": 909,
+    "reuse": 2,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2245,
+    "hits": []
+   }
+  },
+  {
+   "id": 305,
+   "seed": 881426,
+   "sha256": "bd9ae029ef828a37c71b4bc4340a632b864f880cc2a2f5d7618c44cc6699a520",
+   "bytes": 4207,
+   "n": 3840,
+   "crc": "84c7b284",
+   "gap": 1000,
+   "step": 250,
+   "phase": 206,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     13384
+    ],
+    [
+     2,
+     13384,
+     13560,
+     17523
+    ],
+    [
+     2,
+     17523,
+     17782,
+     25655
+    ]
+   ],
+   "target": 2,
+   "tags": "SDD",
+   "intended": [
+    1206,
+    750,
+    2206
+   ],
+   "grid": 234,
+   "oracle": [
+    [
+     1206,
+     750,
+     2206
+    ]
+   ],
+   "joined": {
+    "triples": 234,
+    "htries": 3,
+    "htests": 6,
+    "hops": 1240,
+    "left_trials": 18,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 6,
+    "right_trials": 2,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 449,
+    "zlib": 6,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3607,
+    "hits": [
+     [
+      1206,
+      750,
+      2206
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 234,
+    "left_trials": 18,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 6,
+    "right_trials": 2,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 449,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2654,
+    "hits": []
+   }
+  },
+  {
+   "id": 306,
+   "seed": 881427,
+   "sha256": "cc7b2963505e8f46b7ebd0e2dd72fe5963e8b6c97af888412d2af98e0a3130c7",
+   "bytes": 3595,
+   "n": 3710,
+   "crc": "785ff822",
+   "gap": 1024,
+   "step": 512,
+   "phase": 109,
+   "blocks": [
+    [
+     2,
+     0,
+     174,
+     5855
+    ],
+    [
+     2,
+     5855,
+     6061,
+     13152
+    ],
+    [
+     2,
+     13152,
+     13407,
+     20567
+    ]
+   ],
+   "target": 2,
+   "tags": "DDD",
+   "intended": [
+    621,
+    512,
+    1645
+   ],
+   "grid": 10,
+   "oracle": [
+    [
+     621,
+     512,
+     1645
+    ]
+   ],
+   "joined": {
+    "triples": 10,
+    "htries": 1,
+    "htests": 1,
+    "hops": 1141,
+    "left_trials": 4,
+    "middle_ops": 2168,
+    "reuse": 1,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 1,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 853,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3357,
+    "hits": [
+     [
+      621,
+      512,
+      1645
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 10,
+    "left_trials": 4,
+    "middle_ops": 2168,
+    "reuse": 1,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 1,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 853,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2753,
+    "hits": []
+   }
+  },
+  {
+   "id": 307,
+   "seed": 881428,
+   "sha256": "1d63cff720be145faa8ba468aa924b8d9b3635732d2dac563d5f562f6b0377b2",
+   "bytes": 5010,
+   "n": 5205,
+   "crc": "05c87275",
+   "gap": 1024,
+   "step": 512,
+   "phase": 380,
+   "blocks": [
+    [
+     2,
+     0,
+     179,
+     7294
+    ],
+    [
+     2,
+     7294,
+     7494,
+     12364
+    ],
+    [
+     0,
+     12364,
+     12400,
+     23248
+    ],
+    [
+     2,
+     23248,
+     23524,
+     31882
+    ]
+   ],
+   "target": 3,
+   "tags": "DDSD",
+   "intended": [
+    380,
+    512,
+    2940
+   ],
+   "grid": 28,
+   "oracle": [
+    [
+     380,
+     512,
+     2940
+    ]
+   ],
+   "joined": {
+    "triples": 28,
+    "htries": 1,
+    "htests": 1,
+    "hops": 1272,
+    "left_trials": 1,
+    "middle_ops": 764,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 3,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 33,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3617,
+    "hits": [
+     [
+      380,
+      512,
+      2940
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 28,
+    "left_trials": 1,
+    "middle_ops": 764,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 3,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 33,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2609,
+    "hits": []
+   }
+  },
+  {
+   "id": 308,
+   "seed": 881429,
+   "sha256": "33563f28f1666995e6344df0e83a600fc26ad12fe1e99ec39bef3765cfbd99fe",
+   "bytes": 3452,
+   "n": 3952,
+   "crc": "a161a7bc",
+   "gap": 320,
+   "step": 64,
+   "phase": 59,
+   "blocks": [
+    [
+     2,
+     0,
+     182,
+     3969
+    ],
+    [
+     0,
+     3969,
+     4008,
+     15640
+    ],
+    [
+     2,
+     15640,
+     15872,
+     25051
+    ]
+   ],
+   "target": 2,
+   "tags": "DSD",
+   "intended": [
+    443,
+    192,
+    1979
+   ],
+   "grid": 4704,
+   "oracle": [
+    [
+     443,
+     192,
+     1979
+    ]
+   ],
+   "joined": {
+    "triples": 4704,
+    "htries": 20,
+    "htests": 1,
+    "hops": 1592,
+    "left_trials": 132,
+    "middle_ops": 2900,
+    "reuse": 31,
+    "groups": 7,
+    "splits": 9,
+    "right_trials": 69,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4118,
+    "hits": [
+     [
+      443,
+      192,
+      1979
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 4704,
+    "left_trials": 132,
+    "middle_ops": 2900,
+    "reuse": 31,
+    "groups": 7,
+    "splits": 9,
+    "right_trials": 69,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2789,
+    "hits": []
+   }
+  },
+  {
+   "id": 309,
+   "seed": 881430,
+   "sha256": "2333054e4f29859a1ecffa3d2c58e2e60e60fefa4fe0f012c0b1314bc88063c6",
+   "bytes": 3191,
+   "n": 3936,
+   "crc": "556ea07b",
+   "gap": 256,
+   "step": 64,
+   "phase": 57,
+   "blocks": [
+    [
+     2,
+     0,
+     229,
+     7480
+    ],
+    [
+     2,
+     7480,
+     7740,
+     14754
+    ],
+    [
+     1,
+     14754,
+     14757,
+     14788
+    ],
+    [
+     2,
+     14788,
+     15028,
+     23474
+    ]
+   ],
+   "target": 3,
+   "tags": "DDFD",
+   "intended": [
+    889,
+    192,
+    1849
+   ],
+   "grid": 2970,
+   "oracle": [
+    [
+     889,
+     192,
+     1849
+    ]
+   ],
+   "joined": {
+    "triples": 2970,
+    "htries": 33,
+    "htests": 1,
+    "hops": 1511,
+    "left_trials": 90,
+    "middle_ops": 8416,
+    "reuse": 82,
+    "groups": 24,
+    "splits": 33,
+    "right_trials": 39,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 2200,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5219,
+    "hits": [
+     [
+      889,
+      192,
+      1849
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 2970,
+    "left_trials": 90,
+    "middle_ops": 8416,
+    "reuse": 82,
+    "groups": 24,
+    "splits": 33,
+    "right_trials": 39,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 2200,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3437,
+    "hits": []
+   }
+  },
+  {
+   "id": 310,
+   "seed": 881431,
+   "sha256": "ef0e3fedbe86c0b15e88bf2bde854337f112d2ce293d669ab7ceb21b7d93a19a",
+   "bytes": 5282,
+   "n": 7033,
+   "crc": "fb7d9a7e",
+   "gap": 134,
+   "step": 67,
+   "phase": 28,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     13640
+    ],
+    [
+     2,
+     13640,
+     13809,
+     18891
+    ],
+    [
+     2,
+     18891,
+     19067,
+     27537
+    ],
+    [
+     2,
+     27537,
+     27800,
+     34842
+    ],
+    [
+     2,
+     34842,
+     35065,
+     41183
+    ]
+   ],
+   "target": 4,
+   "tags": "SDDDD",
+   "intended": [
+    1636,
+    67,
+    4383
+   ],
+   "grid": 2926,
+   "oracle": [
+    [
+     1636,
+     67,
+     4383
+    ]
+   ],
+   "joined": {
+    "triples": 2926,
+    "htries": 7,
+    "htests": 26,
+    "hops": 1053,
+    "left_trials": 26,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 26,
+    "right_trials": 48,
+    "matched": 4,
+    "passes": 4,
+    "decodes": 4484,
+    "zlib": 130,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 2.3696,
+    "hits": [
+     [
+      1636,
+      67,
+      4383
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 2926,
+    "left_trials": 26,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 26,
+    "right_trials": 48,
+    "matched": 4,
+    "passes": 4,
+    "decodes": 4484,
+    "zlib": 104,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 2.086,
+    "hits": []
+   }
+  },
+  {
+   "id": 311,
+   "seed": 881432,
+   "sha256": "342e18e0d8deb5a70ea11f1ed46eb7553c71de199072fa1ddc37170f1ff2a554",
+   "bytes": 3002,
+   "n": 4310,
+   "crc": "3d1859c7",
+   "gap": 201,
+   "step": 67,
+   "phase": 12,
+   "blocks": [
+    [
+     2,
+     0,
+     230,
+     6038
+    ],
+    [
+     2,
+     6038,
+     6206,
+     8590
+    ],
+    [
+     2,
+     8590,
+     8797,
+     13943
+    ],
+    [
+     2,
+     13943,
+     14120,
+     22406
+    ]
+   ],
+   "target": 3,
+   "tags": "DDDD",
+   "intended": [
+    146,
+    134,
+    1754
+   ],
+   "grid": 1722,
+   "oracle": [
+    [
+     146,
+     134,
+     1754
+    ]
+   ],
+   "joined": {
+    "triples": 1722,
+    "htries": 8,
+    "htests": 1,
+    "hops": 1505,
+    "left_trials": 4,
+    "middle_ops": 972,
+    "reuse": 2,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 13,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 2004,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3964,
+    "hits": [
+     [
+      146,
+      134,
+      1754
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1722,
+    "left_trials": 4,
+    "middle_ops": 972,
+    "reuse": 2,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 13,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 2004,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3055,
+    "hits": []
+   }
+  },
+  {
+   "id": 312,
+   "seed": 881433,
+   "sha256": "cac16e000150cd44bc9b18d50ba33d49b970e84fb804e11256e492fe3a991c77",
+   "bytes": 2180,
+   "n": 2083,
+   "crc": "9f96a19b",
+   "gap": 415,
+   "step": 83,
+   "phase": 71,
+   "blocks": [
+    [
+     2,
+     0,
+     258,
+     4551
+    ],
+    [
+     2,
+     4551,
+     4849,
+     14119
+    ]
+   ],
+   "target": 1,
+   "tags": "DD",
+   "intended": [
+    237,
+    166,
+    569
+   ],
+   "grid": 840,
+   "oracle": [
+    [
+     237,
+     166,
+     569
+    ]
+   ],
+   "joined": {
+    "triples": 840,
+    "htries": 16,
+    "htests": 1,
+    "hops": 1410,
+    "left_trials": 32,
+    "middle_ops": 5167,
+    "reuse": 28,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.323,
+    "hits": [
+     [
+      237,
+      166,
+      569
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 840,
+    "left_trials": 32,
+    "middle_ops": 5167,
+    "reuse": 28,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2028,
+    "hits": []
+   }
+  },
+  {
+   "id": 313,
+   "seed": 881434,
+   "sha256": "137b607029434c2426bcf1858d0e9a95ac5c90796e3b89adfcc2e98ca731b1b2",
+   "bytes": 2269,
+   "n": 2428,
+   "crc": "abf92740",
+   "gap": 249,
+   "step": 83,
+   "phase": 59,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     7368
+    ],
+    [
+     2,
+     7368,
+     7581,
+     12208
+    ],
+    [
+     2,
+     12208,
+     12431,
+     16156
+    ]
+   ],
+   "target": 2,
+   "tags": "SDD",
+   "intended": [
+    225,
+    166,
+    1553
+   ],
+   "grid": 552,
+   "oracle": [
+    [
+     225,
+     166,
+     1553
+    ]
+   ],
+   "joined": {
+    "triples": 552,
+    "htries": 5,
+    "htests": 11,
+    "hops": 686,
+    "left_trials": 22,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 11,
+    "right_trials": 7,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1049,
+    "zlib": 11,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3799,
+    "hits": [
+     [
+      225,
+      166,
+      1553
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 552,
+    "left_trials": 22,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 11,
+    "right_trials": 7,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1049,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2402,
+    "hits": []
+   }
+  },
+  {
+   "id": 314,
+   "seed": 881435,
+   "sha256": "f898dbea8531ad45d8407ffc1c3e8a291090b1dfa6b41983a8d7d9c97c825206",
+   "bytes": 3297,
+   "n": 4491,
+   "crc": "0333485d",
+   "gap": 480,
+   "step": 96,
+   "phase": 32,
+   "blocks": [
+    [
+     2,
+     0,
+     173,
+     4957
+    ],
+    [
+     2,
+     4957,
+     5162,
+     13129
+    ],
+    [
+     2,
+     13129,
+     13372,
+     22529
+    ]
+   ],
+   "target": 2,
+   "tags": "DDD",
+   "intended": [
+    32,
+    384,
+    1664
+   ],
+   "grid": 1740,
+   "oracle": [
+    [
+     32,
+     384,
+     1664
+    ]
+   ],
+   "joined": {
+    "triples": 1740,
+    "htries": 25,
+    "htests": 1,
+    "hops": 1445,
+    "left_trials": 80,
+    "middle_ops": 4560,
+    "reuse": 62,
+    "groups": 27,
+    "splits": 32,
+    "right_trials": 40,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1811,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5205,
+    "hits": [
+     [
+      32,
+      384,
+      1664
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1740,
+    "left_trials": 80,
+    "middle_ops": 4560,
+    "reuse": 62,
+    "groups": 27,
+    "splits": 32,
+    "right_trials": 40,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1811,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3807,
+    "hits": []
+   }
+  },
+  {
+   "id": 315,
+   "seed": 881436,
+   "sha256": "e5f13751d6d96be26e78ca150dae09dba221c7ac89b4f1e7d21c89202d8e649b",
+   "bytes": 3711,
+   "n": 4379,
+   "crc": "57975668",
+   "gap": 384,
+   "step": 96,
+   "phase": 27,
+   "blocks": [
+    [
+     2,
+     0,
+     206,
+     6297
+    ],
+    [
+     2,
+     6297,
+     6467,
+     9616
+    ],
+    [
+     0,
+     9616,
+     9656,
+     22480
+    ],
+    [
+     2,
+     22480,
+     22687,
+     26615
+    ]
+   ],
+   "target": 3,
+   "tags": "DDSD",
+   "intended": [
+    27,
+    288,
+    2811
+   ],
+   "grid": 1785,
+   "oracle": [
+    [
+     27,
+     288,
+     2811
+    ]
+   ],
+   "joined": {
+    "triples": 1785,
+    "htries": 24,
+    "htests": 1,
+    "hops": 693,
+    "left_trials": 93,
+    "middle_ops": 3651,
+    "reuse": 39,
+    "groups": 26,
+    "splits": 38,
+    "right_trials": 60,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 367,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4959,
+    "hits": [
+     [
+      27,
+      288,
+      2811
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1785,
+    "left_trials": 93,
+    "middle_ops": 3651,
+    "reuse": 39,
+    "groups": 26,
+    "splits": 38,
+    "right_trials": 60,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 367,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3603,
+    "hits": []
+   }
+  },
+  {
+   "id": 316,
+   "seed": 881437,
+   "sha256": "7d810b624b34771744f915d008e25036bc10336197ad936a810afde1f9d70418",
+   "bytes": 3133,
+   "n": 3513,
+   "crc": "e35b5f00",
+   "gap": 256,
+   "step": 128,
+   "phase": 70,
+   "blocks": [
+    [
+     2,
+     0,
+     218,
+     4437
+    ],
+    [
+     0,
+     4437,
+     4472,
+     15768
+    ],
+    [
+     2,
+     15768,
+     15926,
+     23014
+    ]
+   ],
+   "target": 2,
+   "tags": "DSD",
+   "intended": [
+    454,
+    128,
+    1990
+   ],
+   "grid": 231,
+   "oracle": [
+    [
+     454,
+     128,
+     1990
+    ]
+   ],
+   "joined": {
+    "triples": 231,
+    "htries": 5,
+    "htests": 2,
+    "hops": 1345,
+    "left_trials": 16,
+    "middle_ops": 817,
+    "reuse": 3,
+    "groups": 2,
+    "splits": 4,
+    "right_trials": 11,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 2,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3305,
+    "hits": [
+     [
+      454,
+      128,
+      1990
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 231,
+    "left_trials": 16,
+    "middle_ops": 817,
+    "reuse": 3,
+    "groups": 2,
+    "splits": 4,
+    "right_trials": 11,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2364,
+    "hits": []
+   }
+  },
+  {
+   "id": 317,
+   "seed": 881438,
+   "sha256": "ba52e067494e8bb18a7737ba1af22d8b47edf8e5a9644fbef563353d1f7650e2",
+   "bytes": 2514,
+   "n": 2963,
+   "crc": "c002b68c",
+   "gap": 256,
+   "step": 128,
+   "phase": 37,
+   "blocks": [
+    [
+     2,
+     0,
+     234,
+     6265
+    ],
+    [
+     2,
+     6265,
+     6510,
+     13490
+    ],
+    [
+     1,
+     13490,
+     13493,
+     13524
+    ],
+    [
+     2,
+     13524,
+     13713,
+     18057
+    ]
+   ],
+   "target": 3,
+   "tags": "DDFD",
+   "intended": [
+    677,
+    128,
+    1701
+   ],
+   "grid": 153,
+   "oracle": [
+    [
+     677,
+     128,
+     1701
+    ]
+   ],
+   "joined": {
+    "triples": 153,
+    "htries": 5,
+    "htests": 1,
+    "hops": 833,
+    "left_trials": 6,
+    "middle_ops": 912,
+    "reuse": 3,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 6,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 817,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3592,
+    "hits": [
+     [
+      677,
+      128,
+      1701
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 153,
+    "left_trials": 6,
+    "middle_ops": 912,
+    "reuse": 3,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 6,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 817,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2911,
+    "hits": []
+   }
+  },
+  {
+   "id": 318,
+   "seed": 881439,
+   "sha256": "be31e86b1bf5e4f5a3bbc1290593e850b43f02bcb10a5db336e5c7d7c63f5f87",
+   "bytes": 5500,
+   "n": 6444,
+   "crc": "7cfa1750",
+   "gap": 1250,
+   "step": 250,
+   "phase": 196,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     9728
+    ],
+    [
+     2,
+     9728,
+     9894,
+     15762
+    ],
+    [
+     2,
+     15762,
+     15961,
+     19929
+    ],
+    [
+     2,
+     19929,
+     20118,
+     27563
+    ],
+    [
+     2,
+     27563,
+     27755,
+     33997
+    ]
+   ],
+   "target": 4,
+   "tags": "SDDDD",
+   "intended": [
+    196,
+    500,
+    3446
+   ],
+   "grid": 544,
+   "oracle": [
+    [
+     196,
+     500,
+     3446
+    ]
+   ],
+   "joined": {
+    "triples": 544,
+    "htries": 6,
+    "htests": 5,
+    "hops": 783,
+    "left_trials": 20,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 5,
+    "right_trials": 8,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 1850,
+    "zlib": 5,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5233,
+    "hits": [
+     [
+      196,
+      500,
+      3446
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 544,
+    "left_trials": 20,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 5,
+    "right_trials": 8,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 1850,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3056,
+    "hits": []
+   }
+  },
+  {
+   "id": 319,
+   "seed": 881440,
+   "sha256": "6ca3b7e4e108fcd2952383a07fe5a2595c46a581a0f8681a9cb01ae11caa9cb5",
+   "bytes": 4523,
+   "n": 5096,
+   "crc": "bb6e4602",
+   "gap": 750,
+   "step": 250,
+   "phase": 5,
+   "blocks": [
+    [
+     2,
+     0,
+     214,
+     6061
+    ],
+    [
+     2,
+     6061,
+     6302,
+     14849
+    ],
+    [
+     2,
+     14849,
+     15116,
+     21800
+    ],
+    [
+     2,
+     21800,
+     22048,
+     30177
+    ]
+   ],
+   "target": 3,
+   "tags": "DDDD",
+   "intended": [
+    505,
+    500,
+    2755
+   ],
+   "grid": 240,
+   "oracle": [
+    [
+     505,
+     500,
+     2755
+    ]
+   ],
+   "joined": {
+    "triples": 240,
+    "htries": 9,
+    "htests": 1,
+    "hops": 1385,
+    "left_trials": 4,
+    "middle_ops": 1185,
+    "reuse": 2,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 14,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 2294,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4236,
+    "hits": [
+     [
+      505,
+      500,
+      2755
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 240,
+    "left_trials": 4,
+    "middle_ops": 1185,
+    "reuse": 2,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 14,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 2294,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3209,
+    "hits": []
+   }
+  },
+  {
+   "id": 320,
+   "seed": 881441,
+   "sha256": "ddff7e91c61b9f0d17667eb8136a2e0b2445d65a4286e51ee2f01fe3893be9e2",
+   "bytes": 3980,
+   "n": 2923,
+   "crc": "7412c2af",
+   "gap": 1536,
+   "step": 512,
+   "phase": 28,
+   "blocks": [
+    [
+     2,
+     0,
+     265,
+     8381
+    ],
+    [
+     2,
+     8381,
+     8647,
+     19549
+    ]
+   ],
+   "target": 1,
+   "tags": "DD",
+   "intended": [
+    540,
+    1024,
+    1052
+   ],
+   "grid": 20,
+   "oracle": [
+    [
+     540,
+     1024,
+     1052
+    ]
+   ],
+   "joined": {
+    "triples": 20,
+    "htries": 1,
+    "htests": 1,
+    "hops": 1672,
+    "left_trials": 2,
+    "middle_ops": 835,
+    "reuse": 0,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.2823,
+    "hits": [
+     [
+      540,
+      1024,
+      1052
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 20,
+    "left_trials": 2,
+    "middle_ops": 835,
+    "reuse": 0,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.1989,
+    "hits": []
+   }
+  },
+  {
+   "id": 321,
+   "seed": 881442,
+   "sha256": "e0df78cefceb84f3c48597c2362e5d005efd5c4129464c847d0990f5527af8f8",
+   "bytes": 4586,
+   "n": 3141,
+   "crc": "a6344913",
+   "gap": 2048,
+   "step": 512,
+   "phase": 266,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     7456
+    ],
+    [
+     2,
+     7456,
+     7686,
+     14413
+    ],
+    [
+     2,
+     14413,
+     14594,
+     20303
+    ]
+   ],
+   "target": 2,
+   "tags": "SDD",
+   "intended": [
+    778,
+    1536,
+    1802
+   ],
+   "grid": 30,
+   "oracle": [
+    [
+     778,
+     1536,
+     1802
+    ]
+   ],
+   "joined": {
+    "triples": 30,
+    "htries": 1,
+    "htests": 2,
+    "hops": 1072,
+    "left_trials": 6,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 2,
+    "right_trials": 1,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 922,
+    "zlib": 2,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3119,
+    "hits": [
+     [
+      778,
+      1536,
+      1802
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 30,
+    "left_trials": 6,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 2,
+    "right_trials": 1,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 922,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2413,
+    "hits": []
+   }
+  },
+  {
+   "id": 322,
+   "seed": 881443,
+   "sha256": "89f17cb881d769bec0cdf350104930e8b59d407b6b99a39dbf6cab4545cd4618",
+   "bytes": 3255,
+   "n": 4148,
+   "crc": "304a6588",
+   "gap": 128,
+   "step": 64,
+   "phase": 7,
+   "blocks": [
+    [
+     2,
+     0,
+     260,
+     10540
+    ],
+    [
+     2,
+     10540,
+     10762,
+     16207
+    ],
+    [
+     2,
+     16207,
+     16443,
+     25009
+    ]
+   ],
+   "target": 2,
+   "tags": "DDD",
+   "intended": [
+    583,
+    64,
+    2055
+   ],
+   "grid": 1176,
+   "oracle": [],
+   "joined": {
+    "triples": 1176,
+    "htries": 7,
+    "htests": 6,
+    "hops": 1465,
+    "left_trials": 32,
+    "middle_ops": 4281,
+    "reuse": 24,
+    "groups": 6,
+    "splits": 26,
+    "right_trials": 27,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 2596,
+    "zlib": 6,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5384,
+    "hits": []
+   },
+   "legacy": {
+    "triples": 1176,
+    "left_trials": 32,
+    "middle_ops": 4281,
+    "reuse": 24,
+    "groups": 6,
+    "splits": 26,
+    "right_trials": 27,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 2596,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.415,
+    "hits": []
+   }
+  },
+  {
+   "id": 323,
+   "seed": 881444,
+   "sha256": "32c2729f38df8ba02cf9dfa6faabb321ba358b47c46ec9700336f28622ed3f69",
+   "bytes": 3818,
+   "n": 4236,
+   "crc": "5d9acab9",
+   "gap": 192,
+   "step": 64,
+   "phase": 23,
+   "blocks": [
+    [
+     2,
+     0,
+     248,
+     7118
+    ],
+    [
+     2,
+     7118,
+     7340,
+     12168
+    ],
+    [
+     0,
+     12168,
+     12208,
+     22528
+    ],
+    [
+     2,
+     22528,
+     22804,
+     29004
+    ]
+   ],
+   "target": 3,
+   "tags": "DDSD",
+   "intended": [
+    791,
+    128,
+    2839
+   ],
+   "grid": 3192,
+   "oracle": [
+    [
+     791,
+     128,
+     2839
+    ]
+   ],
+   "joined": {
+    "triples": 3192,
+    "htries": 26,
+    "htests": 1,
+    "hops": 968,
+    "left_trials": 90,
+    "middle_ops": 5092,
+    "reuse": 44,
+    "groups": 19,
+    "splits": 43,
+    "right_trials": 60,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1714,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5424,
+    "hits": [
+     [
+      791,
+      128,
+      2839
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 3192,
+    "left_trials": 90,
+    "middle_ops": 5092,
+    "reuse": 44,
+    "groups": 19,
+    "splits": 43,
+    "right_trials": 60,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1714,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3644,
+    "hits": []
+   }
+  },
+  {
+   "id": 324,
+   "seed": 881445,
+   "sha256": "a1b9458d4fcc649070d1f5920485a29b32ec8fa770a6d49d5d91d17f30cb2198",
+   "bytes": 2538,
+   "n": 2928,
+   "crc": "d5d778a9",
+   "gap": 134,
+   "step": 67,
+   "phase": 13,
+   "blocks": [
+    [
+     2,
+     0,
+     182,
+     3909
+    ],
+    [
+     0,
+     3909,
+     3944,
+     12960
+    ],
+    [
+     2,
+     12960,
+     13218,
+     19227
+    ]
+   ],
+   "target": 2,
+   "tags": "DSD",
+   "intended": [
+    80,
+    67,
+    1621
+   ],
+   "grid": 630,
+   "oracle": [
+    [
+     80,
+     67,
+     1621
+    ]
+   ],
+   "joined": {
+    "triples": 630,
+    "htries": 15,
+    "htests": 1,
+    "hops": 920,
+    "left_trials": 24,
+    "middle_ops": 944,
+    "reuse": 4,
+    "groups": 4,
+    "splits": 6,
+    "right_trials": 16,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3382,
+    "hits": [
+     [
+      80,
+      67,
+      1621
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 630,
+    "left_trials": 24,
+    "middle_ops": 944,
+    "reuse": 4,
+    "groups": 4,
+    "splits": 6,
+    "right_trials": 16,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.228,
+    "hits": []
+   }
+  },
+  {
+   "id": 325,
+   "seed": 881446,
+   "sha256": "d0e8b9248a8cf987eb346a92015c05e079929d8fb489b3ddb1bd449d31d67c1c",
+   "bytes": 2788,
+   "n": 3237,
+   "crc": "7d8227d3",
+   "gap": 201,
+   "step": 67,
+   "phase": 65,
+   "blocks": [
+    [
+     2,
+     0,
+     238,
+     6032
+    ],
+    [
+     2,
+     6032,
+     6321,
+     11470
+    ],
+    [
+     1,
+     11470,
+     11473,
+     11504
+    ],
+    [
+     2,
+     11504,
+     11784,
+     20695
+    ]
+   ],
+   "target": 3,
+   "tags": "DDFD",
+   "intended": [
+    199,
+    134,
+    1472
+   ],
+   "grid": 1406,
+   "oracle": [
+    [
+     199,
+     134,
+     1472
+    ]
+   ],
+   "joined": {
+    "triples": 1406,
+    "htries": 14,
+    "htests": 5,
+    "hops": 1377,
+    "left_trials": 46,
+    "middle_ops": 4330,
+    "reuse": 41,
+    "groups": 9,
+    "splits": 23,
+    "right_trials": 20,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1221,
+    "zlib": 5,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5368,
+    "hits": [
+     [
+      199,
+      134,
+      1472
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1406,
+    "left_trials": 46,
+    "middle_ops": 4330,
+    "reuse": 41,
+    "groups": 9,
+    "splits": 23,
+    "right_trials": 20,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1221,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.5441,
+    "hits": []
+   }
+  },
+  {
+   "id": 326,
+   "seed": 881447,
+   "sha256": "6631daf137e1fe29dd10403dd56b05232ddeeb8444adbc64a09a8e3fdb2f371c",
+   "bytes": 4288,
+   "n": 4952,
+   "crc": "ac9cca7c",
+   "gap": 415,
+   "step": 83,
+   "phase": 78,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     6832
+    ],
+    [
+     2,
+     6832,
+     7073,
+     13518
+    ],
+    [
+     2,
+     13518,
+     13786,
+     19022
+    ],
+    [
+     2,
+     19022,
+     19284,
+     26409
+    ],
+    [
+     2,
+     26409,
+     26590,
+     30979
+    ]
+   ],
+   "target": 4,
+   "tags": "SDDDD",
+   "intended": [
+    742,
+    83,
+    3315
+   ],
+   "grid": 4140,
+   "oracle": [
+    [
+     742,
+     83,
+     3315
+    ]
+   ],
+   "joined": {
+    "triples": 4140,
+    "htries": 11,
+    "htests": 10,
+    "hops": 734,
+    "left_trials": 40,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 10,
+    "right_trials": 28,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 7087,
+    "zlib": 10,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.6232,
+    "hits": [
+     [
+      742,
+      83,
+      3315
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 4140,
+    "left_trials": 40,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 10,
+    "right_trials": 28,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 7087,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3647,
+    "hits": []
+   }
+  },
+  {
+   "id": 327,
+   "seed": 881448,
+   "sha256": "0a99f34ed07eb29fbc6e644ad69fbe08e4cc985e8eeaa80132128e678456812c",
+   "bytes": 3535,
+   "n": 4613,
+   "crc": "585c9500",
+   "gap": 415,
+   "step": 83,
+   "phase": 80,
+   "blocks": [
+    [
+     2,
+     0,
+     267,
+     4548
+    ],
+    [
+     2,
+     4548,
+     4766,
+     12877
+    ],
+    [
+     2,
+     12877,
+     13055,
+     17903
+    ],
+    [
+     2,
+     17903,
+     18176,
+     24958
+    ]
+   ],
+   "target": 3,
+   "tags": "DDDD",
+   "intended": [
+    412,
+    83,
+    2238
+   ],
+   "grid": 2664,
+   "oracle": [
+    [
+     412,
+     83,
+     2238
+    ]
+   ],
+   "joined": {
+    "triples": 2664,
+    "htries": 46,
+    "htests": 1,
+    "hops": 1080,
+    "left_trials": 104,
+    "middle_ops": 9492,
+    "reuse": 87,
+    "groups": 26,
+    "splits": 43,
+    "right_trials": 76,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 4122,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.6107,
+    "hits": [
+     [
+      412,
+      83,
+      2238
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 2664,
+    "left_trials": 104,
+    "middle_ops": 9492,
+    "reuse": 87,
+    "groups": 26,
+    "splits": 43,
+    "right_trials": 76,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 4122,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.4227,
+    "hits": []
+   }
+  },
+  {
+   "id": 328,
+   "seed": 881449,
+   "sha256": "55a3b37d0a95b639763d3bed2089b59110144512a3ff6b4139573d07f871e488",
+   "bytes": 2269,
+   "n": 2949,
+   "crc": "ea8d8de6",
+   "gap": 192,
+   "step": 96,
+   "phase": 30,
+   "blocks": [
+    [
+     2,
+     0,
+     186,
+     6904
+    ],
+    [
+     2,
+     6904,
+     7158,
+     16609
+    ]
+   ],
+   "target": 1,
+   "tags": "DD",
+   "intended": [
+    702,
+    96,
+    894
+   ],
+   "grid": 231,
+   "oracle": [
+    [
+     702,
+     96,
+     894
+    ]
+   ],
+   "joined": {
+    "triples": 231,
+    "htries": 9,
+    "htests": 1,
+    "hops": 1511,
+    "left_trials": 10,
+    "middle_ops": 1505,
+    "reuse": 7,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3225,
+    "hits": [
+     [
+      702,
+      96,
+      894
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 231,
+    "left_trials": 10,
+    "middle_ops": 1505,
+    "reuse": 7,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2186,
+    "hits": []
+   }
+  },
+  {
+   "id": 329,
+   "seed": 881450,
+   "sha256": "8eafef9b617e12dae0e1193b417f145e90102d7495c3da08ed15167dc8ed792d",
+   "bytes": 3726,
+   "n": 3920,
+   "crc": "d4ed5302",
+   "gap": 288,
+   "step": 96,
+   "phase": 65,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     10016
+    ],
+    [
+     2,
+     10016,
+     10222,
+     17215
+    ],
+    [
+     2,
+     17215,
+     17498,
+     27499
+    ]
+   ],
+   "target": 2,
+   "tags": "SDD",
+   "intended": [
+    1121,
+    192,
+    2177
+   ],
+   "grid": 1260,
+   "oracle": [
+    [
+     1121,
+     192,
+     2177
+    ]
+   ],
+   "joined": {
+    "triples": 1260,
+    "htries": 7,
+    "htests": 13,
+    "hops": 1523,
+    "left_trials": 26,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 13,
+    "right_trials": 9,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1311,
+    "zlib": 13,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4735,
+    "hits": [
+     [
+      1121,
+      192,
+      2177
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1260,
+    "left_trials": 26,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 13,
+    "right_trials": 9,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1311,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2588,
+    "hits": []
+   }
+  },
+  {
+   "id": 330,
+   "seed": 881451,
+   "sha256": "e235a1f7eae9306f35d8b3425407fc1e393e704de04dc2c7e5e022ac3b403c25",
+   "bytes": 3041,
+   "n": 3117,
+   "crc": "b5411428",
+   "gap": 640,
+   "step": 128,
+   "phase": 8,
+   "blocks": [
+    [
+     2,
+     0,
+     227,
+     5023
+    ],
+    [
+     2,
+     5023,
+     5252,
+     12349
+    ],
+    [
+     2,
+     12349,
+     12573,
+     19207
+    ]
+   ],
+   "target": 2,
+   "tags": "DDD",
+   "intended": [
+    264,
+    512,
+    1544
+   ],
+   "grid": 684,
+   "oracle": [
+    [
+     264,
+     512,
+     1544
+    ]
+   ],
+   "joined": {
+    "triples": 684,
+    "htries": 22,
+    "htests": 1,
+    "hops": 1109,
+    "left_trials": 24,
+    "middle_ops": 4224,
+    "reuse": 18,
+    "groups": 13,
+    "splits": 18,
+    "right_trials": 24,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1779,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4674,
+    "hits": [
+     [
+      264,
+      512,
+      1544
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 684,
+    "left_trials": 24,
+    "middle_ops": 4224,
+    "reuse": 18,
+    "groups": 13,
+    "splits": 18,
+    "right_trials": 24,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1779,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3492,
+    "hits": []
+   }
+  },
+  {
+   "id": 331,
+   "seed": 881452,
+   "sha256": "ac25f5d5cb545cdcf2e3565c79138dfff1482176cc0e42c89b920a8f28b1dc38",
+   "bytes": 3834,
+   "n": 4871,
+   "crc": "8bd17ffa",
+   "gap": 256,
+   "step": 128,
+   "phase": 119,
+   "blocks": [
+    [
+     2,
+     0,
+     171,
+     7856
+    ],
+    [
+     2,
+     7856,
+     8034,
+     11615
+    ],
+    [
+     0,
+     11615,
+     11656,
+     19160
+    ],
+    [
+     2,
+     19160,
+     19390,
+     28617
+    ]
+   ],
+   "target": 3,
+   "tags": "DDSD",
+   "intended": [
+    247,
+    128,
+    2423
+   ],
+   "grid": 378,
+   "oracle": [
+    [
+     247,
+     128,
+     2423
+    ]
+   ],
+   "joined": {
+    "triples": 378,
+    "htries": 4,
+    "htests": 1,
+    "hops": 1577,
+    "left_trials": 2,
+    "middle_ops": 1184,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 11,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 450,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3535,
+    "hits": [
+     [
+      247,
+      128,
+      2423
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 378,
+    "left_trials": 2,
+    "middle_ops": 1184,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 11,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 450,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2983,
+    "hits": []
+   }
+  },
+  {
+   "id": 332,
+   "seed": 881453,
+   "sha256": "137680d7b5093aa3e00ef0d17a706bae83b5be4a6970cb10fabaf13d18ddc08a",
+   "bytes": 4138,
+   "n": 3806,
+   "crc": "fac3efa7",
+   "gap": 1250,
+   "step": 250,
+   "phase": 34,
+   "blocks": [
+    [
+     2,
+     0,
+     182,
+     6558
+    ],
+    [
+     0,
+     6558,
+     6600,
+     18088
+    ],
+    [
+     2,
+     18088,
+     18284,
+     23102
+    ]
+   ],
+   "target": 2,
+   "tags": "DSD",
+   "intended": [
+    34,
+    1000,
+    2284
+   ],
+   "grid": 264,
+   "oracle": [
+    [
+     34,
+     1000,
+     2284
+    ]
+   ],
+   "joined": {
+    "triples": 264,
+    "htries": 2,
+    "htests": 1,
+    "hops": 858,
+    "left_trials": 4,
+    "middle_ops": 2337,
+    "reuse": 3,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 5,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3085,
+    "hits": [
+     [
+      34,
+      1000,
+      2284
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 264,
+    "left_trials": 4,
+    "middle_ops": 2337,
+    "reuse": 3,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 5,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2218,
+    "hits": []
+   }
+  },
+  {
+   "id": 333,
+   "seed": 881454,
+   "sha256": "8c8ae829405626cd6a0d9993e5143274ca0661d153fa8db26099fe4422f05998",
+   "bytes": 2626,
+   "n": 2420,
+   "crc": "429c1c4c",
+   "gap": 1000,
+   "step": 250,
+   "phase": 91,
+   "blocks": [
+    [
+     2,
+     0,
+     149,
+     3097
+    ],
+    [
+     2,
+     3097,
+     3331,
+     8692
+    ],
+    [
+     1,
+     8692,
+     8695,
+     8726
+    ],
+    [
+     2,
+     8726,
+     8947,
+     13003
+    ]
+   ],
+   "target": 3,
+   "tags": "DDFD",
+   "intended": [
+    341,
+    750,
+    1091
+   ],
+   "grid": 63,
+   "oracle": [
+    [
+     341,
+     750,
+     1091
+    ]
+   ],
+   "joined": {
+    "triples": 63,
+    "htries": 7,
+    "htests": 1,
+    "hops": 723,
+    "left_trials": 15,
+    "middle_ops": 4887,
+    "reuse": 11,
+    "groups": 6,
+    "splits": 9,
+    "right_trials": 6,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1395,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3463,
+    "hits": [
+     [
+      341,
+      750,
+      1091
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 63,
+    "left_trials": 15,
+    "middle_ops": 4887,
+    "reuse": 11,
+    "groups": 6,
+    "splits": 9,
+    "right_trials": 6,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1395,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2498,
+    "hits": []
+   }
+  },
+  {
+   "id": 334,
+   "seed": 881455,
+   "sha256": "9d9091f14478635945bb8f9a9224f283760829246d02f812c5a0f5fecb79cd36",
+   "bytes": 6481,
+   "n": 5304,
+   "crc": "a61f3a37",
+   "gap": 2048,
+   "step": 512,
+   "phase": 343,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     13656
+    ],
+    [
+     2,
+     13656,
+     13867,
+     20648
+    ],
+    [
+     2,
+     20648,
+     20887,
+     27341
+    ],
+    [
+     2,
+     27341,
+     27564,
+     31179
+    ],
+    [
+     2,
+     31179,
+     31423,
+     35460
+    ]
+   ],
+   "target": 4,
+   "tags": "SDDDD",
+   "intended": [
+    343,
+    1024,
+    3927
+   ],
+   "grid": 84,
+   "oracle": [
+    [
+     343,
+     1024,
+     3927
+    ]
+   ],
+   "joined": {
+    "triples": 84,
+    "htries": 2,
+    "htests": 3,
+    "hops": 696,
+    "left_trials": 9,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 3,
+    "right_trials": 4,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 784,
+    "zlib": 3,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3937,
+    "hits": [
+     [
+      343,
+      1024,
+      3927
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 84,
+    "left_trials": 9,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 3,
+    "right_trials": 4,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 784,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3881,
+    "hits": []
+   }
+  },
+  {
+   "id": 335,
+   "seed": 881456,
+   "sha256": "95b20da9ac6c9791f71c664695377004fb0490658d59ce368c2e8ddf2d7dff83",
+   "bytes": 4639,
+   "n": 4872,
+   "crc": "4d4cf4a7",
+   "gap": 1024,
+   "step": 512,
+   "phase": 234,
+   "blocks": [
+    [
+     2,
+     0,
+     253,
+     7765
+    ],
+    [
+     2,
+     7765,
+     7971,
+     13003
+    ],
+    [
+     2,
+     13003,
+     13262,
+     22292
+    ],
+    [
+     2,
+     22292,
+     22479,
+     28917
+    ]
+   ],
+   "target": 3,
+   "tags": "DDDD",
+   "intended": [
+    234,
+    512,
+    2794
+   ],
+   "grid": 21,
+   "oracle": [
+    [
+     234,
+     512,
+     2794
+    ]
+   ],
+   "joined": {
+    "triples": 21,
+    "htries": 3,
+    "htests": 1,
+    "hops": 1200,
+    "left_trials": 1,
+    "middle_ops": 957,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 3,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 742,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.385,
+    "hits": [
+     [
+      234,
+      512,
+      2794
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 21,
+    "left_trials": 1,
+    "middle_ops": 957,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 3,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 742,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2876,
+    "hits": []
+   }
+  },
+  {
+   "id": 336,
+   "seed": 881457,
+   "sha256": "9566e30fc2a04d774043001c1697176c2fddae0628a595fd56bb049f5d8f2974",
+   "bytes": 1536,
+   "n": 1762,
+   "crc": "8e656bb8",
+   "gap": 256,
+   "step": 64,
+   "phase": 22,
+   "blocks": [
+    [
+     2,
+     0,
+     167,
+     5292
+    ],
+    [
+     2,
+     5292,
+     5542,
+     10240
+    ]
+   ],
+   "target": 1,
+   "tags": "DD",
+   "intended": [
+    86,
+    192,
+    662
+   ],
+   "grid": 570,
+   "oracle": [
+    [
+     86,
+     192,
+     662
+    ]
+   ],
+   "joined": {
+    "triples": 570,
+    "htries": 15,
+    "htests": 1,
+    "hops": 753,
+    "left_trials": 39,
+    "middle_ops": 3144,
+    "reuse": 32,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3238,
+    "hits": [
+     [
+      86,
+      192,
+      662
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 570,
+    "left_trials": 39,
+    "middle_ops": 3144,
+    "reuse": 32,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2096,
+    "hits": []
+   }
+  },
+  {
+   "id": 337,
+   "seed": 881458,
+   "sha256": "f25bd992a9d0bc5600b2d8eec33a9e4e476a36f5532c2ae7453cf6dfb3b4bab5",
+   "bytes": 2902,
+   "n": 3075,
+   "crc": "e6a564bf",
+   "gap": 192,
+   "step": 64,
+   "phase": 7,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     8080
+    ],
+    [
+     2,
+     8080,
+     8364,
+     16700
+    ],
+    [
+     2,
+     16700,
+     16959,
+     21676
+    ]
+   ],
+   "target": 2,
+   "tags": "SDD",
+   "intended": [
+    839,
+    128,
+    2119
+   ],
+   "grid": 1806,
+   "oracle": [
+    [
+     839,
+     128,
+     2119
+    ]
+   ],
+   "joined": {
+    "triples": 1806,
+    "htries": 7,
+    "htests": 16,
+    "hops": 768,
+    "left_trials": 32,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 16,
+    "right_trials": 16,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 2131,
+    "zlib": 16,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4784,
+    "hits": [
+     [
+      839,
+      128,
+      2119
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1806,
+    "left_trials": 32,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 16,
+    "right_trials": 16,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 2131,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2795,
+    "hits": []
+   }
+  },
+  {
+   "id": 338,
+   "seed": 881459,
+   "sha256": "66402bf2719b215fdd36ff67e198928c58dd0fc04cf7c7eea1551338956cb94c",
+   "bytes": 2819,
+   "n": 3323,
+   "crc": "7fffde17",
+   "gap": 134,
+   "step": 67,
+   "phase": 14,
+   "blocks": [
+    [
+     2,
+     0,
+     221,
+     5988
+    ],
+    [
+     2,
+     5988,
+     6263,
+     16055
+    ],
+    [
+     2,
+     16055,
+     16314,
+     21480
+    ]
+   ],
+   "target": 2,
+   "tags": "DDD",
+   "intended": [
+    148,
+    67,
+    2024
+   ],
+   "grid": 780,
+   "oracle": [
+    [
+     148,
+     67,
+     2024
+    ]
+   ],
+   "joined": {
+    "triples": 780,
+    "htries": 7,
+    "htests": 1,
+    "hops": 817,
+    "left_trials": 2,
+    "middle_ops": 858,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 18,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1819,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3732,
+    "hits": [
+     [
+      148,
+      67,
+      2024
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 780,
+    "left_trials": 2,
+    "middle_ops": 858,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 18,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1819,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3595,
+    "hits": []
+   }
+  },
+  {
+   "id": 339,
+   "seed": 881460,
+   "sha256": "cf1a4173aedeccddd0fd60dfba1a68ed29f4f767d4a6e3c964ea5090441f4235",
+   "bytes": 3069,
+   "n": 3633,
+   "crc": "be4d4f4b",
+   "gap": 134,
+   "step": 67,
+   "phase": 16,
+   "blocks": [
+    [
+     2,
+     0,
+     223,
+     4776
+    ],
+    [
+     2,
+     4776,
+     4994,
+     11257
+    ],
+    [
+     0,
+     11257,
+     11296,
+     17272
+    ],
+    [
+     2,
+     17272,
+     17531,
+     23474
+    ]
+   ],
+   "target": 3,
+   "tags": "DDSD",
+   "intended": [
+    552,
+    67,
+    2160
+   ],
+   "grid": 946,
+   "oracle": [
+    [
+     552,
+     67,
+     2160
+    ]
+   ],
+   "joined": {
+    "triples": 946,
+    "htries": 16,
+    "htests": 1,
+    "hops": 957,
+    "left_trials": 31,
+    "middle_ops": 3752,
+    "reuse": 15,
+    "groups": 6,
+    "splits": 17,
+    "right_trials": 22,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1204,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5148,
+    "hits": [
+     [
+      552,
+      67,
+      2160
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 946,
+    "left_trials": 31,
+    "middle_ops": 3752,
+    "reuse": 15,
+    "groups": 6,
+    "splits": 17,
+    "right_trials": 22,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1204,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3419,
+    "hits": []
+   }
+  },
+  {
+   "id": 340,
+   "seed": 881461,
+   "sha256": "2cabc6ba229b1e6c75e16e891a6b3a569e9fd1ec8e5c8a4965a8a4f2ac713fe3",
+   "bytes": 3016,
+   "n": 3654,
+   "crc": "fabed69e",
+   "gap": 332,
+   "step": 83,
+   "phase": 66,
+   "blocks": [
+    [
+     2,
+     0,
+     165,
+     3736
+    ],
+    [
+     0,
+     3736,
+     3776,
+     11544
+    ],
+    [
+     2,
+     11544,
+     11817,
+     21469
+    ]
+   ],
+   "target": 2,
+   "tags": "DSD",
+   "intended": [
+    66,
+    249,
+    1477
+   ],
+   "grid": 1488,
+   "oracle": [
+    [
+     66,
+     249,
+     1477
+    ]
+   ],
+   "joined": {
+    "triples": 1488,
+    "htries": 4,
+    "htests": 1,
+    "hops": 1487,
+    "left_trials": 3,
+    "middle_ops": 378,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 12,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3112,
+    "hits": [
+     [
+      66,
+      249,
+      1477
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1488,
+    "left_trials": 3,
+    "middle_ops": 378,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 12,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2159,
+    "hits": []
+   }
+  },
+  {
+   "id": 341,
+   "seed": 881462,
+   "sha256": "23bdcaf6fa85283eba2d0a3934eb743fc1475719c20e5e563af67046264a49a4",
+   "bytes": 2161,
+   "n": 2772,
+   "crc": "cc3f033e",
+   "gap": 166,
+   "step": 83,
+   "phase": 17,
+   "blocks": [
+    [
+     2,
+     0,
+     266,
+     5103
+    ],
+    [
+     2,
+     5103,
+     5330,
+     11972
+    ],
+    [
+     1,
+     11972,
+     11975,
+     12006
+    ],
+    [
+     2,
+     12006,
+     12188,
+     15953
+    ]
+   ],
+   "target": 3,
+   "tags": "DDFD",
+   "intended": [
+    349,
+    83,
+    1511
+   ],
+   "grid": 276,
+   "oracle": [
+    [
+     349,
+     83,
+     1511
+    ]
+   ],
+   "joined": {
+    "triples": 276,
+    "htries": 5,
+    "htests": 1,
+    "hops": 785,
+    "left_trials": 4,
+    "middle_ops": 590,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 10,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1936,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5523,
+    "hits": [
+     [
+      349,
+      83,
+      1511
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 276,
+    "left_trials": 4,
+    "middle_ops": 590,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 10,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1936,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2507,
+    "hits": []
+   }
+  },
+  {
+   "id": 342,
+   "seed": 881463,
+   "sha256": "e766b70f398ba2204b398f7648a90c350fd98c701b16b3ef5215fe0827048616",
+   "bytes": 5467,
+   "n": 6696,
+   "crc": "30a04879",
+   "gap": 384,
+   "step": 96,
+   "phase": 48,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     9816
+    ],
+    [
+     2,
+     9816,
+     10012,
+     19183
+    ],
+    [
+     2,
+     19183,
+     19383,
+     26406
+    ],
+    [
+     2,
+     26406,
+     26666,
+     31869
+    ],
+    [
+     2,
+     31869,
+     32072,
+     40660
+    ]
+   ],
+   "target": 4,
+   "tags": "SDDDD",
+   "intended": [
+    240,
+    96,
+    3984
+   ],
+   "grid": 4134,
+   "oracle": [
+    [
+     240,
+     96,
+     3984
+    ]
+   ],
+   "joined": {
+    "triples": 4134,
+    "htries": 7,
+    "htests": 13,
+    "hops": 1390,
+    "left_trials": 39,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 13,
+    "right_trials": 27,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 4123,
+    "zlib": 13,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.6439,
+    "hits": [
+     [
+      240,
+      96,
+      3984
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 4134,
+    "left_trials": 39,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 13,
+    "right_trials": 27,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 4123,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.359,
+    "hits": []
+   }
+  },
+  {
+   "id": 343,
+   "seed": 881464,
+   "sha256": "14b0c450b940b71cde110852366cba67c57aa4304e3206c8a747b7bfa39c7c5e",
+   "bytes": 3273,
+   "n": 4431,
+   "crc": "d85b9982",
+   "gap": 192,
+   "step": 96,
+   "phase": 49,
+   "blocks": [
+    [
+     2,
+     0,
+     178,
+     5071
+    ],
+    [
+     2,
+     5071,
+     5302,
+     11059
+    ],
+    [
+     2,
+     11059,
+     11324,
+     16329
+    ],
+    [
+     2,
+     16329,
+     16525,
+     24644
+    ]
+   ],
+   "target": 3,
+   "tags": "DDDD",
+   "intended": [
+    625,
+    96,
+    2065
+   ],
+   "grid": 496,
+   "oracle": [
+    [
+     625,
+     96,
+     2065
+    ]
+   ],
+   "joined": {
+    "triples": 496,
+    "htries": 6,
+    "htests": 1,
+    "hops": 1430,
+    "left_trials": 7,
+    "middle_ops": 906,
+    "reuse": 4,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 13,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1948,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3844,
+    "hits": [
+     [
+      625,
+      96,
+      2065
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 496,
+    "left_trials": 7,
+    "middle_ops": 906,
+    "reuse": 4,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 13,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1948,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2835,
+    "hits": []
+   }
+  },
+  {
+   "id": 344,
+   "seed": 881465,
+   "sha256": "95ffcea16179f7250fb381e34e388887acdbaaaf3dc67bcd4eff5f6dd2ef7b22",
+   "bytes": 2819,
+   "n": 2984,
+   "crc": "27081366",
+   "gap": 512,
+   "step": 128,
+   "phase": 57,
+   "blocks": [
+    [
+     2,
+     0,
+     204,
+     7544
+    ],
+    [
+     2,
+     7544,
+     7790,
+     18449
+    ]
+   ],
+   "target": 1,
+   "tags": "DD",
+   "intended": [
+    313,
+    128,
+    953
+   ],
+   "grid": 459,
+   "oracle": [
+    [
+     313,
+     128,
+     953
+    ]
+   ],
+   "joined": {
+    "triples": 459,
+    "htries": 6,
+    "htests": 1,
+    "hops": 1666,
+    "left_trials": 9,
+    "middle_ops": 1521,
+    "reuse": 7,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3033,
+    "hits": [
+     [
+      313,
+      128,
+      953
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 459,
+    "left_trials": 9,
+    "middle_ops": 1521,
+    "reuse": 7,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.1878,
+    "hits": []
+   }
+  },
+  {
+   "id": 345,
+   "seed": 881466,
+   "sha256": "738ea8e875c6d8b2415d760eb34864092997482feb6e3cb3ab3cf2d1b3ddacab",
+   "bytes": 2942,
+   "n": 3196,
+   "crc": "b3fccb60",
+   "gap": 256,
+   "step": 128,
+   "phase": 122,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     7920
+    ],
+    [
+     2,
+     7920,
+     8174,
+     13259
+    ],
+    [
+     2,
+     13259,
+     13448,
+     21485
+    ]
+   ],
+   "target": 2,
+   "tags": "SDD",
+   "intended": [
+    762,
+    128,
+    1658
+   ],
+   "grid": 210,
+   "oracle": [],
+   "joined": {
+    "triples": 210,
+    "htries": 5,
+    "htests": 7,
+    "hops": 1396,
+    "left_trials": 7,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 7,
+    "right_trials": 4,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 722,
+    "zlib": 7,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3639,
+    "hits": []
+   },
+   "legacy": {
+    "triples": 210,
+    "left_trials": 7,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 7,
+    "right_trials": 4,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 722,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2276,
+    "hits": []
+   }
+  },
+  {
+   "id": 346,
+   "seed": 881467,
+   "sha256": "bf296b6b96c6e383ee150309543d8caa5c6127eb70acb73151748629469fd6c3",
+   "bytes": 2494,
+   "n": 2875,
+   "crc": "2dd76c88",
+   "gap": 500,
+   "step": 250,
+   "phase": 108,
+   "blocks": [
+    [
+     2,
+     0,
+     230,
+     4561
+    ],
+    [
+     2,
+     4561,
+     4725,
+     8660
+    ],
+    [
+     2,
+     8660,
+     8865,
+     15950
+    ]
+   ],
+   "target": 2,
+   "tags": "DDD",
+   "intended": [
+    358,
+    250,
+    1108
+   ],
+   "grid": 28,
+   "oracle": [
+    [
+     358,
+     250,
+     1108
+    ]
+   ],
+   "joined": {
+    "triples": 28,
+    "htries": 3,
+    "htests": 1,
+    "hops": 1282,
+    "left_trials": 5,
+    "middle_ops": 2909,
+    "reuse": 1,
+    "groups": 3,
+    "splits": 3,
+    "right_trials": 2,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 541,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3081,
+    "hits": [
+     [
+      358,
+      250,
+      1108
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 28,
+    "left_trials": 5,
+    "middle_ops": 2909,
+    "reuse": 1,
+    "groups": 3,
+    "splits": 3,
+    "right_trials": 2,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 541,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.244,
+    "hits": []
+   }
+  },
+  {
+   "id": 347,
+   "seed": 881468,
+   "sha256": "4480be318adcdb8d591e227a76db1760bdcd76bd6b2c6a7acd8187975962591d",
+   "bytes": 3984,
+   "n": 3845,
+   "crc": "1137d091",
+   "gap": 1250,
+   "step": 250,
+   "phase": 96,
+   "blocks": [
+    [
+     2,
+     0,
+     201,
+     4934
+    ],
+    [
+     2,
+     4934,
+     5096,
+     7220
+    ],
+    [
+     0,
+     7220,
+     7256,
+     14760
+    ],
+    [
+     2,
+     14760,
+     14922,
+     21867
+    ]
+   ],
+   "target": 3,
+   "tags": "DDSD",
+   "intended": [
+    96,
+    500,
+    1846
+   ],
+   "grid": 220,
+   "oracle": [
+    [
+     96,
+     500,
+     1846
+    ]
+   ],
+   "joined": {
+    "triples": 220,
+    "htries": 12,
+    "htests": 1,
+    "hops": 1292,
+    "left_trials": 36,
+    "middle_ops": 2517,
+    "reuse": 16,
+    "groups": 9,
+    "splits": 10,
+    "right_trials": 16,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 516,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3942,
+    "hits": [
+     [
+      96,
+      500,
+      1846
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 220,
+    "left_trials": 36,
+    "middle_ops": 2517,
+    "reuse": 16,
+    "groups": 9,
+    "splits": 10,
+    "right_trials": 16,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 516,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.286,
+    "hits": []
+   }
+  },
+  {
+   "id": 348,
+   "seed": 881469,
+   "sha256": "c2ac4ebcba7b76262257e10e4cca144e781886a9c305c69aa343b4b420474647",
+   "bytes": 4279,
+   "n": 4364,
+   "crc": "a37a2eae",
+   "gap": 1024,
+   "step": 512,
+   "phase": 264,
+   "blocks": [
+    [
+     2,
+     0,
+     180,
+     4928
+    ],
+    [
+     0,
+     4928,
+     4968,
+     18488
+    ],
+    [
+     2,
+     18488,
+     18693,
+     26039
+    ]
+   ],
+   "target": 2,
+   "tags": "DSD",
+   "intended": [
+    264,
+    512,
+    2312
+   ],
+   "grid": 15,
+   "oracle": [
+    [
+     264,
+     512,
+     2312
+    ]
+   ],
+   "joined": {
+    "triples": 15,
+    "htries": 2,
+    "htests": 1,
+    "hops": 1173,
+    "left_trials": 5,
+    "middle_ops": 655,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 3,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3275,
+    "hits": [
+     [
+      264,
+      512,
+      2312
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 15,
+    "left_trials": 5,
+    "middle_ops": 655,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 3,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2483,
+    "hits": []
+   }
+  },
+  {
+   "id": 349,
+   "seed": 881470,
+   "sha256": "7e23b8f7e73bf0e41daefdd71d6bd1572cee6e3ad8fe6bcd8cc0baea997a9f40",
+   "bytes": 4094,
+   "n": 3723,
+   "crc": "a4d96c53",
+   "gap": 1536,
+   "step": 512,
+   "phase": 72,
+   "blocks": [
+    [
+     2,
+     0,
+     185,
+     5235
+    ],
+    [
+     2,
+     5235,
+     5412,
+     12626
+    ],
+    [
+     1,
+     12626,
+     12629,
+     12660
+    ],
+    [
+     2,
+     12660,
+     12866,
+     20463
+    ]
+   ],
+   "target": 3,
+   "tags": "DDFD",
+   "intended": [
+    72,
+    1024,
+    1608
+   ],
+   "grid": 20,
+   "oracle": [
+    [
+     72,
+     1024,
+     1608
+    ]
+   ],
+   "joined": {
+    "triples": 20,
+    "htries": 1,
+    "htests": 1,
+    "hops": 1291,
+    "left_trials": 2,
+    "middle_ops": 906,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 1,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 14,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3206,
+    "hits": [
+     [
+      72,
+      1024,
+      1608
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 20,
+    "left_trials": 2,
+    "middle_ops": 906,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 1,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 14,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2396,
+    "hits": []
+   }
+  },
+  {
+   "id": 350,
+   "seed": 881471,
+   "sha256": "bfcf28eb9e018ee30d82c0c2127cf7117e88bd6adcb611a878a80e5f6f114737",
+   "bytes": 5097,
+   "n": 5976,
+   "crc": "f57211e5",
+   "gap": 128,
+   "step": 64,
+   "phase": 38,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     10392
+    ],
+    [
+     2,
+     10392,
+     10582,
+     13899
+    ],
+    [
+     2,
+     13899,
+     14169,
+     23045
+    ],
+    [
+     2,
+     23045,
+     23322,
+     30317
+    ],
+    [
+     2,
+     30317,
+     30584,
+     39752
+    ]
+   ],
+   "target": 4,
+   "tags": "SDDDD",
+   "intended": [
+    422,
+    64,
+    3814
+   ],
+   "grid": 3003,
+   "oracle": [
+    [
+     422,
+     64,
+     3814
+    ]
+   ],
+   "joined": {
+    "triples": 3003,
+    "htries": 10,
+    "htests": 20,
+    "hops": 1457,
+    "left_trials": 20,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 20,
+    "right_trials": 37,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 4253,
+    "zlib": 20,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.7172,
+    "hits": [
+     [
+      422,
+      64,
+      3814
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 3003,
+    "left_trials": 20,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 20,
+    "right_trials": 37,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 4253,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3301,
+    "hits": []
+   }
+  },
+  {
+   "id": 351,
+   "seed": 881472,
+   "sha256": "5b2c4ef685d6616329ce82b1be3f71005ca342aaa6c7e3d3d40d2b8970c42eca",
+   "bytes": 3722,
+   "n": 5543,
+   "crc": "b2cedad6",
+   "gap": 128,
+   "step": 64,
+   "phase": 59,
+   "blocks": [
+    [
+     2,
+     0,
+     242,
+     7563
+    ],
+    [
+     2,
+     7563,
+     7772,
+     15837
+    ],
+    [
+     2,
+     15837,
+     16069,
+     23505
+    ],
+    [
+     2,
+     23505,
+     23697,
+     28750
+    ]
+   ],
+   "target": 3,
+   "tags": "DDDD",
+   "intended": [
+    507,
+    64,
+    2939
+   ],
+   "grid": 1540,
+   "oracle": [
+    [
+     507,
+     64,
+     2939
+    ]
+   ],
+   "joined": {
+    "triples": 1540,
+    "htries": 13,
+    "htests": 1,
+    "hops": 549,
+    "left_trials": 45,
+    "middle_ops": 6603,
+    "reuse": 38,
+    "groups": 8,
+    "splits": 25,
+    "right_trials": 30,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 4056,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4997,
+    "hits": [
+     [
+      507,
+      64,
+      2939
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1540,
+    "left_trials": 45,
+    "middle_ops": 6603,
+    "reuse": 38,
+    "groups": 8,
+    "splits": 25,
+    "right_trials": 30,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 4056,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.4314,
+    "hits": []
+   }
+  },
+  {
+   "id": 352,
+   "seed": 881473,
+   "sha256": "8b357fce2f51d60f072ba9eeffac834dddbfef8e42f1da34970ddbe11cfcddd8",
+   "bytes": 1838,
+   "n": 2200,
+   "crc": "8cc6b9df",
+   "gap": 134,
+   "step": 67,
+   "phase": 44,
+   "blocks": [
+    [
+     2,
+     0,
+     236,
+     4968
+    ],
+    [
+     2,
+     4968,
+     5182,
+     13626
+    ]
+   ],
+   "target": 1,
+   "tags": "DD",
+   "intended": [
+    379,
+    67,
+    647
+   ],
+   "grid": 300,
+   "oracle": [
+    [
+     379,
+     67,
+     647
+    ]
+   ],
+   "joined": {
+    "triples": 300,
+    "htries": 9,
+    "htests": 4,
+    "hops": 1428,
+    "left_trials": 10,
+    "middle_ops": 1502,
+    "reuse": 7,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 4,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3469,
+    "hits": [
+     [
+      379,
+      67,
+      647
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 300,
+    "left_trials": 10,
+    "middle_ops": 1502,
+    "reuse": 7,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2033,
+    "hits": []
+   }
+  },
+  {
+   "id": 353,
+   "seed": 881474,
+   "sha256": "c4c134e63d88473c4a16c944ffbe6a304ea7448fc61689e4a710d3cf008d8c40",
+   "bytes": 2954,
+   "n": 3290,
+   "crc": "40a460b7",
+   "gap": 201,
+   "step": 67,
+   "phase": 5,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     10088
+    ],
+    [
+     2,
+     10088,
+     10292,
+     15911
+    ],
+    [
+     2,
+     15911,
+     16146,
+     22017
+    ]
+   ],
+   "target": 2,
+   "tags": "SDD",
+   "intended": [
+    541,
+    134,
+    2015
+   ],
+   "grid": 1722,
+   "oracle": [
+    [
+     541,
+     134,
+     2015
+    ]
+   ],
+   "joined": {
+    "triples": 1722,
+    "htries": 6,
+    "htests": 19,
+    "hops": 1042,
+    "left_trials": 38,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 19,
+    "right_trials": 10,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1195,
+    "zlib": 19,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4714,
+    "hits": [
+     [
+      541,
+      134,
+      2015
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1722,
+    "left_trials": 38,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 19,
+    "right_trials": 10,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1195,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2807,
+    "hits": []
+   }
+  },
+  {
+   "id": 354,
+   "seed": 881475,
+   "sha256": "33ce142e13d23c89ba46e11c363e84d0533a404790d6e0db03070209a9c438c1",
+   "bytes": 2281,
+   "n": 3349,
+   "crc": "a1de17e1",
+   "gap": 249,
+   "step": 83,
+   "phase": 23,
+   "blocks": [
+    [
+     2,
+     0,
+     166,
+     5823
+    ],
+    [
+     2,
+     5823,
+     6007,
+     10141
+    ],
+    [
+     2,
+     10141,
+     10430,
+     16251
+    ]
+   ],
+   "target": 2,
+   "tags": "DDD",
+   "intended": [
+    23,
+    166,
+    1268
+   ],
+   "grid": 600,
+   "oracle": [
+    [
+     23,
+     166,
+     1268
+    ]
+   ],
+   "joined": {
+    "triples": 600,
+    "htries": 5,
+    "htests": 1,
+    "hops": 890,
+    "left_trials": 2,
+    "middle_ops": 715,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 6,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1022,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.377,
+    "hits": [
+     [
+      23,
+      166,
+      1268
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 600,
+    "left_trials": 2,
+    "middle_ops": 715,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 6,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1022,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2348,
+    "hits": []
+   }
+  },
+  {
+   "id": 355,
+   "seed": 881476,
+   "sha256": "0d1d612ae34956bca38ab8f955ead84a535fe8702bea543833c652aeba9fff4f",
+   "bytes": 4854,
+   "n": 5726,
+   "crc": "ed149aac",
+   "gap": 249,
+   "step": 83,
+   "phase": 12,
+   "blocks": [
+    [
+     2,
+     0,
+     266,
+     10942
+    ],
+    [
+     2,
+     10942,
+     11160,
+     19457
+    ],
+    [
+     0,
+     19457,
+     19496,
+     29736
+    ],
+    [
+     2,
+     29736,
+     29984,
+     36838
+    ]
+   ],
+   "target": 3,
+   "tags": "DDSD",
+   "intended": [
+    344,
+    166,
+    3747
+   ],
+   "grid": 3080,
+   "oracle": [
+    [
+     344,
+     166,
+     3747
+    ]
+   ],
+   "joined": {
+    "triples": 3080,
+    "htries": 16,
+    "htests": 1,
+    "hops": 1168,
+    "left_trials": 92,
+    "middle_ops": 5798,
+    "reuse": 49,
+    "groups": 19,
+    "splits": 48,
+    "right_trials": 56,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1834,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5023,
+    "hits": [
+     [
+      344,
+      166,
+      3747
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 3080,
+    "left_trials": 92,
+    "middle_ops": 5798,
+    "reuse": 49,
+    "groups": 19,
+    "splits": 48,
+    "right_trials": 56,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1834,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3707,
+    "hits": []
+   }
+  },
+  {
+   "id": 356,
+   "seed": 881477,
+   "sha256": "a0449ad76a5fe5d9cdccbee41c4b26192a8d18b2596d47a9b9312782806ee43a",
+   "bytes": 1901,
+   "n": 2717,
+   "crc": "5adf113b",
+   "gap": 192,
+   "step": 96,
+   "phase": 55,
+   "blocks": [
+    [
+     2,
+     0,
+     174,
+     3493
+    ],
+    [
+     0,
+     3493,
+     3528,
+     10272
+    ],
+    [
+     2,
+     10272,
+     10451,
+     13668
+    ]
+   ],
+   "target": 2,
+   "tags": "DSD",
+   "intended": [
+    343,
+    96,
+    1303
+   ],
+   "grid": 153,
+   "oracle": [
+    [
+     343,
+     96,
+     1303
+    ]
+   ],
+   "joined": {
+    "triples": 153,
+    "htries": 5,
+    "htests": 1,
+    "hops": 322,
+    "left_trials": 13,
+    "middle_ops": 365,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 8,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3026,
+    "hits": [
+     [
+      343,
+      96,
+      1303
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 153,
+    "left_trials": 13,
+    "middle_ops": 365,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 8,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2109,
+    "hits": []
+   }
+  },
+  {
+   "id": 357,
+   "seed": 881478,
+   "sha256": "2097006dea3c57ea98d7c6ccac56a681bc83799e1667270f837939a1d7d75e2c",
+   "bytes": 3539,
+   "n": 4161,
+   "crc": "5b0da8b5",
+   "gap": 480,
+   "step": 96,
+   "phase": 12,
+   "blocks": [
+    [
+     2,
+     0,
+     172,
+     3877
+    ],
+    [
+     2,
+     3877,
+     4123,
+     14650
+    ],
+    [
+     1,
+     14650,
+     14653,
+     14684
+    ],
+    [
+     2,
+     14684,
+     14913,
+     24472
+    ]
+   ],
+   "target": 3,
+   "tags": "DDFD",
+   "intended": [
+    204,
+    288,
+    1836
+   ],
+   "grid": 1984,
+   "oracle": [
+    [
+     204,
+     288,
+     1836
+    ]
+   ],
+   "joined": {
+    "triples": 1984,
+    "htries": 35,
+    "htests": 1,
+    "hops": 1608,
+    "left_trials": 80,
+    "middle_ops": 6310,
+    "reuse": 63,
+    "groups": 13,
+    "splits": 17,
+    "right_trials": 52,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 2998,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.7726,
+    "hits": [
+     [
+      204,
+      288,
+      1836
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1984,
+    "left_trials": 80,
+    "middle_ops": 6310,
+    "reuse": 63,
+    "groups": 13,
+    "splits": 17,
+    "right_trials": 52,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 2998,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3541,
+    "hits": []
+   }
+  },
+  {
+   "id": 358,
+   "seed": 881479,
+   "sha256": "19d7cc2043b98c61099323f8f5fb985f19b8b70d3dc9da1bd2feed5b4ed74ac8",
+   "bytes": 4943,
+   "n": 6262,
+   "crc": "39b9098a",
+   "gap": 256,
+   "step": 128,
+   "phase": 55,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     12920
+    ],
+    [
+     2,
+     12920,
+     13121,
+     19978
+    ],
+    [
+     2,
+     19978,
+     20233,
+     24998
+    ],
+    [
+     2,
+     24998,
+     25209,
+     32008
+    ],
+    [
+     2,
+     32008,
+     32191,
+     37494
+    ]
+   ],
+   "target": 4,
+   "tags": "SDDDD",
+   "intended": [
+    695,
+    128,
+    4023
+   ],
+   "grid": 666,
+   "oracle": [
+    [
+     695,
+     128,
+     4023
+    ]
+   ],
+   "joined": {
+    "triples": 666,
+    "htries": 7,
+    "htests": 13,
+    "hops": 584,
+    "left_trials": 13,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 13,
+    "right_trials": 17,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 3901,
+    "zlib": 13,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.6004,
+    "hits": [
+     [
+      695,
+      128,
+      4023
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 666,
+    "left_trials": 13,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 13,
+    "right_trials": 17,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 3901,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3405,
+    "hits": []
+   }
+  },
+  {
+   "id": 359,
+   "seed": 881480,
+   "sha256": "fc74a22a2aac2b479e63b9d3bcaf928663f23bdc7c8e84463341c1bda49f194b",
+   "bytes": 3544,
+   "n": 4739,
+   "crc": "325080ae",
+   "gap": 512,
+   "step": 128,
+   "phase": 107,
+   "blocks": [
+    [
+     2,
+     0,
+     225,
+     7080
+    ],
+    [
+     2,
+     7080,
+     7265,
+     12157
+    ],
+    [
+     2,
+     12157,
+     12329,
+     16183
+    ],
+    [
+     2,
+     16183,
+     16413,
+     24255
+    ]
+   ],
+   "target": 3,
+   "tags": "DDDD",
+   "intended": [
+    747,
+    384,
+    2027
+   ],
+   "grid": 759,
+   "oracle": [
+    [
+     747,
+     384,
+     2027
+    ]
+   ],
+   "joined": {
+    "triples": 759,
+    "htries": 23,
+    "htests": 1,
+    "hops": 1310,
+    "left_trials": 54,
+    "middle_ops": 5326,
+    "reuse": 33,
+    "groups": 18,
+    "splits": 22,
+    "right_trials": 24,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 2094,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5321,
+    "hits": [
+     [
+      747,
+      384,
+      2027
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 759,
+    "left_trials": 54,
+    "middle_ops": 5326,
+    "reuse": 33,
+    "groups": 18,
+    "splits": 22,
+    "right_trials": 24,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 2094,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.4022,
+    "hits": []
+   }
+  },
+  {
+   "id": 360,
+   "seed": 881481,
+   "sha256": "74f70e68437798845ba969e7de0914b5595d4fa29a283929f60d61ec7b88ac4e",
+   "bytes": 3022,
+   "n": 2459,
+   "crc": "6d16c3a7",
+   "gap": 1000,
+   "step": 250,
+   "phase": 106,
+   "blocks": [
+    [
+     2,
+     0,
+     263,
+     6843
+    ],
+    [
+     2,
+     6843,
+     7127,
+     16170
+    ]
+   ],
+   "target": 1,
+   "tags": "DD",
+   "intended": [
+    606,
+    250,
+    856
+   ],
+   "grid": 84,
+   "oracle": [
+    [
+     606,
+     250,
+     856
+    ]
+   ],
+   "joined": {
+    "triples": 84,
+    "htries": 4,
+    "htests": 1,
+    "hops": 1423,
+    "left_trials": 12,
+    "middle_ops": 5152,
+    "reuse": 10,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3968,
+    "hits": [
+     [
+      606,
+      250,
+      856
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 84,
+    "left_trials": 12,
+    "middle_ops": 5152,
+    "reuse": 10,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2863,
+    "hits": []
+   }
+  },
+  {
+   "id": 361,
+   "seed": 881482,
+   "sha256": "a7365bfde4d640246a9d948a5fa1beeee8622c4f602ed54a751bb6270be81d28",
+   "bytes": 3582,
+   "n": 3199,
+   "crc": "eb846bda",
+   "gap": 1250,
+   "step": 250,
+   "phase": 15,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     5464
+    ],
+    [
+     2,
+     5464,
+     5681,
+     11940
+    ],
+    [
+     2,
+     11940,
+     12125,
+     18653
+    ]
+   ],
+   "target": 2,
+   "tags": "SDD",
+   "intended": [
+    15,
+    500,
+    1515
+   ],
+   "grid": 180,
+   "oracle": [
+    [
+     15,
+     500,
+     1515
+    ]
+   ],
+   "joined": {
+    "triples": 180,
+    "htries": 4,
+    "htests": 3,
+    "hops": 1237,
+    "left_trials": 12,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 3,
+    "right_trials": 3,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 774,
+    "zlib": 3,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3742,
+    "hits": [
+     [
+      15,
+      500,
+      1515
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 180,
+    "left_trials": 12,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 3,
+    "right_trials": 3,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 774,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2416,
+    "hits": []
+   }
+  },
+  {
+   "id": 362,
+   "seed": 881483,
+   "sha256": "2e166995b8696c963d469fcecb2733f949f0c795e3b7b26abdc07699be0b0ff1",
+   "bytes": 3193,
+   "n": 3141,
+   "crc": "69bd1e1c",
+   "gap": 1536,
+   "step": 512,
+   "phase": 231,
+   "blocks": [
+    [
+     2,
+     0,
+     169,
+     3352
+    ],
+    [
+     2,
+     3352,
+     3542,
+     9928
+    ],
+    [
+     2,
+     9928,
+     10116,
+     13254
+    ]
+   ],
+   "target": 2,
+   "tags": "DDD",
+   "intended": [
+    231,
+    512,
+    1255
+   ],
+   "grid": 6,
+   "oracle": [
+    [
+     231,
+     512,
+     1255
+    ]
+   ],
+   "joined": {
+    "triples": 6,
+    "htries": 1,
+    "htests": 1,
+    "hops": 280,
+    "left_trials": 6,
+    "middle_ops": 1872,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 1,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 706,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3459,
+    "hits": [
+     [
+      231,
+      512,
+      1255
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 6,
+    "left_trials": 6,
+    "middle_ops": 1872,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 1,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 706,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2667,
+    "hits": []
+   }
+  },
+  {
+   "id": 363,
+   "seed": 881484,
+   "sha256": "3a9d24cb049f8c02524344936734bb45b03a7481a35b8ab719f2830b85d6ca3e",
+   "bytes": 5042,
+   "n": 5010,
+   "crc": "ed7f0ece",
+   "gap": 1024,
+   "step": 512,
+   "phase": 416,
+   "blocks": [
+    [
+     2,
+     0,
+     252,
+     9510
+    ],
+    [
+     2,
+     9510,
+     9741,
+     17577
+    ],
+    [
+     0,
+     17577,
+     17616,
+     23800
+    ],
+    [
+     2,
+     23800,
+     24036,
+     32138
+    ]
+   ],
+   "target": 3,
+   "tags": "DDSD",
+   "intended": [
+    928,
+    512,
+    2976
+   ],
+   "grid": 28,
+   "oracle": [
+    [
+     928,
+     512,
+     2976
+    ]
+   ],
+   "joined": {
+    "triples": 28,
+    "htries": 4,
+    "htests": 1,
+    "hops": 1389,
+    "left_trials": 6,
+    "middle_ops": 2169,
+    "reuse": 1,
+    "groups": 3,
+    "splits": 3,
+    "right_trials": 3,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 729,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4035,
+    "hits": [
+     [
+      928,
+      512,
+      2976
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 28,
+    "left_trials": 6,
+    "middle_ops": 2169,
+    "reuse": 1,
+    "groups": 3,
+    "splits": 3,
+    "right_trials": 3,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 729,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3127,
+    "hits": []
+   }
+  },
+  {
+   "id": 364,
+   "seed": 881485,
+   "sha256": "5abc8b0814c161eafe7cb59d904f48f54ad842962d22c25dd554379d379fd061",
+   "bytes": 3285,
+   "n": 3683,
+   "crc": "924a1e91",
+   "gap": 192,
+   "step": 64,
+   "phase": 58,
+   "blocks": [
+    [
+     2,
+     0,
+     213,
+     10470
+    ],
+    [
+     0,
+     10470,
+     10512,
+     16072
+    ],
+    [
+     2,
+     16072,
+     16340,
+     24740
+    ]
+   ],
+   "target": 2,
+   "tags": "DSD",
+   "intended": [
+    954,
+    64,
+    2042
+   ],
+   "grid": 2256,
+   "oracle": [
+    [
+     954,
+     64,
+     2042
+    ]
+   ],
+   "joined": {
+    "triples": 2256,
+    "htries": 16,
+    "htests": 6,
+    "hops": 1293,
+    "left_trials": 64,
+    "middle_ops": 4181,
+    "reuse": 36,
+    "groups": 5,
+    "splits": 35,
+    "right_trials": 22,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 6,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4565,
+    "hits": [
+     [
+      954,
+      64,
+      2042
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 2256,
+    "left_trials": 64,
+    "middle_ops": 4181,
+    "reuse": 36,
+    "groups": 5,
+    "splits": 35,
+    "right_trials": 22,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3098,
+    "hits": []
+   }
+  },
+  {
+   "id": 365,
+   "seed": 881486,
+   "sha256": "dfd2cf01652994e5a2aa285632f1aa485262cabd258b6214c5c407c8e187d981",
+   "bytes": 2529,
+   "n": 3031,
+   "crc": "54ccd0b6",
+   "gap": 320,
+   "step": 64,
+   "phase": 22,
+   "blocks": [
+    [
+     2,
+     0,
+     258,
+     5360
+    ],
+    [
+     2,
+     5360,
+     5589,
+     10260
+    ],
+    [
+     1,
+     10260,
+     10263,
+     10294
+    ],
+    [
+     2,
+     10294,
+     10512,
+     17668
+    ]
+   ],
+   "target": 3,
+   "tags": "DDFD",
+   "intended": [
+    470,
+    192,
+    1302
+   ],
+   "grid": 2380,
+   "oracle": [
+    [
+     470,
+     192,
+     1302
+    ]
+   ],
+   "joined": {
+    "triples": 2380,
+    "htries": 24,
+    "htests": 1,
+    "hops": 1252,
+    "left_trials": 88,
+    "middle_ops": 6920,
+    "reuse": 77,
+    "groups": 12,
+    "splits": 16,
+    "right_trials": 36,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 2402,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5137,
+    "hits": [
+     [
+      470,
+      192,
+      1302
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 2380,
+    "left_trials": 88,
+    "middle_ops": 6920,
+    "reuse": 77,
+    "groups": 12,
+    "splits": 16,
+    "right_trials": 36,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 2402,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3404,
+    "hits": []
+   }
+  },
+  {
+   "id": 366,
+   "seed": 881487,
+   "sha256": "198102479e87c7c84b000e02afdf889d2cacfe42689a03db2b8199a9e3abbe5d",
+   "bytes": 3480,
+   "n": 4145,
+   "crc": "12abe95f",
+   "gap": 268,
+   "step": 67,
+   "phase": 23,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     5816
+    ],
+    [
+     2,
+     5816,
+     5991,
+     9750
+    ],
+    [
+     2,
+     9750,
+     10001,
+     15054
+    ],
+    [
+     2,
+     15054,
+     15305,
+     21086
+    ],
+    [
+     2,
+     21086,
+     21278,
+     25690
+    ]
+   ],
+   "target": 4,
+   "tags": "SDDDD",
+   "intended": [
+    559,
+    134,
+    2636
+   ],
+   "grid": 3384,
+   "oracle": [
+    [
+     559,
+     134,
+     2636
+    ]
+   ],
+   "joined": {
+    "triples": 3384,
+    "htries": 14,
+    "htests": 11,
+    "hops": 823,
+    "left_trials": 33,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 11,
+    "right_trials": 26,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 3310,
+    "zlib": 11,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5161,
+    "hits": [
+     [
+      559,
+      134,
+      2636
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 3384,
+    "left_trials": 33,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 11,
+    "right_trials": 26,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 3310,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3063,
+    "hits": []
+   }
+  },
+  {
+   "id": 367,
+   "seed": 881488,
+   "sha256": "f8feff49fcd12fc835a36d36c9f9de6a37916681b44e7c0547d9b31e1ed2d9aa",
+   "bytes": 3726,
+   "n": 4792,
+   "crc": "8d5e2934",
+   "gap": 268,
+   "step": 67,
+   "phase": 2,
+   "blocks": [
+    [
+     2,
+     0,
+     186,
+     3780
+    ],
+    [
+     2,
+     3780,
+     3990,
+     10218
+    ],
+    [
+     2,
+     10218,
+     10486,
+     19100
+    ],
+    [
+     2,
+     19100,
+     19313,
+     27659
+    ]
+   ],
+   "target": 3,
+   "tags": "DDDD",
+   "intended": [
+    69,
+    134,
+    2414
+   ],
+   "grid": 3978,
+   "oracle": [
+    [
+     69,
+     134,
+     2414
+    ]
+   ],
+   "joined": {
+    "triples": 3978,
+    "htries": 4,
+    "htests": 1,
+    "hops": 1427,
+    "left_trials": 3,
+    "middle_ops": 735,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 29,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 5560,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4213,
+    "hits": [
+     [
+      69,
+      134,
+      2414
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 3978,
+    "left_trials": 3,
+    "middle_ops": 735,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 29,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 5560,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3472,
+    "hits": []
+   }
+  },
+  {
+   "id": 368,
+   "seed": 881489,
+   "sha256": "b78243edac6b8c550bd2fb3ace575042fc44efe637d6dc2d75f1ca48681da6a8",
+   "bytes": 2031,
+   "n": 2437,
+   "crc": "bdb3c6f8",
+   "gap": 249,
+   "step": 83,
+   "phase": 63,
+   "blocks": [
+    [
+     2,
+     0,
+     197,
+     10405
+    ],
+    [
+     2,
+     10405,
+     10584,
+     14250
+    ]
+   ],
+   "target": 1,
+   "tags": "DD",
+   "intended": [
+    63,
+    83,
+    1308
+   ],
+   "grid": 420,
+   "oracle": [],
+   "joined": {
+    "triples": 420,
+    "htries": 4,
+    "htests": 1,
+    "hops": 692,
+    "left_trials": 2,
+    "middle_ops": 1682,
+    "reuse": 1,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3161,
+    "hits": []
+   },
+   "legacy": {
+    "triples": 420,
+    "left_trials": 2,
+    "middle_ops": 1682,
+    "reuse": 1,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3881,
+    "hits": []
+   }
+  },
+  {
+   "id": 369,
+   "seed": 881490,
+   "sha256": "04834cd3419cca74c98678edd43d72feb55bc62edbe7fb85f0f9f311ccc2c750",
+   "bytes": 3735,
+   "n": 3974,
+   "crc": "60fd7065",
+   "gap": 415,
+   "step": 83,
+   "phase": 78,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     13352
+    ],
+    [
+     2,
+     13352,
+     13580,
+     19213
+    ],
+    [
+     2,
+     19213,
+     19455,
+     26559
+    ]
+   ],
+   "target": 2,
+   "tags": "SDD",
+   "intended": [
+    991,
+    166,
+    2402
+   ],
+   "grid": 3120,
+   "oracle": [
+    [
+     991,
+     166,
+     2402
+    ]
+   ],
+   "joined": {
+    "triples": 3120,
+    "htries": 8,
+    "htests": 20,
+    "hops": 1254,
+    "left_trials": 80,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 20,
+    "right_trials": 8,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1912,
+    "zlib": 20,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5288,
+    "hits": [
+     [
+      991,
+      166,
+      2402
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 3120,
+    "left_trials": 80,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 20,
+    "right_trials": 8,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1912,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2745,
+    "hits": []
+   }
+  },
+  {
+   "id": 370,
+   "seed": 881491,
+   "sha256": "bae58b02a9fd70e08d2ac5ea2597a6fb8f655364a1c957372c9f3be6b7ef35f7",
+   "bytes": 2905,
+   "n": 3772,
+   "crc": "4fd9be0c",
+   "gap": 288,
+   "step": 96,
+   "phase": 47,
+   "blocks": [
+    [
+     2,
+     0,
+     218,
+     10379
+    ],
+    [
+     2,
+     10379,
+     10628,
+     14775
+    ],
+    [
+     2,
+     14775,
+     14975,
+     20936
+    ]
+   ],
+   "target": 2,
+   "tags": "DDD",
+   "intended": [
+    1199,
+    192,
+    1871
+   ],
+   "grid": 702,
+   "oracle": [
+    [
+     1199,
+     192,
+     1871
+    ]
+   ],
+   "joined": {
+    "triples": 702,
+    "htries": 8,
+    "htests": 1,
+    "hops": 1053,
+    "left_trials": 28,
+    "middle_ops": 3068,
+    "reuse": 24,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 10,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1720,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3773,
+    "hits": [
+     [
+      1199,
+      192,
+      1871
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 702,
+    "left_trials": 28,
+    "middle_ops": 3068,
+    "reuse": 24,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 10,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1720,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2704,
+    "hits": []
+   }
+  },
+  {
+   "id": 371,
+   "seed": 881492,
+   "sha256": "03df7f23a0c463c04266518f09d54fb96739658c97b69b2a84d6325ef1209124",
+   "bytes": 4048,
+   "n": 4659,
+   "crc": "4b3720f3",
+   "gap": 288,
+   "step": 96,
+   "phase": 19,
+   "blocks": [
+    [
+     2,
+     0,
+     280,
+     6109
+    ],
+    [
+     2,
+     6109,
+     6327,
+     13653
+    ],
+    [
+     0,
+     13653,
+     13688,
+     20080
+    ],
+    [
+     2,
+     20080,
+     20309,
+     30077
+    ]
+   ],
+   "target": 3,
+   "tags": "DDSD",
+   "intended": [
+    307,
+    96,
+    2515
+   ],
+   "grid": 1482,
+   "oracle": [
+    [
+     307,
+     96,
+     2515
+    ]
+   ],
+   "joined": {
+    "triples": 1482,
+    "htries": 5,
+    "htests": 1,
+    "hops": 1620,
+    "left_trials": 6,
+    "middle_ops": 893,
+    "reuse": 5,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 17,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1129,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.761,
+    "hits": [
+     [
+      307,
+      96,
+      2515
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1482,
+    "left_trials": 6,
+    "middle_ops": 893,
+    "reuse": 5,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 17,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1129,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2965,
+    "hits": []
+   }
+  },
+  {
+   "id": 372,
+   "seed": 881493,
+   "sha256": "bdd57cee5f02cb4e5a5a9658f8b0aaaece90062b55a63cbac24fcf0c88e214a0",
+   "bytes": 3504,
+   "n": 3391,
+   "crc": "ec63024e",
+   "gap": 640,
+   "step": 128,
+   "phase": 57,
+   "blocks": [
+    [
+     2,
+     0,
+     201,
+     8782
+    ],
+    [
+     0,
+     8782,
+     8824,
+     17856
+    ],
+    [
+     2,
+     17856,
+     18088,
+     22906
+    ]
+   ],
+   "target": 2,
+   "tags": "DSD",
+   "intended": [
+    953,
+    384,
+    2233
+   ],
+   "grid": 924,
+   "oracle": [
+    [
+     953,
+     384,
+     2233
+    ]
+   ],
+   "joined": {
+    "triples": 924,
+    "htries": 28,
+    "htests": 1,
+    "hops": 800,
+    "left_trials": 80,
+    "middle_ops": 6038,
+    "reuse": 40,
+    "groups": 18,
+    "splits": 31,
+    "right_trials": 32,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4548,
+    "hits": [
+     [
+      953,
+      384,
+      2233
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 924,
+    "left_trials": 80,
+    "middle_ops": 6038,
+    "reuse": 40,
+    "groups": 18,
+    "splits": 31,
+    "right_trials": 32,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3014,
+    "hits": []
+   }
+  },
+  {
+   "id": 373,
+   "seed": 881494,
+   "sha256": "6580b61369e95c94621ac90994391186ead76a50d1c6d441217c14629f657b73",
+   "bytes": 3712,
+   "n": 4255,
+   "crc": "0054eda3",
+   "gap": 640,
+   "step": 128,
+   "phase": 74,
+   "blocks": [
+    [
+     2,
+     0,
+     194,
+     7869
+    ],
+    [
+     2,
+     7869,
+     8143,
+     17760
+    ],
+    [
+     1,
+     17760,
+     17763,
+     17794
+    ],
+    [
+     2,
+     17794,
+     18007,
+     24574
+    ]
+   ],
+   "target": 3,
+   "tags": "DDFD",
+   "intended": [
+    74,
+    384,
+    2250
+   ],
+   "grid": 1104,
+   "oracle": [
+    [
+     74,
+     384,
+     2250
+    ]
+   ],
+   "joined": {
+    "triples": 1104,
+    "htries": 4,
+    "htests": 1,
+    "hops": 1141,
+    "left_trials": 4,
+    "middle_ops": 1720,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 9,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 2468,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3726,
+    "hits": [
+     [
+      74,
+      384,
+      2250
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1104,
+    "left_trials": 4,
+    "middle_ops": 1720,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 9,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 2468,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2939,
+    "hits": []
+   }
+  },
+  {
+   "id": 374,
+   "seed": 881495,
+   "sha256": "45c61f08deccc0387b5526495b37906a7c4f05fe47351030429b6b53ac889ba7",
+   "bytes": 5144,
+   "n": 5962,
+   "crc": "d5957feb",
+   "gap": 750,
+   "step": 250,
+   "phase": 230,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     11216
+    ],
+    [
+     2,
+     11216,
+     11401,
+     18257
+    ],
+    [
+     2,
+     18257,
+     18447,
+     22111
+    ],
+    [
+     2,
+     22111,
+     22305,
+     25809
+    ],
+    [
+     2,
+     25809,
+     26061,
+     35147
+    ]
+   ],
+   "target": 4,
+   "tags": "SDDDD",
+   "intended": [
+    980,
+    250,
+    3230
+   ],
+   "grid": 272,
+   "oracle": [
+    [
+     980,
+     250,
+     3230
+    ]
+   ],
+   "joined": {
+    "triples": 272,
+    "htries": 5,
+    "htests": 5,
+    "hops": 1445,
+    "left_trials": 10,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 5,
+    "right_trials": 7,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 1415,
+    "zlib": 5,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4946,
+    "hits": [
+     [
+      980,
+      250,
+      3230
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 272,
+    "left_trials": 10,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 5,
+    "right_trials": 7,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 1415,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.4419,
+    "hits": []
+   }
+  },
+  {
+   "id": 375,
+   "seed": 881496,
+   "sha256": "24a7b9e8e1f04c6e2e9e3f8cd25564d93d6246f2ece5a09e046bc6c2583a5edd",
+   "bytes": 4387,
+   "n": 4993,
+   "crc": "a86c3ada",
+   "gap": 500,
+   "step": 250,
+   "phase": 163,
+   "blocks": [
+    [
+     2,
+     0,
+     212,
+     8479
+    ],
+    [
+     2,
+     8479,
+     8764,
+     16886
+    ],
+    [
+     2,
+     16886,
+     17123,
+     27303
+    ],
+    [
+     2,
+     27303,
+     27501,
+     31094
+    ]
+   ],
+   "target": 3,
+   "tags": "DDDD",
+   "intended": [
+    413,
+    250,
+    3413
+   ],
+   "grid": 105,
+   "oracle": [
+    [
+     413,
+     250,
+     3413
+    ]
+   ],
+   "joined": {
+    "triples": 105,
+    "htries": 4,
+    "htests": 1,
+    "hops": 663,
+    "left_trials": 14,
+    "middle_ops": 4911,
+    "reuse": 7,
+    "groups": 5,
+    "splits": 6,
+    "right_trials": 9,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 3178,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4287,
+    "hits": [
+     [
+      413,
+      250,
+      3413
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 105,
+    "left_trials": 14,
+    "middle_ops": 4911,
+    "reuse": 7,
+    "groups": 5,
+    "splits": 6,
+    "right_trials": 9,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 3178,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3582,
+    "hits": []
+   }
+  },
+  {
+   "id": 376,
+   "seed": 881497,
+   "sha256": "03dc6cefdb3fd82605829cf1e6d4cf7f414e2460746616ed5c17ab07ac4078df",
+   "bytes": 3685,
+   "n": 2734,
+   "crc": "19a33e8e",
+   "gap": 1536,
+   "step": 512,
+   "phase": 493,
+   "blocks": [
+    [
+     2,
+     0,
+     223,
+     7827
+    ],
+    [
+     2,
+     7827,
+     8048,
+     17190
+    ]
+   ],
+   "target": 1,
+   "tags": "DD",
+   "intended": [
+    493,
+    512,
+    1005
+   ],
+   "grid": 12,
+   "oracle": [
+    [
+     493,
+     512,
+     1005
+    ]
+   ],
+   "joined": {
+    "triples": 12,
+    "htries": 3,
+    "htests": 1,
+    "hops": 1481,
+    "left_trials": 4,
+    "middle_ops": 2085,
+    "reuse": 1,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3201,
+    "hits": [
+     [
+      493,
+      512,
+      1005
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 12,
+    "left_trials": 4,
+    "middle_ops": 2085,
+    "reuse": 1,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3013,
+    "hits": []
+   }
+  },
+  {
+   "id": 377,
+   "seed": 881498,
+   "sha256": "e4b7870403344af4671bee7a598dda7e800edd9da792dfbb7b4e1abec8430758",
+   "bytes": 4416,
+   "n": 4282,
+   "crc": "74e4c916",
+   "gap": 1024,
+   "step": 512,
+   "phase": 505,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     13488
+    ],
+    [
+     2,
+     13488,
+     13656,
+     20339
+    ],
+    [
+     2,
+     20339,
+     20601,
+     27136
+    ]
+   ],
+   "target": 2,
+   "tags": "SDD",
+   "intended": [
+    1017,
+    512,
+    2553
+   ],
+   "grid": 15,
+   "oracle": [
+    [
+     1017,
+     512,
+     2553
+    ]
+   ],
+   "joined": {
+    "triples": 15,
+    "htries": 1,
+    "htests": 3,
+    "hops": 1020,
+    "left_trials": 3,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 3,
+    "right_trials": 1,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 394,
+    "zlib": 3,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3437,
+    "hits": [
+     [
+      1017,
+      512,
+      2553
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 15,
+    "left_trials": 3,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 3,
+    "right_trials": 1,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 394,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.248,
+    "hits": []
+   }
+  },
+  {
+   "id": 378,
+   "seed": 881499,
+   "sha256": "5a4ff931aa3ad02b97813f3362844b162b0234be8c376fa2e95f0a6b18db721b",
+   "bytes": 2623,
+   "n": 3183,
+   "crc": "dc24fb59",
+   "gap": 192,
+   "step": 64,
+   "phase": 16,
+   "blocks": [
+    [
+     2,
+     0,
+     236,
+     8716
+    ],
+    [
+     2,
+     8716,
+     8956,
+     14969
+    ],
+    [
+     2,
+     14969,
+     15227,
+     19443
+    ]
+   ],
+   "target": 2,
+   "tags": "DDD",
+   "intended": [
+    464,
+    128,
+    1872
+   ],
+   "grid": 1406,
+   "oracle": [
+    [
+     464,
+     128,
+     1872
+    ]
+   ],
+   "joined": {
+    "triples": 1406,
+    "htries": 30,
+    "htests": 1,
+    "hops": 669,
+    "left_trials": 58,
+    "middle_ops": 4877,
+    "reuse": 48,
+    "groups": 11,
+    "splits": 31,
+    "right_trials": 22,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1548,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5128,
+    "hits": [
+     [
+      464,
+      128,
+      1872
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1406,
+    "left_trials": 58,
+    "middle_ops": 4877,
+    "reuse": 48,
+    "groups": 11,
+    "splits": 31,
+    "right_trials": 22,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1548,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3103,
+    "hits": []
+   }
+  },
+  {
+   "id": 379,
+   "seed": 881500,
+   "sha256": "2e963f9b277268cf172b0506683c767fd92e4f88de03410b2f2c9d66e353e4a3",
+   "bytes": 3528,
+   "n": 4179,
+   "crc": "72ef077f",
+   "gap": 192,
+   "step": 64,
+   "phase": 5,
+   "blocks": [
+    [
+     2,
+     0,
+     171,
+     4463
+    ],
+    [
+     2,
+     4463,
+     4643,
+     8531
+    ],
+    [
+     0,
+     8531,
+     8568,
+     20304
+    ],
+    [
+     2,
+     20304,
+     20521,
+     26681
+    ]
+   ],
+   "target": 3,
+   "tags": "DDSD",
+   "intended": [
+    197,
+    128,
+    2565
+   ],
+   "grid": 2756,
+   "oracle": [
+    [
+     197,
+     128,
+     2565
+    ]
+   ],
+   "joined": {
+    "triples": 2756,
+    "htries": 12,
+    "htests": 1,
+    "hops": 1032,
+    "left_trials": 6,
+    "middle_ops": 863,
+    "reuse": 1,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 62,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 888,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4019,
+    "hits": [
+     [
+      197,
+      128,
+      2565
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 2756,
+    "left_trials": 6,
+    "middle_ops": 863,
+    "reuse": 1,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 62,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 888,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2889,
+    "hits": []
+   }
+  },
+  {
+   "id": 380,
+   "seed": 881501,
+   "sha256": "1cd2351ed7bcaf32dcf4de42e4c7e65ec5f2e5b85d67836430c1c9ff31c96d76",
+   "bytes": 3613,
+   "n": 3830,
+   "crc": "1042c8b2",
+   "gap": 335,
+   "step": 67,
+   "phase": 6,
+   "blocks": [
+    [
+     2,
+     0,
+     188,
+     7091
+    ],
+    [
+     0,
+     7091,
+     7128,
+     15888
+    ],
+    [
+     2,
+     15888,
+     16177,
+     26223
+    ]
+   ],
+   "target": 2,
+   "tags": "DSD",
+   "intended": [
+    475,
+    134,
+    2016
+   ],
+   "grid": 4704,
+   "oracle": [
+    [
+     475,
+     134,
+     2016
+    ]
+   ],
+   "joined": {
+    "triples": 4704,
+    "htries": 8,
+    "htests": 1,
+    "hops": 1539,
+    "left_trials": 28,
+    "middle_ops": 2153,
+    "reuse": 23,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 32,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3548,
+    "hits": [
+     [
+      475,
+      134,
+      2016
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 4704,
+    "left_trials": 28,
+    "middle_ops": 2153,
+    "reuse": 23,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 32,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2621,
+    "hits": []
+   }
+  },
+  {
+   "id": 381,
+   "seed": 881502,
+   "sha256": "e7a01a0b1bae444e439fc280d384d37732c5d748102d7cfafb76b31395163e28",
+   "bytes": 2976,
+   "n": 3773,
+   "crc": "a8687395",
+   "gap": 335,
+   "step": 67,
+   "phase": 29,
+   "blocks": [
+    [
+     2,
+     0,
+     215,
+     4462
+    ],
+    [
+     2,
+     4462,
+     4664,
+     13054
+    ],
+    [
+     1,
+     13054,
+     13057,
+     13088
+    ],
+    [
+     2,
+     13088,
+     13308,
+     21128
+    ]
+   ],
+   "target": 3,
+   "tags": "DDFD",
+   "intended": [
+    297,
+    67,
+    1637
+   ],
+   "grid": 2964,
+   "oracle": [
+    [
+     297,
+     67,
+     1637
+    ]
+   ],
+   "joined": {
+    "triples": 2964,
+    "htries": 45,
+    "htests": 1,
+    "hops": 1330,
+    "left_trials": 96,
+    "middle_ops": 7145,
+    "reuse": 82,
+    "groups": 12,
+    "splits": 17,
+    "right_trials": 60,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 3082,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.561,
+    "hits": [
+     [
+      297,
+      67,
+      1637
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 2964,
+    "left_trials": 96,
+    "middle_ops": 7145,
+    "reuse": 82,
+    "groups": 12,
+    "splits": 17,
+    "right_trials": 60,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 3082,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3455,
+    "hits": []
+   }
+  },
+  {
+   "id": 382,
+   "seed": 881503,
+   "sha256": "8ac654b4721ccd86aaf14a1d631968b784748d39980bc7212dc35c53b6fcf7fd",
+   "bytes": 4176,
+   "n": 5400,
+   "crc": "29108959",
+   "gap": 415,
+   "step": 83,
+   "phase": 49,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     11016
+    ],
+    [
+     2,
+     11016,
+     11207,
+     16882
+    ],
+    [
+     2,
+     16882,
+     17145,
+     22729
+    ],
+    [
+     2,
+     22729,
+     22913,
+     26772
+    ],
+    [
+     2,
+     26772,
+     26955,
+     30088
+    ]
+   ],
+   "target": 4,
+   "tags": "SDDDD",
+   "intended": [
+    630,
+    332,
+    3369
+   ],
+   "grid": 3960,
+   "oracle": [
+    [
+     630,
+     332,
+     3369
+    ]
+   ],
+   "joined": {
+    "triples": 3960,
+    "htries": 19,
+    "htests": 16,
+    "hops": 385,
+    "left_trials": 64,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 16,
+    "right_trials": 26,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 3676,
+    "zlib": 16,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.6734,
+    "hits": [
+     [
+      630,
+      332,
+      3369
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 3960,
+    "left_trials": 64,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 16,
+    "right_trials": 26,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 3676,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3957,
+    "hits": []
+   }
+  },
+  {
+   "id": 383,
+   "seed": 881504,
+   "sha256": "c3454adb77d22169326888e8be004ea519f617edf0c9cbbce103bc52fafaf2d4",
+   "bytes": 3092,
+   "n": 3793,
+   "crc": "717b04bf",
+   "gap": 166,
+   "step": 83,
+   "phase": 64,
+   "blocks": [
+    [
+     2,
+     0,
+     238,
+     6895
+    ],
+    [
+     2,
+     6895,
+     7090,
+     11935
+    ],
+    [
+     2,
+     11935,
+     12167,
+     16253
+    ],
+    [
+     2,
+     16253,
+     16503,
+     23405
+    ]
+   ],
+   "target": 3,
+   "tags": "DDDD",
+   "intended": [
+    313,
+    83,
+    2056
+   ],
+   "grid": 595,
+   "oracle": [
+    [
+     313,
+     83,
+     2056
+    ]
+   ],
+   "joined": {
+    "triples": 595,
+    "htries": 6,
+    "htests": 1,
+    "hops": 1087,
+    "left_trials": 4,
+    "middle_ops": 922,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 14,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1695,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3712,
+    "hits": [
+     [
+      313,
+      83,
+      2056
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 595,
+    "left_trials": 4,
+    "middle_ops": 922,
+    "reuse": 1,
+    "groups": 1,
+    "splits": 1,
+    "right_trials": 14,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1695,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2749,
+    "hits": []
+   }
+  },
+  {
+   "id": 384,
+   "seed": 881505,
+   "sha256": "afd973000fcb036a763d5f1310c993c4905b853cd2eb8eea8d21681990b3581c",
+   "bytes": 1682,
+   "n": 2118,
+   "crc": "be8a673d",
+   "gap": 192,
+   "step": 96,
+   "phase": 68,
+   "blocks": [
+    [
+     2,
+     0,
+     182,
+     4378
+    ],
+    [
+     2,
+     4378,
+     4597,
+     11916
+    ]
+   ],
+   "target": 1,
+   "tags": "DD",
+   "intended": [
+    452,
+    96,
+    548
+   ],
+   "grid": 105,
+   "oracle": [
+    [
+     452,
+     96,
+     548
+    ]
+   ],
+   "joined": {
+    "triples": 105,
+    "htries": 3,
+    "htests": 1,
+    "hops": 1184,
+    "left_trials": 6,
+    "middle_ops": 1742,
+    "reuse": 4,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.277,
+    "hits": [
+     [
+      452,
+      96,
+      548
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 105,
+    "left_trials": 6,
+    "middle_ops": 1742,
+    "reuse": 4,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.1961,
+    "hits": []
+   }
+  },
+  {
+   "id": 385,
+   "seed": 881506,
+   "sha256": "a277e8581a4da0b456376df61b87632d10d4e4f48ba67202980a51d897353136",
+   "bytes": 3017,
+   "n": 3492,
+   "crc": "98661aee",
+   "gap": 480,
+   "step": 96,
+   "phase": 53,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     10512
+    ],
+    [
+     2,
+     10512,
+     10681,
+     14069
+    ],
+    [
+     2,
+     14069,
+     14256,
+     20296
+    ]
+   ],
+   "target": 2,
+   "tags": "SDD",
+   "intended": [
+    821,
+    192,
+    1781
+   ],
+   "grid": 1300,
+   "oracle": [
+    [
+     821,
+     192,
+     1781
+    ]
+   ],
+   "joined": {
+    "triples": 1300,
+    "htries": 4,
+    "htests": 14,
+    "hops": 1108,
+    "left_trials": 56,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 14,
+    "right_trials": 4,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 196,
+    "zlib": 14,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4213,
+    "hits": [
+     [
+      821,
+      192,
+      1781
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1300,
+    "left_trials": 56,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 14,
+    "right_trials": 4,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 196,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2383,
+    "hits": []
+   }
+  },
+  {
+   "id": 386,
+   "seed": 881507,
+   "sha256": "642ff876194b07666b0f59c4e79858f84282298801d4302eda680a6804f34da6",
+   "bytes": 2883,
+   "n": 3041,
+   "crc": "b1aad427",
+   "gap": 640,
+   "step": 128,
+   "phase": 70,
+   "blocks": [
+    [
+     2,
+     0,
+     175,
+     3557
+    ],
+    [
+     2,
+     3557,
+     3747,
+     7475
+    ],
+    [
+     2,
+     7475,
+     7771,
+     17937
+    ]
+   ],
+   "target": 2,
+   "tags": "DDD",
+   "intended": [
+    326,
+    512,
+    966
+   ],
+   "grid": 544,
+   "oracle": [
+    [
+     326,
+     512,
+     966
+    ]
+   ],
+   "joined": {
+    "triples": 544,
+    "htries": 24,
+    "htests": 1,
+    "hops": 1554,
+    "left_trials": 40,
+    "middle_ops": 3760,
+    "reuse": 26,
+    "groups": 4,
+    "splits": 10,
+    "right_trials": 12,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 565,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.475,
+    "hits": [
+     [
+      326,
+      512,
+      966
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 544,
+    "left_trials": 40,
+    "middle_ops": 3760,
+    "reuse": 26,
+    "groups": 4,
+    "splits": 10,
+    "right_trials": 12,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 565,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3145,
+    "hits": []
+   }
+  },
+  {
+   "id": 387,
+   "seed": 881508,
+   "sha256": "f308f0b82da1894f957425ccb5fa614e286ffe02803db4329adc2083fcaf72a9",
+   "bytes": 4343,
+   "n": 4745,
+   "crc": "626dc4e5",
+   "gap": 640,
+   "step": 128,
+   "phase": 67,
+   "blocks": [
+    [
+     2,
+     0,
+     214,
+     7348
+    ],
+    [
+     2,
+     7348,
+     7534,
+     12332
+    ],
+    [
+     0,
+     12332,
+     12368,
+     19984
+    ],
+    [
+     2,
+     19984,
+     20190,
+     29620
+    ]
+   ],
+   "target": 3,
+   "tags": "DDSD",
+   "intended": [
+    323,
+    384,
+    2499
+   ],
+   "grid": 1624,
+   "oracle": [
+    [
+     323,
+     384,
+     2499
+    ]
+   ],
+   "joined": {
+    "triples": 1624,
+    "htries": 33,
+    "htests": 1,
+    "hops": 1555,
+    "left_trials": 88,
+    "middle_ops": 6488,
+    "reuse": 47,
+    "groups": 22,
+    "splits": 32,
+    "right_trials": 48,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 983,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5183,
+    "hits": [
+     [
+      323,
+      384,
+      2499
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1624,
+    "left_trials": 88,
+    "middle_ops": 6488,
+    "reuse": 47,
+    "groups": 22,
+    "splits": 32,
+    "right_trials": 48,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 983,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.353,
+    "hits": []
+   }
+  },
+  {
+   "id": 388,
+   "seed": 881509,
+   "sha256": "f806006ff9b4266d05b90f69efd030e8ee65c8b8b61fd71f613136c5a78e94bb",
+   "bytes": 4202,
+   "n": 3537,
+   "crc": "ee97013a",
+   "gap": 1250,
+   "step": 250,
+   "phase": 200,
+   "blocks": [
+    [
+     2,
+     0,
+     218,
+     8439
+    ],
+    [
+     0,
+     8439,
+     8480,
+     19384
+    ],
+    [
+     2,
+     19384,
+     19608,
+     23609
+    ]
+   ],
+   "target": 2,
+   "tags": "DSD",
+   "intended": [
+    200,
+    1000,
+    2450
+   ],
+   "grid": 264,
+   "oracle": [
+    [
+     200,
+     1000,
+     2450
+    ]
+   ],
+   "joined": {
+    "triples": 264,
+    "htries": 4,
+    "htests": 1,
+    "hops": 722,
+    "left_trials": 4,
+    "middle_ops": 1682,
+    "reuse": 1,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 10,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.323,
+    "hits": [
+     [
+      200,
+      1000,
+      2450
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 264,
+    "left_trials": 4,
+    "middle_ops": 1682,
+    "reuse": 1,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 10,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2294,
+    "hits": []
+   }
+  },
+  {
+   "id": 389,
+   "seed": 881510,
+   "sha256": "6bcc9b1ff8932a4deea86ff36c4c2334afb44e2b77ceb86e006587fd1a4e7f52",
+   "bytes": 4115,
+   "n": 3709,
+   "crc": "9d27fd2e",
+   "gap": 1250,
+   "step": 250,
+   "phase": 29,
+   "blocks": [
+    [
+     2,
+     0,
+     294,
+     10077
+    ],
+    [
+     2,
+     10077,
+     10296,
+     16032
+    ],
+    [
+     1,
+     16032,
+     16035,
+     16066
+    ],
+    [
+     2,
+     16066,
+     16302,
+     22916
+    ]
+   ],
+   "target": 3,
+   "tags": "DDFD",
+   "intended": [
+    1029,
+    500,
+    2029
+   ],
+   "grid": 264,
+   "oracle": [
+    [
+     1029,
+     500,
+     2029
+    ]
+   ],
+   "joined": {
+    "triples": 264,
+    "htries": 19,
+    "htests": 1,
+    "hops": 1061,
+    "left_trials": 32,
+    "middle_ops": 6592,
+    "reuse": 23,
+    "groups": 10,
+    "splits": 11,
+    "right_trials": 8,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1012,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.497,
+    "hits": [
+     [
+      1029,
+      500,
+      2029
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 264,
+    "left_trials": 32,
+    "middle_ops": 6592,
+    "reuse": 23,
+    "groups": 10,
+    "splits": 11,
+    "right_trials": 8,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1012,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.4325,
+    "hits": []
+   }
+  },
+  {
+   "id": 390,
+   "seed": 881511,
+   "sha256": "65f0718afe287e6222d88768fc2ae511f1d1b1d3cb229aa2c9d4352106167caa",
+   "bytes": 7231,
+   "n": 6149,
+   "crc": "e52490dd",
+   "gap": 2560,
+   "step": 512,
+   "phase": 241,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     9880
+    ],
+    [
+     2,
+     9880,
+     10114,
+     15278
+    ],
+    [
+     2,
+     15278,
+     15491,
+     22603
+    ],
+    [
+     2,
+     22603,
+     22837,
+     30592
+    ],
+    [
+     2,
+     30592,
+     30820,
+     37365
+    ]
+   ],
+   "target": 4,
+   "tags": "SDDDD",
+   "intended": [
+    753,
+    2048,
+    3825
+   ],
+   "grid": 144,
+   "oracle": [
+    [
+     753,
+     2048,
+     3825
+    ]
+   ],
+   "joined": {
+    "triples": 144,
+    "htries": 2,
+    "htests": 2,
+    "hops": 1083,
+    "left_trials": 8,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 2,
+    "right_trials": 5,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 1360,
+    "zlib": 2,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4444,
+    "hits": [
+     [
+      753,
+      2048,
+      3825
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 144,
+    "left_trials": 8,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 2,
+    "right_trials": 5,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 1360,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.349,
+    "hits": []
+   }
+  },
+  {
+   "id": 391,
+   "seed": 881512,
+   "sha256": "fbcf74527ecd022c029079d5917ebde662ca24c433c2e10f2109abf45acbaba1",
+   "bytes": 5648,
+   "n": 4540,
+   "crc": "698f9bf8",
+   "gap": 2048,
+   "step": 512,
+   "phase": 378,
+   "blocks": [
+    [
+     2,
+     0,
+     226,
+     9374
+    ],
+    [
+     2,
+     9374,
+     9649,
+     18335
+    ],
+    [
+     2,
+     18335,
+     18524,
+     23255
+    ],
+    [
+     2,
+     23255,
+     23509,
+     28796
+    ]
+   ],
+   "target": 3,
+   "tags": "DDDD",
+   "intended": [
+    378,
+    512,
+    2938
+   ],
+   "grid": 63,
+   "oracle": [],
+   "joined": {
+    "triples": 63,
+    "htries": 4,
+    "htests": 1,
+    "hops": 834,
+    "left_trials": 3,
+    "middle_ops": 2453,
+    "reuse": 1,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 5,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 2030,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3772,
+    "hits": []
+   },
+   "legacy": {
+    "triples": 63,
+    "left_trials": 3,
+    "middle_ops": 2453,
+    "reuse": 1,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 5,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 2030,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3178,
+    "hits": []
+   }
+  },
+  {
+   "id": 392,
+   "seed": 881513,
+   "sha256": "b0eb7d983d9dff79120040839873f57064e0579c10105e60cea7868c76e55cfb",
+   "bytes": 2089,
+   "n": 2467,
+   "crc": "9418594f",
+   "gap": 256,
+   "step": 64,
+   "phase": 19,
+   "blocks": [
+    [
+     2,
+     0,
+     250,
+     5225
+    ],
+    [
+     2,
+     5225,
+     5428,
+     14660
+    ]
+   ],
+   "target": 1,
+   "tags": "DD",
+   "intended": [
+    595,
+    128,
+    659
+   ],
+   "grid": 1218,
+   "oracle": [
+    [
+     595,
+     128,
+     659
+    ]
+   ],
+   "joined": {
+    "triples": 1218,
+    "htries": 15,
+    "htests": 1,
+    "hops": 1640,
+    "left_trials": 33,
+    "middle_ops": 2591,
+    "reuse": 30,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4609,
+    "hits": [
+     [
+      595,
+      128,
+      659
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1218,
+    "left_trials": 33,
+    "middle_ops": 2591,
+    "reuse": 30,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2215,
+    "hits": []
+   }
+  },
+  {
+   "id": 393,
+   "seed": 881514,
+   "sha256": "062e72f4d188400e0b61985d65b247b5eadcd3fd503b292945f9c845c2a4d451",
+   "bytes": 2974,
+   "n": 4134,
+   "crc": "d62e82b1",
+   "gap": 128,
+   "step": 64,
+   "phase": 61,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     7456
+    ],
+    [
+     2,
+     7456,
+     7642,
+     15333
+    ],
+    [
+     2,
+     15333,
+     15537,
+     22766
+    ]
+   ],
+   "target": 2,
+   "tags": "SDD",
+   "intended": [
+    125,
+    64,
+    1917
+   ],
+   "grid": 946,
+   "oracle": [
+    [
+     125,
+     64,
+     1917
+    ]
+   ],
+   "joined": {
+    "triples": 946,
+    "htries": 6,
+    "htests": 14,
+    "hops": 1121,
+    "left_trials": 14,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 14,
+    "right_trials": 15,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1679,
+    "zlib": 14,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4783,
+    "hits": [
+     [
+      125,
+      64,
+      1917
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 946,
+    "left_trials": 14,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 14,
+    "right_trials": 15,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1679,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2827,
+    "hits": []
+   }
+  },
+  {
+   "id": 394,
+   "seed": 881515,
+   "sha256": "f0d1d3caeff34056c39cd67af6d64265c841b64589a99334635e53c556c54ee5",
+   "bytes": 2999,
+   "n": 4011,
+   "crc": "8354f6da",
+   "gap": 201,
+   "step": 67,
+   "phase": 41,
+   "blocks": [
+    [
+     2,
+     0,
+     230,
+     10174
+    ],
+    [
+     2,
+     10174,
+     10329,
+     17821
+    ],
+    [
+     2,
+     17821,
+     18020,
+     22381
+    ]
+   ],
+   "target": 2,
+   "tags": "DDD",
+   "intended": [
+    1180,
+    134,
+    2252
+   ],
+   "grid": 1722,
+   "oracle": [
+    [
+     1180,
+     134,
+     2252
+    ]
+   ],
+   "joined": {
+    "triples": 1722,
+    "htries": 10,
+    "htests": 1,
+    "hops": 767,
+    "left_trials": 38,
+    "middle_ops": 2729,
+    "reuse": 33,
+    "groups": 3,
+    "splits": 3,
+    "right_trials": 28,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1636,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4283,
+    "hits": [
+     [
+      1180,
+      134,
+      2252
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1722,
+    "left_trials": 38,
+    "middle_ops": 2729,
+    "reuse": 33,
+    "groups": 3,
+    "splits": 3,
+    "right_trials": 28,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1636,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3584,
+    "hits": []
+   }
+  },
+  {
+   "id": 395,
+   "seed": 881516,
+   "sha256": "a57cc10810f8dc142af984b784997e4c19bb7c27b91fc2340e7f622449308775",
+   "bytes": 4105,
+   "n": 4976,
+   "crc": "b5090b50",
+   "gap": 201,
+   "step": 67,
+   "phase": 17,
+   "blocks": [
+    [
+     2,
+     0,
+     223,
+     6905
+    ],
+    [
+     2,
+     6905,
+     7188,
+     15583
+    ],
+    [
+     0,
+     15583,
+     15624,
+     23008
+    ],
+    [
+     2,
+     23008,
+     23200,
+     31225
+    ]
+   ],
+   "target": 3,
+   "tags": "DDSD",
+   "intended": [
+    151,
+    67,
+    2898
+   ],
+   "grid": 3422,
+   "oracle": [
+    [
+     151,
+     67,
+     2898
+    ]
+   ],
+   "joined": {
+    "triples": 3422,
+    "htries": 12,
+    "htests": 1,
+    "hops": 1466,
+    "left_trials": 4,
+    "middle_ops": 1281,
+    "reuse": 3,
+    "groups": 3,
+    "splits": 3,
+    "right_trials": 58,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1888,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4618,
+    "hits": [
+     [
+      151,
+      67,
+      2898
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 3422,
+    "left_trials": 4,
+    "middle_ops": 1281,
+    "reuse": 3,
+    "groups": 3,
+    "splits": 3,
+    "right_trials": 58,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 1888,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3001,
+    "hits": []
+   }
+  },
+  {
+   "id": 396,
+   "seed": 881517,
+   "sha256": "6c3f4aa94efc9505f07563adb02be9b6c9eb1aa94f554c686cf9c2c24f24eeb0",
+   "bytes": 3130,
+   "n": 3523,
+   "crc": "0cba5cd7",
+   "gap": 332,
+   "step": 83,
+   "phase": 41,
+   "blocks": [
+    [
+     2,
+     0,
+     170,
+     3311
+    ],
+    [
+     0,
+     3311,
+     3352,
+     15592
+    ],
+    [
+     2,
+     15592,
+     15837,
+     22384
+    ]
+   ],
+   "target": 2,
+   "tags": "DSD",
+   "intended": [
+    290,
+    83,
+    1950
+   ],
+   "grid": 1683,
+   "oracle": [
+    [
+     290,
+     83,
+     1950
+    ]
+   ],
+   "joined": {
+    "triples": 1683,
+    "htries": 31,
+    "htests": 1,
+    "hops": 1024,
+    "left_trials": 72,
+    "middle_ops": 1281,
+    "reuse": 12,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 18,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4001,
+    "hits": [
+     [
+      290,
+      83,
+      1950
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1683,
+    "left_trials": 72,
+    "middle_ops": 1281,
+    "reuse": 12,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 18,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2475,
+    "hits": []
+   }
+  },
+  {
+   "id": 397,
+   "seed": 881518,
+   "sha256": "1724739fcc4ba30890e8e4116d9717a1990aa4601a4f96f12a26c4460a0daee9",
+   "bytes": 2312,
+   "n": 3223,
+   "crc": "b724984e",
+   "gap": 249,
+   "step": 83,
+   "phase": 44,
+   "blocks": [
+    [
+     2,
+     0,
+     240,
+     6382
+    ],
+    [
+     2,
+     6382,
+     6551,
+     11387
+    ],
+    [
+     1,
+     11387,
+     11390,
+     11421
+    ],
+    [
+     2,
+     11421,
+     11644,
+     16498
+    ]
+   ],
+   "target": 3,
+   "tags": "DDFD",
+   "intended": [
+    210,
+    83,
+    1455
+   ],
+   "grid": 600,
+   "oracle": [
+    [
+     210,
+     83,
+     1455
+    ]
+   ],
+   "joined": {
+    "triples": 600,
+    "htries": 13,
+    "htests": 2,
+    "hops": 790,
+    "left_trials": 36,
+    "middle_ops": 2639,
+    "reuse": 28,
+    "groups": 6,
+    "splits": 18,
+    "right_trials": 14,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 514,
+    "zlib": 2,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4286,
+    "hits": [
+     [
+      210,
+      83,
+      1455
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 600,
+    "left_trials": 36,
+    "middle_ops": 2639,
+    "reuse": 28,
+    "groups": 6,
+    "splits": 18,
+    "right_trials": 14,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 514,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3158,
+    "hits": []
+   }
+  },
+  {
+   "id": 398,
+   "seed": 881519,
+   "sha256": "f65b77dc34a0fba782ad2293a8e97ba5b3b72eb70e86a46bb2c322b8304c28e9",
+   "bytes": 4702,
+   "n": 5908,
+   "crc": "e96a4e29",
+   "gap": 288,
+   "step": 96,
+   "phase": 1,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     10840
+    ],
+    [
+     2,
+     10840,
+     11028,
+     15030
+    ],
+    [
+     2,
+     15030,
+     15298,
+     24585
+    ],
+    [
+     2,
+     24585,
+     24796,
+     29095
+    ],
+    [
+     2,
+     29095,
+     29278,
+     35311
+    ]
+   ],
+   "target": 4,
+   "tags": "SDDDD",
+   "intended": [
+    769,
+    192,
+    3649
+   ],
+   "grid": 2070,
+   "oracle": [
+    [
+     769,
+     192,
+     3649
+    ]
+   ],
+   "joined": {
+    "triples": 2070,
+    "htries": 6,
+    "htests": 14,
+    "hops": 830,
+    "left_trials": 28,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 14,
+    "right_trials": 23,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 2937,
+    "zlib": 14,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.5981,
+    "hits": [
+     [
+      769,
+      192,
+      3649
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 2070,
+    "left_trials": 28,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 14,
+    "right_trials": 23,
+    "matched": 0,
+    "passes": 4,
+    "decodes": 2937,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.3773,
+    "hits": []
+   }
+  },
+  {
+   "id": 399,
+   "seed": 881520,
+   "sha256": "10c6862980ee1464a376465ec0ef01abc7737ed3918a9507d00ebfc09de1f956",
+   "bytes": 4175,
+   "n": 5134,
+   "crc": "8b848a71",
+   "gap": 480,
+   "step": 96,
+   "phase": 60,
+   "blocks": [
+    [
+     2,
+     0,
+     264,
+     10086
+    ],
+    [
+     2,
+     10086,
+     10302,
+     15011
+    ],
+    [
+     2,
+     15011,
+     15227,
+     22746
+    ],
+    [
+     2,
+     22746,
+     22948,
+     29554
+    ]
+   ],
+   "target": 3,
+   "tags": "DDDD",
+   "intended": [
+    924,
+    96,
+    2844
+   ],
+   "grid": 2812,
+   "oracle": [
+    [
+     924,
+     96,
+     2844
+    ]
+   ],
+   "joined": {
+    "triples": 2812,
+    "htries": 45,
+    "htests": 1,
+    "hops": 1180,
+    "left_trials": 116,
+    "middle_ops": 12686,
+    "reuse": 103,
+    "groups": 25,
+    "splits": 57,
+    "right_trials": 60,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 6278,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.6441,
+    "hits": [
+     [
+      924,
+      96,
+      2844
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 2812,
+    "left_trials": 116,
+    "middle_ops": 12686,
+    "reuse": 103,
+    "groups": 25,
+    "splits": 57,
+    "right_trials": 60,
+    "matched": 0,
+    "passes": 3,
+    "decodes": 6278,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.4376,
+    "hits": []
+   }
+  },
+  {
+   "id": 400,
+   "seed": 881521,
+   "sha256": "7c87ea0e88fef68c7c52c266cc820e009a6ed6f428f123aa32fa5c1a185f39db",
+   "bytes": 1771,
+   "n": 1958,
+   "crc": "8ea56596",
+   "gap": 512,
+   "step": 128,
+   "phase": 13,
+   "blocks": [
+    [
+     2,
+     0,
+     201,
+     5036
+    ],
+    [
+     2,
+     5036,
+     5230,
+     10071
+    ]
+   ],
+   "target": 1,
+   "tags": "DD",
+   "intended": [
+    141,
+    256,
+    653
+   ],
+   "grid": 135,
+   "oracle": [
+    [
+     141,
+     256,
+     653
+    ]
+   ],
+   "joined": {
+    "triples": 135,
+    "htries": 6,
+    "htests": 1,
+    "hops": 923,
+    "left_trials": 3,
+    "middle_ops": 936,
+    "reuse": 1,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.2905,
+    "hits": [
+     [
+      141,
+      256,
+      653
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 135,
+    "left_trials": 3,
+    "middle_ops": 936,
+    "reuse": 1,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.1862,
+    "hits": []
+   }
+  },
+  {
+   "id": 401,
+   "seed": 881522,
+   "sha256": "a07d833533244902a418c84e58ab53ac94bafdff381de195ff2a9ff7a456125e",
+   "bytes": 4218,
+   "n": 4347,
+   "crc": "ceecaed4",
+   "gap": 640,
+   "step": 128,
+   "phase": 7,
+   "blocks": [
+    [
+     0,
+     0,
+     40,
+     11824
+    ],
+    [
+     2,
+     11824,
+     12008,
+     19252
+    ],
+    [
+     2,
+     19252,
+     19543,
+     28618
+    ]
+   ],
+   "target": 2,
+   "tags": "SDD",
+   "intended": [
+    903,
+    512,
+    2439
+   ],
+   "grid": 1512,
+   "oracle": [
+    [
+     903,
+     512,
+     2439
+    ]
+   ],
+   "joined": {
+    "triples": 1512,
+    "htries": 3,
+    "htests": 12,
+    "hops": 1394,
+    "left_trials": 48,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 12,
+    "right_trials": 7,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1462,
+    "zlib": 12,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.4604,
+    "hits": [
+     [
+      903,
+      512,
+      2439
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 1512,
+    "left_trials": 48,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 1,
+    "splits": 12,
+    "right_trials": 7,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 1462,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2767,
+    "hits": []
+   }
+  },
+  {
+   "id": 402,
+   "seed": 881523,
+   "sha256": "a6f20652640aa811fa0fa8a8dd16e909c4467224eabf8fe3df8a0b83fea4ff4e",
+   "bytes": 3003,
+   "n": 3604,
+   "crc": "c4d2e025",
+   "gap": 500,
+   "step": 250,
+   "phase": 237,
+   "blocks": [
+    [
+     2,
+     0,
+     187,
+     7953
+    ],
+    [
+     2,
+     7953,
+     8150,
+     13888
+    ],
+    [
+     2,
+     13888,
+     14163,
+     20022
+    ]
+   ],
+   "target": 2,
+   "tags": "DDD",
+   "intended": [
+    737,
+    250,
+    1737
+   ],
+   "grid": 45,
+   "oracle": [
+    [
+     737,
+     250,
+     1737
+    ]
+   ],
+   "joined": {
+    "triples": 45,
+    "htries": 5,
+    "htests": 1,
+    "hops": 936,
+    "left_trials": 7,
+    "middle_ops": 3444,
+    "reuse": 2,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 2,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 939,
+    "zlib": 1,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_and_header",
+    "ms": 0.3849,
+    "hits": [
+     [
+      737,
+      250,
+      1737
+     ]
+    ]
+   },
+   "legacy": {
+    "triples": 45,
+    "left_trials": 7,
+    "middle_ops": 3444,
+    "reuse": 2,
+    "groups": 2,
+    "splits": 2,
+    "right_trials": 2,
+    "matched": 0,
+    "passes": 2,
+    "decodes": 939,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 0.2848,
+    "hits": []
+   }
+  }
+ ]
+}

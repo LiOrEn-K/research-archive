@@ -1,0 +1,57 @@
+{
+ "version": "1.3.2",
+ "limits": [
+  16,
+  64,
+  262144
+ ],
+ "modulus": 32,
+ "r": 28,
+ "hits": [
+  {
+   "runs": [
+    [
+     230526976,
+     28672
+    ],
+    [
+     230674432,
+     12288
+    ],
+    [
+     230875136,
+     8192
+    ],
+    [
+     231104512,
+     6248
+    ]
+   ],
+   "size": 55400,
+   "output_size": 129273,
+   "sha256": "193f684ab2e093572b5fc981c98f983dea4006750262e6f684da260d66378068",
+   "output_sha256": "aca4ea764da54fa0539d1c18f20341867a3edc750d27634f8727d17ea71fda53"
+  }
+ ],
+ "metrics": {
+  "cuts": 7,
+  "first_jumps": 448,
+  "first_kept": 218,
+  "second_edges": 896,
+  "second_branches": 57344,
+  "third_edges": 211376,
+  "viable_trials": 13528064,
+  "selected_edges": 6882,
+  "tested": 440448,
+  "consumed": 16622044965,
+  "emitted": 27193910143,
+  "accepted": 1
+ },
+ "seconds": 71.67140560003463,
+ "pos": 230526976,
+ "band": "851da682f2ae788cb01dec9555e63b6cca3ffd7e2803670a080c5fded4261f93",
+ "source": "0995341886a335bb10e1e1bd2b2ab446cd32f02dbde3908d2eaa3294656d8bba",
+ "exe": "b887f45890153e972a88409c359492ad05cb409616b094abc4ee31055b9f5eb0",
+ "geometric": 4587520,
+ "passed": true
+}

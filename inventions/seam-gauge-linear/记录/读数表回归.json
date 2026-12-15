@@ -1,0 +1,21 @@
+{
+  "stats": {
+    "match": 30000,
+    "edge": 172,
+    "cases": 360000,
+    "miss": 13492,
+    "flip": 0,
+    "worst": 0,
+    "invalid": 15,
+    "commonMode": {
+      "ok": true,
+      "k": 24,
+      "value": 0.21818181818181817,
+      "near": false,
+      "edge": false,
+      "R": 0,
+      "T": 0
+    }
+  },
+  "errors": []
+}

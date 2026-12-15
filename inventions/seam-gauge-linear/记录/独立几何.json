@@ -1,0 +1,100 @@
+{
+  "00_fit.stl": {
+    "size_mm": [
+      35.0,
+      26.0,
+      15.0
+    ],
+    "layers": 75,
+    "relative_volume_diff": 3.436927551444168e-07
+  },
+  "01_bridge_28.stl": {
+    "size_mm": [
+      142.0,
+      84.0,
+      15.0
+    ],
+    "layers": 75,
+    "relative_volume_diff": 8.408532619493491e-07,
+    "ball_seats_work_orientation": [
+      [
+        -33,
+        0
+      ],
+      [
+        87,
+        0
+      ],
+      [
+        -33,
+        32
+      ]
+    ],
+    "vertical_fractions_near_far_side": {
+      "printed_body": [
+        0.31186,
+        0.499427,
+        0.188713
+      ],
+      "finger": [
+        0.5625,
+        0.125,
+        0.3125
+      ],
+      "probe": [
+        0.725,
+        0.275,
+        0.0
+      ]
+    }
+  },
+  "01_bridge_42.stl": {
+    "size_mm": [
+      142.0,
+      84.0,
+      15.0
+    ],
+    "layers": 75,
+    "relative_volume_diff": 6.706811167814381e-07,
+    "ball_seats_work_orientation": [
+      [
+        -33,
+        0
+      ],
+      [
+        87,
+        0
+      ],
+      [
+        -33,
+        32
+      ]
+    ],
+    "vertical_fractions_near_far_side": {
+      "printed_body": [
+        0.311592,
+        0.499573,
+        0.188835
+      ],
+      "finger": [
+        0.5625,
+        0.125,
+        0.3125
+      ],
+      "probe": [
+        0.725,
+        0.275,
+        0.0
+      ]
+    }
+  },
+  "02_frame_optional.stl": {
+    "size_mm": [
+      14.0,
+      71.6,
+      2.4
+    ],
+    "layers": 12,
+    "relative_volume_diff": 5.29372471159939e-09
+  }
+}

@@ -1,0 +1,192 @@
+{
+ "large": [
+  {
+   "gap": 1024,
+   "phase": 0,
+   "size": 100000,
+   "crc": "40dd8abe",
+   "one": {
+    "ms": 2.2887,
+    "tries": 129,
+    "eligible": 196,
+    "pruned": 67,
+    "clones": 129,
+    "hits": []
+   },
+   "two": {
+    "triples": 19110,
+    "left_trials": 0,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 19110,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "full_grid",
+    "ms": 296.301,
+    "hits": [
+     [
+      10240,
+      512,
+      51200
+     ]
+    ]
+   },
+   "raw_sha256": "eefa0f224dd271a1164579e3f6c7c4bdba4996e78d141e6bf77c1ce188b5b807"
+  },
+  {
+   "gap": 1024,
+   "phase": 0,
+   "size": 120000,
+   "crc": "eac7b823",
+   "one": {
+    "ms": 2.9332,
+    "tries": 129,
+    "eligible": 235,
+    "pruned": 106,
+    "clones": 129,
+    "hits": []
+   },
+   "two": {
+    "triples": 27495,
+    "left_trials": 0,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 27495,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "full_grid",
+    "ms": 371.899,
+    "hits": [
+     [
+      10240,
+      512,
+      51200
+     ]
+    ]
+   },
+   "raw_sha256": "d2ec7962f5ffe115a22362b9b059d6c71095e0af793d3398b317aef5ed783d78"
+  },
+  {
+   "gap": 1024,
+   "phase": 0,
+   "size": 140000,
+   "crc": "f8ae355a",
+   "one": {
+    "ms": 3.6403,
+    "tries": 129,
+    "eligible": 274,
+    "pruned": 145,
+    "clones": 129,
+    "hits": []
+   },
+   "two": {
+    "triples": 37401,
+    "left_trials": 127,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 1.3438,
+    "hits": []
+   },
+   "diagonal": {
+    "scope": "same_stored_only",
+    "hits": [
+     [
+      10240,
+      512,
+      51200
+     ]
+    ],
+    "grid": 8128,
+    "crc_probes": 256,
+    "zlib": 1
+   },
+   "raw_sha256": "d00ef176ae948704018f3204c442eec921e1f4afe1e097522830fdd89006588f"
+  },
+  {
+   "gap": 1024,
+   "phase": 0,
+   "size": 200000,
+   "crc": "1673f150",
+   "one": {
+    "ms": 5.7658,
+    "tries": 129,
+    "eligible": 391,
+    "pruned": 262,
+    "clones": 129,
+    "hits": []
+   },
+   "two": {
+    "triples": 76245,
+    "left_trials": 127,
+    "middle_ops": 0,
+    "reuse": 0,
+    "groups": 0,
+    "splits": 0,
+    "right_trials": 0,
+    "matched": 0,
+    "passes": 0,
+    "decodes": 0,
+    "zlib": 0,
+    "rectangles": 0,
+    "area": 0,
+    "axis": 0,
+    "prefix_crc": 0,
+    "suffix_crc": 0,
+    "joined": 0,
+    "scope": "pivot_only",
+    "ms": 1.7371,
+    "hits": []
+   },
+   "diagonal": {
+    "scope": "same_stored_only",
+    "hits": [
+     [
+      10240,
+      512,
+      51200
+     ]
+    ],
+    "grid": 8128,
+    "crc_probes": 256,
+    "zlib": 1
+   },
+   "raw_sha256": "7d47e9142c4fc92a1a649380fe59797317c9c79435a2702299e1d23f9a24fd97"
+  }
+ ],
+ "random": 80,
+ "brute": 48219
+}

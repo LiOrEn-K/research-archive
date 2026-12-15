@@ -1,0 +1,80 @@
+[
+  {
+    "index": 1,
+    "file": "模型/01_base.stl",
+    "sha256": "3fd1ee30203da9f94e9807dde844c042401053e6690528c292aa5947a3e277c4",
+    "name": "01.internal.txt"
+  },
+  {
+    "index": 2,
+    "file": "模型/02_guide.stl",
+    "sha256": "e7143bfdbeac312e634cd61ed5600de36016e12d528179d00fd23f9049f69ddd",
+    "name": "02.internal.txt"
+  },
+  {
+    "index": 3,
+    "file": "模型/03_lid.stl",
+    "sha256": "1b7e04e09570991e161fce9d69c148199d4129011bec64b3fbc2e4ca1f2bef0d",
+    "name": "03.internal.txt"
+  },
+  {
+    "index": 4,
+    "file": "模型/04_pull.stl",
+    "sha256": "bd3b3c7674a8311ac0688b16b019c5f1ae1efa2d25841597f5959ad92f4ce582",
+    "name": "04.internal.txt"
+  },
+  {
+    "index": 5,
+    "file": "模型/05_link_L.stl",
+    "sha256": "85774ddae6413bd25895111194f2226c6dce3fe2a68a1c99b62167d43d9d72ed",
+    "name": "05.internal.txt"
+  },
+  {
+    "index": 6,
+    "file": "模型/06_bridge.stl",
+    "sha256": "630ba2198e8b76dc499514b3ff0b456b05ea03c2d26b1065ec46fa451ae52644",
+    "name": "06.internal.txt"
+  },
+  {
+    "index": 7,
+    "file": "模型/07_link_R.stl",
+    "sha256": "85774ddae6413bd25895111194f2226c6dce3fe2a68a1c99b62167d43d9d72ed",
+    "name": "07.internal.txt"
+  },
+  {
+    "index": 8,
+    "file": "模型/08_flag.stl",
+    "sha256": "79d9667ca093e426bf1f25d932616e8cc2eeba65f3c4d3bb04a1e8cabfb757c3",
+    "name": "08.internal.txt"
+  },
+  {
+    "index": 9,
+    "file": "模型/09_testpin.stl",
+    "sha256": "4a86e149c777d820b905ac6ec5c32c8b274b9abdfa6462c9b537173f0b169d51",
+    "name": "09.internal.txt"
+  },
+  {
+    "index": 10,
+    "file": "模型/10_reset.stl",
+    "sha256": "f2aa3f0d2143b4d2f26937721e95e23f92ed446070c19e6f6b776e5b1f1bfe31",
+    "name": "10.internal.txt"
+  },
+  {
+    "index": 11,
+    "file": "模型/11_control.stl",
+    "sha256": "2cdb8da61f333d03b592fcc3e21b2d0729124d328b7cf4e9c11dc4eb6810da67",
+    "name": "11.internal.txt"
+  },
+  {
+    "index": 12,
+    "file": "试打与排版/A_pilot.stl",
+    "sha256": "a19692d43d36d416f5b4683871681b62d5b12abdcfdc8a80f9fcf0d6b8edd197",
+    "name": "12.internal.txt"
+  },
+  {
+    "index": 13,
+    "file": "试打与排版/B_main.stl",
+    "sha256": "28713348a9981d1fb1a10db439053ea97d607f9c1a51930a78ee4f1636e75238",
+    "name": "13.internal.txt"
+  }
+]

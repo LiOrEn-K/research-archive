@@ -1,0 +1,261 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>回声桥 · 三期研究与技术交底</title>
+<style>
+*{box-sizing:border-box}body{font:17px/1.86 system-ui,"Microsoft YaHei",sans-serif;color:#1e3746;margin:auto;background:#f6f7f4}nav{display:flex;gap:1.2em;align-items:center;flex-wrap:wrap;font-size:.95em;margin:auto;max-width:1120px;padding:25px 20px}nav strong{margin-right:auto;color:#133950}a{color:#036c71;text-decoration-thickness:1px;text-underline-offset:4px;overflow-wrap:anywhere}section{margin:0 auto 2em;max-width:1080px;background:white;padding:clamp(20px,5vw,70px);border-top:5px solid #0e7477}.n{letter-spacing:3px;font: bold .85em monospace;color:#127173}h1,h2,h3{line-height:1.45;font-weight:650}h1{font-size:clamp(25px,3vw,36px);margin:.4em 0 .8em}h2{margin-top:1.8em;font-size:1.45em}h3{margin-top:1.6em;font-size:1.18em}li+li{margin-top:10px}table{border-collapse:collapse;width:100%;font-size:.91em;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #d8e2e3;padding:10px 12px;text-align:left;vertical-align:top}tr:nth-child(2n){background:#f2f6f6}th{color:white;background:#153e4f}code{font-size:.9em;word-break:break-word;background:#edf5f4}pre{padding:14px;background:#edf5f4;white-space:pre-wrap;overflow-wrap:anywhere}section>p:first-of-type{font-size:1.08em}
+@media(max-width:700px){table{font-size:.83em}td,th{padding:4px}nav{gap:.6em}}@media print{nav{display:none}body,section{background:white;font-size:10.5pt}section{padding:15px 0;break-before:page}tr,pre{break-inside:avoid}h2,h3{break-after:avoid}}
+</style><nav><strong>回声桥　/　2026.12.14</strong><a href="#p0">实测结果</a><a href="#p1">专利与反证</a><a href="#p2">复验步骤</a></nav><main><section id="p0"><span class="n">01 / 03</span><h1>回声桥三期｜一份被分成 14 段的 ZIP，能否不靠文件分配记录找回来？</h1>
+<p><strong>能，已经在公开原盘上复现。</strong> 但这次更重要的结果是圈定了使用条件。原盘只要还留着文件分配记录，普通方法也能找回这份 ZIP。抹掉这批记录后，新方法才多找回它。适合继续研发的产品形态是数据恢复工具的补救模块，不是替换现有工具的全盘扫描器。</p>
+<h2>1. 在原盘上，哪一份是多找回来的？</h2>
+<p>三张 <a href="https://github.com/jlerouge/relic-dataset/tree/cb7de624fb3c50f73e9a78e40111e3ca8a555a5c">RELIC 1.0 测试盘</a> 各约 2 GiB。发布方用 Windows 反复写入、删除公开文件，另有碎片化和快速格式化情景。它们是第三方制作的基准盘，不是用户电脑送修记录。开发中查看过原始布局，属于已知案例复现。求解程序不读取答案表。</p>
+<p>三盘共有 107 条 ZIP 类记录，按发布方提供的位置拼回再验哈希，有 46 条仍完整。两条记录实际指向同一份数据。去重后是 45 个物理实例、23 种文件内容。其中 13 条记录有碎片，只有 5 个仍能从原位置完整读出。<strong>另 8 个已不完整，未计成功，也没有证明能补出丢失数据。</strong></p>
+<table>
+<thead>
+<tr>
+  <th>方法</th>
+  <th style="text-align:right">完整物理实例</th>
+  <th style="text-align:right">其中 5 个完整碎片文件</th>
+  <th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>只接受连续文件</td>
+  <td style="text-align:right">40/45</td>
+  <td style="text-align:right">0/5</td>
+  <td>按 ZIP 结构、长度与校验值检查</td>
+</tr>
+<tr>
+  <td>加相邻文件头间的单次跳转</td>
+  <td style="text-align:right">42/45</td>
+  <td style="text-align:right">2/5</td>
+  <td>能处理部分未压缩成员</td>
+</tr>
+<tr>
+  <td>再加乱序多段搜索</td>
+  <td style="text-align:right">43/45</td>
+  <td style="text-align:right">3/5</td>
+  <td>新增 14 段的 89007</td>
+</tr>
+<tr>
+  <td>常规 NTFS 主文件表（MFT）加连续扫描</td>
+  <td style="text-align:right">44/45</td>
+  <td style="text-align:right">4/5</td>
+  <td>主文件表保存文件位置</td>
+</tr>
+<tr>
+  <td>MFT 加单次跳转</td>
+  <td style="text-align:right">45/45</td>
+  <td style="text-align:right">5/5</td>
+  <td>最有意义的简单对照</td>
+</tr>
+<tr>
+  <td>MFT 加三期完整程序</td>
+  <td style="text-align:right">45/45</td>
+  <td style="text-align:right">5/5</td>
+  <td>原盘相对上一行没有净增量</td>
+</tr>
+</tbody>
+</table>
+<p>评分要求同一镜像、整份归档的 SHA-256 和按逻辑顺序排列的全部物理区间都一致，末簇只计实际文件长度。表中取每个目录尾的首选结果，不按哈希跨盘借用。未匹配的首选输出为 0，不据此推断普遍误报率。详见 <code>records/summary.json</code> 和 <code>score.py</code>。</p>
+<table>
+<thead>
+<tr>
+  <th>文件编号</th>
+  <th>实际状态与结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>89007，已删除 ZIP</td>
+  <td>3,980,016 字节、6 个成员。13 次跳转都在 DEFLATE 数据内，物理地址多次倒退。内容搜索独立找回 14 段；原盘的第 153 号 MFT 记录也能恢复。</td>
+</tr>
+<tr>
+  <td>26283，ODP</td>
+  <td>2 段。断口落在按原样存储的 PNG 内，单次跳转已足够。</td>
+</tr>
+<tr>
+  <td>54632，快速格式化后的 ODT</td>
+  <td>2 段。先前误选了完整副本 49517 的开头，哈希仍正确。现优先保留连续归档已占用的区域，再匹配剩余头部，首选位置变为 173133824 和 1214607360，仍列出其他来源。</td>
+</tr>
+<tr>
+  <td>68981，ODP；87092，PPTX</td>
+  <td>分别为 9 段和 44 段。含多次跳转的未压缩图像。单靠内容未拼全，改由 MFT 分支找回，不计入新算法成绩。</td>
+</tr>
+</tbody>
+</table>
+<p><strong>反证实验。</strong> 在 ntfs-fragmented 的副本上，将 MFT 起点之后第 16 KiB 至第 1 MiB 的区间置零，保留开头的系统记录。磁盘内其他数据不变。MFT 加单跳从该盘 8 个完整实例中找回 6 个；启用多段搜索后找回 7 个，增加的正是 89007。68981 仍失败。此处人为损坏了元数据，不是新增事故。区间及前后摘要见 <code>records/erased.json</code>。</p>
+<h2>2. 如何少做无用的解压？</h2>
+<p>把每段压缩数据想成一段用缩写写成的文字。例如“照抄前面 30 个字节”。两种接法虽然读到了同一条指令，前面 30 个字节却可能不同。直接丢掉一种接法会漏解。反过来，如果两种接法只在后文根本不再引用的位置有区别，就没有必要反复解码整段。</p>
+<p>三期先找能够独立解析的压缩块，再尝试连接不相邻的物理区域。对每一条接法，程序同时记录实际切口、地址跳转量和新增输出长度。筛选后，给同一段数据分别装入两套带位置编码的历史窗口，用标准解压器各解一次。两份输出相比，哪些字节来自历史、具体来自哪里，都可以读出。程序只在这些位置替换真实字节，分别更新各条路径的校验值。最终仍重建原始压缩字节并从头验证。</p>
+<h3>跨越 7 段的首个成员：同一个问题，换四种算法</h3>
+<p>在 89007 第一个成员上轮换执行顺序，每种方法测四次。每次重新构图，计时排除扫描全盘找锚点、加载文件、评分和最终 ZIP 封装。四种方法都找到了同一份压缩数据。</p>
+<table>
+<thead>
+<tr>
+  <th>处理方式</th>
+  <th style="text-align:right">从头解压整个候选流的次数</th>
+  <th style="text-align:right">内部片段送入解码器的字节数</th>
+  <th style="text-align:right">求解耗时中位数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>每个入围组合都完整解压</td>
+  <td style="text-align:right">958</td>
+  <td style="text-align:right">不分段</td>
+  <td style="text-align:right">10.191 秒</td>
+</tr>
+<tr>
+  <td>整个 32 KiB 历史相同才共享</td>
+  <td style="text-align:right">1</td>
+  <td style="text-align:right">281,772,150</td>
+  <td style="text-align:right">4.341 秒</td>
+</tr>
+<tr>
+  <td>三套位置编码窗口</td>
+  <td style="text-align:right">1</td>
+  <td style="text-align:right">104,070,039</td>
+  <td style="text-align:right">3.921 秒</td>
+</tr>
+<tr>
+  <td>两套位置编码窗口</td>
+  <td style="text-align:right">1</td>
+  <td style="text-align:right">81,630,690</td>
+  <td style="text-align:right">3.840 秒</td>
+</tr>
+</tbody>
+</table>
+<p><strong>对比最接近的整窗口复用，片段解码输入减少 71.0%，时间减少 11.5%。</strong> 内部输入字节不是硬盘读取量，不含一次最终重放。与三套窗口相比，时间差约 2.1%，样本不足以推断稳定优势。整张碎片化盘三期内容扫描一次约 13.6 秒。内核时间和整盘时间不可混用。</p>
+<p>另做了不利于本方案的检验。固定两条通过范围筛选的片段链，其接缝选项的笛卡尔积共 62,208,000 项。按地址差单独匹配有 4,332,778 项，按输出长度单独匹配有 958 项，两项同时匹配仍为 958 项。它们是计算所得的组合数，不是完整解压次数。因此不能把这一例的收益归给双条件联合筛选。开启审计后，前两个成员共 962 条经过分段计算的路径又逐一完整解压，预测 CRC 与实算一致。四组时间在 <code>records/bench.json</code>，逐路径核验计数在 <code>records/audit.json</code>。</p>
+<h3>换一种解码器，优势是否还在？</h3>
+<p>从 18 个 OpenBSD 发行文件各取 8 个可定位的动态压缩块。给每块轮换同一文件的 8 个真实历史窗口。144 块共 1,152 次，双窗口法、独立编写的 16 位来源标记解码器和标准解压器得到的字节与 CRC 一致。142 块确实随输入历史改变了输出。只有原配窗口来自原流，其他配对属于受控替换。</p>
+<p>仅比较建立来源映射的时间，双窗口法在 144 块中只赢了 19 块，中位数 318.2 微秒，专用解码器为 243.1 微秒。两者实现不同，前者含两次标准解码调用和输出缓冲开销；这是单块微基准，不是完整恢复时间。保留专用实现作对照。<strong>双窗口法的实际意义在于使用标准解压接口获取依赖关系，不是比所有专用解码器都快。</strong> 见 <code>crosscheck.py</code>、<code>control/tagged.cpp</code> 和 <code>records/cross.json</code>。</p>
+<h2>3. 再换两类真实文件系统</h2>
+<p><strong>公开系统发行盘。</strong> <a href="https://cdn.openbsd.org/pub/OpenBSD/7.7/i386/">OpenBSD 7.7</a> 与 <a href="https://cdn.openbsd.org/pub/OpenBSD/7.8/i386/">7.8</a> 的 i386 安装镜像中，各有 9 份不重复的碎片化 gzip 文件。发行方校验值和文件系统物理区间均对上。完整间接表已经能恢复 18/18，不能将这些文件算作新算法净增量。</p>
+<p>在内存中逐次以 FF 替换间接表的一个 512 字节扇区，每次只破坏一处。开发组单侧外推恢复 97/100，尝试左右两侧的分界点并补查柱面组边界后恢复 100/100；冻结后，7.8 预留组从 94/97 到 97/97。6 个难例分别从左端或右端强行填满都失败。7.7 特有的柱面组修复尚未在预留组单独验证。这是依赖残留指针的另一分支，197 次是同批文件上的故障注入。原始数据和脚本见 <code>FFS</code>。</p>
+<p><strong>本地 NTFS 真实分配。</strong> 以五路并发下载公开的 <a href="https://pypi.org/">PyPI 发行包</a>，按网络返回的顺序写入，不指定物理地址。32 个项目中 31 个符合筛选并成功下载，Plotly 未取得符合大小等条件的包。系统报告 29 个文件不连续。两组各自混合所有文件的实际簇，去掉归属和逻辑次序；未收集其他用户数据，空缺位置不可读，末簇未用部分补零。这是已筛选的页面集合，不等同整盘。</p>
+<p>开发组 14 个碎片文件最终全对。预留组首次按文件摘要找回 11/15，未保存完整区间输出。纠正跨簇头部、再从未分配给已验证归档的区间中尝试拼接后，预留组回归为 15/15，最终两组的每段位置也完全对应。由于已经查看过失败，不能把 29/29 写成盲测结果。该分支依赖页面范围，不能替代乱序多段实验。另筛过 Ubuntu、Debian 与两张 Android 镜像，没有检出符合筛选条件的碎片化目标，不计成绩。</p>
+<h2>4. 三轮审核如何改变了结论</h2>
+<ol>
+<li><strong>先查能否推翻创新点。</strong> 文件邻接图、位级拼接、历史标记与 CRC 均有前例。旧版只检查首个成功分支，两组可重放反例各漏掉一种接法。增加限定范围的单缝和双缝联合核对；超预算时返回未穷尽。大盘搜索仍非穷举，命中只是候选。</li>
+<li><strong>再查能否推翻成功记录。</strong> 发现重复文档误配和跨字节存储块相位错误。改为保留原比特相位、核查完整区间、优先避开已验证连续归档，并报告备选来源。首选位置在未遮蔽原盘上通过；遮蔽完整副本后也通过。</li>
+<li><strong>最后核对真实字节。</strong> 独立检查三张 NTFS 原盘与真值表、两张发行盘与本地分配。将三窗口缩为两窗口后重新跑原盘、完整路径回放和专用解码器对照。双窗口的全部 32,768 个地址编码无重复，且都与常量输出不同；另有 256 组构造边界测试。这些独立核验属于同一研发环境，不是外部机构鉴定。</li>
+</ol>
+<p><strong>立项结论。</strong> 保留多段补救模块和双窗口依赖定位技术。现有证据中，只有那份分成 14 段的 ZIP 验证了多段图搜索能多找回一个文件。不能用这一个样本估计用户硬盘的挽回率。专利判断与可主张范围见《创造性反证与技术交底》，家庭包只需运行一次即可核对该案例。</p>
+</section><section id="p1"><span class="n">02 / 03</span><h1>创造性反证与技术交底</h1>
+<p>技术工作稿，2026 年 12 月 14 日。拟名：<strong>一种基于双历史窗口探测的碎片压缩数据重组校验方法</strong>。</p>
+<h2>专利判断</h2>
+<p><strong>宽范围不建议申报。窄方案值得保留，尚不足以认定具备专利创造性。</strong> 本次查到的资料已分别涉及文件碎片图、位级复原、窗口恢复、输出来源标注和 CRC 投影。最接近的区别是，面对多条物理拼接路径，不改写解压器内部符号表示，借助两套预设历史窗口，从两个普通字节输出中找出精确回引来源；再把来源用于合并计算，而不是合并证据。</p>
+<p>按照<a href="https://www.cnipa.gov.cn/art/2020/11/23/art_524_171347.html">《专利法》第二十二条</a>区分新颖性、创造性和实用性。<a href="https://www.cnipa.gov.cn/art/2025/11/14/art_99_202568.html">《专利审查指南》修改决定第 84 号</a>要求整体评价权利要求所限定的方案，实际贡献应写入权利要求。重组介质上的压缩字节、减少回放输入并保留校验结果，是这里要证明的技术效果。数值编码规则单独存在并不能说明上述效果。</p>
+<h2>一、从最接近的工作反推</h2>
+<table>
+<thead>
+<tr>
+  <th>来源</th>
+  <th>已经公开的相关做法</th>
+  <th>本次检索仍需区分的细节</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://patents.google.com/patent/CN122309215B/zh">CN122309215B，尤其权利要求 6、7</a></td>
+  <td>碎片边界暂停解码、回看窗口、检查跨块引用及筛选</td>
+  <td>取两个位置编码字典的标准解压输出，在候选集合上恢复全部来源，再按存活位置分组</td>
+</tr>
+<tr>
+  <td><a href="https://patents.google.com/patent/CN110175087B/zh">CN110175087B</a>、<a href="https://patents.google.com/patent/CN110174999B/zh">CN110174999B</a></td>
+  <td>簇边界试拼、校验及目录重组</td>
+  <td>单次跨簇恢复和补目录已不足以支撑本案</td>
+</tr>
+<tr>
+  <td><a href="https://patents.google.com/patent/US20070198606A1/en">US20070198606A1，图 3</a>、<a href="https://patents.google.com/patent/US8407192B2/en">US8407192B2</a></td>
+  <td>邻接关系、路径选取、寻找下一碎片</td>
+  <td>不能把有向图、寻找断点或多段重组本身当成发明点</td>
+</tr>
+<tr>
+  <td><a href="https://github.com/ralfbrown/ziprec/blob/master/inflate.C#L607-L649">ZipRec 源码</a>、<a href="https://doi.org/10.32620/reks.2023.1.14">Boiko 与 Moskalenko，2023</a></td>
+  <td>按指定比特终点检查块、对办公文件试拼未知簇并用格式与校验信息验证</td>
+  <td>以具体的左右物理接缝作为可复用计算单元，不因语法同步就丢弃历史</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2308.08955">rapidgzip 论文</a>及<a href="https://github.com/mxmlnkn/librapidarchive/blob/6f032b7202235424222c5068197cfca678fa0f60/src/rapidgzip/chunkdecoding/GzipChunk.hpp#L496-L497">解码实现</a></td>
+  <td>用专门解码器在窗口尚未确定时生成标记，再回填历史内容</td>
+  <td>用支持预置窗口和精确起止位置的普通 raw DEFLATE 解码接口，不要求输出宽符号</td>
+</tr>
+<tr>
+  <td><a href="https://patents.google.com/patent/CN114116635B/zh">CN114116635B</a>、<a href="https://github.com/Crazykimwipe/zipcert/blob/d11a20de732683c6262758f4781e726ff333186b/src/zipcert/exhaustive.py#L1-L17">zipcert</a></td>
+  <td>并行解压与延后补全、尾部历史引用对 CRC 的贡献</td>
+  <td>两次使用位置编码输入，区分常量与地址；保留尚未挤出窗口的原历史及各自校验状态</td>
+</tr>
+</tbody>
+</table>
+<p><strong>最强组合反驳。</strong> 以第一项为起点，工程师有动机用 rapidgzip 的标记思想处理多个历史窗口，再用 zipcert 的 CRC 处理减少重复回放。用两个八位输出编码一个较宽的地址，也可能被认为是直接的编码选择。这个反驳足以阻止现阶段把“没有查到相同标题”解释成可授权。</p>
+<p><strong>能支撑的区别。</strong> 标准解压器只能吐出八位字节。直接把某个字节值当成来源标记会与合法字面值混淆。下面让所有常量留在相等的输出对上，将每个历史地址放到不同的不等输出对上。短段保留未移出的输入后缀，否则即使当前段输出相同，下一个段仍可能读到不同来源。最后分别传递 CRC 和物理来源，以避免产生虚假的单一答案。检索范围内未发现一条材料同时清楚给出这些步骤及其在物理重组中的配合。未覆盖全部语种、数据库、最早公开时间和在审未公开申请，也没有进行自由实施分析。</p>
+<p>检索入口包括 Google Patents 中英文全文、国家知识产权局、论文全文及公开实现。关键词包括“压缩碎片重组、回引、滑动窗口、并行解压、占位字节”，以及 fragmented ZIP carving、DEFLATE EOB、preset dictionary、history marker、sparse window、multi-pass inflate、CRC dependency。开源版本应保存提交号和可证明的公开日期，仓库创建时间不等于某项实现的首次公开时间。</p>
+<h2>二、工程实现与可证范围</h2>
+<h3>1. 将非连续片段连接为可校验的候选</h3>
+<p>按 ZIP 目录给出的逻辑位置和局部记录对齐候选。对含多处断口的 DEFLATE 成员，从磁盘上寻找可独立解析的压缩块。某些物理连续区间中，若前块终点恰为后块起点，就组成锚点链。程序在相邻候选链间枚举簇边界。对动态块核对终止比特；存储块按对齐规则检查长度、反码和起始约束，不虚构块终止符。</p>
+<p>设一次跳转从物理字节 a 到 b，左、右锚点相对其逻辑位置的偏移之差为 diff。每条边绑定具体切口、a−b 和跨接产生的解压长度。收尾时要求所有边的 a−b 之和为 −diff，已知连续部分与各边输出之和为指定解压长度。按两项和拆分查询，重接前排除物理重叠。这里的位移单位是字节，只有解码对齐检查用比特。该约束用于过滤候选，不声称覆盖了所有合法路径。</p>
+<h3>2. 双窗口来源恢复</h3>
+<p>令 i 为历史窗口中的字节编号，0 ≤ i &lt; 32768，0 对应最旧的字节。准备两个窗口 A、B：</p>
+<pre><code class="language-text">A[i] = i &amp; 255
+B[i] = A[i] XOR ((i &gt;&gt; 8) + 1)
+</code></pre>
+<p>对同一压缩段保持相同的码表条件、输入范围和起始比特相位。用这两个窗口分别调用标准 raw 解码接口。设某个输出位置的结果为 p、q：</p>
+<ul>
+<li>若 p = q，则该位置是字面值、存储字节，或上述常量的复制后代；</li>
+<li>否则 k = p XOR q，必须满足 1 ≤ k ≤ 128。原历史位置为 i = p + 256 × (k − 1)。</li>
+</ul>
+<p>例如历史位置 513 对应输出对 (1, 2)，而真实常量 1 对应 (1, 1)。前者需要以真实历史字节回填，后者应原样保留。</p>
+<p><strong>原理。</strong> 在固定语法的合法 <a href="https://datatracker.ietf.org/doc/html/rfc1951#section-3.2.3">DEFLATE 流</a>内，字节只可能是常量或对既有字节的复制。复制不会变换数值，重叠复制也依次沿用同一来源。逐个输出位置归纳，常量在两次解码中必相等，回引历史的输出对保持原编码。历史地址的高部经加一后非零，也不会超过 128，因此没有合法地址落在对角线上。用一次八位输出、只看同一输出位置而不解析指令时，256 种常量已占满取值范围，无法同时无歧义标记历史来源。这不是对所有专用解码器的理论下界。</p>
+<h3>3. 怎样避免错合并</h3>
+<p>在同一条物理接边上，只比较实际被引用的位置。若本段输出 m 小于 32768 且还有后继段，还要加入原窗口的 [m, 32768) 后缀。候选在这些位置相同，当前输出和下一窗口才可共用。各路径的先前 CRC、区间和来源仍独立保存。对每个分组用真实字节修补模板，按照实际新增字节数合并 CRC。入围者完整解压并核对结束、输入耗尽、输出长度、成员 CRC 以及 ZIP 目录。</p>
+<p>原生库用 <a href="https://zlib.net/manual.html">zlib 的 inflatePrime、inflateSetDictionary 和 Z_BLOCK</a> 保留相位。原型只在完整历史、同一物理接边有超过 2 个不同窗口、单段输出不超过 3,000,000 字节时启用双窗口。超过模板容量可回退到分组直解。探测失效或配额超限不等于“文件不存在”。程序还有候选数量、重放量、搜索深度限制，不能用没有找到第二个结果证明全局唯一。</p>
+<h2>三、可进一步审查的权利要求草案</h2>
+<p><strong>1．一种碎片化压缩文件的重组校验方法。</strong> 从存储介质镜像中定位压缩成员的非连续片段，确定各候选拼接路径的接缝位置以及解码起止位；按照相同的物理接缝及解码范围，对具有不同历史窗口的候选路径分组；构造两组预设历史窗口，使同一历史位置对应的两字节取值互不相同、不同历史位置形成的有序字节对互不相同；保持压缩输入和解码相位一致，分别将两组预设历史窗口置入字节输出解码器，依据同一输出位置的两次取值标识常量或反推出历史来源位置；由所述来源位置和下一段仍可引用的输入历史后缀确定待比较位置集合，依据候选历史在所述集合上的字节值划分可共享输出及后继窗口的组；从一份解码输出产生模板，按历史来源位置填充各组实际字节，分别更新各候选路径的校验值并保留其物理接缝；对校验通过的路径依据物理接缝重建压缩成员并进行完整解码验证。</p>
+<p><strong>2．根据权利要求 1 所述的方法，</strong> 其中第一预设历史窗口的字节为历史位置编号的低八位，第二预设历史窗口的字节为所述低八位与编号高部加一后的异或值；由第一输出字节与两次输出的异或值恢复来源位置。</p>
+<p><strong>3．根据权利要求 1 所述的方法，</strong> 其中对输出长度小于窗口容量且存在后继段的待解码段，将原窗口中未被新增输出挤出的后缀并入待比较位置集合，并将模板修补后的末尾窗口传递给后继段。</p>
+<p><strong>4．根据权利要求 1 所述的方法，</strong> 其中将具体接缝、物理跳转的有符号位移和跨接输出增量绑定，通过位移及输出长度的互补查询筛选路径；对剩余路径以不同历史窗口的数量选择直接解码或两组预设窗口探测，并分别保留压缩字节一致性与物理位置一致性的核验结果。</p>
+<p><strong>申请判断。</strong> 支持继续投入的是标准接口下获得精确来源映射，以及在同一困难成员上相对整窗口复用降低解码量。反对立即递交的是：独立复杂案例仍少，专用标记解码器单块测试更快，双输出编码可能被评价为常规选择。以上是供进一步检索和修改的技术交底，不是已提交申请或授权意见。发明人需根据实际作出创造性贡献的自然人及其研发记录据实确定，本文未代填。</p>
+</section><section id="p2"><span class="n">03 / 03</span><h1>家庭复验与完整复现</h1>
+<h2>离线复验</h2>
+<ol>
+<li>Windows x64，使用 Python 3.12。将压缩包解压到一个新文件夹。保持文件结构，双击“双击复验.cmd”。默认演示不联网、无需安装第三方 Python 包，不读物理磁盘，不修改源镜像。</li>
+<li>确认提示“14 段的顺序和位置都与发布方记录相符”。打开“复验结果”，可看到 89007-recovered.zip 和复验记录。无须打开或运行归档中的成员。再次运行只接受完全一致的已有输出。</li>
+<li>从包含 demo.py 的目录启动 PowerShell，可用下列命令独立查哈希。在本机测试时，恢复结果为 3,980,016 字节。</li>
+</ol>
+<pre><code class="language-powershell">Get-FileHash .\复验结果\89007-recovered.zip -Algorithm SHA256
+</code></pre>
+<p>应为 <code>508c8eda13d86d3389cc4898cefbbb731cc050109a68ac65396f9b595229df60</code>。输入 relic128.raw 取自 <a href="https://github.com/jlerouge/relic-dataset/tree/cb7de624fb3c50f73e9a78e40111e3ca8a555a5c">RELIC v1.0</a> 的 ntfs-fragmented.vhd，CC0，原盘 [1152 MiB, 1280 MiB) 连续 128 MiB。未筛掉区间内的其他数据。此切片依据已知目标选区，适合离线演示，不能当作新盲测。程序在完成搜索后才用发布方的区间和哈希验收。完整三盘实测另见 records。</p>
+<h2>从完整原盘重跑</h2>
+<ol>
+<li>在 <a href="https://github.com/jlerouge/relic-dataset/releases/tag/v1.0">RELIC 发布页</a> 获取 ntfs-fragmented、ntfs-deleted、ntfs-quickformat 三个 .vhd.tar.zst。将第一张解出的 VHD 放入 RELIC，后两张分别放进 RELIC 下与其同名的子目录。校验信息和原始下载链接在各目录的 truth_a.json。truth_a.py 会在缺 VHD 时尝试由已核对的原包解出镜像；它会更新同目录的评分参考文件，宜使用工作副本。家庭演示不需要这些整盘数据。</li>
+<li>在包根目录运行。输出名必须不存在。搜索与真值评分分开。下列命令以碎片化盘为例，替换输入文件与输出名可测其他盘。</li>
+</ol>
+<pre><code class="language-powershell">py -3.12 -B score.py
+py -3.12 -B carve.py RELIC/ntfs-fragmented.vhd my-direct.json --method direct
+py -3.12 -B carve.py RELIC/ntfs-fragmented.vhd my-split.json --method split
+py -3.12 -B carve.py RELIC/ntfs-fragmented.vhd my-graph.json --audit
+py -3.12 -B hybrid.py RELIC/ntfs-fragmented.vhd my-hybrid.json graph
+py -3.12 -B benchmark.py RELIC/ntfs-fragmented.vhd my-time.json
+py -3.12 -B erase_test.py RELIC/ntfs-fragmented.vhd masked.vhd my-fault.json
+</code></pre>
+<p>score.py 只重算包内已有预测。summary.json 中各镜像的五项依次为完整物理实例数、匹配数、碎片匹配数、未匹配的首选输出数和没找回的完整碎片编号。hybrid.py 合并普通 MFT 和内容路径，最后参数也可指定 direct 或 split。erase_test.py 另写一份约 2 GiB 的故障副本。benchmark.py 自行从未能单跳修复的 DEFLATE 成员中取最大者；模式 0 至 3 依次为完整回放、完整历史窗口复用、三窗口、双窗口。统计只覆盖求解器，不是从读取镜像到导出的总时间。</p>
+<p>carve.py 仅面向研究用小镜像和选定格式，文件名用英文，镜像不超过 2,400,000,000 字节。默认生成候选清单，提供已知的完整 SHA-256 后才保存匹配副本。例如：</p>
+<pre><code class="language-powershell">py -3.12 -B carve.py relic128.raw my-scan.json --sha256 508c8eda13d86d3389cc4898cefbbb731cc050109a68ac65396f9b595229df60
+</code></pre>
+<p>本版假设 ZIP 从 4 KiB 对齐位置开始，目录连续，局部记录能定位，未加密，主要处理方法 0 和 8。图搜索以锚点链为前提，限制每侧最多 6 个簇的接缝邻域，优先非末动态块且码长码数量至少 12，也收集存储块候选。短片段、固定码占主导、目录断裂、覆盖、不同簇大小和多段未压缩图像可能失败。候选清单不是位置唯一性证明。checks.py 的小空间精确核对只适用于该脚本列明的一段或两段外来数据模型。</p>
+<h2>其他验证</h2>
+<ul>
+<li>两个真实 FFS1 发行镜像：详见 FFS/README.md。两张原图分别置于 FFS/install77.img、FFS/install78.img 后，在根目录执行 <code>py -3.12 -B crosscheck.py FFS/install77.img FFS/install78.img my-blocks.json</code>。这个组件试验使用已知物理区间读取完好输入，不是盲搜。</li>
+<li>本地 NTFS 两组公开文件：执行 <code>py -3.12 -B replay_pool.py hold replay.dat</code>，再执行 <code>py -3.12 -B carve.py replay.dat replay.json --method pool</code>。第一条联网取回公开发行包，校验后按记录地址重放。换成 dev 可测另一组。它复现旧布局，不会在新盘上强制相同分配。如要自采新数据，在新的工作目录安装 requests，执行 <code>py -3.12 -B collect.py dev</code> 和 <code>py -3.12 -B pool.py dev new.dat</code>。查询文件分配区间需要 Windows 支持。新分配与本次记录可能不同。</li>
+<li>三期首轮预留组只记录了哈希，见 records/first-hold.json。最终 dev.json、hold.json 使用筛过的簇池。records/first-quickformat.json 是发现错误来源时的版本，不能作为最终评分依据。</li>
+</ul>
+<h2>从源码重建</h2>
+<p>已附 Windows x64 程序和源码。下列命令用于工作副本，需安装 MinGW-w64 g++、OpenMP 与 zlib。以包根目录为当前目录执行。</p>
+<pre><code class="language-powershell">g++ -O3 -std=c++17 -static -fopenmp islands.cpp -o islands.exe -lz
+g++ -O3 -std=c++17 -static -shared edges.cpp -o edges.dll -lz
+g++ -O3 -std=c++17 -static -shared control/tagged.cpp -o control/tagged.dll -lz
+py -3.12 -I -B -X utf8 demo.py
+</code></pre>
+<p>四种算法使用同一组候选边；单块对照另用 control 下的 16 位解码器，而非第三方软件的原版性能。附带的 raw 片段及 RELIC 真值沿用发布方 CC0 声明，压缩库参考 <a href="https://zlib.net/zlib_license.html">zlib 许可</a>。</p>
+</section></main></html>

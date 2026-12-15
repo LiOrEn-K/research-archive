@@ -1,0 +1,11 @@
+{
+  "source": "EBU SQAM, TECH 3253",
+  "archive_url": "https://qc.ebu.io/testmaterials/523/1/download/",
+  "source_url": "https://qc.ebu.io/testmaterials/523/",
+  "archive_sha256": "7d6fcd0fc42354637291792534b61bf129612f221f8efef97b62e8942a8686aa",
+  "tracks": [
+    8,
+    70
+  ],
+  "usage": "R&D test only; recordings not included. See EBU terms."
+}

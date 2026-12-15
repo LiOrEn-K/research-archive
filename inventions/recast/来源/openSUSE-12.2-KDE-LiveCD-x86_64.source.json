@@ -1,0 +1,26 @@
+{
+ "image": "openSUSE-12.2-KDE-LiveCD-x86_64.img",
+ "image_sha256": "2356d0db3a671d8ae0be915f9a94057dc32c3a9184d3e2a817b66bd37b99dfbd",
+ "size": 2497363968,
+ "source": "https://ftp.gwdg.de/pub/opensuse/discontinued/distribution/12.2/iso/openSUSE-12.2-KDE-LiveCD-x86_64.iso",
+ "archive_sha256": "8aaa472997c1ecb5255478e1bd182a70ff946d31111a9c00c86586a80929830b",
+ "archive_bytes": 710934528,
+ "archive_manifest": "https://ftp.gwdg.de/pub/opensuse/discontinued/distribution/12.2/iso/openSUSE-12.2-KDE-LiveCD-x86_64.iso.sha1",
+ "published": {
+  "sha1": "df206805f54c2959467a8acbf0621ae97674c9a2",
+  "md5": "ffc91f02ba2a95c71f79f6d8d0a04c96"
+ },
+ "clic": {
+  "name": "fsdata.ext3",
+  "size": 671457280,
+  "start": 38477824,
+  "pages": 609708,
+  "page_offset": 38477869,
+  "unit": 4096,
+  "total": 19054,
+  "n": 16761,
+  "nlarge": 408,
+  "small": 32,
+  "large": 128
+ }
+}

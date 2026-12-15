@@ -1,0 +1,13 @@
+{
+ "image": "Fedora-11-i686-Live.img",
+ "image_sha256": "885dee9ac1d33b97397e91d101f5dc7f8ea1970a3d46ad5a6c2720a2e2dbdc59",
+ "size": 3221225472,
+ "source": "https://mirror.math.princeton.edu/pub/fedora-archive/fedora/linux/releases/11/Live/i686/Fedora-11-i686-Live.iso",
+ "official": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/11/Live/i686/Fedora-11-i686-Live.iso",
+ "archive_sha256": "6bbb8842bfd64e948cccd4046394a1ab67a18f62e97c36133a8fe1a10c40cfcb",
+ "archive_bytes": 721569792,
+ "archive_manifest": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/11/Live/i686/Fedora-11-i686-Live-CHECKSUM",
+ "squash_path": "LiveOS/squashfs.img",
+ "inner_path": "LiveOS/ext3fs.img",
+ "squash_sha256": "57f64cd8fae9a08137bd24413403d358321314b84f8a0b70afaf05b3317870d2"
+}

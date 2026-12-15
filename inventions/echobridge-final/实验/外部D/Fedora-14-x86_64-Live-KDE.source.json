@@ -1,0 +1,13 @@
+{
+ "image": "Fedora-14-x86_64-Live-KDE.img",
+ "image_sha256": "c5ad9bb70d4ff26b14c2327ef0f09a49095d4769d5bec9dd184a4c9419ad77df",
+ "size": 3221225472,
+ "source": "https://mirror.math.princeton.edu/pub/fedora-archive/fedora/linux/releases/14/Live/x86_64/Fedora-14-x86_64-Live-KDE.iso",
+ "official": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/14/Live/x86_64/Fedora-14-x86_64-Live-KDE.iso",
+ "archive_sha256": "d0d3890a55e1febf5df5f3624d7f3d57f45a062e9ed21f57119d90c2b2bf27b5",
+ "archive_bytes": 720371712,
+ "archive_manifest": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/14/Live/x86_64/Fedora-14-x86_64-Live-KDE-CHECKSUM",
+ "squash_path": "LiveOS/squashfs.img",
+ "inner_path": "LiveOS/ext3fs.img",
+ "squash_sha256": "42e662740a11f1c0c4481472e34b5d42732a4ec373b9cd9190521ee5b5ca1ded"
+}

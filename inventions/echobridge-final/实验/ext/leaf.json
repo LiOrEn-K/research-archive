@@ -1,0 +1,174 @@
+{
+ "method": "leaf",
+ "source_sha256": "b6fb335b7f441b09a603f7eeece0eabe73d42dcadef7a4e8eea37d73be0d3fa2",
+ "images": [
+  {
+   "image": "Fedora-11-x86_64-Live-KDE.img",
+   "image_sha256": "40edf7d886cb2c3c2b6b9a70a3e39ffc99478b29b4af6c33a2431f313a8d0e8a",
+   "operations": {
+    "blocks": 786432,
+    "magic": 507,
+    "external_leaves": 503,
+    "mapped": 377,
+    "reject_hole or unsorted": 126,
+    "gzip_magic": 2,
+    "strict_member": 2,
+    "fragmented": 2
+   },
+   "fragmented": [
+    {
+     "pointer_record": 1695657984,
+     "depth": 0,
+     "runs": [
+      [
+       1356275712,
+       57344
+      ],
+      [
+       1356566528,
+       28672
+      ],
+      [
+       1356750848,
+       106496
+      ],
+      [
+       1357447168,
+       458752
+      ],
+      [
+       1358458880,
+       495616
+      ],
+      [
+       1359159296,
+       57344
+      ],
+      [
+       1359351808,
+       126976
+      ],
+      [
+       1359605760,
+       4096
+      ],
+      [
+       1359683584,
+       57344
+      ],
+      [
+       1359921152,
+       81920
+      ],
+      [
+       1360453632,
+       73728
+      ],
+      [
+       1360674816,
+       114688
+      ],
+      [
+       1360990208,
+       61440
+      ],
+      [
+       1363251200,
+       28672
+      ],
+      [
+       1363374080,
+       36864
+      ],
+      [
+       1363505152,
+       36864
+      ],
+      [
+       1363632128,
+       40960
+      ],
+      [
+       1363767296,
+       36864
+      ],
+      [
+       1363873792,
+       61440
+      ],
+      [
+       1364029440,
+       36864
+      ],
+      [
+       1364135936,
+       61440
+      ],
+      [
+       1364766720,
+       32768
+      ],
+      [
+       1669332992,
+       527501
+      ]
+     ],
+     "size": 2624653,
+     "output_size": 10919760,
+     "sha256": "84535c1476d0a6e07ac9c53aa9998878b2de630aecbcff0b72a6af1a49b0f879",
+     "output_sha256": "305e773b5dc4631ac0a6bb5ae57f448dfaf09ea08aa56fbc6ed5ba0aefcfca39"
+    },
+    {
+     "pointer_record": 1949237248,
+     "depth": 0,
+     "runs": [
+      [
+       1887289344,
+       16384
+      ],
+      [
+       1887383552,
+       53248
+      ],
+      [
+       1889656832,
+       8192
+      ],
+      [
+       1889751040,
+       9936
+      ]
+     ],
+     "size": 87760,
+     "output_size": 168858,
+     "sha256": "d7fbaa741a2959dcf8432c174241da0bb6c7af631f32633c07c97152743d9e14",
+     "output_sha256": "20386a391666817bb3cc560751a96d7f871a9ff876384763289e3898897ae220"
+    }
+   ]
+  },
+  {
+   "image": "CentOS-6.1-x86_64-LiveCD.img",
+   "image_sha256": "5f0a69cad7bf7024f720dcab859cd877a3bd7125b282e4cde96a53ed23f3024f",
+   "operations": {
+    "blocks": 1048576,
+    "magic": 788,
+    "external_leaves": 786,
+    "mapped": 500,
+    "reject_hole or unsorted": 286
+   },
+   "fragmented": []
+  },
+  {
+   "image": "Fedora-12-x86_64-Live.img",
+   "image_sha256": "510c7552c89faaea918ca97d534b9ec8aa2ed6d0017268aefe6b7eff7751d94b",
+   "operations": {
+    "blocks": 786432,
+    "magic": 501,
+    "external_leaves": 499,
+    "mapped": 342,
+    "reject_hole or unsorted": 157
+   },
+   "fragmented": []
+  }
+ ]
+}

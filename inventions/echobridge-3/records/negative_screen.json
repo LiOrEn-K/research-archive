@@ -1,0 +1,107 @@
+[
+ {
+  "meta": {
+   "source": "https://cloud-images.ubuntu.com/minimal/releases/focal/release/ubuntu-20.04-minimal-cloudimg-amd64.img",
+   "name": "focal.img",
+   "actual_url": "https://cloud-images.ubuntu.com/minimal/releases/focal/release/ubuntu-20.04-minimal-cloudimg-amd64.img",
+   "size": 264175616,
+   "sha256": "a5b9d8db9084e2faeb21e4dde9f5c4fc07af311bc1eb825d9a130c79e7d23f87",
+   "checksum_url": "https://cloud-images.ubuntu.com/minimal/releases/focal/release/SHA256SUMS"
+  },
+  "scope": [
+   {
+    "off": 116391936,
+    "bs": 4096,
+    "counts": {
+     "n": 32839,
+     "large": 9856,
+     "gz": 25
+    }
+   }
+  ],
+  "fragmented": 0,
+  "estimated_census": "Regular inode size > 4096 B, non-sparse supported ext files, ZIP local magic or GZIP signature at byte 0; no cross-path double-counting of same inode."
+ },
+ {
+  "meta": {
+   "source": "https://cloud.debian.org/images/cloud/bookworm/latest/debian-12-genericcloud-amd64.tar.xz",
+   "name": "deb.tar.xz",
+   "actual_url": "https://chuangtzu.ftp.acc.umu.se/images/cloud/bookworm/latest/debian-12-genericcloud-amd64.tar.xz",
+   "size": 219499812,
+   "sha256": "54155ece391e81e081ecaeabfc1f221f88fb2d10c3a9311ed350fad153471397",
+   "pinned_url": "https://cloud.debian.org/images/cloud/bookworm/20261209-2687/debian-12-genericcloud-amd64-20261209-2687.tar.xz",
+   "checksum_url": "https://cloud.debian.org/images/cloud/bookworm/20261209-2687/SHA512SUMS"
+  },
+  "scope": [
+   {
+    "off": 134217728,
+    "bs": 4096,
+    "counts": {
+     "n": 21356,
+     "large": 9487,
+     "gz": 913
+    }
+   }
+  ],
+  "fragmented": 0,
+  "estimated_census": "Regular inode size > 4096 B, non-sparse supported ext files, ZIP local magic or GZIP signature at byte 0; no cross-path double-counting of same inode."
+ },
+ {
+  "meta": {
+   "source": "https://dl.google.com/android/repository/sys-img/android/x86-23_r10.zip",
+   "actual_url": "https://dl.google.com/android/repository/sys-img/android/x86-23_r10.zip",
+   "outer_sha256": "1cc857844bdd9c57b9f2f33581835cc129c1d1439300be86d2d2d4bea9c5cb41",
+   "outer_size": 260804863,
+   "outer_name": "x86-23_r10.zip",
+   "entry": "x86/system.img",
+   "outer_sha1": "f6c3e3dd7bd951454795aa75c3a145fd05ac25bb",
+   "sha256": "bd85dad4db8811167a585fe70bf66277d9e2ac2432aeec4e74d8bbd4320efc4a",
+   "name": "x86-23_r10.img",
+   "size": 1342177280,
+   "checksum_url": "https://dl.google.com/android/repository/sys-img/android/sys-img2-3.xml"
+  },
+  "scope": [
+   {
+    "off": 0,
+    "bs": 4096,
+    "counts": {
+     "n": 1211,
+     "large": 1074,
+     "zip": 62,
+     "gz": 1
+    }
+   }
+  ],
+  "fragmented": 0,
+  "estimated_census": "Regular inode size > 4096 B, non-sparse supported ext files, ZIP local magic or GZIP signature at byte 0; no cross-path double-counting of same inode."
+ },
+ {
+  "meta": {
+   "source": "https://dl.google.com/android/repository/sys-img/android/x86-28_r04.zip",
+   "actual_url": "https://dl.google.com/android/repository/sys-img/android/x86-28_r04.zip",
+   "outer_sha256": "7c3615c55b64713fe56842a12fe6827d6792cb27a9f95f9fa3aee1ff1be47f16",
+   "outer_size": 437320152,
+   "outer_name": "x86-28_r04.zip",
+   "entry": "x86/system.img",
+   "outer_sha1": "ce03c42d80c0fc6dc47f6455dbee7aa275d02780",
+   "sha256": "0769009d96cb30bcc9ca9c0929cd69e0fd4d559dc7f9cd639366bcd1689fdbb9",
+   "name": "x86-28_r04.img",
+   "size": 2686451712,
+   "checksum_url": "https://dl.google.com/android/repository/sys-img/android/sys-img2-3.xml"
+  },
+  "scope": [
+   {
+    "off": 1048576,
+    "bs": 4096,
+    "counts": {
+     "n": 2103,
+     "large": 1807,
+     "gz": 1,
+     "zip": 84
+    }
+   }
+  ],
+  "fragmented": 0,
+  "estimated_census": "Regular inode size > 4096 B, non-sparse supported ext files, ZIP local magic or GZIP signature at byte 0; no cross-path double-counting of same inode."
+ }
+]

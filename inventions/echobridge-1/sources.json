@@ -1,0 +1,1014 @@
+{
+  "nist": {
+    "page": "https://cfreds-archive.nist.gov/FileCarving/index.html",
+    "layout": "https://cfreds-archive.nist.gov/FileCarving/ImageLayouts.htm",
+    "originals": "https://cfreds-archive.nist.gov/FileCarving/TestFiles/index.html",
+    "method": "Third-party synthetic NIST CFReDS sector layouts. All offsets are zero-based. Raw slices are contiguous bytes from decompressed test images. Boundaries and ground truth use the published layout and separate reference files. Not a blind carve, not a natural failure. Do not give cut_offset or references to the repair algorithm.",
+    "sources": {
+      "L4_Archive.dd.bz2.bin": {
+        "sha256": "850fff11cbb01e697f87427bd5e2a5884a00bbe33d45b035d7e30efd8dfcafef",
+        "url": "https://cfreds-archive.nist.gov/FileCarving/Images/L4_Archive.dd.bz2",
+        "bytes": 7115999
+      },
+      "arc3.gz.bin": {
+        "sha256": "74e1deb88a4440a94b7fab27b924bffd1f2fa34ca013ac9c71f8b2a03384c5e1",
+        "url": "https://cfreds-archive.nist.gov/FileCarving/TestFiles/Archive/arc3.gz",
+        "bytes": 50605
+      },
+      "arc7.zip.bin": {
+        "sha256": "1b61339346e0d7de4426aadbd92331fe98f9ff5a22c9e1e165aa2fc964339c7a",
+        "url": "https://cfreds-archive.nist.gov/FileCarving/TestFiles/Archive/arc7.zip",
+        "bytes": 643764
+      },
+      "L5_Archive.dd.bz2.bin": {
+        "sha256": "e3f905e4e6813bbc3157f126097cc11b069033165b7a5fa063d984a8c91a343d",
+        "url": "https://cfreds-archive.nist.gov/FileCarving/Images/L5_Archive.dd.bz2",
+        "bytes": 8131582
+      },
+      "L4_Documents.dd.bz2.bin": {
+        "sha256": "b0757ed0cad5ad8bb267fbd47e97ea1b738ce754a03deee838580c3977611c02",
+        "url": "https://cfreds-archive.nist.gov/FileCarving/Images/L4_Documents.dd.bz2",
+        "bytes": 11257401
+      },
+      "D3.xlsx.bin": {
+        "sha256": "1431787c5cc274b75ddf527c8c4db911fca7e9c6a7b926313d5898f71b8fd0b7",
+        "url": "https://cfreds-archive.nist.gov/FileCarving/TestFiles/Document/D3.xlsx",
+        "bytes": 23513
+      },
+      "D4.xlsx.bin": {
+        "sha256": "aab0881727cb2c822e02affd9c6d44f0c2ab7a8354fecc70b193803644abd98a",
+        "url": "https://cfreds-archive.nist.gov/FileCarving/TestFiles/Document/D4.xlsx",
+        "bytes": 13824
+      },
+      "D7.pptx.bin": {
+        "sha256": "9cafda72f2e53ebbeb09076189e7a92224f4ca3e131ccc87ad9544a5d7957ded",
+        "url": "https://cfreds-archive.nist.gov/FileCarving/TestFiles/Document/D7.pptx",
+        "bytes": 902645
+      },
+      "L5_Documents.dd.bz2.bin": {
+        "sha256": "0bd14d39627ef117ed9f69644fbdffc5191e175bb96c22fbbde5bd31edf5117d",
+        "url": "https://cfreds-archive.nist.gov/FileCarving/Images/L5_Documents.dd.bz2",
+        "bytes": 9186647
+      },
+      "D5.docx.bin": {
+        "sha256": "9176243505743457d9ebcd9e1519582fb97dedc8be6626aaf5354be49db3ec6d",
+        "url": "https://cfreds-archive.nist.gov/FileCarving/TestFiles/Document/D5.docx",
+        "bytes": 4424
+      },
+      "D6.docx.bin": {
+        "sha256": "37228d7ad5e19850c55af5d478db2c41604530af7a7ec89f28be0b4cbf91680e",
+        "url": "https://cfreds-archive.nist.gov/FileCarving/TestFiles/Document/D6.docx",
+        "bytes": 4004
+      }
+    },
+    "cases": [
+      {
+        "id": "L4_arc3_24577_23",
+        "raw_path": "L4_arc3_24577_23.raw.bin",
+        "clean_path": "L4_arc3_24577_23.clean.bin",
+        "gap_size": 868864,
+        "expected_size": 51741,
+        "expected_crc32": "c7778332",
+        "cut_offset": 16361,
+        "compressed_size": 50574,
+        "raw_size": 919438,
+        "first_byte": "ec",
+        "image": "L4_Archive.dd.bz2.bin",
+        "image_start": 12583447,
+        "image_end_exclusive": 13502885,
+        "original_file": "arc3.gz.bin",
+        "original_start": 23,
+        "original_end_exclusive": 50597,
+        "member": "gzip",
+        "layout_sector_sizes": [
+          [
+            24577,
+            16384
+          ],
+          [
+            26306,
+            null
+          ]
+        ],
+        "raw_sha256": "463d426f229bc13204fefdc860d4dd21cafd5d3d565dbbee43b789fcc1d1fd0f",
+        "clean_sha256": "82808bdea3ac505bf877674ee36800866f7693b39a72bedeb1ea8f50d9399115",
+        "output_sha256": "5f8eaab38ac4d28e0161971b8562dd18751ed52459f3fe0cb1bb54db57bdedcf",
+        "unrepaired_status": "syntax_error"
+      },
+      {
+        "id": "L4_arc7_49685_42",
+        "raw_path": "L4_arc7_49685_42.raw.bin",
+        "clean_path": "L4_arc7_49685_42.clean.bin",
+        "gap_size": 1506816,
+        "expected_size": 650447,
+        "expected_crc32": "f88fcebf",
+        "cut_offset": 321494,
+        "compressed_size": 643606,
+        "raw_size": 2150422,
+        "first_byte": "ec",
+        "image": "L4_Archive.dd.bz2.bin",
+        "image_start": 25438762,
+        "image_end_exclusive": 27589184,
+        "original_file": "arc7.zip.bin",
+        "original_start": 42,
+        "original_end_exclusive": 643648,
+        "member": "100_0221.JPG",
+        "layout_sector_sizes": [
+          [
+            49685,
+            321536
+          ],
+          [
+            53256,
+            null
+          ]
+        ],
+        "raw_sha256": "b68019c2709bcb7e6cbf655d2acec33dc11c378c652eef4df4b4f355904e3ec0",
+        "clean_sha256": "431a1b00c80e3d27ca063bcba10305ef622cbda49dbf7b185742d506f5d5bd7f",
+        "output_sha256": "f672abdae665771de82767eb2a1419a6700cc846f4015483eb638aa12225d427",
+        "unrepaired_status": "syntax_error"
+      },
+      {
+        "id": "L5_arc3_10000_23",
+        "raw_path": "L5_arc3_10000_23.raw.bin",
+        "clean_path": "L5_arc3_10000_23.clean.bin",
+        "gap_size": 470528,
+        "expected_size": 51741,
+        "expected_crc32": "c7778332",
+        "cut_offset": 25065,
+        "compressed_size": 50574,
+        "raw_size": 521102,
+        "first_byte": "ec",
+        "image": "L5_Archive.dd.bz2.bin",
+        "image_start": 5120023,
+        "image_end_exclusive": 5641125,
+        "original_file": "arc3.gz.bin",
+        "original_start": 23,
+        "original_end_exclusive": 50597,
+        "member": "gzip",
+        "layout_sector_sizes": [
+          [
+            10000,
+            25088
+          ],
+          [
+            10968,
+            null
+          ]
+        ],
+        "raw_sha256": "da36533e1bb1d71cbc13ab29df401c873df246edbeb97ed61711c46f0c3463b8",
+        "clean_sha256": "82808bdea3ac505bf877674ee36800866f7693b39a72bedeb1ea8f50d9399115",
+        "output_sha256": "5f8eaab38ac4d28e0161971b8562dd18751ed52459f3fe0cb1bb54db57bdedcf",
+        "unrepaired_status": "syntax_error"
+      },
+      {
+        "id": "L5_arc7_21938_42",
+        "raw_path": "L5_arc7_21938_42.raw.bin",
+        "clean_path": "L5_arc7_21938_42.clean.bin",
+        "gap_size": 1170944,
+        "expected_size": 650447,
+        "expected_crc32": "f88fcebf",
+        "cut_offset": 321494,
+        "compressed_size": 643606,
+        "raw_size": 1814550,
+        "first_byte": "ec",
+        "image": "L5_Archive.dd.bz2.bin",
+        "image_start": 11232298,
+        "image_end_exclusive": 13046848,
+        "original_file": "arc7.zip.bin",
+        "original_start": 42,
+        "original_end_exclusive": 643648,
+        "member": "100_0221.JPG",
+        "layout_sector_sizes": [
+          [
+            21938,
+            321536
+          ],
+          [
+            24853,
+            null
+          ]
+        ],
+        "raw_sha256": "45f53a29c244746808cad9b848b3cb6d60b041a7404ef733ca72358177fcf3e7",
+        "clean_sha256": "431a1b00c80e3d27ca063bcba10305ef622cbda49dbf7b185742d506f5d5bd7f",
+        "output_sha256": "f672abdae665771de82767eb2a1419a6700cc846f4015483eb638aa12225d427",
+        "unrepaired_status": "syntax_error"
+      },
+      {
+        "id": "L4_D3_26231_5330",
+        "raw_path": "L4_D3_26231_5330.raw.bin",
+        "clean_path": "L4_D3_26231_5330.clean.bin",
+        "gap_size": 4096,
+        "expected_size": 48050,
+        "expected_crc32": "cc6ff8c0",
+        "cut_offset": 2350,
+        "compressed_size": 10050,
+        "raw_size": 14146,
+        "first_byte": "8c",
+        "image": "L4_Documents.dd.bz2.bin",
+        "image_start": 13435602,
+        "image_end_exclusive": 13449748,
+        "original_file": "D3.xlsx.bin",
+        "original_start": 5330,
+        "original_end_exclusive": 15380,
+        "member": "xl/worksheets/sheet1.xml",
+        "layout_sector_sizes": [
+          [
+            26231,
+            7680
+          ],
+          [
+            26254,
+            null
+          ]
+        ],
+        "raw_sha256": "c792c9b4571a2dc4814811d0872f5a12f36e324e08a59d1b38f79fd70c317b94",
+        "clean_sha256": "df5ac4d234ffb0cd9e8a1b4816df1883cd3c8fe0b01c70edbf489d690b41bcc3",
+        "output_sha256": "28d293055aeb237b0dd2dc12f3a362b4f9482ddbd48128ceca57d60c8b975aa9",
+        "unrepaired_status": "syntax_error"
+      },
+      {
+        "id": "L4_D4_10000_5328",
+        "raw_path": "L4_D4_10000_5328.raw.bin",
+        "clean_path": "L4_D4_10000_5328.clean.bin",
+        "gap_size": 3176448,
+        "expected_size": 12607,
+        "expected_crc32": "26d6272d",
+        "cut_offset": 1328,
+        "compressed_size": 2479,
+        "raw_size": 3178927,
+        "first_byte": "8c",
+        "image": "L4_Documents.dd.bz2.bin",
+        "image_start": 5125328,
+        "image_end_exclusive": 8304255,
+        "original_file": "D4.xlsx.bin",
+        "original_start": 5328,
+        "original_end_exclusive": 7807,
+        "member": "xl/worksheets/sheet1.xml",
+        "layout_sector_sizes": [
+          [
+            10000,
+            6656
+          ],
+          [
+            16217,
+            null
+          ]
+        ],
+        "raw_sha256": "faa232d2b51099b309fc2ce5620f98b882f8c48bbec88b68cb4f8e7c2af59f1e",
+        "clean_sha256": "5816b1d654f663045cd40665885656cee91275f2ac5783804b7f6c63894e0f0b",
+        "output_sha256": "2c7b472685444717d62e95c05c16278045c84b0913acb1800d53d9f1333f4414",
+        "unrepaired_status": "syntax_error"
+      },
+      {
+        "id": "L4_D7_57422_413736",
+        "raw_path": "L4_D7_57422_413736.raw.bin",
+        "clean_path": "L4_D7_57422_413736.clean.bin",
+        "gap_size": 2530304,
+        "expected_size": 253619,
+        "expected_crc32": "a0c3eff6",
+        "cut_offset": 37336,
+        "compressed_size": 112047,
+        "raw_size": 2642351,
+        "first_byte": "ec",
+        "image": "L4_Documents.dd.bz2.bin",
+        "image_start": 29813800,
+        "image_end_exclusive": 32456151,
+        "original_file": "D7.pptx.bin",
+        "original_start": 413736,
+        "original_end_exclusive": 525783,
+        "member": "ppt/media/media6.wav",
+        "layout_sector_sizes": [
+          [
+            57422,
+            451072
+          ],
+          [
+            63245,
+            null
+          ]
+        ],
+        "raw_sha256": "7384df66409e0c1b622cb2b749607d48220f0c67cc9d8e3470885036b7994f2d",
+        "clean_sha256": "7c4053307ca8e62e36f6c869445ad3d7b33784c1a2616974a2fbd0ab8603b4f8",
+        "output_sha256": "1ec46de8eddec95aeaafa00c48b396965df6ea08d6112b5dbbd90a60d968c7dd",
+        "unrepaired_status": "syntax_error"
+      },
+      {
+        "id": "L5_D3_10000_5330",
+        "raw_path": "L5_D3_10000_5330.raw.bin",
+        "clean_path": "L5_D3_10000_5330.clean.bin",
+        "gap_size": 2048,
+        "expected_size": 48050,
+        "expected_crc32": "cc6ff8c0",
+        "cut_offset": 5934,
+        "compressed_size": 10050,
+        "raw_size": 12098,
+        "first_byte": "8c",
+        "image": "L5_Documents.dd.bz2.bin",
+        "image_start": 5125330,
+        "image_end_exclusive": 5137428,
+        "original_file": "D3.xlsx.bin",
+        "original_start": 5330,
+        "original_end_exclusive": 15380,
+        "member": "xl/worksheets/sheet1.xml",
+        "layout_sector_sizes": [
+          [
+            10000,
+            11264
+          ],
+          [
+            10026,
+            null
+          ]
+        ],
+        "raw_sha256": "70a8f615d52713b5a5d63a1a3cd596d61603930b5f6f003f424500bad33d8831",
+        "clean_sha256": "df5ac4d234ffb0cd9e8a1b4816df1883cd3c8fe0b01c70edbf489d690b41bcc3",
+        "output_sha256": "28d293055aeb237b0dd2dc12f3a362b4f9482ddbd48128ceca57d60c8b975aa9",
+        "unrepaired_status": "exact_eof"
+      },
+      {
+        "id": "L5_D5_10022_920",
+        "raw_path": "L5_D5_10022_920.raw.bin",
+        "clean_path": "L5_D5_10022_920.clean.bin",
+        "gap_size": 12288,
+        "expected_size": 29805,
+        "expected_crc32": "8e19e7a9",
+        "cut_offset": 1128,
+        "compressed_size": 1250,
+        "raw_size": 13538,
+        "first_byte": "ed",
+        "image": "L5_Documents.dd.bz2.bin",
+        "image_start": 5132184,
+        "image_end_exclusive": 5145722,
+        "original_file": "D5.docx.bin",
+        "original_start": 920,
+        "original_end_exclusive": 2170,
+        "member": "word/document.xml",
+        "layout_sector_sizes": [
+          [
+            10022,
+            2048
+          ],
+          [
+            10050,
+            null
+          ]
+        ],
+        "raw_sha256": "a53679c998acfbbe40848b334914743dd2da2133522269ccd8edab92b98808ca",
+        "clean_sha256": "5bd34e8a4091b0712ae6f980847baf9ce912985a3b65c63215f5cac220b14b9d",
+        "output_sha256": "8bc0de6dc624ffc92d89be78d5f0a21c55b353775ee9d3b6501e756c6e6ca534",
+        "unrepaired_status": "not_exact_eof"
+      },
+      {
+        "id": "L5_D7_20055_413736",
+        "raw_path": "L5_D7_20055_413736.raw.bin",
+        "clean_path": "L5_D7_20055_413736.clean.bin",
+        "gap_size": 1594368,
+        "expected_size": 253619,
+        "expected_crc32": "a0c3eff6",
+        "cut_offset": 37336,
+        "compressed_size": 112047,
+        "raw_size": 1706415,
+        "first_byte": "ec",
+        "image": "L5_Documents.dd.bz2.bin",
+        "image_start": 10681896,
+        "image_end_exclusive": 12388311,
+        "original_file": "D7.pptx.bin",
+        "original_start": 413736,
+        "original_end_exclusive": 525783,
+        "member": "ppt/media/media6.wav",
+        "layout_sector_sizes": [
+          [
+            20055,
+            451072
+          ],
+          [
+            24050,
+            null
+          ]
+        ],
+        "raw_sha256": "bad6a3c16880ff8d2e160347f55d689a4a8f1f9ffebbe450f1fc34b3655fa9ac",
+        "clean_sha256": "7c4053307ca8e62e36f6c869445ad3d7b33784c1a2616974a2fbd0ab8603b4f8",
+        "output_sha256": "1ec46de8eddec95aeaafa00c48b396965df6ea08d6112b5dbbd90a60d968c7dd",
+        "unrepaired_status": "syntax_error"
+      },
+      {
+        "id": "L5_D4_24037_5328",
+        "raw_path": "L5_D4_24037_5328.raw.bin",
+        "clean_path": "L5_D4_24037_5328.clean.bin",
+        "gap_size": 2040320,
+        "expected_size": 12607,
+        "expected_crc32": "26d6272d",
+        "cut_offset": 1328,
+        "compressed_size": 2479,
+        "raw_size": 2042799,
+        "first_byte": "8c",
+        "image": "L5_Documents.dd.bz2.bin",
+        "image_start": 12312272,
+        "image_end_exclusive": 14355071,
+        "original_file": "D4.xlsx.bin",
+        "original_start": 5328,
+        "original_end_exclusive": 7807,
+        "member": "xl/worksheets/sheet1.xml",
+        "layout_sector_sizes": [
+          [
+            24037,
+            6656
+          ],
+          [
+            28035,
+            null
+          ]
+        ],
+        "raw_sha256": "86075b1fab0c0ac46388201d2186361bc06978e951963aa890e62738c52fce33",
+        "clean_sha256": "5816b1d654f663045cd40665885656cee91275f2ac5783804b7f6c63894e0f0b",
+        "output_sha256": "2c7b472685444717d62e95c05c16278045c84b0913acb1800d53d9f1333f4414",
+        "unrepaired_status": "syntax_error"
+      },
+      {
+        "id": "L5_D7_39693_205691",
+        "raw_path": "L5_D7_39693_205691.raw.bin",
+        "clean_path": "L5_D7_39693_205691.clean.bin",
+        "gap_size": 841728,
+        "expected_size": 308744,
+        "expected_crc32": "a0012284",
+        "cut_offset": 94853,
+        "compressed_size": 138498,
+        "raw_size": 980226,
+        "first_byte": "ec",
+        "image": "L5_Documents.dd.bz2.bin",
+        "image_start": 20528507,
+        "image_end_exclusive": 21508733,
+        "original_file": "D7.pptx.bin",
+        "original_start": 205691,
+        "original_end_exclusive": 344189,
+        "member": "ppt/media/media8.wav",
+        "layout_sector_sizes": [
+          [
+            39693,
+            300544
+          ],
+          [
+            41924,
+            300544
+          ],
+          [
+            44156,
+            null
+          ]
+        ],
+        "raw_sha256": "ae006efded00f4123176e4b00030735f8f9a49350d069c559fef7b8099dae473",
+        "clean_sha256": "88b7fc412adfa370ef99dad24714721a6f28026055ec251095c05c26adb12415",
+        "output_sha256": "db651debedf7bbd929d61483ea49af9cc468b7190b3685c50ec1eaeb86b3b7c1",
+        "unrepaired_status": "syntax_error"
+      },
+      {
+        "id": "L5_D7_39693_525833",
+        "raw_path": "L5_D7_39693_525833.raw.bin",
+        "clean_path": "L5_D7_39693_525833.clean.bin",
+        "gap_size": 842240,
+        "expected_size": 209519,
+        "expected_crc32": "aadab707",
+        "cut_offset": 75255,
+        "compressed_size": 95114,
+        "raw_size": 937354,
+        "first_byte": "ec",
+        "image": "L5_Documents.dd.bz2.bin",
+        "image_start": 21690377,
+        "image_end_exclusive": 22627731,
+        "original_file": "D7.pptx.bin",
+        "original_start": 525833,
+        "original_end_exclusive": 620947,
+        "member": "ppt/media/media1.wav",
+        "layout_sector_sizes": [
+          [
+            39693,
+            300544
+          ],
+          [
+            41924,
+            300544
+          ],
+          [
+            44156,
+            null
+          ]
+        ],
+        "raw_sha256": "2a459d3e2cdeb783726637d188da5d823817a14c9ded2eee3bdead866938c737",
+        "clean_sha256": "9d27fff98ed82a8f9543cfacaf060fb4bb26a60f0cc95c35a7a9996adc64549c",
+        "output_sha256": "c02cdef8be64d1aa517b69f4f3f440395b3a1cd6a0b320199acf17346ff7bb32",
+        "unrepaired_status": "syntax_error"
+      },
+      {
+        "id": "L5_D6_56391_920",
+        "raw_path": "L5_D6_56391_920.raw.bin",
+        "clean_path": "L5_D6_56391_920.clean.bin",
+        "gap_size": 842752,
+        "expected_size": 2248,
+        "expected_crc32": "ccb8ff32",
+        "cut_offset": 104,
+        "compressed_size": 830,
+        "raw_size": 843582,
+        "first_byte": "d5",
+        "image": "L5_Documents.dd.bz2.bin",
+        "image_start": 28873112,
+        "image_end_exclusive": 29716694,
+        "original_file": "D6.docx.bin",
+        "original_start": 920,
+        "original_end_exclusive": 1750,
+        "member": "word/document.xml",
+        "layout_sector_sizes": [
+          [
+            56391,
+            1024
+          ],
+          [
+            58039,
+            1024
+          ],
+          [
+            59691,
+            null
+          ]
+        ],
+        "raw_sha256": "73ac613a727f35c4194b2ccdce7d04017d4224d9f3fab411d19609acb52aa57d",
+        "clean_sha256": "8185ecef63fa8e0ac15f0e5e47e502f30b31fbab46d358e171dd6799bc6e2ca9",
+        "output_sha256": "621bb931f5827d32271cf4ab4f3690157f29ba155ae241d0b94cc33f740782bd",
+        "unrepaired_status": "syntax_error"
+      },
+      {
+        "id": "L5_D6_56391_1801",
+        "raw_path": "L5_D6_56391_1801.raw.bin",
+        "clean_path": "L5_D6_56391_1801.clean.bin",
+        "gap_size": 844800,
+        "expected_size": 4391,
+        "expected_crc32": "bfe58163",
+        "cut_offset": 247,
+        "compressed_size": 991,
+        "raw_size": 845791,
+        "first_byte": "e5",
+        "image": "L5_Documents.dd.bz2.bin",
+        "image_start": 29716745,
+        "image_end_exclusive": 30562536,
+        "original_file": "D6.docx.bin",
+        "original_start": 1801,
+        "original_end_exclusive": 2792,
+        "member": "word/theme/theme1.xml",
+        "layout_sector_sizes": [
+          [
+            56391,
+            1024
+          ],
+          [
+            58039,
+            1024
+          ],
+          [
+            59691,
+            null
+          ]
+        ],
+        "raw_sha256": "9e670e09733c36d2359567452fdd91915937ab0fab1d49b835f75008bf342630",
+        "clean_sha256": "27ec039f0f5e64c90329fc8452f78df49a1253fd28808e4372e66756eafdb06f",
+        "output_sha256": "7c99b5c0eb3f3558591855817372d04ec3d5d77ac1d3cad5ae64e668672b63e5",
+        "unrepaired_status": "syntax_error"
+      }
+    ],
+    "excluded": [
+      {
+        "id": "L5_arc7_38140_42",
+        "reason": "multiple foreign spans in one member",
+        "cut_gap_pairs": [
+          [
+            214486,
+            187904
+          ],
+          [
+            429014,
+            189440
+          ]
+        ]
+      },
+      {
+        "id": "L5_D5_56389_920",
+        "reason": "multiple foreign spans in one member",
+        "cut_gap_pairs": [
+          [
+            104,
+            842752
+          ],
+          [
+            1128,
+            843264
+          ]
+        ]
+      }
+    ]
+  },
+  "incident": {
+    "url": "https://github.com/tweag/chainsail/files/11218395/results.zip",
+    "page": "https://github.com/tweag/chainsail/issues/459",
+    "sha256": "19326e4bf6480845036e6f2ed99d8ca4eb7ee79cb7ed0e272fdb73b75e50d243",
+    "counts": {
+      "ok": 9,
+      "syntax": 55,
+      "crc_and_size": 22
+    },
+    "slices": [
+      {
+        "index": 5,
+        "member": "/optimization_run0/energies/energies_replica2_500-1000.pickle",
+        "local_header_start": 2808,
+        "central_header_start": 85846,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 2899,
+        "original_raw_end_exclusive": 3510,
+        "raw_payload_size": 611,
+        "declared_compressed_size": 610,
+        "excess_bytes": 1,
+        "expected_size": 950,
+        "expected_crc32": "3d4fe509",
+        "raw_payload_sha256": "4424e2f35fd19cebef83fa31e18e1e2feb5f715d646f351c6c663494b6ca07d5",
+        "raw_eof": false,
+        "exact_eof": false,
+        "error": "Error -3 while decompressing data: invalid distance too far back",
+        "class": "syntax",
+        "selected": false
+      },
+      {
+        "index": 10,
+        "member": "/optimization_run0/energies/energies_replica5_0-500.pickle",
+        "local_header_start": 6358,
+        "central_header_start": 86376,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 6446,
+        "original_raw_end_exclusive": 7078,
+        "raw_payload_size": 632,
+        "declared_compressed_size": 631,
+        "excess_bytes": 1,
+        "expected_size": 958,
+        "expected_crc32": "7134b63c",
+        "raw_payload_sha256": "5142bba906327da4ac5816f163d931c960339ab9cfd2e62ef11e5ed18a83602c",
+        "raw_eof": false,
+        "exact_eof": false,
+        "error": "Error -3 while decompressing data: invalid code -- missing end-of-block",
+        "class": "syntax",
+        "selected": false
+      },
+      {
+        "index": 11,
+        "member": "/optimization_run0/energies/energies_replica5_500-1000.pickle",
+        "local_header_start": 7078,
+        "central_header_start": 86480,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 7169,
+        "original_raw_end_exclusive": 7806,
+        "raw_payload_size": 637,
+        "declared_compressed_size": 636,
+        "excess_bytes": 1,
+        "expected_size": 950,
+        "expected_crc32": "3aa68b29",
+        "raw_payload_sha256": "6828357f82abe0c6219f9b63ed6fb54b8589d6ae0eac9a3c13462e7dd4e41464",
+        "raw_eof": true,
+        "exact_eof": true,
+        "unused_bytes": 0,
+        "decoded_size": 951,
+        "decoded_crc32": "dbfc211b",
+        "class": "crc_and_size",
+        "selected": true
+      },
+      {
+        "index": 12,
+        "member": "/optimization_run0/final_stepsizes.pickle",
+        "local_header_start": 7806,
+        "central_header_start": 86587,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 7877,
+        "original_raw_end_exclusive": 8047,
+        "raw_payload_size": 170,
+        "declared_compressed_size": 169,
+        "excess_bytes": 1,
+        "expected_size": 187,
+        "expected_crc32": "d0a75f65",
+        "raw_payload_sha256": "bf16e320f8110cc424e8ebae07791fdef522fa158ffd748e854579969c61d286",
+        "raw_eof": false,
+        "exact_eof": false,
+        "error": "Error -3 while decompressing data: invalid distance too far back",
+        "class": "syntax",
+        "selected": false
+      },
+      {
+        "index": 13,
+        "member": "/optimization_run0/samples/samples_replica1_0-500.pickle",
+        "local_header_start": 8047,
+        "central_header_start": 86674,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 8133,
+        "original_raw_end_exclusive": 10003,
+        "raw_payload_size": 1870,
+        "declared_compressed_size": 1869,
+        "excess_bytes": 1,
+        "expected_size": 5640,
+        "expected_crc32": "8963cad3",
+        "raw_payload_sha256": "0aeb72fef340b2580978a1aaa6d9d56d1db6d790d9b3a9f84d0e3d6cdc65926e",
+        "raw_eof": false,
+        "exact_eof": false,
+        "error": "Error -3 while decompressing data: invalid bit length repeat",
+        "class": "syntax",
+        "selected": false
+      },
+      {
+        "index": 25,
+        "member": "/optimization_run0/statistics/re_stats.txt",
+        "local_header_start": 29649,
+        "central_header_start": 87879,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 29721,
+        "original_raw_end_exclusive": 29892,
+        "raw_payload_size": 171,
+        "declared_compressed_size": 170,
+        "excess_bytes": 1,
+        "expected_size": 658,
+        "expected_crc32": "3911975f",
+        "raw_payload_sha256": "13a32af14850298d9f712232ff7680e6ba8e93bff735e9cb73b1d070cdc29a01",
+        "raw_eof": true,
+        "exact_eof": true,
+        "unused_bytes": 0,
+        "decoded_size": 672,
+        "decoded_crc32": "181d1414",
+        "class": "crc_and_size",
+        "selected": true
+      },
+      {
+        "index": 28,
+        "member": "/optimization_run1/energies/energies_replica1_0-500.pickle",
+        "local_header_start": 30518,
+        "central_header_start": 88117,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 30606,
+        "original_raw_end_exclusive": 31229,
+        "raw_payload_size": 623,
+        "declared_compressed_size": 622,
+        "excess_bytes": 1,
+        "expected_size": 958,
+        "expected_crc32": "c88e1bd0",
+        "raw_payload_sha256": "b7700a732f2eded46935ba6a4742f1ddd63937da2a1183579f2ac387bbc30bf2",
+        "raw_eof": false,
+        "exact_eof": false,
+        "error": "Error -3 while decompressing data: invalid distance too far back",
+        "class": "syntax",
+        "selected": false
+      },
+      {
+        "index": 29,
+        "member": "/optimization_run1/energies/energies_replica1_500-1000.pickle",
+        "local_header_start": 31229,
+        "central_header_start": 88221,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 31320,
+        "original_raw_end_exclusive": 31928,
+        "raw_payload_size": 608,
+        "declared_compressed_size": 607,
+        "excess_bytes": 1,
+        "expected_size": 950,
+        "expected_crc32": "b49ee6dc",
+        "raw_payload_sha256": "140994ad54ffdcaa66e0e1a5cb878ed4bbe8841666a79ce4f45de13a5c00476c",
+        "raw_eof": true,
+        "exact_eof": true,
+        "unused_bytes": 0,
+        "decoded_size": 958,
+        "decoded_crc32": "3f854520",
+        "class": "crc_and_size",
+        "selected": true
+      },
+      {
+        "index": 31,
+        "member": "/optimization_run1/energies/energies_replica2_500-1000.pickle",
+        "local_header_start": 32634,
+        "central_header_start": 88432,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 32725,
+        "original_raw_end_exclusive": 33342,
+        "raw_payload_size": 617,
+        "declared_compressed_size": 616,
+        "excess_bytes": 1,
+        "expected_size": 950,
+        "expected_crc32": "db6d7009",
+        "raw_payload_sha256": "4851e589b0cccd8570768253f574e44a35eca2bcb9e2a512bcea24af2c7f353f",
+        "raw_eof": false,
+        "exact_eof": false,
+        "error": "Error -3 while decompressing data: invalid distance too far back",
+        "class": "syntax",
+        "selected": false
+      },
+      {
+        "index": 36,
+        "member": "/optimization_run1/initial_stepsizes.pickle",
+        "local_header_start": 35263,
+        "central_header_start": 88923,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 35336,
+        "original_raw_end_exclusive": 35490,
+        "raw_payload_size": 154,
+        "declared_compressed_size": 153,
+        "excess_bytes": 1,
+        "expected_size": 171,
+        "expected_crc32": "8ba47f17",
+        "raw_payload_sha256": "7f0fdd8742296ff422feced565190499af9f83402d37b0e1e48657034f4f2aae",
+        "raw_eof": false,
+        "exact_eof": false,
+        "error": "Error -3 while decompressing data: invalid distance too far back",
+        "class": "syntax",
+        "selected": false
+      },
+      {
+        "index": 49,
+        "member": "/optimization_run2/energies/energies_replica1_500-1000.pickle",
+        "local_header_start": 49906,
+        "central_header_start": 90145,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 49997,
+        "original_raw_end_exclusive": 50598,
+        "raw_payload_size": 601,
+        "declared_compressed_size": 600,
+        "excess_bytes": 1,
+        "expected_size": 950,
+        "expected_crc32": "7db6a3f3",
+        "raw_payload_sha256": "86d29c01f9c17800e8a4b089f45e60b6898b21918bd1bf6796344a0d4f24d90e",
+        "raw_eof": true,
+        "exact_eof": true,
+        "unused_bytes": 0,
+        "decoded_size": 951,
+        "decoded_crc32": "7d20cb02",
+        "class": "crc_and_size",
+        "selected": true
+      },
+      {
+        "index": 52,
+        "member": "/optimization_run2/energies/energies_replica3_0-500.pickle",
+        "local_header_start": 51977,
+        "central_header_start": 90463,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 52065,
+        "original_raw_end_exclusive": 52654,
+        "raw_payload_size": 589,
+        "declared_compressed_size": 588,
+        "excess_bytes": 1,
+        "expected_size": 958,
+        "expected_crc32": "cf110502",
+        "raw_payload_sha256": "a923accc9ddfb8dccdac67963ea50791f1ece4e6c7315b05480bdc61cc8fc88f",
+        "raw_eof": true,
+        "exact_eof": true,
+        "unused_bytes": 0,
+        "decoded_size": 959,
+        "decoded_crc32": "32905fb8",
+        "class": "crc_and_size",
+        "selected": true
+      },
+      {
+        "index": 54,
+        "member": "/optimization_run2/final_stepsizes.pickle",
+        "local_header_start": 53362,
+        "central_header_start": 90674,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 53433,
+        "original_raw_end_exclusive": 53587,
+        "raw_payload_size": 154,
+        "declared_compressed_size": 153,
+        "excess_bytes": 1,
+        "expected_size": 171,
+        "expected_crc32": "f0ab95d4",
+        "raw_payload_sha256": "0e51592e1b34b5ad0540557ed172de0d6541d31e1e8b4cd904d44cf45a59c73f",
+        "raw_eof": false,
+        "exact_eof": false,
+        "error": "Error -3 while decompressing data: invalid distance too far back",
+        "class": "syntax",
+        "selected": false
+      },
+      {
+        "index": 55,
+        "member": "/optimization_run2/initial_states.pickle",
+        "local_header_start": 53587,
+        "central_header_start": 90761,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 53657,
+        "original_raw_end_exclusive": 53838,
+        "raw_payload_size": 181,
+        "declared_compressed_size": 180,
+        "excess_bytes": 1,
+        "expected_size": 197,
+        "expected_crc32": "2a500ef6",
+        "raw_payload_sha256": "cfd62067f31602b953f860104f570dcf59ae884b88ccea57fa581ef3093aa5f1",
+        "raw_eof": false,
+        "exact_eof": false,
+        "error": "Error -3 while decompressing data: invalid distance too far back",
+        "class": "syntax",
+        "selected": false
+      },
+      {
+        "index": 63,
+        "member": "/optimization_run2/schedule.pickle",
+        "local_header_start": 65898,
+        "central_header_start": 91557,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 65962,
+        "original_raw_end_exclusive": 66122,
+        "raw_payload_size": 160,
+        "declared_compressed_size": 159,
+        "excess_bytes": 1,
+        "expected_size": 181,
+        "expected_crc32": "8574dde8",
+        "raw_payload_sha256": "cd1379c61bc356aa37d9bb96f18e7dcf4701902c5c0020e5c48277a6de34f383",
+        "raw_eof": true,
+        "exact_eof": true,
+        "unused_bytes": 0,
+        "decoded_size": 192,
+        "decoded_crc32": "52d2518c",
+        "class": "crc_and_size",
+        "selected": true
+      },
+      {
+        "index": 65,
+        "member": "/optimization_run2/statistics/re_stats.txt",
+        "local_header_start": 66570,
+        "central_header_start": 91727,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 66642,
+        "original_raw_end_exclusive": 66737,
+        "raw_payload_size": 95,
+        "declared_compressed_size": 94,
+        "excess_bytes": 1,
+        "expected_size": 292,
+        "expected_crc32": "156cf8bf",
+        "raw_payload_sha256": "5f377ca7a3961edfc69af157dfd4805068e83c2792a8fd1d489d5dba4cd87979",
+        "raw_eof": true,
+        "exact_eof": true,
+        "unused_bytes": 0,
+        "decoded_size": 307,
+        "decoded_crc32": "3970f2ab",
+        "class": "crc_and_size",
+        "selected": true
+      },
+      {
+        "index": 74,
+        "member": "/production_run/final_stepsizes.pickle",
+        "local_header_start": 71606,
+        "central_header_start": 92574,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 71674,
+        "original_raw_end_exclusive": 71828,
+        "raw_payload_size": 154,
+        "declared_compressed_size": 153,
+        "excess_bytes": 1,
+        "expected_size": 171,
+        "expected_crc32": "91374957",
+        "raw_payload_sha256": "b5afa598d19f687af3556e9f12473b42e06194dd41a3cb34898daa2941932ea2",
+        "raw_eof": false,
+        "exact_eof": false,
+        "error": "Error -3 while decompressing data: invalid distance too far back",
+        "class": "syntax",
+        "selected": false
+      },
+      {
+        "index": 76,
+        "member": "/production_run/initial_stepsizes.pickle",
+        "local_header_start": 72078,
+        "central_header_start": 92741,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 72148,
+        "original_raw_end_exclusive": 72302,
+        "raw_payload_size": 154,
+        "declared_compressed_size": 153,
+        "excess_bytes": 1,
+        "expected_size": 171,
+        "expected_crc32": "2cacf16f",
+        "raw_payload_sha256": "b4cd1ed3aa30a63316fee30ae32c15044718ad7840def25cf84bce0d354d082c",
+        "raw_eof": false,
+        "exact_eof": false,
+        "error": "Error -3 while decompressing data: invalid distance too far back",
+        "class": "syntax",
+        "selected": false
+      },
+      {
+        "index": 85,
+        "member": "/production_run/statistics/re_stats.txt",
+        "local_header_start": 85215,
+        "central_header_start": 93594,
+        "metadata_cr_removed": 0,
+        "original_raw_start": 85284,
+        "original_raw_end_exclusive": 85380,
+        "raw_payload_size": 96,
+        "declared_compressed_size": 95,
+        "excess_bytes": 1,
+        "expected_size": 303,
+        "expected_crc32": "6bf12a9b",
+        "raw_payload_sha256": "3e0ff2462ccad95ba14e88e0789a9407edf98547c828a44072d6212ac0e08ec7",
+        "raw_eof": false,
+        "exact_eof": false,
+        "error": "Error -3 while decompressing data: invalid distance too far back",
+        "class": "syntax",
+        "selected": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+ "checker": "b3f9dac9c3631297e201c77ce1df7e2af93e5f017b4c764dba87b1012e9457b4",
+ "source": "0995341886a335bb10e1e1bd2b2ab446cd32f02dbde3908d2eaa3294656d8bba",
+ "inventory": "3261ecedd1f44af5c329ef6798ad09a8ccde8b16227c7790bcdec972ccd8108c",
+ "grade": [
+  {
+   "pos": 230526976,
+   "name": "addfont.svgz",
+   "paths": 1,
+   "correct_runs": 1,
+   "equal_bytes": 1
+  }
+ ],
+ "passed": true
+}

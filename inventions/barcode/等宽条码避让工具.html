@@ -1,0 +1,175 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'">
+<title>等宽避让 · Code 128 打样台</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f3;color:#172a35;font:15px/1.65 "Microsoft YaHei",sans-serif}
+main{max-width:1150px;margin:0 auto;padding:32px 24px}header,nav,.flex{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+small,.muted{color:#586874;font-size:13px}header span{font:700 12px monospace;letter-spacing:.14em;color:#21645b}h1{margin:2px 0;font-size:28px}h2{font-size:16px;margin:0 0 8px}p{margin:6px 0 13px}nav{justify-content:flex-start;margin:16px 0}button{background:#fff;color:#184941;border:1px solid #b7cbc6;border-radius:7px;cursor:pointer;font:inherit;font-size:14px;padding:8px 14px}button:hover:not(:disabled){background:#e2f3ec}button.primary{background:#16645b;color:#fff;border-color:#16645b}button.primary:hover:not(:disabled){background:#104d46}button:disabled{color:#7b8587;background:#e8ebeb;cursor:not-allowed;border-color:#d3dada}
+section,article,details{border:1px solid #d5dddc;background:#fff;border-radius:12px;padding:21px}aside{display:grid;grid-template-columns:300px minmax(0,1fr);gap:16px;align-items:start}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:12px}input{width:100%;margin-top:4px;padding:10px 9px;border:1px solid #b5c5c5;border-radius:6px;color:#182f36;background:#fafcfb;font:16px Consolas,monospace}input:focus{outline:2px solid #45867b;outline-offset:1px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}#tag{font-weight:700;font-size:18px}#state{padding:11px 14px;border-radius:7px;background:#e0f2e9;color:#135d49;margin:0 0 14px;overflow-wrap:anywhere}#state.stop{background:#fff0e8;color:#933910}
+.preview{border:1px solid #dbe1e2;overflow:auto;background:#fff;margin:7px 0 13px;text-align:center;border-radius:7px;line-height:0}canvas{image-rendering:pixelated;display:inline-block;vertical-align:middle}#sums{font-size:13px;color:#4b6069;overflow-wrap:anywhere}
+.mark{color:#a03c24;font-weight:600;font-size:12px}.code{font:14px/1.7 Consolas,monospace;white-space:normal;overflow-wrap:anywhere;color:#2e454c}details{margin:16px 0;padding:14px 20px}summary{cursor:pointer;font-weight:600}ol{padding-left:20px}li{margin-bottom:6px}.foot{font-size:12px;color:#61717a}#note{margin:1px 0 0}#actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px} @media(max-width:810px){aside{grid-template-columns:minmax(0,1fr)}article,section,label,input{min-width:0}main{padding:16px 11px}section,article{padding:15px}h1{font-size:23px}nav{gap:6px}button{padding:8px}}
+</style></head><body><main><header><div><span>CODE 128 &nbsp; / &nbsp; PRINT LAB</span><h1>固定版式条码避让打样台</h1></div><small>离线运行　·　不连接打印机</small></header>
+<p class="muted">让同一编号换一种合法的条空排列，尝试避开打印头不发热的点列。起点、模块点数和码体总宽不变。</p>
+<nav><button id="example">示例一　两列避让</button><button id="blocked">示例二　停止符冲突</button><button id="clear">示例三　原码可用</button></nav>
+<aside><section><h2>输入与版式</h2>
+<label>普通 Code 128 编号<input id="txt" value="AB12345678CD" spellcheck="false" autocomplete="off"></label>
+<label>失效列号（从 0 开始）<input id="bad" value="101, 315" spellcheck="false" autocomplete="off"></label>
+<div class="grid"><label>画布宽度 / 点<input id="W" type="number" value="384" step="8"></label><label>码体左起列<input id="x" type="number" value="25"></label><label>每模块点数<input id="p" type="number" value="2"></label><label>保护半径 / 点<input id="r" type="number" value="0"></label></div>
+<p class="muted">编号限 4–28 个大写英文字母、数字或短横线。多个列号用逗号分隔；留空表示已确认没有坏点。</p>
+<p class="muted">条与走纸方向平行。需先将打印头位置换算为画布列号，不能直接套用未核准的设备编号。</p>
+<button id="calc" class="primary">重新计算</button></section>
+<article>
+<div id="state" aria-live="polite"><div id="tag"></div><p id="note"></p></div>
+<div class="flex"><b>原始 B 集 · 缺列模拟</b><span class="mark">橙色刻度为失效列，不写入文件</span></div>
+<div class="preview"><canvas id="old" width="384" height="144"></canvas></div>
+<div class="flex"><b>求解后的打印点阵</b><small id="size"></small></div>
+<div class="preview" id="prev"><canvas id="out" width="384" height="144"></canvas></div>
+<div id="sums"></div><div id="actions"><button disabled id="png" class="primary">保存原尺寸 PNG</button><button disabled id="zpl">保存 ZPL 位图指令</button></div>
+</article></aside><details open><summary>检查码字与校验值</summary>
+<p class="muted">顺序为起始符、正文（含换集符）、校验符、停止符。倒数第二个数是校验值。</p><div class="code" id="trace"></div></details>
+<details id="bulk"><summary>整批预检 · 先看这台打印头值不值得用</summary><p class="muted">沿用上面的坏列与版式，一行一个编号，最多 1,000 行。只生成预检报告，不发送打印任务。不同宽度的编号分别按各自的全 B 基准核对。</p><textarea id="list" rows="5" aria-label="待测编号" style="display:block;width:100%;font:15px/1.45 Consolas,monospace;padding:10px;border-radius:6px;border:1px solid #b5c5c5"></textarea><div id="actions2" style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0"><button id="serials">载入千张示例</button><button id="scan" class="primary">整批预检</button><button id="json" disabled>保存预检报告</button></div><p id="batchnote" role="status"></p></details><details><summary>设备标定与试印说明</summary><ol>
+<li>先清洁并复测。只有稳定的缺黑列符合模型；常黑、整行错位、脏污和间歇性条纹不适用。设备要求停机时按设备提示处理。</li>
+<li>用相同原点的测试图核准打印方向、偏移和实际列号。若偏差上限为 1 点，保护半径填 1。静区两侧至少各 10 个模块。</li>
+<li>预览每像素为一个打印点，宽画布可以横向滚动。文件为 128 点高，条高 80 点。PNG 不带橙色标记；禁止缩放、插值、居中或再次编码。</li>
+<li>ZPL 只用于兼容机型的独立打样。指令包含画布宽高、原点、方向、移位和 ^GFA 图形，须核对设备设置，避免改变生产模板。此页面不会发送指令。</li>
+<li>用原编号比对读数并使用条码检测仪分级。程序只检查点阵冲突，不代替纸面验证。当前不接收 GS1、FNC、非 ASCII 或其他码制。</li></ol></details>
+<p class="foot">拒印表示在本工具允许的编码集合中没有合适结果。更换打印头或重新核定模板后再试。这里不填写未经标定的现场数据。</p>
+</main><script>
+"use strict";
+/* Code 128: 黑白交替的模块游程；数字表已与两份独立实现核对。 */
+const RUNS="212222 222122 222221 121223 121322 131222 122213 122312 132212 221213 221312 231212 112232 122132 122231 113222 123122 123221 223211 221132 221231 213212 223112 312131 311222 321122 321221 312212 322112 322211 212123 212321 232121 111323 131123 131321 112313 132113 132311 211313 231113 231311 112133 112331 132131 113123 113321 133121 313121 211331 231131 213113 213311 213131 311123 311321 331121 312113 312311 332111 314111 221411 431111 111224 111422 121124 121421 141122 141221 112214 112412 122114 122411 142112 142211 241211 221114 413111 241112 134111 111242 121142 121241 114212 124112 124211 411212 421112 421211 212141 214121 412121 111143 111341 131141 114113 114311 411113 411311 113141 114131 311141 411131 211412 211214 211232 2331112".split(" ");
+const MOD=RUNS.map(a=>Array.from(a,(v,i)=>(i%2?"0":"1").repeat(+v)).join(""));
+const last=106, Q=103n, ALL=(1n<<Q)-1n, bit=k=>1n<<BigInt(k);
+function rotateBack(bits,delta){let n=BigInt(delta%103);return (bits>>n)|((bits<<(Q-n))&ALL)}
+function wordsB(t){const w=[104,...Array.from(t,z=>z.charCodeAt(0)-32)];return [...w,check(w),106]}
+function check(w){return w.reduce((a,x,i)=>a+x*(i||1),0)%103}
+function draw(w,x,p,W){
+ let ink=w.map(a=>MOD[a]).join("").replace(/[01]/g,c=>c.repeat(p));
+ return "0".repeat(x)+ink+"0".repeat(W-x-ink.length)
+}
+function run(o){
+ const {text:t,bad,x=25,p=2,W=384,r=0}=o;
+ if(typeof t!=="string"||!/^[A-Z0-9-]{4,28}$/.test(t))throw Error("请用 4 至 28 个大写字母、数字或短横线，不自动删改编号。");
+ if(![x,p,W,r].every(Number.isSafeInteger)||p<2||p>6||W<128||W>1600||W%8||r<0||r>4)throw Error("画布宽 128–1600 且为 8 的倍数；每模块 2–6 点，误差 0–4 点。");
+ if(!Array.isArray(bad)||bad.some(z=>!Number.isSafeInteger(z)||z<0||z>=W))throw Error("异常列应为 0 至 "+(W-1)+" 之间的整数。");
+ const N=t.length, width=p*(11*N+35), checkX=x+(N+1)*11*p, stopX=checkX+11*p;
+ if(x<10*p||W-x-width<10*p)throw Error("两侧静区各需至少 "+(10*p)+" 点，码体宽 "+width+" 点。请扩大画布或调整模板。");
+ const no=new Set();
+ for(const b of bad)for(let k=Math.max(0,b-r);k<=Math.min(W-1,b+r);k++)no.add(k);
+ const masks=Array(N+3).fill(0);
+ for(const b of no)if(b>=x&&b<x+width){
+  const m=Math.floor((b-x)/p),slot=Math.min(Math.floor(m/11),N+2);masks[slot]|=1<<(m-11*slot)
+ }
+ const ok=(slot,v)=>(masks[slot]&MASK[v])===0;
+ const base=wordsB(t), baseRow=draw(base,x,p,W),coll=row=>[...no].filter(k=>row[k]==="1").sort((a,b)=>a-b);
+ const hit=coll(baseRow),info={t,x,p,W,r,width,checkX,stopX,base,hit,baseRow,protected:[...no].sort((a,b)=>a-b)};
+ let allowed=0n;for(let h=0;h<103;h++)if(ok(N+1,h))allowed|=bit(h);
+ const finish=(w,status)=>{
+   const row=draw(w,x,p,W);
+   if(coll(row).length||w.length!==N+3||check(w.slice(0,-2))!==w.at(-2)||w.at(-1)!==106||row.length!==W||row.indexOf('1')!==x||row.lastIndexOf('1')!==x+width-1)throw Error("终检错误，已阻止输出");
+   return {...info,allowed:allowed.toString(16),status,w,row}
+ };
+ const stop=why=>({...info,allowed:allowed.toString(16),status:"拒印",why,w:null,row:null});
+ if(!hit.length)return finish(base,"原码可用");
+ if(!ok(N+2,106))return stop("停止符的固定黑条与保护列相交。");
+ if(!allowed)return stop("没有校验图样能避开保护列。");
+ const memo=new Map(),edgeCache=new Map();
+ // i=已读字符数，j=已占用的正文码位（不含Start），s=当前码集。
+ // 每条边至少消耗一个原字符；禁止空切换、结尾切换和A/B直接互切。
+ function edges(i,j,s){
+  const key=(i*32+j)*3+s;if(edgeCache.has(key))return edgeCache.get(key);
+  const e=[];
+  if(i<N&&j<N)for(const u of [s,...(s===2?[1,0]:[2])]){
+   if(!i&&s!==u)continue;
+   const d=u===2?2:1;
+   if(d===2&&!/^[0-9]{2}$/.test(t.slice(i,i+2)))continue;
+   const v=d===2?Number(t.slice(i,i+2)):t.charCodeAt(i)-32;
+   const w=s===u?[v]:[101-u,v],L=w.length;
+   if(j+L>N||w.some((c,b)=>!ok(j+1+b,c)))continue;
+   e.push({w,delta:w.reduce((z,c,b)=>z+c*(j+1+b),0)%103,to:[i+d,j+L,u]});
+  }
+  edgeCache.set(key,e);return e
+ }
+ function viable(i,j,s){
+  if(i===N||j===N)return i===N&&j===N?allowed:0n;
+  let left=N-i,space=N-j;if(space*2<left||space>2*left)return 0n;
+  const key=(i*32+j)*3+s;if(memo.has(key))return memo.get(key);
+  let m=0n;for(const e of edges(i,j,s))m|=rotateBack(viable(...e.to),e.delta);
+  memo.set(key,m);return m
+ }
+ for(const s of [1,0,2]){
+  let c=103+s,a=[0,0,s],h=c%103;
+  if(!ok(0,c)||!(viable(...a)&bit(h)))continue;
+  const w=[c];while(a[0]<N){
+   const e=edges(...a).find(e=>(viable(...e.to)&bit((h+e.delta)%103))!==0n);
+   if(!e)throw Error("内部路径错误，未输出");
+   w.push(...e.w);h=(h+e.delta)%103;a=e.to;
+  }
+  return finish([...w,h,106],"等宽改编")
+ }
+ return stop("限定码集和固定宽度下无解。保留拒印，换头或改版后再试。")
+}
+const MASK=MOD.map(s=>Array.from(s).reduce((m,c,i)=>m|(+c<<i),0));
+function damage(row,bad){let a=Array.from(row);for(const b of bad)a[b]="0";return a.join("")}
+function hex(row){return row.match(/.{8}/g).map(s=>parseInt(s,2).toString(16).padStart(2,'0')).join('').toUpperCase()}
+function zpl(row){
+ if(!row||row.length%8)throw Error("无可用点阵");
+ const n=row.length/8,b=n*80;return "^XA^PW"+row.length+"^LL128^LH0,0^LS0^LT0^PON^FWN^LRN^FO0,24^GFA,"+b+","+b+","+n+","+hex(row).repeat(80)+"^FS^XZ\r\n"
+}
+if(typeof module!=="undefined")module.exports={run,wordsB,check,draw,zpl,damage,MOD};
+
+const $=id=>document.getElementById(id);
+let result=null;
+function render(cv,row,bad,marks){
+ cv.width=row.length;cv.height=marks?144:128;const ctx=cv.getContext("2d");ctx.fillStyle="#fff";ctx.fillRect(0,0,cv.width,cv.height);
+ ctx.fillStyle="#000";for(let i=0;i<row.length;i++)if(row[i]==='1')ctx.fillRect(i,marks?32:24,1,80);
+ if(marks){ctx.fillStyle="#cd5127";for(const i of bad){ctx.fillRect(i,6,1,18);ctx.fillRect(i,120,1,18)}}
+}
+function number(id){const v=$(id).value;if(!/^\d+$/.test(v))throw Error("请完整填写四个非负整数版式参数。");return Number(v)}
+let batchResult=null;function forgetBatch(){batchResult=null;$('json').disabled=true;$('batchnote').textContent=""}
+function change(){forgetBatch();
+ result=null;$('png').disabled=$('zpl').disabled=true;$('prev').hidden=$('old').hidden=true;
+ $('out').width=$('old').width=1;$('state').className='stop';
+ for(const k of ['trace','tag','note','sums','size'])$(k).textContent='';
+ try{
+ const raw=$('bad').value.trim();
+ if(raw&&!/^\d+(?:[\s,，;；]+\d+)*$/.test(raw))throw Error("列号应为非负整数，多个列号请用逗号分隔。");
+ const bad=raw?[...new Set(raw.split(/[\s,，;；]+/).map(Number))]:[];
+ const a=run({text:$('txt').value,bad,W:number('W'),x:number('x'),p:number('p'),r:number('r')});
+ $('old').hidden=false;render($('old'),damage(a.baseRow,bad),bad,true);
+ $('tag').textContent=a.status==='等宽改编'?'找到等宽解':a.status;
+ $('note').textContent=a.why||('原码与保护区相交 '+a.hit.length+' 列，输出相交 0 列。编号：'+a.t);
+ $('size').textContent='码体 '+a.width+' 点 · 画布 '+a.W+' × 128';
+ $('sums').textContent='码体列 '+a.x+'–'+(a.x+a.width-1)+'　校验区 '+a.checkX+'–'+(a.stopX-1)+'　停止区 '+a.stopX+'–'+(a.x+a.width-1)+'　保护列共 '+a.protected.length+' 个。';
+ $('trace').append(document.createTextNode('原码　'+a.base.join(' ')),document.createElement('br'),document.createTextNode('输出　'+(a.w?a.w.join(' '):'已阻止输出')));
+ if(a.row){render($('out'),a.row,bad,true);$('prev').hidden=false;$('state').className='';result=a;$('png').disabled=$('zpl').disabled=false}
+ }catch(e){$('tag').textContent="未生成点阵";$('note').textContent=e.message}
+}
+function sample(b){for(const [id,val] of Object.entries({txt:'AB12345678CD',W:384,x:25,p:2,r:0,bad:b}))$(id).value=val;change()}
+function save(blob,name){const a=document.createElement('a');a.download=name;a.href=URL.createObjectURL(blob);document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+$('png').onclick=()=>{change();if(!result)return;const v=result,cv=document.createElement("canvas");render(cv,v.row,[],false);cv.toBlob(b=>{if(b)save(b,"code128_"+v.t+".png")},"image/png")};
+$('zpl').onclick=()=>{change();if(result)save(new Blob([zpl(result.row)],{type:"text/plain"}),"code128_"+result.t+".zpl")};
+$('example').onclick=()=>sample('101, 315');$('blocked').onclick=()=>sample('333');$('clear').onclick=()=>sample('');
+$('calc').onclick=change;document.querySelectorAll('input').forEach(x=>x.oninput=change);change();
+$('list').oninput=forgetBatch;
+$('serials').onclick=()=>{sample("101, 315");$('list').value=Array.from({length:1000},(_,i)=>"AB"+(12345000+i)+"CD").join("\n")};
+$('scan').onclick=()=>{
+ forgetBatch();
+ try{
+ const rows=$('list').value.replace(/\n$/,'').split('\n');
+ if(!rows[0]||rows.length>1000)throw Error('请填写 1 至 1000 行编号。');
+ const raw=$('bad').value.trim();if(raw&&!/^\d+(?:[\s,，;；]+\d+)*$/.test(raw))throw Error("请先核对上方的失效列。");
+ const a={bad:raw?[...new Set(raw.split(/[\s,，;；]+/).map(Number))]:[],x:number('x'),p:number('p'),W:number('W'),r:number('r')};
+ let b=0,m=0,f=0;const record=[];
+ for(const [i,t] of rows.entries()){
+  let y;try{y=run({...a,text:t})}catch(e){throw Error('第 '+(i+1)+' 行：'+e.message)}
+  if(y.status==='原码可用')b++;else if(y.row)m++;else f++;
+  record.push({行号:i+1,编号:t,判定:y.status,原因:y.why||'',输出码字:y.w});
+ }
+ $('batchnote').textContent='共 '+rows.length+' 张：原码可用 '+b+'，等宽救回 '+m+'，拒印 '+f+'。仅按点阵计算，不代表实物读码率。';
+ batchResult={参数:a,原码可用:b,等宽救回:m,拒印:f,明细:record};$('json').disabled=false;
+ }catch(e){$('batchnote').textContent=e.message}
+};
+$('json').onclick=()=>{if(batchResult)save(new Blob([JSON.stringify(batchResult,null,2)],{type:'application/json'}),'preflight.json')};
+</script></body></html>

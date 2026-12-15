@@ -1,0 +1,287 @@
+{
+ "image": "ntfs-fragmented.vhd",
+ "method": "direct",
+ "mode": 2,
+ "sec": 1.9519899999722838,
+ "anchor_sec": 0.00027089996729046106,
+ "found": [
+  {
+   "footer": 78132275,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 17,
+   "start": 78086144,
+   "n": 17,
+   "sha": "e3ef7fa4ac8c8d850b96c3263577df442e990c95594af56f10af4e12ce19620a",
+   "size": 46153,
+   "runs": [
+    [
+     78086144,
+     46153
+    ]
+   ]
+  },
+  {
+   "footer": 329072513,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329074925,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329077834,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329080085,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329082450,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329084001,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329087457,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329089306,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329090768,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329092981,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329094814,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329095964,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329097250,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329099146,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329100685,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329102389,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329103825,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 329105440,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 376796148,
+   "changes": 1,
+   "adjusted": [],
+   "dup_keys": 1,
+   "start": 1605881856,
+   "n": 9,
+   "at": [
+    23205,
+    1605905061,
+    46,
+    0,
+    65492,
+    65492,
+    1420479100,
+    -138420224
+   ],
+   "error": "offset changed"
+  },
+  {
+   "footer": 540501840,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 4,
+   "start": 540442624,
+   "n": 7,
+   "sha": "5881534c32c2521e7bba89dde7fa818bbaa8d000505fa7b64c0dcfa895d73518",
+   "size": 59238,
+   "runs": [
+    [
+     540442624,
+     59238
+    ]
+   ]
+  },
+  {
+   "footer": 614336659,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 1299479258,
+   "changes": 1,
+   "adjusted": [],
+   "dup_keys": 0,
+   "start": 1340424192,
+   "n": 6,
+   "at": [
+    0,
+    1340424192,
+    82,
+    8,
+    2063361,
+    2124803,
+    3817258741,
+    -116060160
+   ],
+   "error": "offset changed"
+  },
+  {
+   "footer": 1478186035,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 17,
+   "start": 1478139904,
+   "n": 17,
+   "sha": "e3ef7fa4ac8c8d850b96c3263577df442e990c95594af56f10af4e12ce19620a",
+   "size": 46153,
+   "runs": [
+    [
+     1478139904,
+     46153
+    ]
+   ]
+  },
+  {
+   "footer": 1511199795,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 17,
+   "start": 1511153664,
+   "n": 17,
+   "sha": "e3ef7fa4ac8c8d850b96c3263577df442e990c95594af56f10af4e12ce19620a",
+   "size": 46153,
+   "runs": [
+    [
+     1511153664,
+     46153
+    ]
+   ]
+  },
+  {
+   "footer": 1520214510,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 4,
+   "start": 1520082944,
+   "n": 7,
+   "sha": "d332f3dbe8e1767e7283a0c0325d0ff0d8693f9407ce8246349d81d3de47e54a",
+   "size": 131588,
+   "runs": [
+    [
+     1520082944,
+     131588
+    ]
+   ]
+  },
+  {
+   "footer": 1786460454,
+   "changes": 0,
+   "adjusted": [],
+   "dup_keys": 0,
+   "error": "unsupported footer"
+  },
+  {
+   "footer": 1890921586,
+   "changes": 1,
+   "adjusted": [],
+   "dup_keys": 1,
+   "start": 1206218752,
+   "n": 10,
+   "at": [
+    560129,
+    1206778881,
+    46,
+    0,
+    333307,
+    333307,
+    3841241557,
+    683761664
+   ],
+   "error": "offset changed"
+  }
+ ],
+ "graph": []
+}

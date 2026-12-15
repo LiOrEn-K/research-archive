@@ -1,0 +1,447 @@
+{
+  "artifact_name": "01_body_10p7",
+  "artifacts": {
+    "step": "01_body_10p7.step",
+    "stl": "01_body_10p7.stl"
+  },
+  "dxf_error": null,
+  "dxf_section_z_mm": null,
+  "environment": {
+    "build123d": "0.13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.16"
+  },
+  "geometry": {
+    "area_mm2": 22920.737,
+    "bounding_box_mm": {
+      "max": [
+        24.0,
+        23.0,
+        22.0
+      ],
+      "min": [
+        -132.0,
+        -23.0,
+        0.0
+      ],
+      "x": 156.0,
+      "y": 46.0,
+      "z": 22.0
+    },
+    "center_mm": [
+      -54.6636,
+      -0.0,
+      7.1372
+    ],
+    "center_of": "mass",
+    "is_valid": true,
+    "solid_count": 1,
+    "volume_mm3": 99815.3196
+  },
+  "geometry_checks": {
+    "declared": [
+      {
+        "feature": "small FDM bed",
+        "kind": "measure",
+        "max": 160.0,
+        "measure": "bbox_max",
+        "min": null
+      },
+      {
+        "feature": "clearance for M6",
+        "kind": "clear",
+        "min_mm3": 0.01,
+        "region": {
+          "at": [
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "axis": "z",
+          "dia": 6.3,
+          "shape": "cylinder",
+          "span": null
+        },
+        "tol_mm3": 0.01
+      },
+      {
+        "feature": "hex pocket core",
+        "kind": "clear",
+        "min_mm3": 0.01,
+        "region": {
+          "at": [
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "axis": "z",
+          "dia": 10.0,
+          "shape": "cylinder",
+          "span": [
+            8.28,
+            14.08
+          ]
+        },
+        "tol_mm3": 0.01
+      },
+      {
+        "feature": "pocket shoulders",
+        "kind": "material",
+        "min_mm3": 0.01,
+        "region": {
+          "at": [
+            [
+              4.35,
+              0.0,
+              4.1
+            ]
+          ],
+          "shape": "box",
+          "size": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "tol_mm3": 0.01
+      },
+      {
+        "feature": "three foot tips",
+        "kind": "material",
+        "min_mm3": 0.01,
+        "region": {
+          "at": [
+            [
+              -85.0,
+              15.0
+            ],
+            [
+              -85.0,
+              -15.0
+            ],
+            [
+              -121.0,
+              0.0
+            ]
+          ],
+          "axis": "z",
+          "dia": 2.6,
+          "shape": "cylinder",
+          "span": [
+            14.0,
+            21.92
+          ]
+        },
+        "tol_mm3": 0.01
+      },
+      {
+        "feature": "paired sights",
+        "kind": "clear",
+        "min_mm3": 0.01,
+        "region": {
+          "at": [
+            [
+              -66.0,
+              -21.0,
+              9.0
+            ],
+            [
+              -66.0,
+              21.0,
+              9.0
+            ],
+            [
+              -77.0,
+              -21.0,
+              9.0
+            ],
+            [
+              -77.0,
+              21.0,
+              9.0
+            ],
+            [
+              -16.0,
+              -21.0,
+              9.0
+            ],
+            [
+              -16.0,
+              21.0,
+              9.0
+            ]
+          ],
+          "shape": "box",
+          "size": [
+            1.0,
+            1.0,
+            18.0
+          ]
+        },
+        "tol_mm3": 0.01
+      }
+    ],
+    "pass": true,
+    "results": [
+      {
+        "actual_mm": 156.0,
+        "feature": "small FDM bed",
+        "kind": "measure",
+        "max": 160.0,
+        "measure": "bbox_max",
+        "min": null,
+        "pass": true
+      },
+      {
+        "feature": "clearance for M6",
+        "kind": "clear",
+        "min_mm3": 0.01,
+        "pass": true,
+        "region": {
+          "at": [
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "axis": "z",
+          "dia": 6.3,
+          "shape": "cylinder",
+          "span": null
+        },
+        "tol_mm3": 0.01,
+        "total_mm3": 0.0,
+        "volumes_mm3": [
+          0.0
+        ]
+      },
+      {
+        "feature": "hex pocket core",
+        "kind": "clear",
+        "min_mm3": 0.01,
+        "pass": true,
+        "region": {
+          "at": [
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "axis": "z",
+          "dia": 10.0,
+          "shape": "cylinder",
+          "span": [
+            8.28,
+            14.08
+          ]
+        },
+        "tol_mm3": 0.01,
+        "total_mm3": 0.0,
+        "volumes_mm3": [
+          0.0
+        ]
+      },
+      {
+        "feature": "pocket shoulders",
+        "kind": "material",
+        "min_mm3": 0.01,
+        "pass": true,
+        "region": {
+          "at": [
+            [
+              4.35,
+              0.0,
+              4.1
+            ]
+          ],
+          "shape": "box",
+          "size": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "tol_mm3": 0.01,
+        "total_mm3": 1.0,
+        "volumes_mm3": [
+          1.0
+        ]
+      },
+      {
+        "feature": "three foot tips",
+        "kind": "material",
+        "min_mm3": 0.01,
+        "pass": true,
+        "region": {
+          "at": [
+            [
+              -85.0,
+              15.0
+            ],
+            [
+              -85.0,
+              -15.0
+            ],
+            [
+              -121.0,
+              0.0
+            ]
+          ],
+          "axis": "z",
+          "dia": 2.6,
+          "shape": "cylinder",
+          "span": [
+            14.0,
+            21.92
+          ]
+        },
+        "tol_mm3": 0.01,
+        "total_mm3": 126.1488,
+        "volumes_mm3": [
+          42.04958935,
+          42.04958935,
+          42.04958935
+        ]
+      },
+      {
+        "feature": "paired sights",
+        "kind": "clear",
+        "min_mm3": 0.01,
+        "pass": true,
+        "region": {
+          "at": [
+            [
+              -66.0,
+              -21.0,
+              9.0
+            ],
+            [
+              -66.0,
+              21.0,
+              9.0
+            ],
+            [
+              -77.0,
+              -21.0,
+              9.0
+            ],
+            [
+              -77.0,
+              21.0,
+              9.0
+            ],
+            [
+              -16.0,
+              -21.0,
+              9.0
+            ],
+            [
+              -16.0,
+              21.0,
+              9.0
+            ]
+          ],
+          "shape": "box",
+          "size": [
+            1.0,
+            1.0,
+            18.0
+          ]
+        },
+        "tol_mm3": 0.01,
+        "total_mm3": 0.0,
+        "volumes_mm3": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "interfaces": [],
+  "overrides": {
+    "af_clear_mm": 0.7,
+    "part_code": 1
+  },
+  "parameters": {
+    "CM": 10,
+    "FT": 304.79999999999995,
+    "G": 1,
+    "G_PER_LB": 453.59237,
+    "IN": 25.4,
+    "KG": 1000,
+    "LB": 453.59237,
+    "M": 1000,
+    "MC": 0.001,
+    "MM": 1,
+    "THOU": 0.0254,
+    "af_clear_mm": 0.7,
+    "aim_gap_mm": 1.6,
+    "aim_rib_h_mm": 4.0,
+    "aim_rib_l_mm": 7.2,
+    "aim_rib_w_mm": 7.0,
+    "bed_max_mm": 160.0,
+    "body_t_mm": 14.0,
+    "body_w_mm": 46.0,
+    "bolt_length_mm": 30.0,
+    "d_a_mm": 66.0,
+    "d_b_mm": 77.0,
+    "d_test_mm": 16.0,
+    "eps_mm": 0.08,
+    "finger_d_mm": 6.0,
+    "foot_base_r_mm": 4.2,
+    "foot_h_mm": 8.0,
+    "foot_tip_r_mm": 1.5,
+    "fork_depth_mm": 23.0,
+    "fork_height_mm": 11.0,
+    "fork_length_mm": 46.0,
+    "fork_open_mm": 9.0,
+    "fork_outer_mm": 22.0,
+    "gauge_foot_mm": 2.6,
+    "gauge_fork_mm": 8.5,
+    "gauge_shaft_mm": 6.3,
+    "gauge_side_mm": 1.0,
+    "head_h_mm": 4.0,
+    "hub_mark_mm": 2.0,
+    "hub_mark_r_mm": 10.2,
+    "index_inset_mm": 5.5,
+    "major_tick_mm": 4.6,
+    "nominal_af_mm": 10.0,
+    "nose_mm": 24.0,
+    "nut_h_mm": 5.2,
+    "part_code": 1,
+    "pitch_mm": 1.0,
+    "pocket_extra_mm": 0.6,
+    "quarter": 5,
+    "rear_mm": 132.0,
+    "sample_delta_mm": 0.2,
+    "sample_dx_mm": 17.0,
+    "sample_end_mm": 10.0,
+    "sample_mark_mm": 2.0,
+    "sample_t_mm": 7.6,
+    "sample_w_mm": 19.0,
+    "seat_offset_mm": 4.35,
+    "shaft_clear_mm": 1.0,
+    "shaft_d_mm": 6.0,
+    "short_tick_mm": 2.3,
+    "sight_y_mm": 16.6,
+    "tick_count": 20,
+    "tick_w_mm": 1.2,
+    "turn_deg": 360.0,
+    "twin_half_mm": 15.0,
+    "u_mm": 85.0,
+    "v_mm": 121.0,
+    "wheel_floor_mm": 2.4,
+    "wheel_r_mm": 18.0
+  },
+  "source": {
+    "path": "bridge_model.py",
+    "sha256": "b3d7292e8e91e6ba9a60fbd00a7dde3df4c754bc4e203652c7256c4168e994e7"
+  },
+  "units": "mm"
+}

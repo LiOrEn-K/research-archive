@@ -1,0 +1,271 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>音频首峰检测 · S4 技术与实测</title>
+<style>body{background:#f4f6f9;color:#162838;margin:0;font:16px/1.85 system-ui,"Microsoft YaHei",sans-serif}nav{background:#0e2c40;padding:14px 5%;display:flex;flex-wrap:wrap;gap:20px;font-size:.94rem;align-items:center;color:#f3f8ff}nav a{color:#a7f3e1}nav b{margin-right:auto;letter-spacing:1px}article{max-width:980px;margin:24px auto 48px;background:white;box-sizing:border-box;padding:clamp(20px,5vw,60px);border:1px solid #d9e1e5;border-radius:16px}h1{font-size:1.95em;line-height:1.4;margin:4px 0 24px}h2{font-size:1.45em;line-height:1.45;color:#124857;padding-top:20px;margin-top:30px;border-top:1px solid #e1e7ea}h3{font-size:1.14em;}strong{color:#005b53}a{color:#05618d;text-underline-offset:3px}li{margin:12px 0}td,th{padding:9px 12px;text-align:left;line-height:1.55;font-variant-numeric:tabular-nums;border-bottom:1px solid #dce4e7}th{color:white;background:#164557}td{font-size:.92em}tr:nth-child(even){background:#f2f8f7}table{border-collapse:collapse;width:100%}div{overflow-x:auto}pre{white-space:pre-wrap;background:#102d40;color:#f3fcff;border-radius:9px;padding:16px}code{overflow-wrap:anywhere}p{overflow-wrap:anywhere}article>p:first-of-type{border-left:4px solid #008579;background:#f1f8f6;padding:14px 18px}footer{color:#416079;text-align:center;padding-bottom:28px} @media print{nav,footer{display:none}body{background:white;font-size:10pt}article{padding:0;border:none;break-before:page;margin:0}article:first-of-type{break-before:auto}h1,h2,h3{break-after:avoid}pre,tr{break-inside:avoid}th,pre{color:black}div{overflow:visible}}</style>
+<nav><b>S4　/　音频首峰检测</b><a href="#report">研究结论</a><a href="#run">家庭复验</a><a href="#disclosure">技术交底</a><a href="节省分解.csv">节省分解</a><a href="逐件测量.csv">逐件测量</a></nav><article id="report"><h1>哪些插值点值得算？一套可在家验证的音频峰值检测器</h1>
+<p><strong>研发判断：保留技术原型，暂不把它当作已通过创造性审查的专利。</strong> 最值得保护的是同一份插值中间量怎样从筛选依据变成精确计算的输入。实际测到了计算量的变化，也找到了几乎一样有效的简化公式。若只主张公式或“跳过小信号”，这份实验不支持立项。</p>
+<h2>一个确实会错过的峰</h2>
+<p>把 <a href="https://github.com/karolpiczak/ESC-50/blob/master/audio/1-100032-A-0.wav">ESC-10 的犬吠录音</a>按本次口径转为每秒 48,000 个单声道样点。最大绝对值是 32,749，比满刻度 32,768 略低。按指定滤波器在样点之间补算后，最高值出现在输出序号 451,574，达到 <strong>+0.0448 dB</strong>，高于满刻度。普通采样峰值表看不出这次越线。它不等于人耳听到失真，也不能说明原始现场有削波。</p>
+<p>对录音、视频配音或播客做离线质检时，编辑者想看越线的位置，以及移动时间窗时，哪个峰接替了上一个峰。原型把 100 毫秒的窗口每次往前移一个四倍采样点，逐窗给出峰值和首次出现位置。输出把连续相同的答案合并成一段，仍能还原每个窗口。可以把自己的音频拖到同目录的 <strong>双击复验.cmd</strong> 上，生成轨迹 CSV。</p>
+<h2>真正要检验的构想</h2>
+<p>两个相邻的插值点共用一批原始样点。先保留两点的带符号和 S，就能保证两点中至少有一个的幅值不低于 |S|/2，却不必知道是哪一点。如果后面确实要算它们，只需再求差，就能还原两个值。</p>
+<p>在这批录音中，逐块预先求和往往会算出许多用不上的结果。本方案先用三个原始样点和块内幅度、跳变量的上限，推算 S 的可能范围。只有在至少一个窗口中仍有机会提供最强保证时，才精算并保留 S。对落选的和，程序仍保留后续精算两个单点的机会。</p>
+<p>这里有两种时间范围。<strong>只有同时包含这两点的窗口，才能借用两点的保证；只包含其中一点的窗口，仍要按单点判断。</strong> 程序先处理提供过最强保证的块，用真实峰值更新其余块的计算门槛，最后按时间合并。筛选时用绝对值，缓存里留下正负号，后续可以直接复用。</p>
+<h3>一次筛选到底能省多少</h3>
+<p>对照 R42 也用镜像折叠和缓存，只是每块都先算 S。新方法 R51 省下了部分预计算。按本滤波器的结构，单算一相有 12 个系数乘项，求和有 7 个，求差有 6 个。</p>
+<div><table>
+<thead>
+<tr>
+<th>不预先求和后，实际需要几相</th>
+<th style="text-align:right">R42 的乘项</th>
+<th style="text-align:right">R51 的乘项</th>
+<th style="text-align:right">每次少多少</th>
+<th style="text-align:right">24 件实测次数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>零相</td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">397,664</td>
+</tr>
+<tr>
+<td>只需一相</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">2,941</td>
+</tr>
+<tr>
+<td>两相都需</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">13</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">3,542</td>
+</tr>
+</tbody>
+</table></div>
+<p>实际少了 <strong>2,786,589 个滤波系数乘项</strong>。这条结论不依赖平均运气：相对于同样缓存、同样筛选后端的 R42，每次推迟都不会多用这一类乘项。它不包括门槛计算、比较、整数加减、队列或内存开销。直接做 12 项点积的次数反而增加 2,941 次，因为部分位置后来只需要一相。</p>
+<h2>三轮核查</h2>
+<h3>一、已有技术把范围压到了哪里</h3>
+<p><a href="https://patents.google.com/patent/CN106788332A/zh#claims">多相滤波专利 CN106788332A</a>已经使用镜像和差还原。<a href="https://patents.google.com/patent/US5566282A/en#claims">US5566282A</a>已经用上下界筛选插值点，并依据真实插值结果继续筛选。<a href="https://patents.google.com/patent/CN102025985A/zh#claims">CN102025985A</a>也有保存并回用中间插值结果的做法。<a href="https://github.com/libraz/libsonare/blob/e6cd51443d0bb6adf25383477d1a1607c53ee045/src/metering/true_peak.cpp#L56-L104">libsonare 的音频实现</a>能按块跳过不影响整轨峰值的插值。</p>
+<p>这次在能核对的资料中，尚未找到一份把<strong>双点保证的有效窗、带符号和的按需形成、由双点保证切回单点结果、按缓存状态和所需相数调度</strong>一起公开的文献。最强反对意见是把上述技术结合起来。实验测到了工程效果，但仍有可能从已有资料直接推出本方案。</p>
+<h3>二、主动寻找会让程序报错的输入</h3>
+<p>检查范围包括全零、极值、并列、尾部补零、短于窗口和跨分块等情况。独立验收用另一条路径，把每两个原采样之间插入三个零，再用一条 48 抽头滤波器和逐点队列算答案。六种模式各核对 1,018 组边界输入、506,774 个窗口，未发现峰值或首位置差异。另用 42 份构造输入核过 3,276 个计数值。它们只检验程序，不当真实应用证据。</p>
+<p>包内的《独立核对.py》提供另一组可复跑检查：330 组、1,818,290 个窗口，外加两个小规模穷举例。一个例子能严格证明联立两相强于分开判断；另一个例子证明联立下界也有不够紧的时候。</p>
+<h3>三、真实录音和强对照</h3>
+<p>程序定版前记录了文件摘要和测试条件。最后新增的是 <a href="https://archive.org/details/BrylieChristopherOxleyGuitar20180119">Brylie Christopher Oxley 的吉他</a>和 <a href="https://archive.org/details/FieldRecordingOfTrafficOn">awaycaboose 的车流录音</a>。这两份在定版前未用于试跑；其余 22 份算回归。所有材料共 57,479,030 个输入样点，约 19 分 57 秒。原始录音是实录或公开音乐素材，统一解码后测试。没有把人造波形混进下表。</p>
+<div><table>
+<thead>
+<tr>
+<th>录音</th>
+<th style="text-align:right">窗口数</th>
+<th style="text-align:right">先求和次数 R42 → R51</th>
+<th style="text-align:right">精确滤波乘项 R42 → R51</th>
+<th style="text-align:right">实测毫秒 R42 → R51</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>新吉他录音</td>
+<td style="text-align:right">10,257,817</td>
+<td style="text-align:right">20,073 → 1,815</td>
+<td style="text-align:right">963,304 → 836,253</td>
+<td style="text-align:right">4.992 → 4.786</td>
+</tr>
+<tr>
+<td>新车流录音</td>
+<td style="text-align:right">9,560,193</td>
+<td style="text-align:right">18,710 → 1,061</td>
+<td style="text-align:right">300,285 → 177,739</td>
+<td style="text-align:right">2.869 → 2.637</td>
+</tr>
+<tr>
+<td>全部 24 份，含上两份</td>
+<td style="text-align:right">229,456,400</td>
+<td style="text-align:right">449,071 → 44,924</td>
+<td style="text-align:right">16,357,252 → 13,570,663</td>
+<td style="text-align:right">99.601 → 96.792</td>
+</tr>
+</tbody>
+</table></div>
+<p>所有 60 组程序配置与独立参考逐段比对，峰值、首位置和变化边界一致。另用单路插零全卷积独立复算全部录音，对 333,552 个输出段核验了覆盖范围和赢家。2.29 亿个窗口高度重叠，不能当作 2.29 亿次独立实验。每份录音交错运行七轮后取中位数，表中合计为中位数之和，不含解码和参考答案。处理器为 AMD Ryzen 9 9955HX。计时包含输入复制、结果分配和必要的扩容重试。乘项按一次成功内核调用统计。</p>
+<h3>换成更强的对手，结论还剩什么</h3>
+<div><table>
+<thead>
+<tr>
+<th>实现</th>
+<th style="text-align:right">24 份精确滤波乘项</th>
+<th style="text-align:right">合计毫秒</th>
+<th>检验的问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R42，全部预求和再复用</td>
+<td style="text-align:right">16,357,252</td>
+<td style="text-align:right">99.601</td>
+<td>省不省预求和</td>
+</tr>
+<tr>
+<td>R47，只靠下界，不预求精确和</td>
+<td style="text-align:right">13,744,785</td>
+<td style="text-align:right">100.705</td>
+<td>干脆一次都不预求会怎样</td>
+</tr>
+<tr>
+<td>R51，联合区间和按需复用</td>
+<td style="text-align:right">13,570,663</td>
+<td style="text-align:right">96.792</td>
+<td>本次主检</td>
+</tr>
+<tr>
+<td>R52，用较简单的联合区间</td>
+<td style="text-align:right">13,570,755</td>
+<td style="text-align:right">96.596</td>
+<td>精细的边界公式贡献多大</td>
+</tr>
+<tr>
+<td>R53，把两相分开定界后相加</td>
+<td style="text-align:right">13,634,291</td>
+<td style="text-align:right">99.904</td>
+<td>共享同一批未知样点是否有用</td>
+</tr>
+<tr>
+<td>R54，不先处理胜出的块</td>
+<td style="text-align:right">13,878,893</td>
+<td style="text-align:right">94.568</td>
+<td>再筛一次的代价</td>
+</tr>
+<tr>
+<td>R4，实际探测两点，成组向量计算</td>
+<td style="text-align:right">另一路径</td>
+<td style="text-align:right">67.336</td>
+<td>同机追求低延迟时的选择</td>
+</tr>
+</tbody>
+</table></div>
+<p>相对 R42，R51 的滤波乘项减少 17.04%，这台电脑上计时只减少 2.82%。相对 R47，乘项只减少 1.27%，其中鸡鸣、管风琴和另一份吉他样本反而多算。R52 与 R51 仅差 92 个乘项，所以<strong>剔除“精细公式本身是核心发明”的主张</strong>。R4 在每一份录音上都更快。没有测过芯片功耗、硬件面积或移动端续航，不能由乘项减少推出这些收益。</p>
+<h2>是否值得报发明专利</h2>
+<p>值得保留的是一个可复现的窄方案及其计算量证明。若目标是让普通电脑上的软件最快，现有数据支持选 R4；若目标是研究如何避免为筛选重复支付滤波计算成本，R51 给出了可核查的机制。两种结论可以同时成立。</p>
+<p>按<a href="https://www.cnipa.gov.cn/art/2020/11/23/art_524_171347.html">《专利法》第二十二条</a>和<a href="https://www.cnipa.gov.cn/art/2025/11/14/art_99_202568.html">国家知识产权局第 84 号令</a>，新颖性与创造性需要分别判断，创造性看权利要求限定的整体技术方案。这次公开检索不等于正式查新，也没有提交申请。技术上可用，专利上仍需面对组合推导和实际增益有限这两项挑战。</p>
+</article><article id="run"><h1>家庭复验</h1>
+<p>在这台测试电脑上，解压后进入“交付”，双击 <strong>双击复验.cmd</strong>。程序自动读取吉他、车流、犬吠三份原始录音。看到最后的“通过”，说明这三份录音的每个滑窗都与完整卷积给出的峰值和首次出现时刻一致。无需耳机、打印机或购买元件。</p>
+<p>用自己的录音时，把 WAV、MP3 或 FLAC 拖到同一个命令文件上。原文件保留，输出 CSV 在“交付”的上一级。家庭版单段最长 10 分钟，先解码再检查时长。采样率会统一到 48 kHz，多声道先混成单声道，所以结果不能代表独立声道中的最高峰。每行的首末窗口起点都计入该行，横轴除以 192000 得到秒。位置尚未扣滤波延迟。</p>
+<h2>运行条件</h2>
+<p>实测 Windows x64、AVX2、Python 3.12.10、NumPy 2.5.3、FFmpeg 9.0.1。使用现有环境，不安装驱动，不需要登录或上传。新电脑要有 64 位 Python、NumPy 和 PATH 可找到的 ffmpeg。程序优先用当前用户的 Python312，找不到才用 PATH 中的 python。不同解码器版本可能改变输入，数据清单和原始结果均保留了哈希。</p>
+<h2>从整包根目录运行</h2>
+<p>以下 PowerShell 命令的工作目录是包含“交付”和五个录音目录的文件夹。输出使用新文件名，不覆盖原记录。复测全部配置会比双击慢，结束时应有 24 行。</p>
+<pre><code class="language-powershell">$p = Join-Path $env:LOCALAPPDATA 'Programs\Python\Python312\python.exe'
+if (-not (Test-Path -LiteralPath $p)) { $p = 'python' }
+&amp; $p -B .\交付\独立核对.py
+$log = '本机复跑_' + [guid]::NewGuid().ToString('N') + '.jsonl'
+&amp; $p -B .\交付\fold_bench.py . $log
+(Get-Content -LiteralPath $log).Count
+</code></pre>
+<p>若要重编译，在“交付”目录用 g++ 16.1 执行下列命令，保留冻结版本。新库可在 Python 中通过 fold.loadflow 传入完整路径，新库不沿用原 DLL 的哈希结论。</p>
+<pre><code class="language-text">g++ -O3 -mavx2 -mpopcnt -static -std=c++17 -shared fold.cpp -o rebuilt.dll
+</code></pre>
+<h2>核验顺序</h2>
+<ol>
+<li>《真实场景.csv》列出每份录音的原采样峰、示例滤波峰、首次位置和超出满刻度的窗数。相邻窗口会重复覆盖同一峰，不能用窗口数表示独立越线次数。</li>
+<li>《节省分解.csv》逐件分解不用、单相和双相三种情况。《逐件测量.csv》列出每件每模式的计数和七轮原始计时。S4.json 是终测前记录的条件和文件摘要，终测.jsonl 是直接测量结果。最后两份新材料归在“终测留出”；其余录音在不同版本试过。</li>
+<li>早期一次分段试验和两次滑窗试验仅为研发记录，分别对应 protocol.json、freeze.json 和 S3.json。第一版按不重叠的 100 毫秒分段，18 件 7,581 段虽与全卷积相同，但精细筛选路径合计 58.96 毫秒，慢于向量块筛的 8.62 毫秒。该结论促使改为完整移动轨迹，并在新任务中加入有相同输出的强对照。两类任务的毫秒数不宜直接比较。</li>
+<li>旧版 flow.cpp 对极大输出行数的三列写入索引使用 int；正式版已改用 size_t。家庭入口只调用正式版 fold.dll。初版 driver.py 的旧接口未限制超大模式参数，正式版 fold.py 单独检查参数。历史程序保留作复核，不用它们处理超长音频。</li>
+</ol>
+<h2>录音出处</h2>
+<p>五份来源清单逐件记录作者、原始 URL、来源许可说明和 SHA-256。《录音出处.csv》汇总这些字段。包内原录音只改文件名，解码后的波形不替换原件。首批包括 FSDD、ESC-10、VSCO、tonejs-instruments、Josh Woodward 和 Musopen。另有法兰克福赛事终点、LibriVox 朗读、车站、鸟鸣、吉他和格拉斯哥车流实录。录音保留各自的来源及许可标注。</p>
+</article><article id="disclosure"><h1>技术交底底稿｜按重叠窗口择算与复用镜像相位和的音频峰值检测</h1>
+<p>版本 S4，主检 R51。实施例是 48 kHz 单声道、16 位有符号整数。目标是每个完整滑窗内指定四倍插值序列的最大绝对值及最早时刻。应用限于离线音频峰值检查。本实施例没有测量无限带宽连续波形的最大值，也未经广播设备认证。</p>
+<h2>信号与时间</h2>
+<p>系数取自 <a href="https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-5-202311-I%21%21PDF-E.pdf#page=20">ITU-R BS.1770-5 附件 2 的示例</a>，乘 8192 写成整数。既不先对插值值舍入，也不裁到 PCM16。给定 L 个输入，定义：</p>
+<pre><code class="language-text">H0 = [14,90,-161,272,-487,1125,7964,-838,390,-218,122,-68]
+H1 = [-239,240,-424,730,-1364,3810,6388,-1641,832,-477,271,-155]
+H2 = reverse(H1)       H3 = reverse(H0)
+Y[4n+p] = sum(Hp[k] * x[n-k], k=0..11),  n=0..L+10
+N = 4*(L+11)           W = min(N,19200)
+K(t) = (abs(Y[t]), -t)   按字典序取大
+</code></pre>
+<p>输入区间外补零，报告时钟按输出序号，不抵消群延迟。第 s 个窗口覆盖 s 到 s+W−1，共 N−W+1 个起点。峰值的分贝换算是 20 log10(幅值分子 / 268435456)，全零写作负无穷。零值游程的位置字段为 −1，解码时取窗口起点。</p>
+<p>中心 c=j−6 对应时间 4j−2、4j−1、4j、4j+1，分别为上一帧相位 2、3 及本帧相位 0、1。把中间两项记为 YL、YR。j 从 1 到 L+10，序列两端各余两项直接计算。128 个中心一块，最后一块可以较短。M、D 分别取该块所有 13 点支撑的并集中的绝对值最大值和相邻差绝对值最大值，包括两侧和补零交界。这里已经读过块内数据，所谓“三点”只指后续构造界时额外取的中心及左右邻点。</p>
+<h2>求和既用来筛选，也留给实际输出</h2>
+<p>中心记为 t，左右邻点为 a、b，外侧第 i 对样点为 x[c−i]、x[c+i]。在每块并集里找幅值最大的原始点，取最先出现的一个，将中心索引限制在本块内。只在这个中心设置一个预求和位置。峰值可以在其他任何中心，原始幅值只用来选参考点。</p>
+<pre><code class="language-text">S = YL+YR = 15928*t + sum(Ai*(x[c-i]+x[c+i]), i=1..6)
+Q = YL−YR =           sum(Bi*(x[c-i]−x[c+i]), i=1..6)
+A = [287,-97,54,-39,22,14]
+B = [1963,-877,490,-283,158,14]
+YL = (S+Q)/2          YR = (S−Q)/2
+</code></pre>
+<p>S 与 Q 同奇偶，整数除法无舍入误差。两点中至少有一个的绝对值达到 ceil(|S|/2)。这个保证无法确定哪个时刻获胜。实际求值时只在内侧这一对、同一块且同一中心命中缓存，保留带符号 S，而非绝对值。外侧相位 2、1 同样可以折叠，但不用这里的缓存。</p>
+<h2>如何不先算完所有 S</h2>
+<p>给定幅度区间 [−B,U]，B=M、U=min(M,32767)，负向计算把整组样点取负并交换 B 与 U。D 不超过 U+B。设 k 为某侧第一个邻点，z=max(−B,k−D)。这一侧对 S 的最大贡献是：</p>
+<pre><code class="language-text">Amax(k) = 287k − 46z + 104D − 14 max(0,z+2D−U)
+Smax = 15928t + Amax(a) + Amax(b)
+</code></pre>
+<p>证明：按外侧六项系数，从第二点起的尾和为 −46、51、−3、36、14。将相邻差项分别放到有利端，得到上界 287k−46z+104D。把最后一点单独用 U 限制，另得 287k−60z+76D+14U。取两者较小值。由内到外取 (k,z,z+D,z,z+D,min(U,z+2D)) 即取等。两侧除 t 外互不占用未知量，可以同时达到。取负后的同一上界给出 Smin 的相反数。这里限制的是允许范围，未要求单个支撑窗必须达到整个块的 M，也未用额外的已知补零收紧。</p>
+<p>据 [Smin,Smax] 到零的最小、最大距离分别除以二后向上取整，即得到保证值的上下界。这个区间针对带符号和投影，不是任意条件下双相最大幅值的最优界。R52 用更简单的中心 15928t+241(a+b) 和半宽 300D；R53 分别求两相的正负上界后相加。</p>
+<p>一个可穷举的小例子：M=D=1，a=t=b=1，整数补全共 4,900 种。单相独立判断只保证 7,303，简单联合式保证 8,055，精细联合式保证 8,101。确有一个补全给出两个 8,101，即 (−1,0,1,0,1,1,1,1,1,0,1,0,−1)。改成 a=t=1、b=0，精细式仅保证 7,958，真正的最低双相峰为 8,091。故以联合式作为保守界，不称普遍最优。</p>
+<h2>从窗口反推哪些和必须先算</h2>
+<ol>
+<li>对起始于 p=4j−1 的双点，只有 s 满足 p−W+2≤s≤p 的窗能同时覆盖它们，还须截入 [0,N−W]。将它放在 p，以长度 W−1、总长 N−1 处理，恰好给出相同的窗起点集合。对每窗取保证下界最大的双点，平局取早者。无正下界的区间保留空值。</li>
+<li>某双点的保证上界键若严格小于其所有有效起点上的最弱下界冠军，就不预求该 S。零上界也可省略。因为任何真实正值冠军在它获胜的那个窗上至少达到下界冠军，它必能留下。故与逐块先算 S 相比，筛选后的真实保证冠军轨迹完全相同。平局不能随意删除。</li>
+<li>对留下的双点精算和并保留符号。把其保证键从 p 换算成 p+1，取最晚时间是因为保证不能确定左右赢家。所有双点有相同的一个时刻偏移，次序不变。接下来按单点的原始 N、W 计算门槛。块内输出时标为 [l,r]，取起点 [max(0,l−W+1),min(r,N−W)] 上幅度最小的冠军（等幅时取较晚者）作为块门槛。比较时保留可能更早出现的平局。</li>
+<li>先算至少赢过一个起点的双点所在块。两相同属该块，且至少一相的真实键不小于该保证键。按原门槛精算时，至少这个真实点有资格留下。所以对每一个窗口，先算块产生的真实冠军都不弱于原保证；没有正保证的窗按空值处理。其余块的准入门槛只会升高。按时间把先算块冠军与剩余候选合并，先算块中从未获胜的事件无需重放。R54 去掉了这个阶段。</li>
+<li>最终对候选作精确卷积。缓存命中且需要一个或两个内相，只补算 Q。若缓存未命中，只需一相则直接算 12 项，两相都需才现场算 S 与 Q，都不需则跳过。R42 每块先算并缓存 S，其他步骤相同。第 2 步确保 R42 和 R51 的后续准入相集合一致，故每略去一个预求和，按后续需求零、一、两相分别节约 7、1、0 个滤波乘项。</li>
+</ol>
+<p>实现位置：<code>fold.cpp:293–339</code> 给出求和区间和筛选，<code>fold.cpp:438–484</code> 为双点到单点的处理，<code>fold.cpp:127–164</code> 负责最后的求值选择。原型使用完整输入进行离线计算，不能据此宣称零延迟或常量总内存。</p>
+<h2>单相筛选门槛</h2>
+<p>块幅度和差分界先给每组两个镜像相位设上界 8205M+1772D、7971M+4300D。下面令 z=|t|，m=min(M,32767)。在原始中心位置再按两组分段线性上界筛选。程序通过折点反求阈值，实施例也可直接逐项比较。</p>
+<pre><code class="language-text">U0=min(7352z+853M+1772D,8191z+14M+2611D,
+       8205z+2639D,7964z+853M+612m+1160D)
+U1=min(5218z+2753M+4300D,7971z+7053D,
+       6388z+2753M+1170m+3130D)
+</code></pre>
+<p>这些界可以由下述三点式对两个邻点再放宽得到。对中心 z，正向允许区间取 [−m,M]，有利的两邻点是 min(M,z+D) 和 max(−m,z−D)，展开截断项即得各分段。M 为 32768 时另一极性虽然负端多出 1，但正端少 1；只有负端能触及时，即 D&gt;m+z，正端必已触及。此时正端的边际系数至少为 839 和 2753，大于负端可能增加的 612 和 1170。M 小于 32768 时盒对称。</p>
+<p>三点式先对早相位 3、2 取 a 为左邻、b 为右邻，对晚相位 0、1 交换左右。分别在原极性与反极性求上界，反极性同时交换幅度两端。</p>
+<pre><code class="language-text">l=max(0,D−B−a)    h=max(0,a+l+D−U)    r=max(0,b+D−U)
+F0=7964t+853a−612b+1174D−272l−14h−226r
+F1=6388t+2753a−1170b+3130D−1057l−471r
+</code></pre>
+<p>检验方法是把两臂写成相邻差的尾和。令 u=max(−B,a−D)、v=min(U,b+D)。从里向外，第一臂取 (a,u,u+D,u,u+D,min(U,u+2D))，第二组把最后一项换成 u；另一臂取 (b,v,v−D,v,v−D)。代回原系数，分别达到 F0、F1。这两个上界是逐相求的，未假定两相可以用同一组未知尾同时达到各自极值。</p>
+<h2>拟保护的技术特征和检索反证</h2>
+<p>建议题名：<strong>一种复用镜像相位中间量的音频滑动峰值检测方法</strong>。可作为交底起点的组合限定为：从镜像相位共用支撑构造带符号和的可达区间；以同时覆盖两相的窗口起点集合反推预求和位置；保存被选中的带符号和与归属位置；按覆盖时间从双点保证切换成单点门槛；根据缓存命中和获准相数调度直算、补差或现场折叠，输出滑动首峰轨迹。先算获胜块并以真峰收窄其他块可列作从属特征。具体系数和饱和分段宜用于实施例。这里没有把数学公式单独当作发明。</p>
+<div><table>
+<thead>
+<tr>
+<th>公开技术及原文</th>
+<th>对本案的不利证据</th>
+<th>仍需逐项比较的差异</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://patents.google.com/patent/CN106788332A/zh#claims">CN106788332A</a>、<a href="https://patents.google.com/patent/WO2017088541A1/zh#claims">WO2017088541A1</a>，同族</td>
+<td>逆序相位的和差变换及还原</td>
+<td>这里选择的是跨帧共中心对，并把同一带符号和用于两种用途</td>
+</tr>
+<tr>
+<td><a href="https://patents.google.com/patent/US5566282A/en#claims">US5566282A</a>、<a href="https://patents.justia.com/patent/20050286748">US20050286748A1</a></td>
+<td>插值前用范围筛选，精算后提高门槛</td>
+<td>对象从射线上的点变为覆盖区间不同的双相和与单相，两次使用的变量相同</td>
+</tr>
+<tr>
+<td><a href="https://patents.google.com/patent/CN102025985A/zh#claims">CN102025985A</a>、<a href="https://patents.google.com/patent/CN114202058A/zh">CN114202058A</a></td>
+<td>中间插值复用、上界淘汰卷积候选均有先例</td>
+<td>缓存未命中后，是否直算由一对相位的准入数决定</td>
+</tr>
+<tr>
+<td><a href="https://github.com/libraz/libsonare/blob/e6cd51443d0bb6adf25383477d1a1607c53ee045/src/metering/true_peak.cpp#L56-L104">libsonare</a>、<a href="https://signalsmith-audio.com/writing/2022/constant-time-peak-hold/">Signalsmith 峰值保持</a></td>
+<td>按幅度界跳过整组插值和维护滑动峰都已公开</td>
+<td>整轨单峰的当前值不能直接用作所有移动窗口的门槛</td>
+</tr>
+<tr>
+<td><a href="https://wimhesselink.nl/pub/whh587.pdf#page=5">Hesselink，第 4.3 节</a>、<a href="https://drops.dagstuhl.de/storage/00lipics/lipics-vol187-stacs2021/LIPIcs.STACS.2021.27/LIPIcs.STACS.2021.27.pdf#page=8">STACS 2021</a>、<a href="https://github.com/Verified-Intelligence/auto_LiRPA/blob/f3e5f3102cf76e28bf2dfdb7c0859e80a3ebfeeb/auto_LiRPA/operators/pooling.py#L131-L142">auto_LiRPA</a></td>
+<td>弱端优先、重叠集合排除、联合线性下界均有已知方法</td>
+<td>不主张通用极值算法或平均值不等式，仅考察它们如何控制滤波数据通路</td>
+</tr>
+</tbody>
+</table></div>
+<p>最强组合异议是：为减少多相插值工作，工程人员已有和差变换，会自然缓存中间结果，也有动机用上下界提前排除不可能的峰。因此 7、1、0 的乘项差可以证明一项效果，却不足以单独证明该效果不可预期。反向论据应落实到同一带符号量在两种覆盖范围下的用途和跳算后的恢复路径，不能把若干已知功能并列。</p>
+<p>本次查阅公开专利文本、标准、论文和代码，主要检索词包括“多相插值、镜像相位、峰值估计、插值上界、滑动窗口、插值复用”和 true peak FIR, skip interpolation, sliding maximum, maximum intensity projection, overlapping sets under uncertainty。没有取得覆盖所有法域、未公开申请和全部引证链的检索结论。各对照为本地同任务实现，不是对专利产品或外部库跑分。</p>
+</article><footer>记录日期　2026-12-15　·　<a href="录音出处.csv">逐件录音出处</a>　·　<a href="真实场景.csv">峰值记录</a></footer></html>

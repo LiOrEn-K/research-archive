@@ -1,0 +1,38 @@
+[
+ {
+  "tag": "focal",
+  "image": "留出/focal.ext4",
+  "image_sha256": "386767de81bdd199e6c659ea0d3af9f935f6a1e2322a047e662e0c2c3ec410ed",
+  "missing_roots": [],
+  "other_type": 696,
+  "regular": 5727,
+  "in_range": 789,
+  "gzip_headers": 500,
+  "discarded": [],
+  "listed": 500,
+  "md5_found": 500,
+  "mismatch": [],
+  "fragmented": 0,
+  "manifests": 595,
+  "manifest_files": 42245,
+  "block_size": 4096
+ },
+ {
+  "tag": "noble",
+  "image": "留出/noble.ext4",
+  "image_sha256": "5a706e32a32ff3896479a4fc0e2b2abc408941f02c9ca5a1bb31c78d56464b61",
+  "missing_roots": [],
+  "other_type": 2329,
+  "regular": 8225,
+  "in_range": 1190,
+  "gzip_headers": 726,
+  "discarded": [],
+  "listed": 726,
+  "md5_found": 726,
+  "mismatch": [],
+  "fragmented": 0,
+  "manifests": 664,
+  "manifest_files": 59953,
+  "block_size": 4096
+ }
+]

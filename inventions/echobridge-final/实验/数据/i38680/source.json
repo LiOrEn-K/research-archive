@@ -1,0 +1,7 @@
+{
+  "image": "install80.img",
+  "sha256": "17cff27357a8927c68c05aea04a5f2a4e6ff3d5440ce1c7cfdaae0915f9741ff",
+  "base": "https://cdn.openbsd.org/pub/OpenBSD/8.0/i386/",
+  "arch": "i386",
+  "version": "8.0"
+}

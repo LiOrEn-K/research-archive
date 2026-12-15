@@ -1,0 +1,75 @@
+{
+ "image": "Fedora-12-x86_64-Live.img",
+ "image_sha256": "510c7552c89faaea918ca97d534b9ec8aa2ed6d0017268aefe6b7eff7751d94b",
+ "size": 3221225472,
+ "source": "https://mirror.math.princeton.edu/pub/fedora-archive/fedora/linux/releases/12/Live/x86_64/Fedora-12-x86_64-Live.iso",
+ "official": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/12/Live/x86_64/Fedora-12-x86_64-Live.iso",
+ "archive_sha256": "f2e78358dc20eea0dbe8dfda2455c39de7de5eeb06aa21e1740f3e6bec194d47",
+ "archive_bytes": 687865856,
+ "archive_manifest": "https://archives.fedoraproject.org/pub/archive/fedora/linux/releases/12/Live/x86_64/Fedora-12-x86_64-Live-CHECKSUM",
+ "squash_path": "LiveOS/squashfs.img",
+ "inner_path": "LiveOS/ext3fs.img",
+ "squash_sha256": "0571b34a276d1d198e2aea8efb286c005ab27af3252d8cf482eb59dbc931725e",
+ "fs": "ext4",
+ "partition": 0,
+ "fragment": 4096,
+ "entries": [
+  {
+   "logical_file": "/usr/share/man/man4/synaptics.4.gz",
+   "name": "synaptics.4.gz",
+   "inode": 68433,
+   "size": 8130,
+   "sha256": "6e5ea3590f81a5a1c2e4f3f7dba82bcfa69fa3bd2fed8be8544ffb2c876d40c3",
+   "runs": [
+    [
+     1567485952,
+     4096
+    ],
+    [
+     1567576064,
+     4034
+    ]
+   ],
+   "indirect": [],
+   "format": "gzip",
+   "gaps": [
+    86016
+   ],
+   "head": "1f8b0800000000000203e53d6b6f1c37929fc55f410807ece8b6358a643b0fe3",
+   "trailer": "8f30131da8760000",
+   "output_sha256": "eaee4205588cdf1b957bc188a57e4ba4d3a61f420a1ab5612c4d259032b3ced1",
+   "output_size": 30376
+  },
+  {
+   "logical_file": "/boot/initramfs-2.6.31.5-127.fc12.x86_64.img",
+   "name": "initramfs-2.6.31.5-127.fc12.x86_64.img",
+   "inode": 61062,
+   "size": 11321454,
+   "sha256": "1c2fe99f9a68f632ca9169681bcfd7ffe255a53252179eb224387c9241c84c4d",
+   "runs": [
+    [
+     2084569088,
+     8388608
+    ],
+    [
+     86102016,
+     2932846
+    ]
+   ],
+   "indirect": [],
+   "format": "gzip",
+   "gaps": [
+    -2006855680
+   ],
+   "head": "1f8b08004270f84a0203ec5b6d73dbb696ce57e95760a3f64ebbb74e4882afed",
+   "trailer": "9b3803e80014d701",
+   "output_sha256": "6de0eba2495e8501b891516c9df6520312f33c1f954624265e2abd443fba9cc3",
+   "output_size": 30872576
+  }
+ ],
+ "skipped": [],
+ "candidates": 779,
+ "missing_roots": [],
+ "scope": "active regular files in /boot, /usr, /lib, /opt; size>4096; gzip/ZIP magic; inode deduplication; fragmented; single gzip members or valid ZIP; gzip subset only; candidates count covers both gzip and ZIP before filtering",
+ "candidate_denominator": "gzip and ZIP header matches before fragmentation filter"
+}

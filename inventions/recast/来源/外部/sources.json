@@ -1,0 +1,26 @@
+{
+ "alpine": [
+  "https://dl-cdn.alpinelinux.org/alpine/v3.20/releases/cloud/",
+  "gcp_alpine-3.20.10-x86_64-bios-cloudinit-metal-r0.raw.tar.gz",
+  "+sha512",
+  "b9fbdb697e6190681d73f527bd2b5de54a522040aef1417b738c1f743390f34bbdf3325d993bab09b89163ae98bff6c17d86b8778cd170340d31674b6127880f"
+ ],
+ "pi": [
+  "https://downloads.raspberrypi.com/raspios_lite_armhf/images/raspios_lite_armhf-2023-05-03/",
+  "2023-05-03-raspios-bullseye-armhf-lite.img.xz",
+  "+sha256",
+  "b5e3a1d984a7eaa402a6e078d707b506b962f6804d331dcc0daa61debae3a19a"
+ ],
+ "jam": [
+  "https://cloud-images.ubuntu.com/minimal/releases/jammy/release-20261210/",
+  "ubuntu-22.04-minimal-cloudimg-amd64.img",
+  "SHA256SUMS",
+  "9ebc86e0fd1269ffd26c3317d4542bbee32d7cf5cf0cd5a51c98d2e1f9cd200c"
+ ],
+ "ow": [
+  "https://downloads.openwrt.org/releases/25.12.0/targets/x86/64/",
+  "openwrt-25.12.0-x86-64-generic-ext4-rootfs.img.gz",
+  "sha256sums",
+  "7c92eef202ce72af69376c4e5182e1e17ed335c21c3fe61be6a79b8da7d876a5"
+ ]
+}

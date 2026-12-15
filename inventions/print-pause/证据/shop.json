@@ -1,0 +1,22 @@
+{
+ "R0_control": {
+  "order": "ABC",
+  "stops": 3,
+  "segments": 20340,
+  "feed_mm": 2642.02211,
+  "travelXY_mm": 12682.64,
+  "travelZ_mm": 354.8,
+  "extrudeXY_mm": 76887.81,
+  "idealMotionSeconds": 3069.55
+ },
+ "R1_joint": {
+  "order": "ABC",
+  "stops": 1,
+  "segments": 20340,
+  "feed_mm": 2642.02211,
+  "travelXY_mm": 11962.58,
+  "travelZ_mm": 297.6,
+  "extrudeXY_mm": 76887.81,
+  "idealMotionSeconds": 3054.82
+ }
+}

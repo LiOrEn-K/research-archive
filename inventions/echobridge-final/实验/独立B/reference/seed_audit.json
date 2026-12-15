@@ -1,0 +1,293 @@
+{
+ "seed": {
+  "pool_sha256": "55fd9fc0cd70471fd361494db473a2fc86a73cf115d07a9139461bbdad994538",
+  "xml_sha256": "10b40d3c52ba6636a75031a277eca9ff14d1e0d71be2256014af81e674cfbf38",
+  "selected_files": 30,
+  "cluster_count": 11720,
+  "base": 32256,
+  "all_mft_matched": 30,
+  "md5_sha1_both_matched": 28,
+  "mismatch_ids": [
+   "1215",
+   "33318"
+  ],
+  "metadata_direct_reads_valid_zip": [
+   "1202",
+   "1203",
+   "1228",
+   "1229",
+   "1230",
+   "33179",
+   "33206",
+   "33248"
+  ],
+  "fragmented_truth": {
+   "33179": {
+    "size": 67051,
+    "sha256": "97920c84eb1d7e5ff68aef51f46b6a16358901a5054eff24af48fb3ec21c62c9",
+    "raw_offset_mft": 3240274432,
+    "live": true,
+    "raw_runs": [
+     [
+      1866763776,
+      4096
+     ],
+     [
+      1867308544,
+      4096
+     ],
+     [
+      1867783680,
+      8192
+     ],
+     [
+      1866722816,
+      16384
+     ],
+     [
+      13003509248,
+      34283
+     ]
+    ],
+    "original": {
+     "outer_pass": 369,
+     "unique_outer_sha256": 364,
+     "inner_pass": 1,
+     "physical_and_sha_exact": true,
+     "adjacency_probes": 21962,
+     "adjacency_pass": 1,
+     "adjacency_only_exact": true,
+     "available_pages": 11706,
+     "pair_probes": 137030436,
+     "outer_only_wrong": 368,
+     "inner_prefix": {
+      "tested": 11706,
+      "pass": 4466,
+      "search_seconds": 0.19900679995771497
+     },
+     "nominal_outer_orders": 1603667215920,
+     "transition_hops": [
+      [
+       17410,
+       455735,
+       16393
+      ],
+      [
+       33808,
+       3174677,
+       16393
+      ]
+     ],
+     "single": {
+      "possible_split_points_including_contiguous": 17,
+      "readable": 0,
+      "valid": []
+     },
+     "cen_start_disk": 1
+    },
+    "changed_padding": {
+     "outer_pass": 368,
+     "unique_outer_sha256": 363,
+     "inner_pass": 1,
+     "physical_and_sha_exact": true,
+     "adjacency_probes": 21962,
+     "adjacency_pass": 1,
+     "adjacency_only_exact": true,
+     "available_pages": 11706,
+     "pair_probes": 137030436
+    },
+    "sibling_removed": {
+     "outer_pass": 368,
+     "unique_outer_sha256": 363,
+     "inner_pass": 1,
+     "physical_and_sha_exact": true,
+     "adjacency_probes": 21938,
+     "adjacency_pass": 1,
+     "adjacency_only_exact": true,
+     "available_pages": 11689,
+     "pair_probes": 136632721
+    },
+    "required_cluster_removed": {
+     "outer_pass": 367,
+     "unique_outer_sha256": 362,
+     "inner_pass": 0,
+     "physical_and_sha_exact": false,
+     "adjacency_probes": 21962,
+     "adjacency_pass": 0,
+     "adjacency_only_exact": false,
+     "available_pages": 11704,
+     "pair_probes": 136983616
+    }
+   },
+   "33248": {
+    "size": 67052,
+    "sha256": "d7c02c4c5e1e86faa68c40c4811f8af2104c190019d64a14fff6291a79bf4a6b",
+    "raw_offset_mft": 3241787904,
+    "live": true,
+    "raw_runs": [
+     [
+      2172243456,
+      4096
+     ],
+     [
+      2172300800,
+      4096
+     ],
+     [
+      2191158784,
+      8192
+     ],
+     [
+      2143104512,
+      16384
+     ],
+     [
+      16831663616,
+      34284
+     ]
+    ],
+    "original": {
+     "outer_pass": 416,
+     "unique_outer_sha256": 412,
+     "inner_pass": 1,
+     "physical_and_sha_exact": true,
+     "adjacency_probes": 21962,
+     "adjacency_pass": 1,
+     "adjacency_only_exact": true,
+     "available_pages": 11706,
+     "pair_probes": 137030436,
+     "outer_only_wrong": 415,
+     "inner_prefix": {
+      "tested": 11706,
+      "pass": 4465,
+      "search_seconds": 0.20014219998847693
+     },
+     "nominal_outer_orders": 1603667215920,
+     "transition_hops": [
+      [
+       17411,
+       523211,
+       16393
+      ],
+      [
+       33809,
+       4109285,
+       16393
+      ]
+     ],
+     "single": {
+      "possible_split_points_including_contiguous": 17,
+      "readable": 0,
+      "valid": []
+     },
+     "cen_start_disk": 1
+    },
+    "changed_padding": {
+     "outer_pass": 421,
+     "unique_outer_sha256": 416,
+     "inner_pass": 1,
+     "physical_and_sha_exact": true,
+     "adjacency_probes": 21962,
+     "adjacency_pass": 1,
+     "adjacency_only_exact": true,
+     "available_pages": 11706,
+     "pair_probes": 137030436
+    },
+    "sibling_removed": {
+     "outer_pass": 414,
+     "unique_outer_sha256": 410,
+     "inner_pass": 1,
+     "physical_and_sha_exact": true,
+     "adjacency_probes": 21938,
+     "adjacency_pass": 1,
+     "adjacency_only_exact": true,
+     "available_pages": 11689,
+     "pair_probes": 136632721
+    },
+    "required_cluster_removed": {
+     "outer_pass": 415,
+     "unique_outer_sha256": 411,
+     "inner_pass": 0,
+     "physical_and_sha_exact": false,
+     "adjacency_probes": 21962,
+     "adjacency_pass": 0,
+     "adjacency_only_exact": false,
+     "available_pages": 11704,
+     "pair_probes": 136983616
+    }
+   }
+  },
+  "family_bytes": 65848,
+  "family_differing_bytes": 9,
+  "padding_changed_cluster_count": 30
+ },
+ "dom": {
+  "pool_sha256": "2825276ab955764a3bb63f2e203a20b8909cd8875db996b2ab8980526e20fb27",
+  "xml_sha256": "f48d4218562ee5f2d1d95839aff3e0d53ddf84a41150d1f5f50355f5a828cd97",
+  "selected_files": 3,
+  "cluster_count": 17,
+  "base": 32256,
+  "all_mft_matched": 3,
+  "md5_sha1_both_matched": 3,
+  "mismatch_ids": [],
+  "metadata_direct_reads_valid_zip": [
+   "4549",
+   "20418",
+   "20420"
+  ],
+  "fragmented_truth": {
+   "4549": {
+    "size": 25459,
+    "sha256": "c17a9d6c38809e546826b5fdf8e497822fbdec32bf3d58dbada4d862537a7d2c",
+    "raw_offset_mft": 3248184832,
+    "live": true,
+    "raw_runs": [
+     [
+      53669376,
+      16384
+     ],
+     [
+      313404928,
+      9075
+     ]
+    ]
+   },
+   "20418": {
+    "size": 8714,
+    "sha256": "a476414f7ac77e75a917637e72f9375e16c78b428f54798d6018e3e5a031167a",
+    "raw_offset_mft": 3251583488,
+    "live": true,
+    "raw_runs": [
+     [
+      606449152,
+      4096
+     ],
+     [
+      607260160,
+      4618
+     ]
+    ]
+   },
+   "20420": {
+    "size": 27140,
+    "sha256": "ca36c8fa49ee5239ad290df15ba9dd6ff7b5512e220d0ca0de8141c598c143ee",
+    "raw_offset_mft": 3251807744,
+    "live": true,
+    "raw_runs": [
+     [
+      278150656,
+      16384
+     ],
+     [
+      295484928,
+      8192
+     ],
+     [
+      302775808,
+      2564
+     ]
+    ]
+   }
+  }
+ }
+}

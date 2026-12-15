@@ -1,0 +1,218 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>留行 S5b｜真实场景验证与专利复审</title><style>*{box-sizing:border-box}body{margin:0;background:#f6f7f3;font:16px/1.85 system-ui,Microsoft Yahei,sans-serif;color:#1d3c3c}header{background:#103d3a;color:white;padding:38px 0 44px}main,.inner{width:min(1024px,94%);margin:auto}b{font-size:clamp(26px,4.3vw,42px);line-height:1.35;display:block;margin:10px 0 22px}header small{letter-spacing:2px;color:#c5d8d5}header p{margin-top:-7px;max-width:800px}a{color:#006855;overflow-wrap:anywhere}header a{display:inline-block;color:#103d3a;background:#f7d886;text-decoration:none;border-radius:7px;font-weight:650;padding:9px 17px;margin:6px 10px 0 0}header a+a{background:#f5f7ed}header a:last-child{background:none;color:white;text-decoration:underline}article{margin:26px auto 46px;padding:clamp(17px,4vw,44px);background:white;border:1px solid #dce3dc;border-radius:13px}p,li{overflow-wrap:anywhere}li{margin:9px 0}ol,ul{padding-left:24px}h1{font-size:clamp(22px,3.8vw,32px);line-height:1.5;margin-top:0}h2{font-size:21px;line-height:1.4;border-top:1px solid #dedfd9;padding-top:24px;margin-top:32px}strong{color:#104d42}pre{background:#edf3f0;padding:16px;overflow:auto;border-radius:6px;line-height:1.6}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;min-width:740px;font-size:14px;line-height:1.65}th,td{padding:10px;border-bottom:1px solid #d0ded8;vertical-align:top}th{background:#185751;color:white;text-align:left}td:first-child{min-width:150px}tr:nth-child(2n){background:#f4f8f5}#r .scroll:nth-of-type(2) tr:last-child{font-weight:bold}article>a{font-size:14px} @media print{body,article{background:white}header,article>a{display:none}article{border:none;padding:0}h1,h2{break-after:avoid}table{min-width:0}tr{break-inside:avoid}.scroll,pre{overflow:visible}pre{white-space:pre-wrap}body{font-size:11pt}thead{display:table-header-group}th{color:black}}</style></head><body><header id="top"><div class="inner"><small>留行 S5b　/　试验记录　·　2026.12.13</small><b>留行能防止漏行吗？</b><p>16 个公开网址、两套真实数据和两种已复现的误拼。结论：修正版可以试用，但暂不建议提交原专利方案。</p><a href="留行_S5b.html" target="_blank">打开原型 ↗</a><a href="真实记录逐组复验.csv">逐组结果 ↗</a><a href="#r">在家复测 ↓</a></div></header><main><article id="intro"><h1>留行 S5b｜真实场景复审与申请判断</h1>
+<p>2026-12-13　审查对象：原版 S4 与修订版 S5b。两版均为离线图像处理原型，尚未提交专利申请。</p>
+<h2>决定：保留原型，暂缓按现方案申请</h2>
+<p>S4 有两种可以复现的错误导出，不能沿用原结论。S5b 已封堵这两个反例，并且能在一些真实的重复记录中找出有用的补拍位置。但在直接打开的 16 个公开页面上，没有一次需要使用核心的主动补拍功能。它真正有帮助的情境很窄：接收者只能取得截图，画面缺少可区分记录的标识，发送者还愿意返回原处补截。</p>
+<p>如果记录里能保留时间戳，直接保留通常更好。若能访问源文件或使用 <a href="https://developer.chrome.com/docs/devtools/device-mode/">Chrome 整页截图</a>，优先取得原始记录或整页图。没有测过真实操作员的耗时、付费意愿或使用频率，不能把程序能恢复几张图写成市场需求。</p>
+<h2>1　不改页面，直接试 16 个公开网址</h2>
+<p>在 Windows 桌面 Chrome 上，按 1040 × 768 像素、设备缩放比 1 打开原网址。采集时没有注入样式、删除表头或把页面内容搬到自制表格。每页从顶部向下截 2 到 6 张，最多覆盖 2538 像素，不代表完整网页。网址和每组结果见 <a href="%E5%A4%96%E9%83%A8%E7%BD%91%E9%A1%B516%E9%A1%B9.csv">外部网页16项.csv</a>。样本有意覆盖文档、目录、注册表、网页应用和纯文本，不能外推到全部网站。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th align="right">正确复原</th>
+<th>成立条件</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>S4 原版</td>
+<td align="right">3/16</td>
+<td>原版轨道条件</td>
+</tr>
+<tr>
+<td>S5b 默认</td>
+<td align="right">3/16</td>
+<td>只凭截图，未额外承诺重叠</td>
+</tr>
+<tr>
+<td>S5b 加上采集记录</td>
+<td align="right">8/16</td>
+<td>新增 5 组都依赖首三张间的两处重叠各不少于 32 像素行</td>
+</tr>
+<tr>
+<td>简单逐行匹配，只有唯一位移才输出</td>
+<td align="right">9/16</td>
+<td>仅比较像素，无法独立排除漏截</td>
+</tr>
+</tbody></table></div>
+<p>S5b 的 3 组直接成功来自 <a href="https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml">IANA 状态码表</a>、<a href="https://www.openstreetmap.org/copyright">OpenStreetMap 版权页</a>和 <a href="https://www.unicode.org/Public/UCD/latest/ucd/Blocks.txt">Unicode 区段表</a>。另外 5 组是两份 RFC、SQLite 更新记录、一本文本书和 Linux 内核目录。它们的滚动条都已缩到 17 像素。没有外部重叠依据时，程序仍拒绝。未通过的 8 组中，6 组有像素或读数冲突，1 组不符合轨道参数，1 组滑块边界无法稳定识别。</p>
+<p><strong>怎样判断拼对了。</strong> 程序只看 PNG。评分时另取浏览器的实际滚动坐标，检查各原帧每个位置的像素以及整图高度。8 组都符合；其中 4 组还与一次跨视口截图相同。另 4 组的跨视口对照不同，不能直接称为一致。重新使用原尺寸、改用另一套滚动间距后，这 4 组在各自重采轮次内都逐像素吻合。SQLite 页面跨轮有 14 个像素变化，原因未确定。公开网页可能更新，换日复测不保证相同。</p>
+<p>首次采集先取跨视口参考图，后续有页面未显示滚动条，另有页面截图超时。改为先完整采原图，再取参考图，16 个网址全部重新跑过。SQLite 的同视口复验另有一次导航超时，重试后取到图。14 个满足长度条件的网页另做了删帧试验，新版对这 14 组均拒绝导出；其余 2 页不计。</p>
+<h2>2　真实记录里，什么情况下补拍才有用</h2>
+<p>第二类证据是公开实测数据，不是第三方软件的现场截图。直接用 Chrome 打开纯文本文件，以真实像素拍屏；浏览器负责渲染。记录来自 <a href="https://doi.org/10.24432/C54S4K">UCI 手机活动识别数据</a>和 <a href="https://doi.org/10.24432/C5VC8G">UCI 住宅能耗数据</a>。没有编造数值，没有插入重复行。选择字段和分段本身会改变难度，所以列出了无时间戳和有时间戳两种结果。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>场景</th>
+<th align="right">组数</th>
+<th align="right">S4 正确</th>
+<th align="right">S5b 正确</th>
+<th>观察</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>参与者编号</td>
+<td align="right">23</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td>连续大片完全相同，现有画面不足以可靠计数</td>
+</tr>
+<tr>
+<td>活动标签</td>
+<td align="right">23</td>
+<td align="right">21</td>
+<td align="right">22</td>
+<td>有动作切换时，可以利用变化位置</td>
+</tr>
+<tr>
+<td>仅照明用电量</td>
+<td align="right">19</td>
+<td align="right">19</td>
+<td align="right">18</td>
+<td>重复零值多，10 组直接通过，另 8 组补拍成功</td>
+</tr>
+<tr>
+<td>同一用电量保留时间戳</td>
+<td align="right">19</td>
+<td align="right">19</td>
+<td align="right">19</td>
+<td>全部直接恢复，不需要主动补拍</td>
+</tr>
+<tr>
+<td>合计</td>
+<td align="right">84</td>
+<td align="right">63</td>
+<td align="right">59</td>
+<td>两版在这批静态输入中均未观察到错误导出</td>
+</tr>
+</tbody></table></div>
+<p>每种手机数据各用一个原始测试文件在两个高度测试。另取相邻三位参与者组成的 7 个连续区段，各测 3 个高度。区段相互重叠。能耗数据按原顺序取 19 段，每段 1008 条，每 10 分钟一条；末尾不足一整段的 583 条未用于本项。每段从开头截取规定的六帧，并没有逐条检查整周。84 是测试条件数，不是 84 个独立用户。</p>
+<p><strong>如何看待降幅。</strong> S5b 直接恢复 47 组，靠额外重叠依据恢复 1 组，同高补拍恢复 5 组，改高补拍恢复 6 组，其余 25 组停止。S4 和 S5b 都成功的有 58 组；只有 S4 成功的 5 组，只有 S5b 成功的 1 组。不能把旧版在这些静态记录中的 5 次成功追认成错误。新版的理由是挡住了另外复现的错误，而不是提高总成功率。</p>
+<h2>3　改变滚动距离，检验是否只对固定参数有效</h2>
+<p>复用上述 19 段照明数值，每段做两次。一次只变滚动距离，一次连视口高度一起变。参数由预先写入程序的确定性规则给出。38 组不是新住户或新数据源。下表每个方法最多使用一张补图，无补拍需要的组也计入。对照方法是自行实现的算法，不是商业产品实测排名。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th align="right">原 84 组</th>
+<th align="right">改参数 38 组</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>要求逐对像素位移唯一</td>
+<td align="right">32</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td>不补图，按原始量化模型恢复</td>
+<td align="right">47</td>
+<td align="right">12</td>
+</tr>
+<tr>
+<td>首个多解接缝取中点补一张</td>
+<td align="right">51</td>
+<td align="right">17</td>
+</tr>
+<tr>
+<td>采用新版的改高度策略，不用同高区间</td>
+<td align="right">56</td>
+<td align="right">24</td>
+</tr>
+<tr>
+<td>简单组合：一个多解接缝取中点，其余用新版改高</td>
+<td align="right">59</td>
+<td align="right">23</td>
+</tr>
+<tr>
+<td>S5b：优先同高区间，否则按需改高</td>
+<td align="right">59</td>
+<td align="right">29</td>
+</tr>
+<tr>
+<td>S4 原版，未加入两项新防错措施</td>
+<td align="right">63</td>
+<td align="right">37</td>
+</tr>
+</tbody></table></div>
+<p>中点对照获得了真实的前后画面坐标，条件优于普通使用者。简单组合与 S5b 在 84 组里通过的是完全相同的 59 组。38 组中，S5b 额外通过 6 组。这个组合对照是在结果出来后增加的，属于事后分析。只挑最大重叠量并强制输出，在两批中分别拼错了 41 和 28 组。</p>
+<p><strong>最影响落地的结果是调窗误差。</strong> 38 组中，直接恢复 12 组，同高补拍再恢复 8 组，改高补拍再恢复 9 组。若只把改高分支实际高度增加 3 像素，其他步骤不变，最后只剩 20 组正确，改高新增的 9 组全部失去。只测了正向 3 像素，不代表所有误差方向。不能承诺用户手拖窗口能达到自动化测试成绩。以简单方式固定补拍高度 1038 像素是 18/38，尽量拉高是 17/38，增加 120 像素是 14/38。另将旧版选高与新版防错结合，得到 23/38。</p>
+<p>每组都用浏览器独立截图核对尺寸及像素，再从原图中去掉第 4、5 张，故意在第 3 张与第 6 张间留下缺口。84 和 38 组均拒绝这类漏截。测试没有覆盖所有删帧方式。详见 <a href="%E7%9C%9F%E5%AE%9E%E8%AE%B0%E5%BD%95%E9%80%90%E7%BB%84%E5%A4%8D%E9%AA%8C.csv">逐组记录</a>。</p>
+<h2>4　修复了什么，还有哪些未解决</h2>
+<p><strong>屏幕外增高。</strong> 在专门制作的故障用例里，补拍高度从 826 改为 797 像素，页面末尾在屏幕外增加 96 像素。当前画面未换行，实际起点仍是 1990，S4 却认定为 2006，多出整整一行。S5b 在竞争解释复核时，只根据补拍图的滑块读数重新计算可能的总高度范围，不再强制新旧总高相等。旧补图被拒绝，改选 858 后正确恢复。该用例为故障注入，不是现场案例。若可见正文也重排，仍不适用。</p>
+<p><strong>一个像素足以造成误判。</strong> 旧版只取滑块中间一列。在原示例补拍图中，把从零计数的坐标 (408,145) 换成下一行的颜色，S4 也误判为 2006。现在取五列并核对全部透明度，五列不一致就停止。若五列一起被误读，这项检查不能保证识别。</p>
+<p><strong>超长页面。</strong> 17 像素可能是浏览器强制的最短滑块，而不是内容长短的准确比例。新版要求用户用采集记录确认前两处重叠，再计算允许的页面长度区间，逐对排除后续缺口。以 RFC 9110 的读数为例，把滚动距离放大三倍、同时改变页面长度，可能得到完全相同的滚动条读数。故该选项默认关闭，不允许仅凭画面相似替代采集证据。</p>
+<p><strong>不改高度的补拍。</strong> 对可能的每张成图，枚举在同一滑块位置能出现的整屏像素窗口。若不同成图在某段滑块位置上不可能出现相同画面，就推荐其中最长的连续区间。收到补图后，用它真实的滑块位置复算，不假定用户精确命中。只把补图当证据，不把补图内容拼回去。没有合适区间才尝试改高度。主结果只计第一次补拍；E12L 首次位置 72 没命中推荐的 73，但复算仍能分清结果。</p>
+<h2>5　创造性复查</h2>
+<p>按<a href="https://www.cnipa.gov.cn/art/2020/11/23/art_524_171347.html">《专利法》第二十二条</a>和<a href="https://www.cnipa.gov.cn/art/2025/11/14/art_99_202568.html">国家知识产权局关于审查指南的修改决定</a>，需要比较的是拟保护的整体技术方案。这里没有作出授权结论。公开检索不覆盖未公开申请，也不能只按文献数量否定创造性。</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>本轮重点核对的公开资料</th>
+<th>与方案最接近的内容</th>
+<th>仍有的差异</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://patents.google.com/patent/JP7520143B2/en">JP7520143B2，图4至6</a></td>
+<td>用滚动块位置和大小确定正在显示的源内容区域</td>
+<td>未据此确认它用多种成图的竞争窗口选择补拍区间</td>
+</tr>
+<tr>
+<td><a href="https://patents.google.com/patent/CN110659092A/zh">CN110659092A，录屏时延实施例</a></td>
+<td>按控件和视窗长度推算页面长度，安排截取过程</td>
+<td>不是从有限像素读数反推多个相容区间</td>
+</tr>
+<tr>
+<td><a href="https://patents.google.com/patent/US20200302584A1/en">US20200302584A1，模块132及134</a></td>
+<td>针对重复纹理，以载台运动约束和周期分析筛选候选拼图</td>
+<td>属于显微图像；将载台约束迁移到截图仍需要技术理由</td>
+</tr>
+<tr>
+<td><a href="https://patents.google.com/patent/US20070025723A1/en">US20070025723A1</a>；<a href="https://arxiv.org/abs/1606.05124">Pathak 等，主动感知</a></td>
+<td>提示补拍以改善拼图；观测规划时考虑不同位置看起来相同</td>
+<td>不等于已公开基于滑块读数的同高可分辨区间</td>
+</tr>
+<tr>
+<td><a href="https://docs.rs/crate/screenshot-stitch/0.1.0">screenshot-stitch 0.1.0</a></td>
+<td>降低重复纹理的权重，对不可靠的匹配拒绝猜测</td>
+<td>拒绝错误拼接本身不构成独有特点</td>
+</tr>
+</tbody></table></div>
+<p><strong>最有力的反对理由。</strong> 工程师已经知道用滑块推测位置、用运动约束排除重复纹理误配、通过增加一次观测消除歧义。把三者结合有明确动机。把权利要求写成“利用滚动条识别重复内容并提示补拍”，很难体现技术贡献。</p>
+<p><strong>最可能保留的区别。</strong> 对每一类候选成图，将滑块位置的量化区间映射为可能出现的像素窗口集合；计算不同成图的窗口集合互不相交的连续位置段；补拍后按实测位置重建集合并决定是否输出原帧。未在本轮核对的单篇资料中看到这套完整关系。这不是新颖性保证。具体选择最长区间是否比简单中点有足够稳定的优势，仍是创造性争议的关键。</p>
+<p>同一批 84 组数据用简单组合就能达到相同结果，改参数后才看到额外收益。若下一步不能取得独立业务来源、人工补拍数据和可复现的优势，不值得为当前版本投入申请成本。试验阶段不需要购买打印件。</p>
+<a href="#top">返回顶部 ↑</a></article><article id="r"><h1>如何复验</h1>
+<h2>用家里的电脑试一次</h2>
+<p>解压后用桌面 Chrome 打开「留行_S5b.html」。不需要购买零件、安装程序或联网。点击示例时，浏览器会在本机解码原始 PNG，计算推荐补图，并在输出后核对参照图。内置的图为真实数据在 Chrome 中的截图，不是商业客户界面。</p>
+<ol>
+<li>「① 同高补拍」先点“对照：首处中点”，再点“试推荐位置”。前者不能确定，后者应生成 391 × 2823 的正文并显示逐像素一致。</li>
+<li>「② 改高补拍」先试加高 120 像素，再试建议的 1038 像素；第二次应通过。两张补图各自单独测试，不叠加使用。</li>
+<li>「③ 带时间戳」直接通过。「④ 漏截图」应停止。「⑤ 重复过多」没有足以区分结果的补拍建议。</li>
+<li>自己试验时，可以用「手动试验」里的六张原图手动导入。改变顺序、去掉中间两张或使用另一组的补图，观察原型是否拒绝。也可用自己的等大无损 PNG；必须符合原型下方的截图条件。滑块为最小长度时，除非有独立证据，不要勾选首三张重叠确认。</li>
+</ol>
+<h2>检查已经保存的原始结果</h2>
+<p>简易试用不需要下面的工具。技术复验使用 Node.js 26.13.0、pngjs 7.0.0、Playwright 1.62.1、Windows 桌面 Chrome 158.0.8127.109。在「复测」文件夹的工作副本里运行：</p>
+<pre><code class="language-powershell">npm install --no-save pngjs@7.0.0 playwright@1.62.1
+node replay.cjs 记录 重放.csv
+node regression.cjs
+</code></pre>
+<p>重放只需要 pngjs。它从 122 个记录目录读取实际 PNG，检查所用图片的 SHA-256，重新运行 S4 和 S5b，最后用独立参考图核对每一帧的位置。它还重做删帧反例。其他对照列沿用各组采集时的结果。第二条 Node 命令在 Chrome 中复现旧版多出一行的两种故障，另查补图透明度。</p>
+<p>「真实记录逐组复验.csv」的 S5b 列是最终混合策略，不是把所有补拍里碰巧通过的结果并起来。method：direct 直接通过、anchor 依靠采集记录、same 同高补拍、resize 改高补拍、noPlan 未找到建议。ok 表示通过像素复核；gap 表示不能排除缺口，ambiguous、drift 分别为多种解释和错位风险。greedy 的 WRONG 是强制采用最大重叠量导致的错误。空列表示未测或不适用。simple 为报告中的事后组合对照。</p>
+<p>记录目录的 meta.json 是过程中保存的实验原表。其中 E、H 组的 release 是当时只加同高策略的中间结果，V 组才是混合策略。最终汇总一律用 replay.cjs 按统一规则重算，不直接相加这两个字段。</p>
+<h2>重新采集</h2>
+<p>以下命令要求输出目录事先不存在。网络页面会变化；若 Chrome 的滚动条样式、缩放、字体或无头渲染方式不同，结果也可能变化。网页脚本仅读取公开站点，数据脚本只打开本地文本。</p>
+<pre><code class="language-powershell">node web.cjs webA
+node viewport.cjs webB
+node webscore.cjs webA 网页重算.csv webB
+node har.cjs 数据 harA
+node field.cjs harA harB
+node field.cjs 数据/energydata_complete.csv energyB energy
+node vary.cjs 数据/energydata_complete.csv varying energy
+</code></pre>
+<p>网页脚本只采集覆盖所需区域，不把长网页的未截部分当作已恢复。若有网页超时，记录为未验证。webscore 的大图对照与同尺寸重拍分列。原网站的整张图片未打进压缩包，仅保留网址、首帧摘要和核验结果。本机工作目录另留原始采集证据。har.cjs 使用中间版 S5 生成初始条件；最终以 S5b 重放。S4、S5 留在复测目录仅供对照。</p>
+<h2>数据来源和许可</h2>
+<ul>
+<li><a href="https://doi.org/10.24432/C54S4K">Reyes-Ortiz、Anguita、Ghio、Oneto、Parra，2013，Human Activity Recognition Using Smartphones</a>，UCI Machine Learning Repository。含原始 subject_test.txt、y_test.txt，各 2947 条。两次下载较大的压缩包先后超时、断流，未校验整个压缩包。两次已取得的前 18000000 字节相同，目标文件均在完整接收的部分内，分别核对了解压结束、长度、CRC32 及文件 SHA-256。</li>
+<li><a href="https://doi.org/10.24432/C5VC8G">Candanedo，2017，Appliances Energy Prediction</a>，UCI Machine Learning Repository。住宅能耗压缩包已完整通过 CRC 检查，保留原始 CSV。复验取其中的日期和照明用电量列。</li>
+<li>两套数据均按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 提供。试验进行了分段、选列、纯文本显示、截图和删帧；没有改变原始观测值。公开网页内容不属于这项数据许可。</li>
+</ul>
+<a href="#top">返回顶部 ↑</a></article></main></body></html>

@@ -1,0 +1,39 @@
+{
+  "00_fit": {
+    "mm": [
+      35.0,
+      26.0,
+      15.0
+    ],
+    "cm3": 9.13381
+  },
+  "01_bridge_28": {
+    "mm": [
+      142.0,
+      84.0,
+      15.0
+    ],
+    "cm3": 118.89768
+  },
+  "01_bridge_42": {
+    "mm": [
+      142.0,
+      84.0,
+      15.0
+    ],
+    "cm3": 118.82071
+  },
+  "02_frame_optional": {
+    "mm": [
+      14.0,
+      71.6,
+      2.4
+    ],
+    "cm3": 1.13856
+  },
+  "assembly": {
+    "reference_height_mm": 17.242640687119284,
+    "intersections_mm3": 0,
+    "contact_model": "nominal, probe extended 17.24264 mm; only lower gauge envelope modelled"
+  }
+}

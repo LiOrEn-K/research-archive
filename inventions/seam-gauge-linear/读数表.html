@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline';script-src 'unsafe-inline';connect-src 'none'">
+<title>跨缝桥 · 9 / 21 / 45 试验读数</title>
+<style>*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,'Microsoft YaHei',sans-serif;color:#1b3740;background:#f2f5f3}main{max-width:800px;margin:auto;padding:22px 14px}h1{font-size:26px;margin:6px 0}section{background:white;border:1px solid #d3dfdb;border-radius:10px;padding:18px;margin:15px 0}h2{font-size:18px;margin:0 0 6px}p{margin:7px 0}small{color:#415e65;font-size:14px}svg{width:100%;display:block}table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{text-align:center;padding:7px 3px;border-top:1px solid #dbe7e4;font-size:14px}th:first-child{width:28%}input{width:100%;padding:9px 0;border-radius:5px;border:1px solid #8fa9aa;text-align:center;font:17px/1.2 ui-monospace,monospace;color:#143e48}input:read-only{background:#e9f0ef}button{font-size:14px;margin:5px 4px 0 0;padding:10px 13px;border:0;background:#075e64;color:white;border-radius:6px;cursor:pointer}button.alt{color:#154e53;background:#deeeee}button:disabled{opacity:.42}#out{border-left:5px solid #0b7a76}#out.bad{border-color:#bd550f}#result{font-size:20px;color:#095b61;font-weight:bold}#out.bad #result,#flag{color:#9a460d}#flag{font-weight:bold}details{font-size:14px}summary{cursor:pointer;font-weight:700}b{color:#065b62}tr:nth-child(2),tr:last-child{background:#f0f6f6}@media(max-width:460px){section{padding:11px}main{padding:12px 9px}body{font-size:15px}button{padding:9px}th,td{font-size:13px}}</style>
+<main><small>机械样机 03　/　共线跨缝桥　/　单位 mm</small><h1>先看测针落在哪块板</h1>
+<p>给两块板固定标上左、右。<b>按测针所在侧填表</b>，不按手的位置。测针下伸越多，读数应越大。输入绝对深度，不清零、不断电、不取绝对值。</p>
+<section><svg viewBox="0 0 640 126" role="img" aria-label="左图测针在左板，右图在右板。两个基准脚始终分别跨在两板上。"><g fill="#e5eee9"><path d="M5 83h159v40H5zM331 83h159v40H331z"/></g><g fill="#d0e6ec"><path d="M171 73h139v50H171zM497 73h138v50H497z"/></g><g fill="#12636a"><path d="M28 42l246 -10v14L28 56ZM48 54h10v29H48zM242 45h10v28h-10zM370 42l245 -10v14L370 56ZM395 54h10v29h-10zM589 45h10v28h-10z"/></g><g fill="#c3581b"><path d="M98 11h23v31H98zM106 40h7v43h-7zM529 6h23v31h-23zM537 36h7v37h-7z"/></g><g text-anchor="middle" font-size="18" font-weight="bold" fill="#193a43"><text x="83" y="109">测针在左 L</text><text x="247" y="109">右板</text><text x="416" y="109">左板</text><text x="565" y="109">测针在右 R</text></g></svg>
+<small>先在硬平板上画线，按 9 档做前检。工件每档测左、右各一次，水平调头，三球始终朝下。最后回同一平板做后检。量具在开始前按说明校零，装上桥后不再调零。</small>
+<table><thead><tr><th>位置</th><th>针在左 L</th><th>针在右 R</th></tr></thead><tbody id="rows"></tbody></table>
+<button id="demo" class="alt">看演示</button><button id="clear" class="alt">清空重填</button><button id="save" disabled>保存记录</button><p id="flag"></p></section>
+<section id="out"><div id="result" role="status"></div><p id="meta"></p><small>估计值为右板减左板。绝对值不超过 0.15 mm 只保留记录，不判断高低。遇崩边、软面、明显横弯、浮脚或松动，数字作废。未经实物标定。</small></section>
+<details><summary>计算依据和限制</summary><p>D 为每档左读减右读，S 为两读均值。高差 = (D9 + D21) × 10 / 11。R = [D21 − (3D9 + 2D45) / 5] / 0.55，T = S21 − (2S9 + S45) / 3。45 档只用于检查。</p><p>平板每次正反差和前后平均漂移均须 ≤0.04 mm；平板绝对深度 15.00 至 19.50 mm。六读距平板总均值均须 ≤1.20 mm；|R| ≤0.18、|T| ≤0.055、|估值| ≤1.40 mm。超过 ±1.20 mm 仅记录，超过 ±1.40 mm 不出值。界限是样机筛查条件，不是厂家准确度或行业标准。</p><p>只有整套装置水平转向才适用，不适用于旧版。每轮可导出原始数值。被拦截的记录也会保留原因。用于验收时取分子除以 110 的原值，不用显示的近似数代算。</p></details></main>
+<script>'use strict';
+function calc(a){
+ const block=why=>({ok:false,why});if(!Array.isArray(a)||a.length!==10||!a.every(x=>Number.isSafeInteger(x)&&x>=0&&x<=2500))return block('检查量程及毫米单位');
+ const [l0,r0,l9,r9,l21,r21,l45,r45,l1,r1]=a;
+ if([l0,r0,l1,r1].some(x=>x<1500||x>1950))return block('平板深度不符，检查校零、表座和三颗球');
+ if(Math.abs(l0-r0)>4||Math.abs(l1-r1)>4||Math.abs(l0+r0-l1-r1)>8)return block('平板换向差或前后漂移过大，整轮复测');
+ if(a.slice(2,8).some(x=>Math.abs(4*x-l0-r0-l1-r1)>480))return block('行程偏离平板过多，检查读数与落脚');
+ const a9=l9-r9,a21=l21-r21,a45=l45-r45,k=a9+a21;
+ const n=5*a21-3*a9-2*a45,m=3*(l21+r21)-2*(l9+r9)-(l45+r45);
+ const audit={R:n/275,T:m/600};
+ if(Math.abs(n)>49||Math.abs(m)>33)return {...block('三档不相容，核对左右、槽位和接触面'),...audit};
+ if(Math.abs(k)>154)return {...block('超出试验判读区间，另行核实'),...audit};
+ return {ok:true,k,value:k/110,near:Math.abs(k)<=16,edge:Math.abs(k)>132,...audit};
+}
+const $=x=>document.getElementById(x),labels=['平板 · 前','9 档','21 档','45 档','平板 · 后'];
+labels.forEach((d,i)=>{$('rows').insertAdjacentHTML('beforeend','<tr><th>'+d+'</th>'+['左','右'].map((s,j)=>'<td><input autocomplete="off" inputmode="decimal" placeholder="mm" maxlength="7" id="q'+(2*i+j)+'" aria-label="'+d+'针在'+s+'"></td>').join('')+'</tr>')});
+const ins=[...document.querySelectorAll('input')];let demo=false,record=null;
+function show(){
+ $('save').disabled=true;record=null;$('meta').textContent='';$('out').className='';$('flag').textContent=demo?'演示已锁定 · 清空后才能实测':'';
+ const raw=ins.map(i=>i.value.trim());const err=s=>{$('out').className='bad';$('result').textContent=s};
+ if(raw.some(x=>x&&!/^[0-9]{1,2}(?:[.][0-9]{1,2})?$/.test(x)))return err('需填写毫米数，最多两位小数');
+ if(raw.some(x=>!x)){$('result').textContent='还差 '+raw.filter(x=>!x).length+' 项，暂不判断';return}
+ const nums=raw.map(x=>Math.round(Number(x)*100)),z=calc(nums);
+ if(!demo){record={版本:'共线跨缝桥 V3 样机',单位:'mm',时刻:new Date().toISOString(),顺序:labels.map(k=>k+' L,R'),读数:raw,计算:z,备注:'k 除以 110 即为估计值。程序检查通过不代表实物已合格。'};$('save').disabled=false}
+ if(!z.ok)err(z.why);else{$('result').textContent=(demo?'演示 · ':'')+(z.edge?'超出 ±1.20 mm 试验范围，仅记录，另行复测':z.near?'接近零，复测后再判断':z.k>0?'右板较高':'左板较高')+'　'+(z.k>0?'+':'')+z.value.toFixed(3)+' mm'}
+ if(z.edge)$('out').className='bad';
+ if('R'in z)$('meta').textContent='R = '+z.R.toFixed(4)+'，T = '+z.T.toFixed(4)+' mm'+(z.ok?'。记录原值：'+z.k+'/110 mm。':'。');
+}
+ins.forEach(i=>i.oninput=show);
+$('clear').onclick=()=>{demo=false;ins.forEach(i=>{i.readOnly=false;i.value=''});show()};
+$('demo').onclick=()=>{if(!demo&&ins.some(i=>i.value)&&!confirm('演示会清空本轮记录。是否继续？'))return;demo=true;ins.forEach((i,j)=>{i.readOnly=true;i.value=['17.24','17.24','17.46','17.02','17.46','17.02','17.46','17.02','17.24','17.24'][j]});show()};
+$('save').onclick=()=>{show();if(demo||!record)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(record,null,2)],{type:'application/json'}));a.download='跨缝桥记录_'+Date.now()+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+show()
+</script></html>

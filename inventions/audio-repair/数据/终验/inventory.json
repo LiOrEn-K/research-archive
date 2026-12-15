@@ -1,0 +1,86 @@
+[
+ {
+  "name": "E01_violin",
+  "src": "E01_violin.mp3",
+  "src_sha": "ea43b25e0126379955480deb9e8b6f29307f1bfce6d1428c29a8642c73b50fd3",
+  "pcm_sha": "5eb6ebd59b185b0f2073761ef2d28c9809b611d297e5abc0b96c39e3b94f326a",
+  "frames": 1764000
+ },
+ {
+  "name": "E02_slide",
+  "src": "E02_slide.mp3",
+  "src_sha": "011d1781fe055eb6df886a5a2c055ee65644c8c7fa12963f8f5da04ec9ff2a5a",
+  "pcm_sha": "36e12d235225358b8b37cebe4c5a3acf337f46acebd91b7fbc3a510b9215d425",
+  "frames": 1466630
+ },
+ {
+  "name": "E03_sax",
+  "src": "E03_sax.mp3",
+  "src_sha": "c8e68a7c013222100da0cf24296dd4f90a8285c5fb416268e1908f34285ad898",
+  "pcm_sha": "1b87c836b2b5d0481879b129993f9b1cec3824bba16f78c8d2944cbd6fb3df31",
+  "frames": 5062580
+ },
+ {
+  "name": "E04_quartet",
+  "src": "E04_quartet.mp3",
+  "src_sha": "dce1c61b86dae6b2fbaca93c653da68c82ba39ffaf6acd3b1c7d90348142e5cd",
+  "pcm_sha": "d86fdd2f4b725cd623b343ff18699cb9bcb9f63debb37d3b39be74ebf96ace46",
+  "frames": 5318334
+ },
+ {
+  "name": "E05_farewell",
+  "src": "E05_farewell.mp3",
+  "src_sha": "e69909aa70de4a647d60037d45e7fe683a0a8bbf02bdc70617e31f56540d3e6e",
+  "pcm_sha": "1e29276ebefa83924b24abbbe6f2bfe646fc8ea30d1f1d8aec3a183d60c21a37",
+  "frames": 1023506
+ },
+ {
+  "name": "E06_poem",
+  "src": "E06_poem.mp3",
+  "src_sha": "5589c7b6bed617a9391124c36709bd3a4aa55f0f36fdbe68d2f33b4c68002a5e",
+  "pcm_sha": "6c830cb022a62f2d213d0fae5511b25b3187dbb85757a1ca3891008087ecebd6",
+  "frames": 3195995
+ },
+ {
+  "name": "E07_narration",
+  "src": "E07_narration.mp3",
+  "src_sha": "9df029d849dbf0147e78727e2129a8ede8ba9ea0b527d2f6b37e675c5e4d2928",
+  "pcm_sha": "8c005853b431bd8d2e02236b2ec2fd967f3720a5cf715c31cef3a473998e8128",
+  "frames": 2244492
+ },
+ {
+  "name": "E08_memories",
+  "src": "E08_memories.mp3",
+  "src_sha": "5fbb423e4b8c805703c248c6616abd393d5c309dbfd170ad8cc7508806bbe1bd",
+  "pcm_sha": "b90a92c8ddb69bd0129992adab60af4daf3a56c58fc44fd4d9d9156f098064fb",
+  "frames": 7084130
+ },
+ {
+  "name": "E09_market",
+  "src": "E09_market.mp3",
+  "src_sha": "983cc78d747173a0bdc18399151585ba0c588066d9a37eb91c678db60b6d3be7",
+  "pcm_sha": "751af1a3d18a8bafa9c1180d7f83820509cf4ceb73ce4cb136535a8d7dab185f",
+  "frames": 1761799
+ },
+ {
+  "name": "E10_river",
+  "src": "E10_river.mp3",
+  "src_sha": "eb09e8c1614b929e1ac957c4ef6392f3744f6154872db84da9aaf1fa8163a8f7",
+  "pcm_sha": "825345567cce95b35fb937587d4540de95b10758dd2e6627e1e9b010d23fea6b",
+  "frames": 5832704
+ },
+ {
+  "name": "E11_dock",
+  "src": "E11_dock.mp3",
+  "src_sha": "74ccae762c4a57d655e05e95b8a9e073cfcd4cf8d29b137f6156fe1904cf05bf",
+  "pcm_sha": "f86113a83752df5059a5d6670f16c4aae646d2e26e8433e9799eae04651c31c8",
+  "frames": 2402400
+ },
+ {
+  "name": "E12_metro",
+  "src": "E12_metro.mp3",
+  "src_sha": "f272a9cee642ffe9acf0cb61af1fd46b958ac7e4576e802f90d43eeee162e3d6",
+  "pcm_sha": "917c07e711310d18ce2c1655f3789a5d71e8d90085707f005ebf9a288aa048a6",
+  "frames": 1246784
+ }
+]

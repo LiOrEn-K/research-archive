@@ -1,0 +1,800 @@
+[
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "kern-XEN3_DOMU.tgz",
+  "inode": 9531,
+  "sha256": "f8e1dfe15799fdc677497e55bc8beefd78fe1d8b908378b1ea2caa7507c3e26c",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1414957,
+  "endbit": 1600640,
+  "p": 233406464,
+  "r": 233422848,
+  "bit_type": 2,
+  "valid": 45,
+  "exact": 1,
+  "native": 6,
+  "strict": 1,
+  "histories": 34,
+  "exact_histories": 1,
+  "native_histories": 4,
+  "strict_histories": 1,
+  "suffix": 331958,
+  "key": "b32854f9040f91d1f76b95b2",
+  "window": {
+   "phase": 0,
+   "stop": 1471620,
+   "final": false,
+   "n": 331958,
+   "k": 34,
+   "truth": 27,
+   "native_ix": [
+    0,
+    4,
+    8,
+    27
+   ],
+   "strict_ix": [
+    27
+   ],
+   "exact_ix": [
+    27
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "kern-GENERIC.tgz",
+  "inode": 9532,
+  "sha256": "9ba903892aa3abed8404bab569a9c9756f7f6e37bdbf7a1ead87cc599f0a607c",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1448276,
+  "endbit": 1633271,
+  "p": 235667456,
+  "r": 235683840,
+  "bit_type": 2,
+  "valid": 45,
+  "exact": 1,
+  "native": 3,
+  "strict": 1,
+  "histories": 34,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 330783,
+  "key": "3f34130a8a24261b79357b66",
+  "window": {
+   "phase": 7,
+   "stop": 1282617,
+   "final": false,
+   "n": 330783,
+   "k": 34,
+   "truth": 23,
+   "native_ix": [
+    8,
+    23
+   ],
+   "strict_ix": [
+    23
+   ],
+   "exact_ix": [
+    23
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "kern-XEN3_DOM0.tgz",
+  "inode": 9535,
+  "sha256": "5732220c670bca0356ef111f33e720c232e23e47f1a94a644a911a29669503c7",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1446867,
+  "endbit": 1628944,
+  "p": 242958336,
+  "r": 242974720,
+  "bit_type": 2,
+  "valid": 45,
+  "exact": 1,
+  "native": 3,
+  "strict": 1,
+  "histories": 34,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 373467,
+  "key": "facacb2f7c1d112283ce136a",
+  "window": {
+   "phase": 0,
+   "stop": 1468862,
+   "final": false,
+   "n": 373467,
+   "k": 34,
+   "truth": 23,
+   "native_ix": [
+    8,
+    23
+   ],
+   "strict_ix": [
+    23
+   ],
+   "exact_ix": [
+    23
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "misc.tgz",
+  "inode": 9536,
+  "sha256": "4360baa89daa6015f81fb39472c41aa821df9d68fdb64ff310da3fbff2da6941",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1511613,
+  "endbit": 1706286,
+  "p": 248496128,
+  "r": 248512512,
+  "bit_type": 2,
+  "valid": 55,
+  "exact": 1,
+  "native": 6,
+  "strict": 1,
+  "histories": 43,
+  "exact_histories": 1,
+  "native_histories": 4,
+  "strict_histories": 1,
+  "suffix": 397838,
+  "key": "0819ea437cb1de414a589144",
+  "window": {
+   "phase": 6,
+   "stop": 974711,
+   "final": false,
+   "n": 397838,
+   "k": 43,
+   "truth": 14,
+   "native_ix": [
+    9,
+    10,
+    14,
+    33
+   ],
+   "strict_ix": [
+    14
+   ],
+   "exact_ix": [
+    14
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "xserver.tgz",
+  "inode": 9538,
+  "sha256": "f805b80984773f5ed443a949e23da72036e79eeac7d5d57212e4294fc55fe70d",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1507887,
+  "endbit": 1692262,
+  "p": 253804544,
+  "r": 253820928,
+  "bit_type": 2,
+  "valid": 45,
+  "exact": 1,
+  "native": 3,
+  "strict": 1,
+  "histories": 34,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 361093,
+  "key": "b4d5567cd1167510278fb36f",
+  "window": {
+   "phase": 6,
+   "stop": 1469706,
+   "final": false,
+   "n": 361093,
+   "k": 34,
+   "truth": 12,
+   "native_ix": [
+    8,
+    12
+   ],
+   "strict_ix": [
+    12
+   ],
+   "exact_ix": [
+    12
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "xfont.tgz",
+  "inode": 9539,
+  "sha256": "0864aef4d55968541a4e2c024fb790534cb84f75cb1693ab28e9d48d8b7890ad",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1493876,
+  "endbit": 1663606,
+  "p": 266862592,
+  "r": 266878976,
+  "bit_type": 2,
+  "valid": 45,
+  "exact": 1,
+  "native": 3,
+  "strict": 1,
+  "histories": 36,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 328897,
+  "key": "745c765223316f450c76cc98",
+  "window": {
+   "phase": 6,
+   "stop": 1194601,
+   "final": false,
+   "n": 328897,
+   "k": 36,
+   "truth": 18,
+   "native_ix": [
+    8,
+    18
+   ],
+   "strict_ix": [
+    18
+   ],
+   "exact_ix": [
+    18
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "xcomp.tgz",
+  "inode": 9540,
+  "sha256": "544bd7de06b4ed946971af6b7564ca273199b119fa10fd64c9314d954aafe729",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1420339,
+  "endbit": 1645766,
+  "p": 299663360,
+  "r": 299679744,
+  "bit_type": 2,
+  "valid": 66,
+  "exact": 1,
+  "native": 6,
+  "strict": 1,
+  "histories": 53,
+  "exact_histories": 1,
+  "native_histories": 4,
+  "strict_histories": 1,
+  "suffix": 432518,
+  "key": "ebdf4c449c45727a8e82e2ec",
+  "window": {
+   "phase": 6,
+   "stop": 450924,
+   "final": false,
+   "n": 432518,
+   "k": 53,
+   "truth": 37,
+   "native_ix": [
+    2,
+    6,
+    10,
+    37
+   ],
+   "strict_ix": [
+    37
+   ],
+   "exact_ix": [
+    37
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "man.tgz",
+  "inode": 9541,
+  "sha256": "ba39fc29c68185d47118b1e67457ec9780febdfd56c854e705a0587d2ec819aa",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1519923,
+  "endbit": 1689908,
+  "p": 313835520,
+  "r": 313851904,
+  "bit_type": 2,
+  "valid": 45,
+  "exact": 1,
+  "native": 3,
+  "strict": 1,
+  "histories": 34,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 369394,
+  "key": "ad57b5736932a12f5aabc7b2",
+  "window": {
+   "phase": 4,
+   "stop": 872514,
+   "final": false,
+   "n": 369394,
+   "k": 34,
+   "truth": 12,
+   "native_ix": [
+    8,
+    12
+   ],
+   "strict_ix": [
+    12
+   ],
+   "exact_ix": [
+    12
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "games.tgz",
+  "inode": 9542,
+  "sha256": "3d93ec0fac7966f06e464d5376aee6e25dd04042c59640bfbd66080831173ef2",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1452606,
+  "endbit": 1656111,
+  "p": 324747264,
+  "r": 324763648,
+  "bit_type": 2,
+  "valid": 55,
+  "exact": 1,
+  "native": 3,
+  "strict": 1,
+  "histories": 43,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 389650,
+  "key": "a93189ffbdd6667d487ee922",
+  "window": {
+   "phase": 7,
+   "stop": 933642,
+   "final": false,
+   "n": 389650,
+   "k": 43,
+   "truth": 27,
+   "native_ix": [
+    9,
+    27
+   ],
+   "strict_ix": [
+    27
+   ],
+   "exact_ix": [
+    27
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "text.tgz",
+  "inode": 9543,
+  "sha256": "9154a622b332bbdfc99bfac92828ad0196269e499fae67cbb3b28ecc1d4405b3",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1473702,
+  "endbit": 1653962,
+  "p": 328040448,
+  "r": 328056832,
+  "bit_type": 2,
+  "valid": 46,
+  "exact": 1,
+  "native": 3,
+  "strict": 1,
+  "histories": 34,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 389112,
+  "key": "3cf2ebb727cd7321ebef1ac8",
+  "window": {
+   "phase": 2,
+   "stop": 1311784,
+   "final": false,
+   "n": 389112,
+   "k": 34,
+   "truth": 18,
+   "native_ix": [
+    0,
+    18
+   ],
+   "strict_ix": [
+    18
+   ],
+   "exact_ix": [
+    18
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "base.tgz",
+  "inode": 9544,
+  "sha256": "fa5440d1274e7e61ebf35d8e35147dc175dd7c4d23907c575843ba713b929029",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1505107,
+  "endbit": 1702044,
+  "p": 330858496,
+  "r": 330874880,
+  "bit_type": 2,
+  "valid": 55,
+  "exact": 1,
+  "native": 3,
+  "strict": 1,
+  "histories": 46,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 372419,
+  "key": "d8d6b2a0d60a1986aeab918b",
+  "window": {
+   "phase": 4,
+   "stop": 1301652,
+   "final": false,
+   "n": 372419,
+   "k": 46,
+   "truth": 21,
+   "native_ix": [
+    9,
+    21
+   ],
+   "strict_ix": [
+    21
+   ],
+   "exact_ix": [
+    21
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "base.tgz",
+  "inode": 9544,
+  "sha256": "fa5440d1274e7e61ebf35d8e35147dc175dd7c4d23907c575843ba713b929029",
+  "gap": 1,
+  "cut": 55967744,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 447586093,
+  "endbit": 447778865,
+  "p": 386646016,
+  "r": 389693440,
+  "bit_type": 2,
+  "valid": 256,
+  "exact": 1,
+  "native": 16,
+  "strict": 1,
+  "histories": 164,
+  "exact_histories": 1,
+  "native_histories": 13,
+  "strict_histories": 1,
+  "suffix": 341728,
+  "key": "ec94cc000dffa1733ba2d10e",
+  "window": {
+   "phase": 1,
+   "stop": 1145079,
+   "final": false,
+   "n": 341728,
+   "k": 164,
+   "truth": 46,
+   "native_ix": [
+    1,
+    5,
+    9,
+    12,
+    46,
+    50,
+    54,
+    78,
+    90,
+    94,
+    97,
+    127,
+    131
+   ],
+   "strict_ix": [
+    46
+   ],
+   "exact_ix": [
+    46
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "modules.tgz",
+  "inode": 9545,
+  "sha256": "e582eec929a2626537702cb088c77cdd050d8655142fd711ddcf6780f07849e0",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1483685,
+  "endbit": 1654553,
+  "p": 394493952,
+  "r": 394510336,
+  "bit_type": 2,
+  "valid": 45,
+  "exact": 1,
+  "native": 3,
+  "strict": 1,
+  "histories": 34,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 402201,
+  "key": "ae12a1b9aec70f3c49e7586b",
+  "window": {
+   "phase": 1,
+   "stop": 968347,
+   "final": false,
+   "n": 402201,
+   "k": 34,
+   "truth": 18,
+   "native_ix": [
+    8,
+    18
+   ],
+   "strict_ix": [
+    18
+   ],
+   "exact_ix": [
+    18
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "xbase.tgz",
+  "inode": 9546,
+  "sha256": "abc55c93f112bcaa131add9d77e530b0a9308184355ebe31c08353354884b2c1",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1495134,
+  "endbit": 1684464,
+  "p": 400621568,
+  "r": 400637952,
+  "bit_type": 2,
+  "valid": 55,
+  "exact": 1,
+  "native": 3,
+  "strict": 1,
+  "histories": 42,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 340137,
+  "key": "9aa44ef649a868437f39d248",
+  "window": {
+   "phase": 0,
+   "stop": 933020,
+   "final": false,
+   "n": 340137,
+   "k": 42,
+   "truth": 20,
+   "native_ix": [
+    8,
+    20
+   ],
+   "strict_ix": [
+    20
+   ],
+   "exact_ix": [
+    20
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "comp.tgz",
+  "inode": 9547,
+  "sha256": "636c988f9da335b5d5a78c975fe171403a90bb9aedca0e269fbfad5c283f16e1",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1526238,
+  "endbit": 1676509,
+  "p": 407781376,
+  "r": 407797760,
+  "bit_type": 2,
+  "valid": 45,
+  "exact": 1,
+  "native": 3,
+  "strict": 1,
+  "histories": 37,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 399019,
+  "key": "1fd70b3037351e1f591a0e82",
+  "window": {
+   "phase": 5,
+   "stop": 454218,
+   "final": false,
+   "n": 399019,
+   "k": 37,
+   "truth": 12,
+   "native_ix": [
+    8,
+    12
+   ],
+   "strict_ix": [
+    12
+   ],
+   "exact_ix": [
+    12
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "comp.tgz",
+  "inode": 9547,
+  "sha256": "636c988f9da335b5d5a78c975fe171403a90bb9aedca0e269fbfad5c283f16e1",
+  "gap": 1,
+  "cut": 67305472,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 538300626,
+  "endbit": 538501330,
+  "p": 474906624,
+  "r": 474939392,
+  "bit_type": 2,
+  "valid": 105,
+  "exact": 1,
+  "native": 10,
+  "strict": 1,
+  "histories": 86,
+  "exact_histories": 1,
+  "native_histories": 7,
+  "strict_histories": 1,
+  "suffix": 376577,
+  "key": "8d8744aade0bc5aae72934b2",
+  "window": {
+   "phase": 2,
+   "stop": 995917,
+   "final": false,
+   "n": 376577,
+   "k": 86,
+   "truth": 48,
+   "native_ix": [
+    1,
+    5,
+    9,
+    13,
+    48,
+    52,
+    69
+   ],
+   "strict_ix": [
+    48
+   ],
+   "exact_ix": [
+    48
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "tests.tgz",
+  "inode": 9548,
+  "sha256": "dade089228395e576f7c31314429f9bf380579a394fb8f378249790da9b52164",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1447743,
+  "endbit": 1649654,
+  "p": 512475136,
+  "r": 512491520,
+  "bit_type": 2,
+  "valid": 55,
+  "exact": 1,
+  "native": 3,
+  "strict": 1,
+  "histories": 43,
+  "exact_histories": 1,
+  "native_histories": 2,
+  "strict_histories": 1,
+  "suffix": 371985,
+  "key": "2c53a808a0e6d707e5b5b4a7",
+  "window": {
+   "phase": 6,
+   "stop": 797227,
+   "final": false,
+   "n": 371985,
+   "k": 43,
+   "truth": 27,
+   "native_ix": [
+    9,
+    27
+   ],
+   "strict_ix": [
+    27
+   ],
+   "exact_ix": [
+    27
+   ]
+  }
+ },
+ {
+  "image": "NetBSD-7.2-amd64-install",
+  "name": "etc.tgz",
+  "inode": 9549,
+  "sha256": "d0ac8264c80e76be6a6e1b42e70caa2bbef966e1caf74553fdd1eae7ffc41d69",
+  "gap": 0,
+  "cut": 196608,
+  "unit": 16384,
+  "status": "tested",
+  "startbit": 1387957,
+  "endbit": 1580086,
+  "p": 519127040,
+  "r": 519143424,
+  "bit_type": 2,
+  "valid": 55,
+  "exact": 1,
+  "native": 6,
+  "strict": 1,
+  "histories": 43,
+  "exact_histories": 1,
+  "native_histories": 4,
+  "strict_histories": 1,
+  "suffix": 376070,
+  "key": "2ad7011b3f92527535f67132",
+  "window": {
+   "phase": 6,
+   "stop": 389740,
+   "final": false,
+   "n": 376070,
+   "k": 43,
+   "truth": 36,
+   "native_ix": [
+    9,
+    10,
+    14,
+    36
+   ],
+   "strict_ix": [
+    36
+   ],
+   "exact_ix": [
+    36
+   ]
+  }
+ }
+]

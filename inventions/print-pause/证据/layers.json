@@ -1,0 +1,57 @@
+{
+  "A": {
+    "layers": 46,
+    "first_cover": 27,
+    "segments": 6250,
+    "filament_mm": 867.26326,
+    "min_fit_center": 0.25,
+    "span_max": 7.6259,
+    "seconds_estimate_text": "16m 51s"
+  },
+  "B": {
+    "layers": 46,
+    "first_cover": 32,
+    "segments": 6793,
+    "filament_mm": 884.03679,
+    "min_fit_center": 0.25,
+    "span_max": 7.6259,
+    "seconds_estimate_text": "17m 18s"
+  },
+  "C": {
+    "layers": 46,
+    "first_cover": 37,
+    "segments": 7297,
+    "filament_mm": 890.72206,
+    "min_fit_center": 0.25,
+    "span_max": 7.6259,
+    "seconds_estimate_text": "17m 35s"
+  },
+  "D": {
+    "layers": 46,
+    "first_cover": null,
+    "segments": 2876,
+    "filament_mm": 804.24229,
+    "min_fit_center": null,
+    "span_max": 0,
+    "seconds_estimate_text": "14m 15s"
+  },
+  "00_fit": {
+    "layers": 26,
+    "first_cover": null,
+    "segments": 13238,
+    "filament_mm": 898.6101,
+    "min_fit_center": 0.25,
+    "span_max": 0,
+    "seconds_estimate_text": "21m 9s"
+  },
+  "01_press": {
+    "layers": 34,
+    "first_cover": null,
+    "segments": 12624,
+    "filament_mm": 1093.3634,
+    "min_fit_center": null,
+    "span_max": 0,
+    "seconds_estimate_text": "20m 59s"
+  },
+  "trajectory_sha256": "5e0f6b058315c2a73f58df8c1617cb23ed0d826b1a002e960e81ee32b76d5730"
+}

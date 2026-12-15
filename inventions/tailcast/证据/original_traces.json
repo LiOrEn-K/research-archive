@@ -1,0 +1,3828 @@
+[
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.38.28",
+   "file": "awscli-1.38.28-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/49/d6/a65c4e32796f01441fd0bd6da4be4335eb84404bab7215232cd9ed601ac3/awscli-1.38.28-py3-none-any.whl",
+   "size": 4661847,
+   "sha": "37238ab1527aefad4d4bd271b2b292cafd7e59b4cc31ef806106d33fd8eea0e0",
+   "time": "2025-04-04T19:37:57.189236Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.38.29",
+   "file": "awscli-1.38.29-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/a9/5c/08876d651f641f9730be7839460ff3b53d00153b37a5ee1e0d61cc70e0a3/awscli-1.38.29-py3-none-any.whl",
+   "size": 4661848,
+   "sha": "a13c6a9c6a29b48a0b7bb2a0432a400aeabbac158f430a5bd6d1b5f717d441a8",
+   "time": "2025-04-07T19:49:01.079999Z"
+  },
+  "trace": [
+   {
+    "l": 4660891,
+    "r": 4661848,
+    "status": 206,
+    "range": "bytes 4660891-4661847/4661848",
+    "date": "Sun, 13 Dec 2026 16:32:27 GMT",
+    "etag": "\"67220a1aaf6b67abec552b86163b5bdc\"",
+    "sha": "0b02187fe7f3e358b69ed3acc52d3a40b519f4af4f3c189744fa33eb272b405c",
+    "sec": 0.859
+   }
+  ],
+  "start": "2026-12-13T16:32:28.785080+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6118,
+   "trials": 1,
+   "delta": 6,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4660891,
+     4661848,
+     "尾部",
+     "0b02187fe7f3e358b69ed3acc52d3a40b519f4af4f3c189744fa33eb272b405c"
+    ]
+   ]
+  },
+  "elapsed": 1.047,
+  "check": "a13c6a9c6a29b48a0b7bb2a0432a400aeabbac158f430a5bd6d1b5f717d441a8",
+  "CEN": 596176
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.38.29",
+   "file": "awscli-1.38.29-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/a9/5c/08876d651f641f9730be7839460ff3b53d00153b37a5ee1e0d61cc70e0a3/awscli-1.38.29-py3-none-any.whl",
+   "size": 4661848,
+   "sha": "a13c6a9c6a29b48a0b7bb2a0432a400aeabbac158f430a5bd6d1b5f717d441a8",
+   "time": "2025-04-07T19:49:01.079999Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.38.30",
+   "file": "awscli-1.38.30-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/de/0e/4ecd771fc3d8548b23a35b1cbb7dde9e39f848514b56028755f9680847b1/awscli-1.38.30-py3-none-any.whl",
+   "size": 4661868,
+   "sha": "58cbd45ccc4a09a317a782519fa052a7dd3f1d45b5337da7061d9a56f62b313e",
+   "time": "2025-04-08T22:22:45.589487Z"
+  },
+  "trace": [
+   {
+    "l": 4660911,
+    "r": 4661868,
+    "status": 206,
+    "range": "bytes 4660911-4661867/4661868",
+    "date": "Sun, 13 Dec 2026 16:32:56 GMT",
+    "etag": "\"b89274c3a26534e45a70208b839c5be8\"",
+    "sha": "8dc5384824a0c298128347b250e1bd899717c75aa9d7f5f5f1ae53ec4d0cae7c",
+    "sec": 28.688
+   },
+   {
+    "l": 3791686,
+    "r": 4070533,
+    "status": 206,
+    "range": "bytes 3791686-4070532/4661868",
+    "date": "Sun, 13 Dec 2026 16:32:57 GMT",
+    "etag": "\"b89274c3a26534e45a70208b839c5be8\"",
+    "sha": "760e7611e4f704df58a165fdc6f21eaf2f83731c1dca66e731d6672312df36a5",
+    "sec": 3.969
+   },
+   {
+    "l": 0,
+    "r": 939,
+    "status": 206,
+    "range": "bytes 0-938/4661868",
+    "date": "Sun, 13 Dec 2026 16:33:01 GMT",
+    "etag": "\"b89274c3a26534e45a70208b839c5be8\"",
+    "sha": "913ddc31f9173a7e9e2ddef968701e93361cb9e5894c49fb0ecb05d8aedb18d4",
+    "sec": 0.328
+   },
+   {
+    "l": 158113,
+    "r": 159494,
+    "status": 206,
+    "range": "bytes 158113-159493/4661868",
+    "date": "Sun, 13 Dec 2026 16:33:01 GMT",
+    "etag": "\"b89274c3a26534e45a70208b839c5be8\"",
+    "sha": "0ef1c899a5a6ca9032bc7c8fc486712cd76c32b096e8283712326a09e50de071",
+    "sec": 0.312
+   },
+   {
+    "l": 2241474,
+    "r": 2242204,
+    "status": 206,
+    "range": "bytes 2241474-2242203/4661868",
+    "date": "Sun, 13 Dec 2026 16:33:01 GMT",
+    "etag": "\"b89274c3a26534e45a70208b839c5be8\"",
+    "sha": "2bdc0efe14e565e6a874cdf4c178cf7133d1a4cd44442c4864fcfbb27a64d8b7",
+    "sec": 1.016
+   },
+   {
+    "l": 2264674,
+    "r": 2265175,
+    "status": 206,
+    "range": "bytes 2264674-2265174/4661868",
+    "date": "Sun, 13 Dec 2026 16:33:02 GMT",
+    "etag": "\"b89274c3a26534e45a70208b839c5be8\"",
+    "sha": "c76b14659cb85c31912dc9d3d13c9e920acc184cddb5c3f8e7c5e0eb04e0456b",
+    "sec": 0.578
+   },
+   {
+    "l": 3787467,
+    "r": 3791457,
+    "status": 206,
+    "range": "bytes 3787467-3791456/4661868",
+    "date": "Sun, 13 Dec 2026 16:33:03 GMT",
+    "etag": "\"b89274c3a26534e45a70208b839c5be8\"",
+    "sha": "89efbd82c051c404d9d35bf848fd5c5dfabe9a99b6bf3ed1ce3124afcb57aec8",
+    "sec": 0.344
+   }
+  ],
+  "start": "2026-12-13T16:32:29.882862+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6118,
+   "why": "清单残差非零",
+   "total": 6129,
+   "miss": 5,
+   "cen": 591445,
+   "record": 278737,
+   "replicas": 0,
+   "cloned": [],
+   "replica_body": 0,
+   "exact": 1,
+   "decisions": [
+    [
+     0,
+     0,
+     "predict",
+     5,
+     5,
+     0,
+     939
+    ],
+    [
+     64,
+     64,
+     "predict",
+     4,
+     4,
+     158113,
+     159494
+    ],
+    [
+     3413,
+     3413,
+     "predict",
+     3,
+     3,
+     2241474,
+     2242204
+    ],
+    [
+     3459,
+     3459,
+     "residual",
+     2,
+     2,
+     2264674,
+     2265175
+    ],
+    [
+     6125,
+     6125,
+     "known",
+     1,
+     1,
+     3787467,
+     3791457
+    ]
+   ],
+   "route": "manifest",
+   "bytes": 287345,
+   "req": 7,
+   "log": [
+    [
+     4660911,
+     4661868,
+     "尾部",
+     "8dc5384824a0c298128347b250e1bd899717c75aa9d7f5f5f1ae53ec4d0cae7c"
+    ],
+    [
+     3791686,
+     4070533,
+     "成员清单与目录首样本",
+     "760e7611e4f704df58a165fdc6f21eaf2f83731c1dca66e731d6672312df36a5"
+    ],
+    [
+     0,
+     939,
+     "代表段·predict",
+     "913ddc31f9173a7e9e2ddef968701e93361cb9e5894c49fb0ecb05d8aedb18d4"
+    ],
+    [
+     158113,
+     159494,
+     "代表段·predict",
+     "0ef1c899a5a6ca9032bc7c8fc486712cd76c32b096e8283712326a09e50de071"
+    ],
+    [
+     2241474,
+     2242204,
+     "代表段·predict",
+     "2bdc0efe14e565e6a874cdf4c178cf7133d1a4cd44442c4864fcfbb27a64d8b7"
+    ],
+    [
+     2264674,
+     2265175,
+     "代表段·residual",
+     "c76b14659cb85c31912dc9d3d13c9e920acc184cddb5c3f8e7c5e0eb04e0456b"
+    ],
+    [
+     3787467,
+     3791457,
+     "代表段·known",
+     "89efbd82c051c404d9d35bf848fd5c5dfabe9a99b6bf3ed1ce3124afcb57aec8"
+    ]
+   ]
+  },
+  "elapsed": 35.422,
+  "check": "58cbd45ccc4a09a317a782519fa052a7dd3f1d45b5337da7061d9a56f62b313e",
+  "CEN": 598438
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.38.30",
+   "file": "awscli-1.38.30-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/de/0e/4ecd771fc3d8548b23a35b1cbb7dde9e39f848514b56028755f9680847b1/awscli-1.38.30-py3-none-any.whl",
+   "size": 4661868,
+   "sha": "58cbd45ccc4a09a317a782519fa052a7dd3f1d45b5337da7061d9a56f62b313e",
+   "time": "2025-04-08T22:22:45.589487Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.38.31",
+   "file": "awscli-1.38.31-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/6b/83/97f47194fe1037223148f80d00f9031bbb55210ebd0898fb638772da6981/awscli-1.38.31-py3-none-any.whl",
+   "size": 4661870,
+   "sha": "20838a852e8c83c22f33d36b422d27fc75dfaeec8d4face4caa5024cc30fd967",
+   "time": "2025-04-09T19:39:30.517199Z"
+  },
+  "trace": [
+   {
+    "l": 4660913,
+    "r": 4661870,
+    "status": 206,
+    "range": "bytes 4660913-4661869/4661870",
+    "date": "Sun, 13 Dec 2026 16:33:04 GMT",
+    "etag": "\"2204317c9943fddf17268478a568d7ff\"",
+    "sha": "feaee874bd6c37aa04218b43006c152429181e9453c0265fb5cb34ca168b59a9",
+    "sec": 0.703
+   }
+  ],
+  "start": "2026-12-13T16:33:05.358389+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6115,
+   "trials": 1,
+   "delta": 6,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4660913,
+     4661870,
+     "尾部",
+     "feaee874bd6c37aa04218b43006c152429181e9453c0265fb5cb34ca168b59a9"
+    ]
+   ]
+  },
+  "elapsed": 0.875,
+  "check": "20838a852e8c83c22f33d36b422d27fc75dfaeec8d4face4caa5024cc30fd967",
+  "CEN": 596173
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.38.31",
+   "file": "awscli-1.38.31-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/6b/83/97f47194fe1037223148f80d00f9031bbb55210ebd0898fb638772da6981/awscli-1.38.31-py3-none-any.whl",
+   "size": 4661870,
+   "sha": "20838a852e8c83c22f33d36b422d27fc75dfaeec8d4face4caa5024cc30fd967",
+   "time": "2025-04-09T19:39:30.517199Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.38.32",
+   "file": "awscli-1.38.32-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ab/69/7f0f19a5713dccf1900a44de8a9753590a6ede93cde621c03728e775dc73/awscli-1.38.32-py3-none-any.whl",
+   "size": 4661876,
+   "sha": "07c4e5fe02218435d00258a43f8e2f32687276c5c8b3a57665d04fc268ad7866",
+   "time": "2025-04-10T21:34:56.905222Z"
+  },
+  "trace": [
+   {
+    "l": 4660919,
+    "r": 4661876,
+    "status": 206,
+    "range": "bytes 4660919-4661875/4661876",
+    "date": "Sun, 13 Dec 2026 16:33:06 GMT",
+    "etag": "\"580c4cef2280829fa40772ca737f3e02\"",
+    "sha": "8bac71b25c78c4e23409159263533718eaebe84dfccf37bb6b496cf0f9e14fe4",
+    "sec": 1.437
+   },
+   {
+    "l": 3791694,
+    "r": 4070541,
+    "status": 206,
+    "range": "bytes 3791694-4070540/4661876",
+    "date": "Sun, 13 Dec 2026 16:33:06 GMT",
+    "etag": "\"580c4cef2280829fa40772ca737f3e02\"",
+    "sha": "e17aaa2ee36d04631744b3c29b198bcca16c0b0757c32753f50b2ac804de5b5b",
+    "sec": 6.578
+   },
+   {
+    "l": 0,
+    "r": 851,
+    "status": 206,
+    "range": "bytes 0-850/4661876",
+    "date": "Sun, 13 Dec 2026 16:33:13 GMT",
+    "etag": "\"580c4cef2280829fa40772ca737f3e02\"",
+    "sha": "ce3060f021c06d27c3bc7b0a84423dcc29d2463a1d7274c359046eb4dabaf13a",
+    "sec": 0.656
+   },
+   {
+    "l": 3787470,
+    "r": 3791465,
+    "status": 206,
+    "range": "bytes 3787470-3791464/4661876",
+    "date": "Sun, 13 Dec 2026 16:33:13 GMT",
+    "etag": "\"580c4cef2280829fa40772ca737f3e02\"",
+    "sha": "7e06f5b361c9db9858ac3c623f7a218dafcfaa23aea087795e58ae0bfe97451a",
+    "sec": 0.344
+   }
+  ],
+  "start": "2026-12-13T16:33:06.292918+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6118,
+   "why": "版本候选不符合尾部指纹",
+   "total": 6129,
+   "miss": 2,
+   "cen": 591445,
+   "record": 278737,
+   "replicas": 0,
+   "cloned": [],
+   "replica_body": 0,
+   "exact": 1,
+   "decisions": [
+    [
+     0,
+     0,
+     "residual",
+     2,
+     2,
+     0,
+     851
+    ],
+    [
+     6125,
+     6125,
+     "known",
+     1,
+     1,
+     3787470,
+     3791465
+    ]
+   ],
+   "route": "manifest",
+   "bytes": 284650,
+   "req": 4,
+   "log": [
+    [
+     4660919,
+     4661876,
+     "尾部",
+     "8bac71b25c78c4e23409159263533718eaebe84dfccf37bb6b496cf0f9e14fe4"
+    ],
+    [
+     3791694,
+     4070541,
+     "成员清单与目录首样本",
+     "e17aaa2ee36d04631744b3c29b198bcca16c0b0757c32753f50b2ac804de5b5b"
+    ],
+    [
+     0,
+     851,
+     "代表段·residual",
+     "ce3060f021c06d27c3bc7b0a84423dcc29d2463a1d7274c359046eb4dabaf13a"
+    ],
+    [
+     3787470,
+     3791465,
+     "代表段·known",
+     "7e06f5b361c9db9858ac3c623f7a218dafcfaa23aea087795e58ae0bfe97451a"
+    ]
+   ]
+  },
+  "elapsed": 9.172,
+  "check": "07c4e5fe02218435d00258a43f8e2f32687276c5c8b3a57665d04fc268ad7866",
+  "CEN": 596180
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.38.32",
+   "file": "awscli-1.38.32-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ab/69/7f0f19a5713dccf1900a44de8a9753590a6ede93cde621c03728e775dc73/awscli-1.38.32-py3-none-any.whl",
+   "size": 4661876,
+   "sha": "07c4e5fe02218435d00258a43f8e2f32687276c5c8b3a57665d04fc268ad7866",
+   "time": "2025-04-10T21:34:56.905222Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.38.33",
+   "file": "awscli-1.38.33-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/99/53/6c384ee55184a827dd52c7b7b8934469c19bc15b60eabbed37d3abe051ca/awscli-1.38.33-py3-none-any.whl",
+   "size": 4661879,
+   "sha": "1c1c64e209313959e5e1ec149aed9b433ba327112409d60585f9230cc2f56163",
+   "time": "2025-04-11T19:29:05.085398Z"
+  },
+  "trace": [
+   {
+    "l": 4660922,
+    "r": 4661879,
+    "status": 206,
+    "range": "bytes 4660922-4661878/4661879",
+    "date": "Sun, 13 Dec 2026 16:33:15 GMT",
+    "etag": "\"3087762f381472227344572852e0f7e2\"",
+    "sha": "44776f7c741aab2f07469d635a82445b944d8a03939f62b6023ec675b37a7424",
+    "sec": 1.594
+   }
+  ],
+  "start": "2026-12-13T16:33:15.530306+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6118,
+   "trials": 1,
+   "delta": 6,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4660922,
+     4661879,
+     "尾部",
+     "44776f7c741aab2f07469d635a82445b944d8a03939f62b6023ec675b37a7424"
+    ]
+   ]
+  },
+  "elapsed": 1.765,
+  "check": "1c1c64e209313959e5e1ec149aed9b433ba327112409d60585f9230cc2f56163",
+  "CEN": 596182
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.38.33",
+   "file": "awscli-1.38.33-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/99/53/6c384ee55184a827dd52c7b7b8934469c19bc15b60eabbed37d3abe051ca/awscli-1.38.33-py3-none-any.whl",
+   "size": 4661879,
+   "sha": "1c1c64e209313959e5e1ec149aed9b433ba327112409d60585f9230cc2f56163",
+   "time": "2025-04-11T19:29:05.085398Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.38.34",
+   "file": "awscli-1.38.34-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/17/98/291be10fdc55de76fd5e620922ab72552430d8335aa5fdc00e28df48439f/awscli-1.38.34-py3-none-any.whl",
+   "size": 4661873,
+   "sha": "90488d9c5754b23f7031b384d945c9d282279d9a3caeb66ecf119a7ac81215f6",
+   "time": "2025-04-14T19:26:05.490099Z"
+  },
+  "trace": [
+   {
+    "l": 4660916,
+    "r": 4661873,
+    "status": 206,
+    "range": "bytes 4660916-4661872/4661873",
+    "date": "Sun, 13 Dec 2026 16:33:16 GMT",
+    "etag": "\"4d168baae0e2d4792a35550675e65ba0\"",
+    "sha": "86535912cc6c33e76b6c78b436a487ab5a59d950326b3ca52b2bdd9d11a95d1f",
+    "sec": 1.578
+   }
+  ],
+  "start": "2026-12-13T16:33:17.353405+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6118,
+   "trials": 2,
+   "delta": 8,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4660916,
+     4661873,
+     "尾部",
+     "86535912cc6c33e76b6c78b436a487ab5a59d950326b3ca52b2bdd9d11a95d1f"
+    ]
+   ]
+  },
+  "elapsed": 1.75,
+  "check": "90488d9c5754b23f7031b384d945c9d282279d9a3caeb66ecf119a7ac81215f6",
+  "CEN": 596179
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.38.34",
+   "file": "awscli-1.38.34-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/17/98/291be10fdc55de76fd5e620922ab72552430d8335aa5fdc00e28df48439f/awscli-1.38.34-py3-none-any.whl",
+   "size": 4661873,
+   "sha": "90488d9c5754b23f7031b384d945c9d282279d9a3caeb66ecf119a7ac81215f6",
+   "time": "2025-04-14T19:26:05.490099Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.38.35",
+   "file": "awscli-1.38.35-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1b/ac/d5cb8ac838830a99f19902de9446556a420b490bcfcc6b4206e1ee5df2ea/awscli-1.38.35-py3-none-any.whl",
+   "size": 4661957,
+   "sha": "9fe0b31a738e4e418aa9a6e3584648173abd3ee148125fc8c2e8893653c3b53f",
+   "time": "2025-04-16T19:37:39.057955Z"
+  },
+  "trace": [
+   {
+    "l": 4661000,
+    "r": 4661957,
+    "status": 206,
+    "range": "bytes 4661000-4661956/4661957",
+    "date": "Sun, 13 Dec 2026 16:33:18 GMT",
+    "etag": "\"c7b338d8db726b092cd19458c80da871\"",
+    "sha": "a1ac7c15a8bde1b9f31f307e296951f5f5dfc55eff6e62030cf90cdf55011f69",
+    "sec": 1.156
+   },
+   {
+    "l": 3791779,
+    "r": 4070622,
+    "status": 206,
+    "range": "bytes 3791779-4070621/4661957",
+    "date": "Sun, 13 Dec 2026 16:33:19 GMT",
+    "etag": "\"c7b338d8db726b092cd19458c80da871\"",
+    "sha": "09e378cca798422d3d8d2043c5e5c94619ce5d28c40c44cba2de9d496d83ef05",
+    "sec": 17.563
+   },
+   {
+    "l": 0,
+    "r": 937,
+    "status": 206,
+    "range": "bytes 0-936/4661957",
+    "date": "Sun, 13 Dec 2026 16:33:36 GMT",
+    "etag": "\"c7b338d8db726b092cd19458c80da871\"",
+    "sha": "8b111f9051ea7fceb99e50fd6a2e39ebb6f36373383c52796cc6befe8d0b5f2c",
+    "sec": 0.562
+   },
+   {
+    "l": 82004,
+    "r": 85209,
+    "status": 206,
+    "range": "bytes 82004-85208/4661957",
+    "date": "Sun, 13 Dec 2026 16:33:37 GMT",
+    "etag": "\"c7b338d8db726b092cd19458c80da871\"",
+    "sha": "8e5609060b44bdb60478d0f40eebf0f9855f05f85c3cc373515860ab741b395c",
+    "sec": 0.438
+   },
+   {
+    "l": 3787554,
+    "r": 3791550,
+    "status": 206,
+    "range": "bytes 3787554-3791549/4661957",
+    "date": "Sun, 13 Dec 2026 16:33:37 GMT",
+    "etag": "\"c7b338d8db726b092cd19458c80da871\"",
+    "sha": "fd99696fa75e54eade702a1a1fd2213915ea47301f0259ae9c7b664f4dfe40ea",
+    "sec": 0.437
+   }
+  ],
+  "start": "2026-12-13T16:33:19.165013+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6118,
+   "why": "清单残差非零",
+   "total": 6129,
+   "miss": 3,
+   "cen": 591445,
+   "record": 278733,
+   "replicas": 0,
+   "cloned": [],
+   "replica_body": 0,
+   "exact": 1,
+   "decisions": [
+    [
+     0,
+     0,
+     "predict",
+     3,
+     3,
+     0,
+     937
+    ],
+    [
+     23,
+     23,
+     "residual",
+     2,
+     2,
+     82004,
+     85209
+    ],
+    [
+     6125,
+     6125,
+     "known",
+     1,
+     1,
+     3787554,
+     3791550
+    ]
+   ],
+   "route": "manifest",
+   "bytes": 287938,
+   "req": 5,
+   "log": [
+    [
+     4661000,
+     4661957,
+     "尾部",
+     "a1ac7c15a8bde1b9f31f307e296951f5f5dfc55eff6e62030cf90cdf55011f69"
+    ],
+    [
+     3791779,
+     4070622,
+     "成员清单与目录首样本",
+     "09e378cca798422d3d8d2043c5e5c94619ce5d28c40c44cba2de9d496d83ef05"
+    ],
+    [
+     0,
+     937,
+     "代表段·predict",
+     "8b111f9051ea7fceb99e50fd6a2e39ebb6f36373383c52796cc6befe8d0b5f2c"
+    ],
+    [
+     82004,
+     85209,
+     "代表段·residual",
+     "8e5609060b44bdb60478d0f40eebf0f9855f05f85c3cc373515860ab741b395c"
+    ],
+    [
+     3787554,
+     3791550,
+     "代表段·known",
+     "fd99696fa75e54eade702a1a1fd2213915ea47301f0259ae9c7b664f4dfe40ea"
+    ]
+   ]
+  },
+  "elapsed": 20.344,
+  "check": "9fe0b31a738e4e418aa9a6e3584648173abd3ee148125fc8c2e8893653c3b53f",
+  "CEN": 599339
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.38.35",
+   "file": "awscli-1.38.35-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1b/ac/d5cb8ac838830a99f19902de9446556a420b490bcfcc6b4206e1ee5df2ea/awscli-1.38.35-py3-none-any.whl",
+   "size": 4661957,
+   "sha": "9fe0b31a738e4e418aa9a6e3584648173abd3ee148125fc8c2e8893653c3b53f",
+   "time": "2025-04-16T19:37:39.057955Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.38.36",
+   "file": "awscli-1.38.36-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/3e/a7/16aee50e2428f71816b9fa8ae61f72d56dd9e780bc937748288f454ceb5c/awscli-1.38.36-py3-none-any.whl",
+   "size": 4661959,
+   "sha": "a9fec9f564d65c746fd7cf0c593a6e45d62cc38980812bfff13f3fedc6129f7b",
+   "time": "2025-04-17T19:23:21.959613Z"
+  },
+  "trace": [
+   {
+    "l": 4661002,
+    "r": 4661959,
+    "status": 206,
+    "range": "bytes 4661002-4661958/4661959",
+    "date": "Sun, 13 Dec 2026 16:33:38 GMT",
+    "etag": "\"f44c89171d142c4f2bb6a28dbcf36d1b\"",
+    "sha": "82c66464066e9e92dbca7a8d467b4c8f4830dfba2c193c25b434e9d523b9da8e",
+    "sec": 0.641
+   }
+  ],
+  "start": "2026-12-13T16:33:39.590969+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6117,
+   "trials": 2,
+   "delta": 8,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4661002,
+     4661959,
+     "尾部",
+     "82c66464066e9e92dbca7a8d467b4c8f4830dfba2c193c25b434e9d523b9da8e"
+    ]
+   ]
+  },
+  "elapsed": 0.844,
+  "check": "a9fec9f564d65c746fd7cf0c593a6e45d62cc38980812bfff13f3fedc6129f7b",
+  "CEN": 596180
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.38.36",
+   "file": "awscli-1.38.36-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/3e/a7/16aee50e2428f71816b9fa8ae61f72d56dd9e780bc937748288f454ceb5c/awscli-1.38.36-py3-none-any.whl",
+   "size": 4661959,
+   "sha": "a9fec9f564d65c746fd7cf0c593a6e45d62cc38980812bfff13f3fedc6129f7b",
+   "time": "2025-04-17T19:23:21.959613Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.38.37",
+   "file": "awscli-1.38.37-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/5b/16/2967e0f4e7142bb9183cbe0793de42a7d17aa2b8e5e5b8369d69c0947322/awscli-1.38.37-py3-none-any.whl",
+   "size": 4661959,
+   "sha": "d277cd6f17b666a1ff4b26f91fe174016555e01247e9dc40c50a63189bdad0e9",
+   "time": "2025-04-18T19:21:37.447486Z"
+  },
+  "trace": [
+   {
+    "l": 4661002,
+    "r": 4661959,
+    "status": 206,
+    "range": "bytes 4661002-4661958/4661959",
+    "date": "Sun, 13 Dec 2026 16:33:39 GMT",
+    "etag": "\"cefc06e1e8bbd294f42fac4a9c0206a5\"",
+    "sha": "df00b4af0cc285bc16a64fd3dc877c9b2ec29ceb0422013fcba67341f5596bd5",
+    "sec": 0.937
+   }
+  ],
+  "start": "2026-12-13T16:33:40.499580+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6118,
+   "trials": 2,
+   "delta": 8,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4661002,
+     4661959,
+     "尾部",
+     "df00b4af0cc285bc16a64fd3dc877c9b2ec29ceb0422013fcba67341f5596bd5"
+    ]
+   ]
+  },
+  "elapsed": 1.188,
+  "check": "d277cd6f17b666a1ff4b26f91fe174016555e01247e9dc40c50a63189bdad0e9",
+  "CEN": 596180
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.38.37",
+   "file": "awscli-1.38.37-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/5b/16/2967e0f4e7142bb9183cbe0793de42a7d17aa2b8e5e5b8369d69c0947322/awscli-1.38.37-py3-none-any.whl",
+   "size": 4661959,
+   "sha": "d277cd6f17b666a1ff4b26f91fe174016555e01247e9dc40c50a63189bdad0e9",
+   "time": "2025-04-18T19:21:37.447486Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.38.38",
+   "file": "awscli-1.38.38-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ca/52/c84d64bcf95248ed6a6744cebacfd414991c67007978abfe11117a8199ef/awscli-1.38.38-py3-none-any.whl",
+   "size": 4661959,
+   "sha": "1255c115108cf7d7612d66dc48a8db189b713d5a93a1fe9710d5005bc0e27230",
+   "time": "2025-04-21T19:27:10.413245Z"
+  },
+  "trace": [
+   {
+    "l": 4661002,
+    "r": 4661959,
+    "status": 206,
+    "range": "bytes 4661002-4661958/4661959",
+    "date": "Sun, 13 Dec 2026 16:33:40 GMT",
+    "etag": "\"c21bbe22f88df8a61c0a23850ed7f8d2\"",
+    "sha": "0614406c47807393f861c92d4ead18aed4065041cb5938f75f7abc43be72e390",
+    "sec": 0.656
+   }
+  ],
+  "start": "2026-12-13T16:33:41.755110+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6118,
+   "trials": 2,
+   "delta": 8,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4661002,
+     4661959,
+     "尾部",
+     "0614406c47807393f861c92d4ead18aed4065041cb5938f75f7abc43be72e390"
+    ]
+   ]
+  },
+  "elapsed": 0.875,
+  "check": "1255c115108cf7d7612d66dc48a8db189b713d5a93a1fe9710d5005bc0e27230",
+  "CEN": 596178
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.38.38",
+   "file": "awscli-1.38.38-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ca/52/c84d64bcf95248ed6a6744cebacfd414991c67007978abfe11117a8199ef/awscli-1.38.38-py3-none-any.whl",
+   "size": 4661959,
+   "sha": "1255c115108cf7d7612d66dc48a8db189b713d5a93a1fe9710d5005bc0e27230",
+   "time": "2025-04-21T19:27:10.413245Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.39.0",
+   "file": "awscli-1.39.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/30/2b/c7951d60bb5ddb3cbc96a0b0a380be9aef3c963ddd6ab236f018cc445c4c/awscli-1.39.0-py3-none-any.whl",
+   "size": 4661932,
+   "sha": "f55fbb5a632e802bf56bab0a7bbaff0e27e99caecc2ca10e12275c2589b4d8bd",
+   "time": "2025-04-22T21:08:12.619716Z"
+  },
+  "trace": [
+   {
+    "l": 4660975,
+    "r": 4661932,
+    "status": 206,
+    "range": "bytes 4660975-4661931/4661932",
+    "date": "Sun, 13 Dec 2026 16:38:00 GMT",
+    "etag": "\"5e0b1baaf256a5538287cacd36134699\"",
+    "sha": "b20cea920a8a37f6dd65662c538a04595f6616100dc09a1a16b76308901d3915",
+    "sec": 1.469
+   },
+   {
+    "l": 3791758,
+    "r": 4070607,
+    "status": 206,
+    "range": "bytes 3791758-4070606/4661932",
+    "date": "Sun, 13 Dec 2026 16:38:00 GMT",
+    "etag": "\"5e0b1baaf256a5538287cacd36134699\"",
+    "sha": "e9bd90c303fbff550bcb2abd3880c8761d11e09213aec338a8df8e2253aced86",
+    "sec": 2.61
+   },
+   {
+    "l": 0,
+    "r": 849,
+    "status": 206,
+    "range": "bytes 0-848/4661932",
+    "date": "Sun, 13 Dec 2026 16:38:03 GMT",
+    "etag": "\"5e0b1baaf256a5538287cacd36134699\"",
+    "sha": "29ea19691e61306297fbd9f74d7147b5bfc1145bc3a35ecf44e6addcd5197c6a",
+    "sec": 0.297
+   },
+   {
+    "l": 3787548,
+    "r": 3791531,
+    "status": 206,
+    "range": "bytes 3787548-3791530/4661932",
+    "date": "Sun, 13 Dec 2026 16:38:03 GMT",
+    "etag": "\"5e0b1baaf256a5538287cacd36134699\"",
+    "sha": "58bd2bc53a88acaed83e7938922c6da68f8fe2b66ab2f72d31f83ec94b256a2a",
+    "sec": 0.547
+   }
+  ],
+  "start": "2026-12-13T16:38:00.403470+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 6118,
+   "why": "版本候选不符合尾部指纹",
+   "total": 6129,
+   "miss": 2,
+   "cen": 591435,
+   "record": 278739,
+   "replicas": 0,
+   "cloned": [],
+   "replica_body": 0,
+   "exact": 1,
+   "decisions": [
+    [
+     0,
+     0,
+     "residual",
+     2,
+     2,
+     0,
+     849
+    ],
+    [
+     6125,
+     6125,
+     "known",
+     1,
+     1,
+     3787548,
+     3791531
+    ]
+   ],
+   "route": "manifest",
+   "bytes": 284638,
+   "req": 4,
+   "log": [
+    [
+     4660975,
+     4661932,
+     "尾部",
+     "b20cea920a8a37f6dd65662c538a04595f6616100dc09a1a16b76308901d3915"
+    ],
+    [
+     3791758,
+     4070607,
+     "成员清单与目录首样本",
+     "e9bd90c303fbff550bcb2abd3880c8761d11e09213aec338a8df8e2253aced86"
+    ],
+    [
+     0,
+     849,
+     "代表段·residual",
+     "29ea19691e61306297fbd9f74d7147b5bfc1145bc3a35ecf44e6addcd5197c6a"
+    ],
+    [
+     3787548,
+     3791531,
+     "代表段·known",
+     "58bd2bc53a88acaed83e7938922c6da68f8fe2b66ab2f72d31f83ec94b256a2a"
+    ]
+   ]
+  },
+  "elapsed": 5.265,
+  "check": "f55fbb5a632e802bf56bab0a7bbaff0e27e99caecc2ca10e12275c2589b4d8bd",
+  "CEN": 596157
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.39.0",
+   "file": "awscli-1.39.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/30/2b/c7951d60bb5ddb3cbc96a0b0a380be9aef3c963ddd6ab236f018cc445c4c/awscli-1.39.0-py3-none-any.whl",
+   "size": 4661932,
+   "sha": "f55fbb5a632e802bf56bab0a7bbaff0e27e99caecc2ca10e12275c2589b4d8bd",
+   "time": "2025-04-22T21:08:12.619716Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.0",
+   "file": "awscli-1.40.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/96/1e/492122a0caad48b2a43745b5475767cbd5bc175850fb626981e9b13535f2/awscli-1.40.0-py3-none-any.whl",
+   "size": 4662221,
+   "sha": "ee7d49667178fc950a1493abb163d3f7b21eda93436d97a4da627525618b1760",
+   "time": "2025-04-23T19:22:16.456745Z"
+  },
+  "trace": [
+   {
+    "l": 4661274,
+    "r": 4662221,
+    "status": 206,
+    "range": "bytes 4661274-4662220/4662221",
+    "date": "Sun, 13 Dec 2026 16:38:04 GMT",
+    "etag": "\"311d4232eec11ac9d3acb95b177562d1\"",
+    "sha": "5a547ae92d8b0a8c2d0dafd653a57d7da2192d3b9ad75e8b62510f461c4ceff0",
+    "sec": 1.063
+   },
+   {
+    "l": 3792048,
+    "r": 4070896,
+    "status": 206,
+    "range": "bytes 3792048-4070895/4662221",
+    "date": "Sun, 13 Dec 2026 16:38:05 GMT",
+    "etag": "\"311d4232eec11ac9d3acb95b177562d1\"",
+    "sha": "3f88f32611f02bd71fc0382fee6963e022db43b46ab00ef95611d45909e46caf",
+    "sec": 2.562
+   },
+   {
+    "l": 0,
+    "r": 937,
+    "status": 206,
+    "range": "bytes 0-936/4662221",
+    "date": "Sun, 13 Dec 2026 16:38:08 GMT",
+    "etag": "\"311d4232eec11ac9d3acb95b177562d1\"",
+    "sha": "59883b243bf5b08cfa4dafc0685fc6c66a2b54e4b34e6042093dce18fac27b8b",
+    "sec": 0.891
+   },
+   {
+    "l": 303179,
+    "r": 307058,
+    "status": 206,
+    "range": "bytes 303179-307057/4662221",
+    "date": "Sun, 13 Dec 2026 16:38:08 GMT",
+    "etag": "\"311d4232eec11ac9d3acb95b177562d1\"",
+    "sha": "726e9b93b7f7ad5952fe000f8a51463ea13713648120916450640a226af0c77b",
+    "sec": 0.297
+   },
+   {
+    "l": 3787839,
+    "r": 3791821,
+    "status": 206,
+    "range": "bytes 3787839-3791820/4662221",
+    "date": "Sun, 13 Dec 2026 16:38:09 GMT",
+    "etag": "\"311d4232eec11ac9d3acb95b177562d1\"",
+    "sha": "4877c412d300428bb881645153beaeb6a3c9dafb9f86ccc8fa186f2510e8c418",
+    "sec": 0.312
+   }
+  ],
+  "start": "2026-12-13T16:38:05.746148+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 6118,
+   "why": "版本候选不符合尾部指纹",
+   "total": 6129,
+   "miss": 3,
+   "cen": 591435,
+   "record": 278738,
+   "replicas": 0,
+   "cloned": [],
+   "replica_body": 0,
+   "exact": 1,
+   "decisions": [
+    [
+     0,
+     0,
+     "predict",
+     3,
+     3,
+     0,
+     937
+    ],
+    [
+     142,
+     142,
+     "residual",
+     2,
+     2,
+     303179,
+     307058
+    ],
+    [
+     6125,
+     6125,
+     "known",
+     1,
+     1,
+     3787839,
+     3791821
+    ]
+   ],
+   "route": "manifest",
+   "bytes": 288593,
+   "req": 5,
+   "log": [
+    [
+     4661274,
+     4662221,
+     "尾部",
+     "5a547ae92d8b0a8c2d0dafd653a57d7da2192d3b9ad75e8b62510f461c4ceff0"
+    ],
+    [
+     3792048,
+     4070896,
+     "成员清单与目录首样本",
+     "3f88f32611f02bd71fc0382fee6963e022db43b46ab00ef95611d45909e46caf"
+    ],
+    [
+     0,
+     937,
+     "代表段·predict",
+     "59883b243bf5b08cfa4dafc0685fc6c66a2b54e4b34e6042093dce18fac27b8b"
+    ],
+    [
+     303179,
+     307058,
+     "代表段·residual",
+     "726e9b93b7f7ad5952fe000f8a51463ea13713648120916450640a226af0c77b"
+    ],
+    [
+     3787839,
+     3791821,
+     "代表段·known",
+     "4877c412d300428bb881645153beaeb6a3c9dafb9f86ccc8fa186f2510e8c418"
+    ]
+   ]
+  },
+  "elapsed": 5.329,
+  "check": "ee7d49667178fc950a1493abb163d3f7b21eda93436d97a4da627525618b1760",
+  "CEN": 599959
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.40.0",
+   "file": "awscli-1.40.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/96/1e/492122a0caad48b2a43745b5475767cbd5bc175850fb626981e9b13535f2/awscli-1.40.0-py3-none-any.whl",
+   "size": 4662221,
+   "sha": "ee7d49667178fc950a1493abb163d3f7b21eda93436d97a4da627525618b1760",
+   "time": "2025-04-23T19:22:16.456745Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.1",
+   "file": "awscli-1.40.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d2/f1/c66a2b2f3db2a9787dfd2d8b856e119db0d8e067cb5949079168ff2ec70f/awscli-1.40.1-py3-none-any.whl",
+   "size": 4662985,
+   "sha": "b645d18de1679eafb1368f471dc75b4b1899bd3ffe7e5c6d5187b778a27058ac",
+   "time": "2025-04-24T19:33:55.455306Z"
+  },
+  "trace": [
+   {
+    "l": 4662038,
+    "r": 4662985,
+    "status": 206,
+    "range": "bytes 4662038-4662984/4662985",
+    "date": "Sun, 13 Dec 2026 16:38:10 GMT",
+    "etag": "\"baecaa002c66398b07e7da7c1e792611\"",
+    "sha": "6ab3cca276d7315befc520bf4e509f79e349531defb42606fc62b68b1d276a7f",
+    "sec": 0.656
+   },
+   {
+    "l": 3792677,
+    "r": 4071574,
+    "status": 206,
+    "range": "bytes 3792677-4071573/4662985",
+    "date": "Sun, 13 Dec 2026 16:38:10 GMT",
+    "etag": "\"baecaa002c66398b07e7da7c1e792611\"",
+    "sha": "db8dd4976fd668daeac2b29d04daca811bab988a5ab71b9af58fc772a2815930",
+    "sec": 3.266
+   },
+   {
+    "l": 0,
+    "r": 937,
+    "status": 206,
+    "range": "bytes 0-936/4662985",
+    "date": "Sun, 13 Dec 2026 16:38:13 GMT",
+    "etag": "\"baecaa002c66398b07e7da7c1e792611\"",
+    "sha": "83af9e4e80cba8eaeeac3ca20499d8485562596eecab7212c2337e0cf728d248",
+    "sec": 0.312
+   },
+   {
+    "l": 44394,
+    "r": 47058,
+    "status": 206,
+    "range": "bytes 44394-47057/4662985",
+    "date": "Sun, 13 Dec 2026 16:38:14 GMT",
+    "etag": "\"baecaa002c66398b07e7da7c1e792611\"",
+    "sha": "af1efcc3c26623e4f5cf2f5a59b9538cd9f9efe755e2fc51db48afd7b0cca2b1",
+    "sec": 0.313
+   },
+   {
+    "l": 172554,
+    "r": 173162,
+    "status": 206,
+    "range": "bytes 172554-173161/4662985",
+    "date": "Sun, 13 Dec 2026 16:38:14 GMT",
+    "etag": "\"baecaa002c66398b07e7da7c1e792611\"",
+    "sha": "7a090693873d19594e18c9f88bd3dec20b7d78afa48320b34db8cc3367aed1c0",
+    "sec": 0.562
+   },
+   {
+    "l": 3788468,
+    "r": 3792450,
+    "status": 206,
+    "range": "bytes 3788468-3792449/4662985",
+    "date": "Sun, 13 Dec 2026 16:38:14 GMT",
+    "etag": "\"baecaa002c66398b07e7da7c1e792611\"",
+    "sha": "a218055373a433d57a2f73fa70951928b92d9725c6c070ace7abfe01f50368ee",
+    "sec": 0.312
+   }
+  ],
+  "start": "2026-12-13T16:38:11.134357+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "why": "成员数变化",
+   "total": 6130,
+   "miss": 4,
+   "cen": 591521,
+   "record": 278787,
+   "replicas": 0,
+   "cloned": [],
+   "replica_body": 0,
+   "exact": 1,
+   "decisions": [
+    [
+     0,
+     0,
+     "predict",
+     4,
+     4,
+     0,
+     937
+    ],
+    [
+     13,
+     13,
+     "predict",
+     3,
+     3,
+     44394,
+     47058
+    ],
+    [
+     74,
+     74,
+     "residual",
+     2,
+     2,
+     172554,
+     173162
+    ],
+    [
+     6126,
+     6126,
+     "known",
+     1,
+     1,
+     3788468,
+     3792450
+    ]
+   ],
+   "route": "manifest",
+   "bytes": 288035,
+   "req": 6,
+   "log": [
+    [
+     4662038,
+     4662985,
+     "尾部",
+     "6ab3cca276d7315befc520bf4e509f79e349531defb42606fc62b68b1d276a7f"
+    ],
+    [
+     3792677,
+     4071574,
+     "成员清单与目录首样本",
+     "db8dd4976fd668daeac2b29d04daca811bab988a5ab71b9af58fc772a2815930"
+    ],
+    [
+     0,
+     937,
+     "代表段·predict",
+     "83af9e4e80cba8eaeeac3ca20499d8485562596eecab7212c2337e0cf728d248"
+    ],
+    [
+     44394,
+     47058,
+     "代表段·predict",
+     "af1efcc3c26623e4f5cf2f5a59b9538cd9f9efe755e2fc51db48afd7b0cca2b1"
+    ],
+    [
+     172554,
+     173162,
+     "代表段·residual",
+     "7a090693873d19594e18c9f88bd3dec20b7d78afa48320b34db8cc3367aed1c0"
+    ],
+    [
+     3788468,
+     3792450,
+     "代表段·known",
+     "a218055373a433d57a2f73fa70951928b92d9725c6c070ace7abfe01f50368ee"
+    ]
+   ]
+  },
+  "elapsed": 5.594,
+  "check": "b645d18de1679eafb1368f471dc75b4b1899bd3ffe7e5c6d5187b778a27058ac",
+  "CEN": 599284
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.40.1",
+   "file": "awscli-1.40.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d2/f1/c66a2b2f3db2a9787dfd2d8b856e119db0d8e067cb5949079168ff2ec70f/awscli-1.40.1-py3-none-any.whl",
+   "size": 4662985,
+   "sha": "b645d18de1679eafb1368f471dc75b4b1899bd3ffe7e5c6d5187b778a27058ac",
+   "time": "2025-04-24T19:33:55.455306Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.2",
+   "file": "awscli-1.40.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d5/59/dd899d60bef8b4782ce9b093b924cd7d463bafbb66f6f14166d4b7c207af/awscli-1.40.2-py3-none-any.whl",
+   "size": 4662986,
+   "sha": "349c517303f440d0232b39a1f136a25139a8ca3ede3b6ef5f30e8a84bdf45ce0",
+   "time": "2025-04-25T19:22:32.711096Z"
+  },
+  "trace": [
+   {
+    "l": 4662039,
+    "r": 4662986,
+    "status": 206,
+    "range": "bytes 4662039-4662985/4662986",
+    "date": "Sun, 13 Dec 2026 16:38:16 GMT",
+    "etag": "\"900d133627b836b5bd2b847a54834c0d\"",
+    "sha": "9944b2f28573205746fc8e79bf7627b60f372fe26c43bae8aa8b8da39ddbd4ac",
+    "sec": 5.016
+   }
+  ],
+  "start": "2026-12-13T16:38:16.803983+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 6117,
+   "trials": 2,
+   "delta": 8,
+   "route": "tail",
+   "bytes": 947,
+   "req": 1,
+   "log": [
+    [
+     4662039,
+     4662986,
+     "尾部",
+     "9944b2f28573205746fc8e79bf7627b60f372fe26c43bae8aa8b8da39ddbd4ac"
+    ]
+   ]
+  },
+  "elapsed": 5.219,
+  "check": "349c517303f440d0232b39a1f136a25139a8ca3ede3b6ef5f30e8a84bdf45ce0",
+  "CEN": 596244
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.40.2",
+   "file": "awscli-1.40.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d5/59/dd899d60bef8b4782ce9b093b924cd7d463bafbb66f6f14166d4b7c207af/awscli-1.40.2-py3-none-any.whl",
+   "size": 4662986,
+   "sha": "349c517303f440d0232b39a1f136a25139a8ca3ede3b6ef5f30e8a84bdf45ce0",
+   "time": "2025-04-25T19:22:32.711096Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.3",
+   "file": "awscli-1.40.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1e/02/4bf93efbbda876952f756775f0a49117bc6880ac70df8b26801d691b881a/awscli-1.40.3-py3-none-any.whl",
+   "size": 4662986,
+   "sha": "faf6ad02d5d20e6e138fcc31a03de73b2ea473396c72da75516ece9bfc50d7bd",
+   "time": "2025-04-28T19:21:21.011750Z"
+  },
+  "trace": [
+   {
+    "l": 4662039,
+    "r": 4662986,
+    "status": 206,
+    "range": "bytes 4662039-4662985/4662986",
+    "date": "Sun, 13 Dec 2026 16:38:21 GMT",
+    "etag": "\"079a808c2e30ca67b188f16c52982984\"",
+    "sha": "90d0ad1e87d0c7e765d5857528b5895a5ec501361a1e010fd10742407c1e8246",
+    "sec": 0.625
+   }
+  ],
+  "start": "2026-12-13T16:38:22.087627+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 6119,
+   "trials": 1,
+   "delta": 6,
+   "route": "tail",
+   "bytes": 947,
+   "req": 1,
+   "log": [
+    [
+     4662039,
+     4662986,
+     "尾部",
+     "90d0ad1e87d0c7e765d5857528b5895a5ec501361a1e010fd10742407c1e8246"
+    ]
+   ]
+  },
+  "elapsed": 0.828,
+  "check": "faf6ad02d5d20e6e138fcc31a03de73b2ea473396c72da75516ece9bfc50d7bd",
+  "CEN": 596244
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.40.3",
+   "file": "awscli-1.40.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1e/02/4bf93efbbda876952f756775f0a49117bc6880ac70df8b26801d691b881a/awscli-1.40.3-py3-none-any.whl",
+   "size": 4662986,
+   "sha": "faf6ad02d5d20e6e138fcc31a03de73b2ea473396c72da75516ece9bfc50d7bd",
+   "time": "2025-04-28T19:21:21.011750Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.4",
+   "file": "awscli-1.40.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/e5/9e/42252e7235262d7bb246ac1f8723a397e6ca59ed5b41dda2cd9d4b80aaca/awscli-1.40.4-py3-none-any.whl",
+   "size": 4662987,
+   "sha": "1e2458bfbbb84600eff5ef66bf1660d0e1ead1cd0075fbe4366a4e8151e0fc82",
+   "time": "2025-04-29T19:26:07.989913Z"
+  },
+  "trace": [
+   {
+    "l": 4662040,
+    "r": 4662987,
+    "status": 206,
+    "range": "bytes 4662040-4662986/4662987",
+    "date": "Sun, 13 Dec 2026 16:38:22 GMT",
+    "etag": "\"369b466f4a5f94dbda30b57f8e6938b2\"",
+    "sha": "c46e7ae55825612d755eb1cb7724bd9a8fdf8c6eeca6c3157d9b1c2d8cded4bb",
+    "sec": 0.969
+   }
+  ],
+  "start": "2026-12-13T16:38:22.981366+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 6119,
+   "trials": 1,
+   "delta": 6,
+   "route": "tail",
+   "bytes": 947,
+   "req": 1,
+   "log": [
+    [
+     4662040,
+     4662987,
+     "尾部",
+     "c46e7ae55825612d755eb1cb7724bd9a8fdf8c6eeca6c3157d9b1c2d8cded4bb"
+    ]
+   ]
+  },
+  "elapsed": 1.328,
+  "check": "1e2458bfbbb84600eff5ef66bf1660d0e1ead1cd0075fbe4366a4e8151e0fc82",
+  "CEN": 596244
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.40.20",
+   "file": "awscli-1.40.20-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/24/d1/26dd2e536c9329a44dc405f0f22477c3ad823b880ab72a773fed1b3ca626/awscli-1.40.20-py3-none-any.whl",
+   "size": 4663003,
+   "sha": "e8b20034677205a08a3905956e03d1e0d82eb5ef85fb80f7f56b8de3a304ddca",
+   "time": "2025-05-21T19:28:03.942345Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.21",
+   "file": "awscli-1.40.21-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ec/ef/959c8a913f0be76d70f161d3a425ec9dad5b2ee42db3576b3aba09639edb/awscli-1.40.21-py3-none-any.whl",
+   "size": 4671477,
+   "sha": "3a03c2b122fdb4fb0f7ce23ef7ab4bff7c9335aa31a327cb983f259ecfeff2a9",
+   "time": "2025-05-22T19:24:53.423589Z"
+  },
+  "trace": [
+   {
+    "l": 4670520,
+    "r": 4671477,
+    "status": 206,
+    "range": "bytes 4670520-4671476/4671477",
+    "date": "Sun, 13 Dec 2026 16:33:07 GMT",
+    "etag": "\"1feb22f7e6003c3c6d62c21c9445aa30\"",
+    "sha": "5732db28b18e14e5d0922b96734e8ab2acc7b6a289638e4f4374d9f5be02b4bb",
+    "sec": 0.656
+   },
+   {
+    "l": 3799612,
+    "r": 4079006,
+    "status": 206,
+    "range": "bytes 3799612-4079005/4671477",
+    "date": "Sun, 13 Dec 2026 16:33:08 GMT",
+    "etag": "\"1feb22f7e6003c3c6d62c21c9445aa30\"",
+    "sha": "48b6c692eddf037aa1cefe9e0774c98d693d2dafe914131999ba1f550a1e0ea0",
+    "sec": 0.859
+   },
+   {
+    "l": 0,
+    "r": 938,
+    "status": 206,
+    "range": "bytes 0-937/4671477",
+    "date": "Sun, 13 Dec 2026 16:33:09 GMT",
+    "etag": "\"1feb22f7e6003c3c6d62c21c9445aa30\"",
+    "sha": "3f658e084e85355f456d8b78e29994ed236640a60a28f6b5ea73de42f363f56f",
+    "sec": 0.313
+   },
+   {
+    "l": 395902,
+    "r": 404218,
+    "status": 206,
+    "range": "bytes 395902-404217/4671477",
+    "date": "Sun, 13 Dec 2026 16:33:09 GMT",
+    "etag": "\"1feb22f7e6003c3c6d62c21c9445aa30\"",
+    "sha": "1ecb29db75ba88e1d25308c66b0404581fedd7b4619c6a8c0cbd9d928593195b",
+    "sec": 0.312
+   },
+   {
+    "l": 413593,
+    "r": 419018,
+    "status": 206,
+    "range": "bytes 413593-419017/4671477",
+    "date": "Sun, 13 Dec 2026 16:33:09 GMT",
+    "etag": "\"1feb22f7e6003c3c6d62c21c9445aa30\"",
+    "sha": "cf98ff66c765441237a4fb472048c3c7540878fdd1c57af4b151a61f72c69833",
+    "sec": 0.328
+   },
+   {
+    "l": 436054,
+    "r": 445626,
+    "status": 206,
+    "range": "bytes 436054-445625/4671477",
+    "date": "Sun, 13 Dec 2026 16:33:10 GMT",
+    "etag": "\"1feb22f7e6003c3c6d62c21c9445aa30\"",
+    "sha": "53131eb0726389eafa4bf51c49b3fd9b45122658e782e7580671df0b71584a4a",
+    "sec": 0.797
+   },
+   {
+    "l": 2919236,
+    "r": 2923262,
+    "status": 206,
+    "range": "bytes 2919236-2923261/4671477",
+    "date": "Sun, 13 Dec 2026 16:33:10 GMT",
+    "etag": "\"1feb22f7e6003c3c6d62c21c9445aa30\"",
+    "sha": "3d3770f8f575cb47b513f10167483ffa0ff998ecd0b8e39fb0dbced3a7a60cb2",
+    "sec": 0.328
+   },
+   {
+    "l": 2923262,
+    "r": 2923337,
+    "status": 206,
+    "range": "bytes 2923262-2923336/4671477",
+    "date": "Sun, 13 Dec 2026 16:33:11 GMT",
+    "etag": "\"1feb22f7e6003c3c6d62c21c9445aa30\"",
+    "sha": "1f3bc230d341770313f5dbe0ad3127f1356e8c39c17363f2cbd9de9873b73b12",
+    "sec": 0.313
+   },
+   {
+    "l": 2924084,
+    "r": 2927565,
+    "status": 206,
+    "range": "bytes 2924084-2927564/4671477",
+    "date": "Sun, 13 Dec 2026 16:33:11 GMT",
+    "etag": "\"1feb22f7e6003c3c6d62c21c9445aa30\"",
+    "sha": "9b5abfd7cf019de4d074b2cd9ddb288f71d9547facdb73226ecf29be50338cb0",
+    "sec": 0.328
+   },
+   {
+    "l": 3795396,
+    "r": 3799383,
+    "status": 206,
+    "range": "bytes 3795396-3799382/4671477",
+    "date": "Sun, 13 Dec 2026 16:33:11 GMT",
+    "etag": "\"1feb22f7e6003c3c6d62c21c9445aa30\"",
+    "sha": "054fc7e80273eefebdce0d25fc98960c2e950ee43bca843fa46a9c095b0f7bdd",
+    "sec": 0.984
+   }
+  ],
+  "start": "2026-12-13T16:33:08.791919+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "why": "成员数变化",
+   "total": 6141,
+   "miss": 19,
+   "cen": 592581,
+   "record": 279284,
+   "replicas": 0,
+   "cloned": [],
+   "replica_body": 0,
+   "exact": 1,
+   "decisions": [
+    [
+     0,
+     0,
+     "predict",
+     19,
+     19,
+     0,
+     938
+    ],
+    [
+     194,
+     196,
+     "predict",
+     18,
+     18,
+     395902,
+     404218
+    ],
+    [
+     200,
+     200,
+     "predict",
+     15,
+     15,
+     413593,
+     419018
+    ],
+    [
+     203,
+     203,
+     "predict",
+     14,
+     14,
+     436054,
+     445626
+    ],
+    [
+     4605,
+     4610,
+     "predict",
+     13,
+     13,
+     2919236,
+     2923262
+    ],
+    [
+     4610,
+     4610,
+     "known",
+     8,
+     8,
+     2923262,
+     2923337
+    ],
+    [
+     4612,
+     4617,
+     "residual",
+     7,
+     7,
+     2924084,
+     2927565
+    ],
+    [
+     6137,
+     6137,
+     "known",
+     1,
+     1,
+     3795396,
+     3799383
+    ]
+   ],
+   "route": "manifest",
+   "bytes": 316171,
+   "req": 10,
+   "log": [
+    [
+     4670520,
+     4671477,
+     "尾部",
+     "5732db28b18e14e5d0922b96734e8ab2acc7b6a289638e4f4374d9f5be02b4bb"
+    ],
+    [
+     3799612,
+     4079006,
+     "成员清单与目录首样本",
+     "48b6c692eddf037aa1cefe9e0774c98d693d2dafe914131999ba1f550a1e0ea0"
+    ],
+    [
+     0,
+     938,
+     "代表段·predict",
+     "3f658e084e85355f456d8b78e29994ed236640a60a28f6b5ea73de42f363f56f"
+    ],
+    [
+     395902,
+     404218,
+     "代表段·predict",
+     "1ecb29db75ba88e1d25308c66b0404581fedd7b4619c6a8c0cbd9d928593195b"
+    ],
+    [
+     413593,
+     419018,
+     "代表段·predict",
+     "cf98ff66c765441237a4fb472048c3c7540878fdd1c57af4b151a61f72c69833"
+    ],
+    [
+     436054,
+     445626,
+     "代表段·predict",
+     "53131eb0726389eafa4bf51c49b3fd9b45122658e782e7580671df0b71584a4a"
+    ],
+    [
+     2919236,
+     2923262,
+     "代表段·predict",
+     "3d3770f8f575cb47b513f10167483ffa0ff998ecd0b8e39fb0dbced3a7a60cb2"
+    ],
+    [
+     2923262,
+     2923337,
+     "代表段·known",
+     "1f3bc230d341770313f5dbe0ad3127f1356e8c39c17363f2cbd9de9873b73b12"
+    ],
+    [
+     2924084,
+     2927565,
+     "代表段·residual",
+     "9b5abfd7cf019de4d074b2cd9ddb288f71d9547facdb73226ecf29be50338cb0"
+    ],
+    [
+     3795396,
+     3799383,
+     "代表段·known",
+     "054fc7e80273eefebdce0d25fc98960c2e950ee43bca843fa46a9c095b0f7bdd"
+    ]
+   ]
+  },
+  "elapsed": 5.563,
+  "check": "3a03c2b122fdb4fb0f7ce23ef7ab4bff7c9335aa31a327cb983f259ecfeff2a9",
+  "CEN": 626851
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.40.21",
+   "file": "awscli-1.40.21-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ec/ef/959c8a913f0be76d70f161d3a425ec9dad5b2ee42db3576b3aba09639edb/awscli-1.40.21-py3-none-any.whl",
+   "size": 4671477,
+   "sha": "3a03c2b122fdb4fb0f7ce23ef7ab4bff7c9335aa31a327cb983f259ecfeff2a9",
+   "time": "2025-05-22T19:24:53.423589Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.22",
+   "file": "awscli-1.40.22-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/0d/10/b1e39c877ea0d06a7305129b738ed7be6074ad6d90c7858c65d845fc8b45/awscli-1.40.22-py3-none-any.whl",
+   "size": 4671648,
+   "sha": "ad8c9afa0dd6e3f0044aa26954f23ba9ee69d5991a9358c0c46c940b150abd07",
+   "time": "2025-05-23T19:25:18.895112Z"
+  },
+  "trace": [
+   {
+    "l": 4670691,
+    "r": 4671648,
+    "status": 206,
+    "range": "bytes 4670691-4671647/4671648",
+    "date": "Sun, 13 Dec 2026 16:33:13 GMT",
+    "etag": "\"c1b43a8b366ea30f00efe9c9336c44bd\"",
+    "sha": "4ac720b3759447ca55bfacc331195f6784858d8b39d8ee867167e7e66b6013d3",
+    "sec": 0.906
+   },
+   {
+    "l": 3799785,
+    "r": 4079177,
+    "status": 206,
+    "range": "bytes 3799785-4079176/4671648",
+    "date": "Sun, 13 Dec 2026 16:33:14 GMT",
+    "etag": "\"c1b43a8b366ea30f00efe9c9336c44bd\"",
+    "sha": "b573e4c9c4e0598655760372cd0f69eb481aa11216cbae621cf015d5aaca8af7",
+    "sec": 2.328
+   },
+   {
+    "l": 0,
+    "r": 936,
+    "status": 206,
+    "range": "bytes 0-935/4671648",
+    "date": "Sun, 13 Dec 2026 16:33:16 GMT",
+    "etag": "\"c1b43a8b366ea30f00efe9c9336c44bd\"",
+    "sha": "ffe79b903c4aa1c4c96180471ec3334fb2e34634732989dc6607a2a8341d4baa",
+    "sec": 0.312
+   },
+   {
+    "l": 1827468,
+    "r": 1828360,
+    "status": 206,
+    "range": "bytes 1827468-1828359/4671648",
+    "date": "Sun, 13 Dec 2026 16:33:16 GMT",
+    "etag": "\"c1b43a8b366ea30f00efe9c9336c44bd\"",
+    "sha": "f1eed253e589b1cb32711acb2996b6619702cbe89b402d24a2d7467a15cce858",
+    "sec": 1.375
+   },
+   {
+    "l": 3795568,
+    "r": 3799556,
+    "status": 206,
+    "range": "bytes 3795568-3799555/4671648",
+    "date": "Sun, 13 Dec 2026 16:33:18 GMT",
+    "etag": "\"c1b43a8b366ea30f00efe9c9336c44bd\"",
+    "sha": "d7cb1ebfc5cb644f0438a7633a683a8c059d8baa6dcaea997236cb462044c3de",
+    "sec": 0.313
+   }
+  ],
+  "start": "2026-12-13T16:33:14.413913+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6113,
+   "why": "清单残差非零",
+   "total": 6141,
+   "miss": 3,
+   "cen": 592581,
+   "record": 279282,
+   "replicas": 0,
+   "cloned": [],
+   "replica_body": 0,
+   "exact": 1,
+   "decisions": [
+    [
+     0,
+     0,
+     "predict",
+     3,
+     3,
+     0,
+     936
+    ],
+    [
+     2673,
+     2673,
+     "residual",
+     2,
+     2,
+     1827468,
+     1828360
+    ],
+    [
+     6137,
+     6137,
+     "known",
+     1,
+     1,
+     3795568,
+     3799556
+    ]
+   ],
+   "route": "manifest",
+   "bytes": 286165,
+   "req": 5,
+   "log": [
+    [
+     4670691,
+     4671648,
+     "尾部",
+     "4ac720b3759447ca55bfacc331195f6784858d8b39d8ee867167e7e66b6013d3"
+    ],
+    [
+     3799785,
+     4079177,
+     "成员清单与目录首样本",
+     "b573e4c9c4e0598655760372cd0f69eb481aa11216cbae621cf015d5aaca8af7"
+    ],
+    [
+     0,
+     936,
+     "代表段·predict",
+     "ffe79b903c4aa1c4c96180471ec3334fb2e34634732989dc6607a2a8341d4baa"
+    ],
+    [
+     1827468,
+     1828360,
+     "代表段·residual",
+     "f1eed253e589b1cb32711acb2996b6619702cbe89b402d24a2d7467a15cce858"
+    ],
+    [
+     3795568,
+     3799556,
+     "代表段·known",
+     "d7cb1ebfc5cb644f0438a7633a683a8c059d8baa6dcaea997236cb462044c3de"
+    ]
+   ]
+  },
+  "elapsed": 5.593,
+  "check": "ad8c9afa0dd6e3f0044aa26954f23ba9ee69d5991a9358c0c46c940b150abd07",
+  "CEN": 598127
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.40.22",
+   "file": "awscli-1.40.22-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/0d/10/b1e39c877ea0d06a7305129b738ed7be6074ad6d90c7858c65d845fc8b45/awscli-1.40.22-py3-none-any.whl",
+   "size": 4671648,
+   "sha": "ad8c9afa0dd6e3f0044aa26954f23ba9ee69d5991a9358c0c46c940b150abd07",
+   "time": "2025-05-23T19:25:18.895112Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.23",
+   "file": "awscli-1.40.23-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/88/ab/f6727bef3a36e6f3f534e1f4396dff663debd6ae5d467f530d891ec8574d/awscli-1.40.23-py3-none-any.whl",
+   "size": 4671651,
+   "sha": "03c0413329e462d29a87762780a8e9afa1d566f29906821970401d5c953d31aa",
+   "time": "2025-05-27T21:26:12.541122Z"
+  },
+  "trace": [
+   {
+    "l": 4670694,
+    "r": 4671651,
+    "status": 206,
+    "range": "bytes 4670694-4671650/4671651",
+    "date": "Sun, 13 Dec 2026 16:33:19 GMT",
+    "etag": "\"6a533816c7024c45aa71da8abcd5bc68\"",
+    "sha": "1a9cb1cc1a6734efd0879f3c68912037c282a2f96bc587150a3ace8f4715aa9a",
+    "sec": 0.938
+   }
+  ],
+  "start": "2026-12-13T16:33:20.054750+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6129,
+   "trials": 2,
+   "delta": 8,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4670694,
+     4671651,
+     "尾部",
+     "1a9cb1cc1a6734efd0879f3c68912037c282a2f96bc587150a3ace8f4715aa9a"
+    ]
+   ]
+  },
+  "elapsed": 1.125,
+  "check": "03c0413329e462d29a87762780a8e9afa1d566f29906821970401d5c953d31aa",
+  "CEN": 597308
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.40.23",
+   "file": "awscli-1.40.23-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/88/ab/f6727bef3a36e6f3f534e1f4396dff663debd6ae5d467f530d891ec8574d/awscli-1.40.23-py3-none-any.whl",
+   "size": 4671651,
+   "sha": "03c0413329e462d29a87762780a8e9afa1d566f29906821970401d5c953d31aa",
+   "time": "2025-05-27T21:26:12.541122Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.24",
+   "file": "awscli-1.40.24-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/0c/c2/60d01f51cff3ea52016ef72260f6ce42d8e56303fa35253be3d51e144ed6/awscli-1.40.24-py3-none-any.whl",
+   "size": 4671654,
+   "sha": "6dbd7baebd5e01cd983dc8a816dfaa09155ce1825099ee09fd2044ea60024a3e",
+   "time": "2025-05-28T19:26:39.357333Z"
+  },
+  "trace": [
+   {
+    "l": 4670697,
+    "r": 4671654,
+    "status": 206,
+    "range": "bytes 4670697-4671653/4671654",
+    "date": "Sun, 13 Dec 2026 16:33:20 GMT",
+    "etag": "\"95d94850d590205d6229f5c4f2c054fd\"",
+    "sha": "0cbdfaed94d6421fb5b387e1873d557d909a062f2e29a6de64485585776f2229",
+    "sec": 0.703
+   }
+  ],
+  "start": "2026-12-13T16:33:21.235464+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6130,
+   "trials": 2,
+   "delta": 8,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4670697,
+     4671654,
+     "尾部",
+     "0cbdfaed94d6421fb5b387e1873d557d909a062f2e29a6de64485585776f2229"
+    ]
+   ]
+  },
+  "elapsed": 0.89,
+  "check": "6dbd7baebd5e01cd983dc8a816dfaa09155ce1825099ee09fd2044ea60024a3e",
+  "CEN": 597308
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.40.24",
+   "file": "awscli-1.40.24-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/0c/c2/60d01f51cff3ea52016ef72260f6ce42d8e56303fa35253be3d51e144ed6/awscli-1.40.24-py3-none-any.whl",
+   "size": 4671654,
+   "sha": "6dbd7baebd5e01cd983dc8a816dfaa09155ce1825099ee09fd2044ea60024a3e",
+   "time": "2025-05-28T19:26:39.357333Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.25",
+   "file": "awscli-1.40.25-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/5a/a2/c5e71e0c841db83e5f8e5a7aebbb38c4878180d4c5050197c87d2f72beb9/awscli-1.40.25-py3-none-any.whl",
+   "size": 4671670,
+   "sha": "e4fd76ebb279d30208dc792a964ddc7a6d25df008bfc3bc43b125438ac736fd7",
+   "time": "2025-05-29T19:31:24.439204Z"
+  },
+  "trace": [
+   {
+    "l": 4670713,
+    "r": 4671670,
+    "status": 206,
+    "range": "bytes 4670713-4671669/4671670",
+    "date": "Sun, 13 Dec 2026 16:33:22 GMT",
+    "etag": "\"d9f7fe8f6044249a147cdef13da9b4da\"",
+    "sha": "7c5b0d4d9f257327eac31415ae347dd6c075f80b85958bb06414f45242d5d576",
+    "sec": 2.531
+   },
+   {
+    "l": 3799802,
+    "r": 4079199,
+    "status": 206,
+    "range": "bytes 3799802-4079198/4671670",
+    "date": "Sun, 13 Dec 2026 16:33:23 GMT",
+    "etag": "\"d9f7fe8f6044249a147cdef13da9b4da\"",
+    "sha": "cc2a11d83deb7e79857f5c3cadcaab27d48e454c24a84ae13ed99b76bbbcf684",
+    "sec": 26.438
+   },
+   {
+    "l": 0,
+    "r": 938,
+    "status": 206,
+    "range": "bytes 0-937/4671670",
+    "date": "Sun, 13 Dec 2026 16:33:49 GMT",
+    "etag": "\"d9f7fe8f6044249a147cdef13da9b4da\"",
+    "sha": "5915c500fa8bd4194afb0cbfe6355efdb0a2df08e0c91c7b10b67690127d7972",
+    "sec": 0.328
+   },
+   {
+    "l": 3766896,
+    "r": 3767282,
+    "status": 206,
+    "range": "bytes 3766896-3767281/4671670",
+    "date": "Sun, 13 Dec 2026 16:33:50 GMT",
+    "etag": "\"d9f7fe8f6044249a147cdef13da9b4da\"",
+    "sha": "ff09cde0775097457daf96086e1f68674991a932f9646fc6fbf6ccc7707261ff",
+    "sec": 0.938
+   },
+   {
+    "l": 3795584,
+    "r": 3799573,
+    "status": 206,
+    "range": "bytes 3795584-3799572/4671670",
+    "date": "Sun, 13 Dec 2026 16:33:51 GMT",
+    "etag": "\"d9f7fe8f6044249a147cdef13da9b4da\"",
+    "sha": "29cefd0bf409ba0cbdc70a4423fcdd16bd7cd34d6fccaf2212cb298c74ea972c",
+    "sec": 0.578
+   }
+  ],
+  "start": "2026-12-13T16:33:22.175735+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6130,
+   "why": "清单残差非零",
+   "total": 6141,
+   "miss": 3,
+   "cen": 592581,
+   "record": 279287,
+   "replicas": 0,
+   "cloned": [],
+   "replica_body": 0,
+   "exact": 1,
+   "decisions": [
+    [
+     0,
+     0,
+     "predict",
+     3,
+     3,
+     0,
+     938
+    ],
+    [
+     6105,
+     6105,
+     "residual",
+     2,
+     2,
+     3766896,
+     3767282
+    ],
+    [
+     6137,
+     6137,
+     "known",
+     1,
+     1,
+     3795584,
+     3799573
+    ]
+   ],
+   "route": "manifest",
+   "bytes": 285667,
+   "req": 5,
+   "log": [
+    [
+     4670713,
+     4671670,
+     "尾部",
+     "7c5b0d4d9f257327eac31415ae347dd6c075f80b85958bb06414f45242d5d576"
+    ],
+    [
+     3799802,
+     4079199,
+     "成员清单与目录首样本",
+     "cc2a11d83deb7e79857f5c3cadcaab27d48e454c24a84ae13ed99b76bbbcf684"
+    ],
+    [
+     0,
+     938,
+     "代表段·predict",
+     "5915c500fa8bd4194afb0cbfe6355efdb0a2df08e0c91c7b10b67690127d7972"
+    ],
+    [
+     3766896,
+     3767282,
+     "代表段·residual",
+     "ff09cde0775097457daf96086e1f68674991a932f9646fc6fbf6ccc7707261ff"
+    ],
+    [
+     3795584,
+     3799573,
+     "代表段·known",
+     "29cefd0bf409ba0cbdc70a4423fcdd16bd7cd34d6fccaf2212cb298c74ea972c"
+    ]
+   ]
+  },
+  "elapsed": 31.0,
+  "check": "e4fd76ebb279d30208dc792a964ddc7a6d25df008bfc3bc43b125438ac736fd7",
+  "CEN": 597607
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.40.25",
+   "file": "awscli-1.40.25-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/5a/a2/c5e71e0c841db83e5f8e5a7aebbb38c4878180d4c5050197c87d2f72beb9/awscli-1.40.25-py3-none-any.whl",
+   "size": 4671670,
+   "sha": "e4fd76ebb279d30208dc792a964ddc7a6d25df008bfc3bc43b125438ac736fd7",
+   "time": "2025-05-29T19:31:24.439204Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.26",
+   "file": "awscli-1.40.26-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d6/5d/0166db8369d65cebc948b01a7d35c0e570e6ab7bf67c456ecc2110b3ca21/awscli-1.40.26-py3-none-any.whl",
+   "size": 4671670,
+   "sha": "a89b54432dc75dc2436eab6461a96f4cd94d0ca3bf443d0100b5da235372769f",
+   "time": "2025-05-30T19:32:33.750071Z"
+  },
+  "trace": [
+   {
+    "l": 4670713,
+    "r": 4671670,
+    "status": 206,
+    "range": "bytes 4670713-4671669/4671670",
+    "date": "Sun, 13 Dec 2026 16:33:52 GMT",
+    "etag": "\"d296d07f08dd8f0ba79b97e9344fec3b\"",
+    "sha": "4f965b405df0081b2e379f72b389789e324a3c272013e4206733806764c42653",
+    "sec": 0.672
+   },
+   {
+    "l": 3799804,
+    "r": 4079199,
+    "status": 206,
+    "range": "bytes 3799804-4079198/4671670",
+    "date": "Sun, 13 Dec 2026 16:33:52 GMT",
+    "etag": "\"d296d07f08dd8f0ba79b97e9344fec3b\"",
+    "sha": "f7f5a3c0029285f5c41f968105390a3c7525a8fa666a5b5dc5d71ef73b302722",
+    "sec": 2.375
+   },
+   {
+    "l": 0,
+    "r": 939,
+    "status": 206,
+    "range": "bytes 0-938/4671670",
+    "date": "Sun, 13 Dec 2026 16:33:55 GMT",
+    "etag": "\"d296d07f08dd8f0ba79b97e9344fec3b\"",
+    "sha": "7ee4bf5ce3564040e8f602adff85d786b8d46f32e04ac8a32eeaf154f3459860",
+    "sec": 0.375
+   },
+   {
+    "l": 3762678,
+    "r": 3763579,
+    "status": 206,
+    "range": "bytes 3762678-3763578/4671670",
+    "date": "Sun, 13 Dec 2026 16:33:55 GMT",
+    "etag": "\"d296d07f08dd8f0ba79b97e9344fec3b\"",
+    "sha": "350e064b28c732fccce8ff2e2bc718ed550e53bfb9342db11f73839fb56de1c5",
+    "sec": 0.328
+   },
+   {
+    "l": 3795585,
+    "r": 3799575,
+    "status": 206,
+    "range": "bytes 3795585-3799574/4671670",
+    "date": "Sun, 13 Dec 2026 16:33:55 GMT",
+    "etag": "\"d296d07f08dd8f0ba79b97e9344fec3b\"",
+    "sha": "2500de818e7c4100267c00592b9b280742abf1377dc3dfd87f83659c00ffab40",
+    "sec": 0.313
+   }
+  ],
+  "start": "2026-12-13T16:33:53.232337+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6129,
+   "why": "清单残差非零",
+   "total": 6141,
+   "miss": 3,
+   "cen": 592581,
+   "record": 279285,
+   "replicas": 0,
+   "cloned": [],
+   "replica_body": 0,
+   "exact": 1,
+   "decisions": [
+    [
+     0,
+     0,
+     "predict",
+     3,
+     3,
+     0,
+     939
+    ],
+    [
+     6096,
+     6096,
+     "residual",
+     2,
+     2,
+     3762678,
+     3763579
+    ],
+    [
+     6137,
+     6137,
+     "known",
+     1,
+     1,
+     3795585,
+     3799575
+    ]
+   ],
+   "route": "manifest",
+   "bytes": 286182,
+   "req": 5,
+   "log": [
+    [
+     4670713,
+     4671670,
+     "尾部",
+     "4f965b405df0081b2e379f72b389789e324a3c272013e4206733806764c42653"
+    ],
+    [
+     3799804,
+     4079199,
+     "成员清单与目录首样本",
+     "f7f5a3c0029285f5c41f968105390a3c7525a8fa666a5b5dc5d71ef73b302722"
+    ],
+    [
+     0,
+     939,
+     "代表段·predict",
+     "7ee4bf5ce3564040e8f602adff85d786b8d46f32e04ac8a32eeaf154f3459860"
+    ],
+    [
+     3762678,
+     3763579,
+     "代表段·residual",
+     "350e064b28c732fccce8ff2e2bc718ed550e53bfb9342db11f73839fb56de1c5"
+    ],
+    [
+     3795585,
+     3799575,
+     "代表段·known",
+     "2500de818e7c4100267c00592b9b280742abf1377dc3dfd87f83659c00ffab40"
+    ]
+   ]
+  },
+  "elapsed": 4.265,
+  "check": "a89b54432dc75dc2436eab6461a96f4cd94d0ca3bf443d0100b5da235372769f",
+  "CEN": 598121
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.40.26",
+   "file": "awscli-1.40.26-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d6/5d/0166db8369d65cebc948b01a7d35c0e570e6ab7bf67c456ecc2110b3ca21/awscli-1.40.26-py3-none-any.whl",
+   "size": 4671670,
+   "sha": "a89b54432dc75dc2436eab6461a96f4cd94d0ca3bf443d0100b5da235372769f",
+   "time": "2025-05-30T19:32:33.750071Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.27",
+   "file": "awscli-1.40.27-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/51/74/1914fb701d350df91cdac9d31ead57ba1c0ecd4915048c90a60898b9cbad/awscli-1.40.27-py3-none-any.whl",
+   "size": 4671670,
+   "sha": "d1e1047cccd675b48ab215b4012c91673de73ba498f503fd6eda3de1a24995d7",
+   "time": "2025-06-02T19:29:24.460649Z"
+  },
+  "trace": [
+   {
+    "l": 4670713,
+    "r": 4671670,
+    "status": 206,
+    "range": "bytes 4670713-4671669/4671670",
+    "date": "Sun, 13 Dec 2026 16:38:14 GMT",
+    "etag": "\"315fe8319b8887678914d9c34d67ebde\"",
+    "sha": "a33e6bdc13d8a692cd45f7c3e8326441b6556b56519c87699c060a1b6d418a4c",
+    "sec": 0.672
+   },
+   {
+    "l": 3799809,
+    "r": 4079199,
+    "status": 206,
+    "range": "bytes 3799809-4079198/4671670",
+    "date": "Sun, 13 Dec 2026 16:38:15 GMT",
+    "etag": "\"315fe8319b8887678914d9c34d67ebde\"",
+    "sha": "657afeb728a952d364946ea4419a09abdc4af7900689333c972f64913352836a",
+    "sec": 1.016
+   },
+   {
+    "l": 0,
+    "r": 939,
+    "status": 206,
+    "range": "bytes 0-938/4671670",
+    "date": "Sun, 13 Dec 2026 16:38:16 GMT",
+    "etag": "\"315fe8319b8887678914d9c34d67ebde\"",
+    "sha": "5c110f33a49aadf777e68fee90d273c894eead2fc5b90af474491cf9841679b2",
+    "sec": 0.329
+   },
+   {
+    "l": 163280,
+    "r": 166012,
+    "status": 206,
+    "range": "bytes 163280-166011/4671670",
+    "date": "Sun, 13 Dec 2026 16:38:16 GMT",
+    "etag": "\"315fe8319b8887678914d9c34d67ebde\"",
+    "sha": "b7093ceb01c422c167eca54bcb0715f2a9c3837c8fb29e01da3b547ce167a6e9",
+    "sec": 0.328
+   },
+   {
+    "l": 3795590,
+    "r": 3799580,
+    "status": 206,
+    "range": "bytes 3795590-3799579/4671670",
+    "date": "Sun, 13 Dec 2026 16:38:16 GMT",
+    "etag": "\"315fe8319b8887678914d9c34d67ebde\"",
+    "sha": "4bb2722442b270500bb1f7cbe068823437d3a34dd569fcf86ddac492f5e64f31",
+    "sec": 0.328
+   }
+  ],
+  "start": "2026-12-13T16:38:15.624579+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 6129,
+   "why": "清单残差非零",
+   "total": 6141,
+   "miss": 3,
+   "cen": 592581,
+   "record": 279280,
+   "replicas": 0,
+   "cloned": [],
+   "replica_body": 0,
+   "exact": 1,
+   "decisions": [
+    [
+     0,
+     0,
+     "predict",
+     3,
+     3,
+     0,
+     939
+    ],
+    [
+     68,
+     68,
+     "residual",
+     2,
+     2,
+     163280,
+     166012
+    ],
+    [
+     6137,
+     6137,
+     "known",
+     1,
+     1,
+     3795590,
+     3799580
+    ]
+   ],
+   "route": "manifest",
+   "bytes": 288008,
+   "req": 5,
+   "log": [
+    [
+     4670713,
+     4671670,
+     "尾部",
+     "a33e6bdc13d8a692cd45f7c3e8326441b6556b56519c87699c060a1b6d418a4c"
+    ],
+    [
+     3799809,
+     4079199,
+     "成员清单与目录首样本",
+     "657afeb728a952d364946ea4419a09abdc4af7900689333c972f64913352836a"
+    ],
+    [
+     0,
+     939,
+     "代表段·predict",
+     "5c110f33a49aadf777e68fee90d273c894eead2fc5b90af474491cf9841679b2"
+    ],
+    [
+     163280,
+     166012,
+     "代表段·residual",
+     "b7093ceb01c422c167eca54bcb0715f2a9c3837c8fb29e01da3b547ce167a6e9"
+    ],
+    [
+     3795590,
+     3799580,
+     "代表段·known",
+     "4bb2722442b270500bb1f7cbe068823437d3a34dd569fcf86ddac492f5e64f31"
+    ]
+   ]
+  },
+  "elapsed": 2.875,
+  "check": "d1e1047cccd675b48ab215b4012c91673de73ba498f503fd6eda3de1a24995d7",
+  "CEN": 599979
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.40.27",
+   "file": "awscli-1.40.27-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/51/74/1914fb701d350df91cdac9d31ead57ba1c0ecd4915048c90a60898b9cbad/awscli-1.40.27-py3-none-any.whl",
+   "size": 4671670,
+   "sha": "d1e1047cccd675b48ab215b4012c91673de73ba498f503fd6eda3de1a24995d7",
+   "time": "2025-06-02T19:29:24.460649Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.28",
+   "file": "awscli-1.40.28-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d6/33/ad953773d2bc34c7f2f7c6fe9241bcc5f568fe213a1d198003c5c71e4902/awscli-1.40.28-py3-none-any.whl",
+   "size": 4671666,
+   "sha": "bc2147ab960b9f5f478e9890d48affc9ec0fa58730de2e0a9b68f415cf55bc9a",
+   "time": "2025-06-03T19:22:52.578769Z"
+  },
+  "trace": [
+   {
+    "l": 4670709,
+    "r": 4671666,
+    "status": 206,
+    "range": "bytes 4670709-4671665/4671666",
+    "date": "Sun, 13 Dec 2026 16:38:17 GMT",
+    "etag": "\"5f809515be097691455fb2bc219a6bf8\"",
+    "sha": "8a92780349b20e4378559f441ca9cb92fb338020b5ca3c2cc0ed85f126b7a592",
+    "sec": 0.64
+   }
+  ],
+  "start": "2026-12-13T16:38:18.574396+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 6129,
+   "trials": 2,
+   "delta": 8,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4670709,
+     4671666,
+     "尾部",
+     "8a92780349b20e4378559f441ca9cb92fb338020b5ca3c2cc0ed85f126b7a592"
+    ]
+   ]
+  },
+  "elapsed": 0.843,
+  "check": "bc2147ab960b9f5f478e9890d48affc9ec0fa58730de2e0a9b68f415cf55bc9a",
+  "CEN": 597311
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.40.28",
+   "file": "awscli-1.40.28-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d6/33/ad953773d2bc34c7f2f7c6fe9241bcc5f568fe213a1d198003c5c71e4902/awscli-1.40.28-py3-none-any.whl",
+   "size": 4671666,
+   "sha": "bc2147ab960b9f5f478e9890d48affc9ec0fa58730de2e0a9b68f415cf55bc9a",
+   "time": "2025-06-03T19:22:52.578769Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.29",
+   "file": "awscli-1.40.29-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/0b/1c/5d3f224ab49ab240a041a29ebc1d3864cf919293ce9a7044401af2afd9e4/awscli-1.40.29-py3-none-any.whl",
+   "size": 4671664,
+   "sha": "77524e3d0f1f6d81b64d86de9b0d79557a0cd50b84ed2543cd79ccb43a4528e2",
+   "time": "2025-06-04T19:22:43.900647Z"
+  },
+  "trace": [
+   {
+    "l": 4670707,
+    "r": 4671664,
+    "status": 206,
+    "range": "bytes 4670707-4671663/4671664",
+    "date": "Sun, 13 Dec 2026 16:38:18 GMT",
+    "etag": "\"8467998dabfc17e94bf9f0d13cb660a8\"",
+    "sha": "0745d076c9653f03c8accfb4f55111ae7ff8595b761f47b4037c987b40ecbe5b",
+    "sec": 0.657
+   }
+  ],
+  "start": "2026-12-13T16:38:19.485721+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 6130,
+   "trials": 2,
+   "delta": 8,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4670707,
+     4671664,
+     "尾部",
+     "0745d076c9653f03c8accfb4f55111ae7ff8595b761f47b4037c987b40ecbe5b"
+    ]
+   ]
+  },
+  "elapsed": 0.859,
+  "check": "77524e3d0f1f6d81b64d86de9b0d79557a0cd50b84ed2543cd79ccb43a4528e2",
+  "CEN": 597309
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.40.29",
+   "file": "awscli-1.40.29-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/0b/1c/5d3f224ab49ab240a041a29ebc1d3864cf919293ce9a7044401af2afd9e4/awscli-1.40.29-py3-none-any.whl",
+   "size": 4671664,
+   "sha": "77524e3d0f1f6d81b64d86de9b0d79557a0cd50b84ed2543cd79ccb43a4528e2",
+   "time": "2025-06-04T19:22:43.900647Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.30",
+   "file": "awscli-1.40.30-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d9/10/d295ea7e7f8e5f1fbae2eb7b031b8a0115834c445899c27cd24eb82b54b9/awscli-1.40.30-py3-none-any.whl",
+   "size": 4671666,
+   "sha": "9e35e3e04aac603a79f3ed4da0cd1e5b906e47cac76001c55d63422cf8c92b3f",
+   "time": "2025-06-05T19:44:41.451677Z"
+  },
+  "trace": [
+   {
+    "l": 4670709,
+    "r": 4671666,
+    "status": 206,
+    "range": "bytes 4670709-4671665/4671666",
+    "date": "Sun, 13 Dec 2026 16:38:19 GMT",
+    "etag": "\"c30160c1e90120aa874b5fabc8cceef5\"",
+    "sha": "2b07ac34ba020e15e3706a6a29d27e560578e3226e47dfb0013e20bf8d48fdf3",
+    "sec": 0.875
+   }
+  ],
+  "start": "2026-12-13T16:38:20.408738+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 6130,
+   "trials": 1,
+   "delta": 6,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4670709,
+     4671666,
+     "尾部",
+     "2b07ac34ba020e15e3706a6a29d27e560578e3226e47dfb0013e20bf8d48fdf3"
+    ]
+   ]
+  },
+  "elapsed": 1.078,
+  "check": "9e35e3e04aac603a79f3ed4da0cd1e5b906e47cac76001c55d63422cf8c92b3f",
+  "CEN": 597307
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.40.30",
+   "file": "awscli-1.40.30-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d9/10/d295ea7e7f8e5f1fbae2eb7b031b8a0115834c445899c27cd24eb82b54b9/awscli-1.40.30-py3-none-any.whl",
+   "size": 4671666,
+   "sha": "9e35e3e04aac603a79f3ed4da0cd1e5b906e47cac76001c55d63422cf8c92b3f",
+   "time": "2025-06-05T19:44:41.451677Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.31",
+   "file": "awscli-1.40.31-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/eb/36/b8c31d539fe98dbfc473039ab0b3fa2be57d18ad5f359c955dbacdc179ae/awscli-1.40.31-py3-none-any.whl",
+   "size": 4671665,
+   "sha": "af35e759ccf88ee6f794447289fc4422b22eec1a07e940e7e3e4b8b637abcd9b",
+   "time": "2025-06-06T19:36:52.738723Z"
+  },
+  "trace": [
+   {
+    "l": 4670708,
+    "r": 4671665,
+    "status": 206,
+    "range": "bytes 4670708-4671664/4671665",
+    "date": "Sun, 13 Dec 2026 16:38:20 GMT",
+    "etag": "\"3d429ce4f772afb65f29e23afc89009f\"",
+    "sha": "f0f2db8e8fae11c73625f14ef285f020cb3bfe1d88a0ee2f2c8efba0687981e4",
+    "sec": 1.0
+   }
+  ],
+  "start": "2026-12-13T16:38:21.551284+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 6130,
+   "trials": 1,
+   "delta": 6,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4670708,
+     4671665,
+     "尾部",
+     "f0f2db8e8fae11c73625f14ef285f020cb3bfe1d88a0ee2f2c8efba0687981e4"
+    ]
+   ]
+  },
+  "elapsed": 1.235,
+  "check": "af35e759ccf88ee6f794447289fc4422b22eec1a07e940e7e3e4b8b637abcd9b",
+  "CEN": 597307
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.40.31",
+   "file": "awscli-1.40.31-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/eb/36/b8c31d539fe98dbfc473039ab0b3fa2be57d18ad5f359c955dbacdc179ae/awscli-1.40.31-py3-none-any.whl",
+   "size": 4671665,
+   "sha": "af35e759ccf88ee6f794447289fc4422b22eec1a07e940e7e3e4b8b637abcd9b",
+   "time": "2025-06-06T19:36:52.738723Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.40.32",
+   "file": "awscli-1.40.32-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d3/c5/978cf75b8b643590286eaabffe1cd6c2f9bdd2e3e18ab6386fc8f0930b5d/awscli-1.40.32-py3-none-any.whl",
+   "size": 4671798,
+   "sha": "8455a4cfcff30f94f594a62a5c304b3793048bd39d50cba4b5a4737d4a6686d2",
+   "time": "2025-06-09T19:24:08.167327Z"
+  },
+  "trace": [
+   {
+    "l": 4670841,
+    "r": 4671798,
+    "status": 206,
+    "range": "bytes 4670841-4671797/4671798",
+    "date": "Sun, 13 Dec 2026 16:38:22 GMT",
+    "etag": "\"0d5f196255f286a3fee75d1a4bb291d0\"",
+    "sha": "ffeb72ba8857940b7f0e86610dd36823992fb2605fe1aea199bdd96d3bfff90f",
+    "sec": 0.641
+   },
+   {
+    "l": 3799941,
+    "r": 4079327,
+    "status": 206,
+    "range": "bytes 3799941-4079326/4671798",
+    "date": "Sun, 13 Dec 2026 16:38:22 GMT",
+    "etag": "\"0d5f196255f286a3fee75d1a4bb291d0\"",
+    "sha": "3bfa73b8c4c33829718070d4940e6d33707d14fd373f13d334e702dd3550a007",
+    "sec": 1.062
+   },
+   {
+    "l": 0,
+    "r": 936,
+    "status": 206,
+    "range": "bytes 0-935/4671798",
+    "date": "Sun, 13 Dec 2026 16:38:23 GMT",
+    "etag": "\"0d5f196255f286a3fee75d1a4bb291d0\"",
+    "sha": "e6ac1b22bc736bb10b6ac672eb09c19e508fa8ae7ad598f843081c0c118cb18d",
+    "sec": 0.313
+   },
+   {
+    "l": 163278,
+    "r": 166226,
+    "status": 206,
+    "range": "bytes 163278-166225/4671798",
+    "date": "Sun, 13 Dec 2026 16:38:23 GMT",
+    "etag": "\"0d5f196255f286a3fee75d1a4bb291d0\"",
+    "sha": "7ea6e8c81e2e047c930a3fc701321f62e226153a99ff619bd4186ad9b399ffdd",
+    "sec": 0.578
+   },
+   {
+    "l": 719827,
+    "r": 721071,
+    "status": 206,
+    "range": "bytes 719827-721070/4671798",
+    "date": "Sun, 13 Dec 2026 16:38:24 GMT",
+    "etag": "\"0d5f196255f286a3fee75d1a4bb291d0\"",
+    "sha": "79b6eeb7d678cad063b76fa917e1f605a27c9ad39ddc780af4bb045649c90392",
+    "sec": 0.313
+   },
+   {
+    "l": 3795724,
+    "r": 3799712,
+    "status": 206,
+    "range": "bytes 3795724-3799711/4671798",
+    "date": "Sun, 13 Dec 2026 16:38:24 GMT",
+    "etag": "\"0d5f196255f286a3fee75d1a4bb291d0\"",
+    "sha": "0a0b42435de7138c88106032a4799006a914f7146ef4e101efd651a3d19dd70e",
+    "sec": 0.328
+   }
+  ],
+  "start": "2026-12-13T16:38:22.836195+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 6130,
+   "why": "清单残差非零",
+   "total": 6141,
+   "miss": 4,
+   "cen": 592581,
+   "record": 279276,
+   "replicas": 0,
+   "cloned": [],
+   "replica_body": 0,
+   "exact": 1,
+   "decisions": [
+    [
+     0,
+     0,
+     "predict",
+     4,
+     4,
+     0,
+     936
+    ],
+    [
+     68,
+     68,
+     "predict",
+     3,
+     3,
+     163278,
+     166226
+    ],
+    [
+     741,
+     741,
+     "residual",
+     2,
+     2,
+     719827,
+     721071
+    ],
+    [
+     6137,
+     6137,
+     "known",
+     1,
+     1,
+     3795724,
+     3799712
+    ]
+   ],
+   "route": "manifest",
+   "bytes": 289459,
+   "req": 6,
+   "log": [
+    [
+     4670841,
+     4671798,
+     "尾部",
+     "ffeb72ba8857940b7f0e86610dd36823992fb2605fe1aea199bdd96d3bfff90f"
+    ],
+    [
+     3799941,
+     4079327,
+     "成员清单与目录首样本",
+     "3bfa73b8c4c33829718070d4940e6d33707d14fd373f13d334e702dd3550a007"
+    ],
+    [
+     0,
+     936,
+     "代表段·predict",
+     "e6ac1b22bc736bb10b6ac672eb09c19e508fa8ae7ad598f843081c0c118cb18d"
+    ],
+    [
+     163278,
+     166226,
+     "代表段·predict",
+     "7ea6e8c81e2e047c930a3fc701321f62e226153a99ff619bd4186ad9b399ffdd"
+    ],
+    [
+     719827,
+     721071,
+     "代表段·residual",
+     "79b6eeb7d678cad063b76fa917e1f605a27c9ad39ddc780af4bb045649c90392"
+    ],
+    [
+     3795724,
+     3799712,
+     "代表段·known",
+     "0a0b42435de7138c88106032a4799006a914f7146ef4e101efd651a3d19dd70e"
+    ]
+   ]
+  },
+  "elapsed": 3.718,
+  "check": "8455a4cfcff30f94f594a62a5c304b3793048bd39d50cba4b5a4737d4a6686d2",
+  "CEN": 601222
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.42.30",
+   "file": "awscli-1.42.30-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/04/97/8b089d3e36eb9ec405732dd7d3be0a9e6e2eadda8f4ad12ac28f4f49754a/awscli-1.42.30-py3-none-any.whl",
+   "size": 4663621,
+   "sha": "bd139b2fc3dc1219b0c0c85babce1796e0226f26a778fdfd19598facc9ebdc4f",
+   "time": "2025-09-12T19:23:16.124938Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.42.31",
+   "file": "awscli-1.42.31-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d7/7b/9234f98261fae1e8db39d95f005fb950c59879c20f5fb57d0f1c3ff9db58/awscli-1.42.31-py3-none-any.whl",
+   "size": 4663620,
+   "sha": "a438de3486e1f5fa9e9f01975d34abe3faaa572349a57a24b9a188f1982ee06a",
+   "time": "2025-09-15T19:38:39.740058Z"
+  },
+  "trace": [
+   {
+    "l": 4662663,
+    "r": 4663620,
+    "status": 206,
+    "range": "bytes 4662663-4663619/4663620",
+    "date": "Sun, 13 Dec 2026 16:33:07 GMT",
+    "etag": "\"e138d30dc2aeeb2d02e9499f4299f132\"",
+    "sha": "ae4d77b869c2c17e7ed8c75d2afb547bfddf88f1c62830a38ca53b4946556edc",
+    "sec": 1.328
+   }
+  ],
+  "start": "2026-12-13T16:33:08.791919+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6117,
+   "trials": 2,
+   "delta": 8,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4662663,
+     4663620,
+     "尾部",
+     "ae4d77b869c2c17e7ed8c75d2afb547bfddf88f1c62830a38ca53b4946556edc"
+    ]
+   ]
+  },
+  "elapsed": 1.672,
+  "check": "a438de3486e1f5fa9e9f01975d34abe3faaa572349a57a24b9a188f1982ee06a",
+  "CEN": 596733
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.42.31",
+   "file": "awscli-1.42.31-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d7/7b/9234f98261fae1e8db39d95f005fb950c59879c20f5fb57d0f1c3ff9db58/awscli-1.42.31-py3-none-any.whl",
+   "size": 4663620,
+   "sha": "a438de3486e1f5fa9e9f01975d34abe3faaa572349a57a24b9a188f1982ee06a",
+   "time": "2025-09-15T19:38:39.740058Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.42.32",
+   "file": "awscli-1.42.32-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/a0/44/bbd4280764d78fdae30a604473b805f20153c11e2dd40844b535ae8c2972/awscli-1.42.32-py3-none-any.whl",
+   "size": 4663621,
+   "sha": "fb6763badc27d5470d5a4c6f604a38880b493432e58a94f67bc61259e06b6435",
+   "time": "2025-09-16T19:30:13.953615Z"
+  },
+  "trace": [
+   {
+    "l": 4662664,
+    "r": 4663621,
+    "status": 206,
+    "range": "bytes 4662664-4663620/4663621",
+    "date": "Sun, 13 Dec 2026 16:33:09 GMT",
+    "etag": "\"8a3e6b41001dd22c3884d0bef7e04566\"",
+    "sha": "e7bb9f541f5ab7afb8482e99914335ce9453cb94e2e222703ccd3a5ca147ef19",
+    "sec": 0.672
+   }
+  ],
+  "start": "2026-12-13T16:33:10.525614+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6117,
+   "trials": 1,
+   "delta": 6,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4662664,
+     4663621,
+     "尾部",
+     "e7bb9f541f5ab7afb8482e99914335ce9453cb94e2e222703ccd3a5ca147ef19"
+    ]
+   ]
+  },
+  "elapsed": 0.875,
+  "check": "fb6763badc27d5470d5a4c6f604a38880b493432e58a94f67bc61259e06b6435",
+  "CEN": 596733
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.42.32",
+   "file": "awscli-1.42.32-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/a0/44/bbd4280764d78fdae30a604473b805f20153c11e2dd40844b535ae8c2972/awscli-1.42.32-py3-none-any.whl",
+   "size": 4663621,
+   "sha": "fb6763badc27d5470d5a4c6f604a38880b493432e58a94f67bc61259e06b6435",
+   "time": "2025-09-16T19:30:13.953615Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.42.33",
+   "file": "awscli-1.42.33-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/3b/ef/67c51832f977562f83c1ae9ec8283081822af8283dfefebbcf93ee086157/awscli-1.42.33-py3-none-any.whl",
+   "size": 4663618,
+   "sha": "8cbc294b0e83f001ec1efe3ffd89dd6179bbbcb439d39b96853e8861515bf6f4",
+   "time": "2025-09-17T19:36:49.688368Z"
+  },
+  "trace": [
+   {
+    "l": 4662661,
+    "r": 4663618,
+    "status": 206,
+    "range": "bytes 4662661-4663617/4663618",
+    "date": "Sun, 13 Dec 2026 16:33:10 GMT",
+    "etag": "\"6d2396c47401b500aca8b71bb01de7fb\"",
+    "sha": "91e3c1412275b767faed8ab4e939ee69aadf142734f757d30b5aaa013a7c9c24",
+    "sec": 0.625
+   }
+  ],
+  "start": "2026-12-13T16:33:11.463979+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6117,
+   "trials": 2,
+   "delta": 8,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4662661,
+     4663618,
+     "尾部",
+     "91e3c1412275b767faed8ab4e939ee69aadf142734f757d30b5aaa013a7c9c24"
+    ]
+   ]
+  },
+  "elapsed": 0.813,
+  "check": "8cbc294b0e83f001ec1efe3ffd89dd6179bbbcb439d39b96853e8861515bf6f4",
+  "CEN": 596734
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.42.33",
+   "file": "awscli-1.42.33-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/3b/ef/67c51832f977562f83c1ae9ec8283081822af8283dfefebbcf93ee086157/awscli-1.42.33-py3-none-any.whl",
+   "size": 4663618,
+   "sha": "8cbc294b0e83f001ec1efe3ffd89dd6179bbbcb439d39b96853e8861515bf6f4",
+   "time": "2025-09-17T19:36:49.688368Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.42.34",
+   "file": "awscli-1.42.34-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/58/e0/a445cd594d6916f91909c30cd1783c35eb4432b105907c382957090ef5ba/awscli-1.42.34-py3-none-any.whl",
+   "size": 4663620,
+   "sha": "5a4988860562584a18a024025fc99d85900abdcccb34f48a3b287383ed838c9a",
+   "time": "2025-09-18T19:28:04.515699Z"
+  },
+  "trace": [
+   {
+    "l": 4662663,
+    "r": 4663620,
+    "status": 206,
+    "range": "bytes 4662663-4663619/4663620",
+    "date": "Sun, 13 Dec 2026 16:33:11 GMT",
+    "etag": "\"26d21766bf2a15e1f0bf0b98a081bfbf\"",
+    "sha": "21c8db60f95543c66fc629237bdc3b39e9c4d2e4e3e766ee2a8f595740204bb3",
+    "sec": 0.828
+   }
+  ],
+  "start": "2026-12-13T16:33:12.338959+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6117,
+   "trials": 2,
+   "delta": 8,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4662663,
+     4663620,
+     "尾部",
+     "21c8db60f95543c66fc629237bdc3b39e9c4d2e4e3e766ee2a8f595740204bb3"
+    ]
+   ]
+  },
+  "elapsed": 1.016,
+  "check": "5a4988860562584a18a024025fc99d85900abdcccb34f48a3b287383ed838c9a",
+  "CEN": 596734
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.42.34",
+   "file": "awscli-1.42.34-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/58/e0/a445cd594d6916f91909c30cd1783c35eb4432b105907c382957090ef5ba/awscli-1.42.34-py3-none-any.whl",
+   "size": 4663620,
+   "sha": "5a4988860562584a18a024025fc99d85900abdcccb34f48a3b287383ed838c9a",
+   "time": "2025-09-18T19:28:04.515699Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.42.35",
+   "file": "awscli-1.42.35-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/89/e3/53af7bd9b3a0f52460e3e3df9a8b8200a777f2faa34d8fa7ebefc0dd4684/awscli-1.42.35-py3-none-any.whl",
+   "size": 4663621,
+   "sha": "ee96031833fef4519ca674a66a408a64555dec94e54cfcae77a1e416dba5026f",
+   "time": "2025-09-19T19:41:01.107826Z"
+  },
+  "trace": [
+   {
+    "l": 4662664,
+    "r": 4663621,
+    "status": 206,
+    "range": "bytes 4662664-4663620/4663621",
+    "date": "Sun, 13 Dec 2026 16:33:12 GMT",
+    "etag": "\"d7d33ca773ff0746cbe825dc3957c4f2\"",
+    "sha": "d44cbd90e4b93bce86d59631f83bf5a0b51302d68d3b154fc8a2e7739418c707",
+    "sec": 0.906
+   }
+  ],
+  "start": "2026-12-13T16:33:13.429154+00:00",
+  "q6": "9c9e1967666db69ca9bdd3bf242acc5c158422addaef4d72c2fe5d64b7cc7568",
+  "stats": {
+   "anchor_count": 3,
+   "bulk_count": 6117,
+   "trials": 2,
+   "delta": 8,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4662664,
+     4663621,
+     "尾部",
+     "d44cbd90e4b93bce86d59631f83bf5a0b51302d68d3b154fc8a2e7739418c707"
+    ]
+   ]
+  },
+  "elapsed": 1.125,
+  "check": "ee96031833fef4519ca674a66a408a64555dec94e54cfcae77a1e416dba5026f",
+  "CEN": 596735
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.42.35",
+   "file": "awscli-1.42.35-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/89/e3/53af7bd9b3a0f52460e3e3df9a8b8200a777f2faa34d8fa7ebefc0dd4684/awscli-1.42.35-py3-none-any.whl",
+   "size": 4663621,
+   "sha": "ee96031833fef4519ca674a66a408a64555dec94e54cfcae77a1e416dba5026f",
+   "time": "2025-09-19T19:41:01.107826Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.42.36",
+   "file": "awscli-1.42.36-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ce/b9/eb55532152b295b2522c9e5b8ba2c233521cd810229fc7fb019d4de9d884/awscli-1.42.36-py3-none-any.whl",
+   "size": 4663620,
+   "sha": "0dd247906629c6f79979d5d8c1a06c0b0b41c7661524688526c424f7cb4cba30",
+   "time": "2025-09-22T19:26:09.560064Z"
+  },
+  "trace": [
+   {
+    "l": 4662663,
+    "r": 4663620,
+    "status": 206,
+    "range": "bytes 4662663-4663619/4663620",
+    "date": "Sun, 13 Dec 2026 16:38:24 GMT",
+    "etag": "\"778c23f1607aa043a65a51f845f8863e\"",
+    "sha": "93534036bec26722330312b2223c2a40cb58214702f235577eb0faf966fbb893",
+    "sec": 1.563
+   },
+   {
+    "l": 4071619,
+    "r": 4076302,
+    "status": 206,
+    "range": "bytes 4071619-4076301/4663620",
+    "date": "Sun, 13 Dec 2026 16:38:24 GMT",
+    "etag": "\"778c23f1607aa043a65a51f845f8863e\"",
+    "sha": "2bda95191e5eb8fe70c7bdf4883967a3df27340147f32a52ce27d0785e0c2b42",
+    "sec": 1.109
+   },
+   {
+    "l": 4370735,
+    "r": 4370739,
+    "status": 206,
+    "range": "bytes 4370735-4370738/4663620",
+    "date": "Sun, 13 Dec 2026 16:38:25 GMT",
+    "etag": "\"778c23f1607aa043a65a51f845f8863e\"",
+    "sha": "b7012623f55c2b9608b814457132e246969e7835b69354cd6de00db08295df4e",
+    "sec": 0.313
+   },
+   {
+    "l": 4515754,
+    "r": 4515758,
+    "status": 206,
+    "range": "bytes 4515754-4515757/4663620",
+    "date": "Sun, 13 Dec 2026 16:38:26 GMT",
+    "etag": "\"778c23f1607aa043a65a51f845f8863e\"",
+    "sha": "f3c3a67bef6fe15dff95e4984aaaef4d56e900d45f2520aaa9d93bac6f570348",
+    "sec": 0.297
+   },
+   {
+    "l": 4442801,
+    "r": 4442805,
+    "status": 206,
+    "range": "bytes 4442801-4442804/4663620",
+    "date": "Sun, 13 Dec 2026 16:38:26 GMT",
+    "etag": "\"778c23f1607aa043a65a51f845f8863e\"",
+    "sha": "f3c3a67bef6fe15dff95e4984aaaef4d56e900d45f2520aaa9d93bac6f570348",
+    "sec": 0.312
+   },
+   {
+    "l": 4406214,
+    "r": 4406218,
+    "status": 206,
+    "range": "bytes 4406214-4406217/4663620",
+    "date": "Sun, 13 Dec 2026 16:38:26 GMT",
+    "etag": "\"778c23f1607aa043a65a51f845f8863e\"",
+    "sha": "b7012623f55c2b9608b814457132e246969e7835b69354cd6de00db08295df4e",
+    "sec": 0.797
+   },
+   {
+    "l": 4424079,
+    "r": 4424083,
+    "status": 206,
+    "range": "bytes 4424079-4424082/4663620",
+    "date": "Sun, 13 Dec 2026 16:38:27 GMT",
+    "etag": "\"778c23f1607aa043a65a51f845f8863e\"",
+    "sha": "b7012623f55c2b9608b814457132e246969e7835b69354cd6de00db08295df4e",
+    "sec": 0.375
+   }
+  ],
+  "start": "2026-12-13T16:38:24.374990+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 6117,
+   "trials": 11,
+   "scan": 113,
+   "cut": 3772,
+   "window": [
+    3660,
+    3848
+   ],
+   "route": "scan",
+   "bytes": 5660,
+   "req": 7,
+   "log": [
+    [
+     4662663,
+     4663620,
+     "尾部",
+     "93534036bec26722330312b2223c2a40cb58214702f235577eb0faf966fbb893"
+    ],
+    [
+     4071619,
+     4076302,
+     "目录首窗",
+     "2bda95191e5eb8fe70c7bdf4883967a3df27340147f32a52ce27d0785e0c2b42"
+    ],
+    [
+     4370735,
+     4370739,
+     "时标探针",
+     "b7012623f55c2b9608b814457132e246969e7835b69354cd6de00db08295df4e"
+    ],
+    [
+     4515754,
+     4515758,
+     "时标探针",
+     "f3c3a67bef6fe15dff95e4984aaaef4d56e900d45f2520aaa9d93bac6f570348"
+    ],
+    [
+     4442801,
+     4442805,
+     "时标探针",
+     "f3c3a67bef6fe15dff95e4984aaaef4d56e900d45f2520aaa9d93bac6f570348"
+    ],
+    [
+     4406214,
+     4406218,
+     "时标探针",
+     "b7012623f55c2b9608b814457132e246969e7835b69354cd6de00db08295df4e"
+    ],
+    [
+     4424079,
+     4424083,
+     "时标探针",
+     "b7012623f55c2b9608b814457132e246969e7835b69354cd6de00db08295df4e"
+    ]
+   ]
+  },
+  "elapsed": 5.219,
+  "check": "0dd247906629c6f79979d5d8c1a06c0b0b41c7661524688526c424f7cb4cba30",
+  "CEN": 596736
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.42.36",
+   "file": "awscli-1.42.36-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ce/b9/eb55532152b295b2522c9e5b8ba2c233521cd810229fc7fb019d4de9d884/awscli-1.42.36-py3-none-any.whl",
+   "size": 4663620,
+   "sha": "0dd247906629c6f79979d5d8c1a06c0b0b41c7661524688526c424f7cb4cba30",
+   "time": "2025-09-22T19:26:09.560064Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.42.37",
+   "file": "awscli-1.42.37-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ca/29/292b936d11620ff2eca693110b9125f1adb1b790e78c1209d7fcae242708/awscli-1.42.37-py3-none-any.whl",
+   "size": 4663623,
+   "sha": "cf05dc09a3634e47c2f1e2a8f26aa0e01eae12b39398c143e3627b55726faa6a",
+   "time": "2025-09-23T19:29:45.897002Z"
+  },
+  "trace": [
+   {
+    "l": 4662666,
+    "r": 4663623,
+    "status": 206,
+    "range": "bytes 4662666-4663622/4663623",
+    "date": "Sun, 13 Dec 2026 16:37:59 GMT",
+    "etag": "\"4ec669c79302823d71c0f5e90aae5bd6\"",
+    "sha": "82a2d9de27a76ea92b98a39ec4bbda02bc5b786e7efbdbda5c067339c2781b20",
+    "sec": 0.656
+   }
+  ],
+  "start": "2026-12-13T16:38:00.403470+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 3759,
+   "trials": 1,
+   "delta": 6,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4662666,
+     4663623,
+     "尾部",
+     "82a2d9de27a76ea92b98a39ec4bbda02bc5b786e7efbdbda5c067339c2781b20"
+    ]
+   ]
+  },
+  "elapsed": 1.0,
+  "check": "cf05dc09a3634e47c2f1e2a8f26aa0e01eae12b39398c143e3627b55726faa6a",
+  "CEN": 596737
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.42.37",
+   "file": "awscli-1.42.37-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ca/29/292b936d11620ff2eca693110b9125f1adb1b790e78c1209d7fcae242708/awscli-1.42.37-py3-none-any.whl",
+   "size": 4663623,
+   "sha": "cf05dc09a3634e47c2f1e2a8f26aa0e01eae12b39398c143e3627b55726faa6a",
+   "time": "2025-09-23T19:29:45.897002Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.42.38",
+   "file": "awscli-1.42.38-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d7/bd/356d5f39c5b33daef7412674e67f719230a697688100ad36218da54fea8d/awscli-1.42.38-py3-none-any.whl",
+   "size": 4663622,
+   "sha": "2786d134f233798b094874b5b684c8cd37920b9398393375a41eef7dc5eb6d79",
+   "time": "2025-09-24T19:23:18.487708Z"
+  },
+  "trace": [
+   {
+    "l": 4662665,
+    "r": 4663622,
+    "status": 206,
+    "range": "bytes 4662665-4663621/4663622",
+    "date": "Sun, 13 Dec 2026 16:38:01 GMT",
+    "etag": "\"9b22df67d7304fa00a97f691c0ae25dc\"",
+    "sha": "82f73c7dd84f8fc7ef0b63844d940035eb1e83ac0b28d9eeecffe753429cd117",
+    "sec": 1.344
+   }
+  ],
+  "start": "2026-12-13T16:38:01.469145+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 6117,
+   "trials": 1,
+   "delta": 6,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4662665,
+     4663622,
+     "尾部",
+     "82f73c7dd84f8fc7ef0b63844d940035eb1e83ac0b28d9eeecffe753429cd117"
+    ]
+   ]
+  },
+  "elapsed": 1.531,
+  "check": "2786d134f233798b094874b5b684c8cd37920b9398393375a41eef7dc5eb6d79",
+  "CEN": 596736
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.42.38",
+   "file": "awscli-1.42.38-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d7/bd/356d5f39c5b33daef7412674e67f719230a697688100ad36218da54fea8d/awscli-1.42.38-py3-none-any.whl",
+   "size": 4663622,
+   "sha": "2786d134f233798b094874b5b684c8cd37920b9398393375a41eef7dc5eb6d79",
+   "time": "2025-09-24T19:23:18.487708Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.42.39",
+   "file": "awscli-1.42.39-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/77/33/d6a466aeea214c09c488bebfadab4e9c2724122e5096f6165bd01d9cda0e/awscli-1.42.39-py3-none-any.whl",
+   "size": 4663621,
+   "sha": "2047f3fa423535106ecbec796a5767c3019063507688affb70a7c6043382933a",
+   "time": "2025-09-25T19:19:54.536992Z"
+  },
+  "trace": [
+   {
+    "l": 4662664,
+    "r": 4663621,
+    "status": 206,
+    "range": "bytes 4662664-4663620/4663621",
+    "date": "Sun, 13 Dec 2026 16:38:02 GMT",
+    "etag": "\"8c89651f4c365b0a01cdf4c2d0078e6d\"",
+    "sha": "a28d98f603a5e7698b9d88139d0660c677721f3ab034be815a5302babe339ec0",
+    "sec": 0.641
+   }
+  ],
+  "start": "2026-12-13T16:38:03.067260+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 6117,
+   "trials": 1,
+   "delta": 6,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4662664,
+     4663621,
+     "尾部",
+     "a28d98f603a5e7698b9d88139d0660c677721f3ab034be815a5302babe339ec0"
+    ]
+   ]
+  },
+  "elapsed": 0.844,
+  "check": "2047f3fa423535106ecbec796a5767c3019063507688affb70a7c6043382933a",
+  "CEN": 596735
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.42.39",
+   "file": "awscli-1.42.39-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/77/33/d6a466aeea214c09c488bebfadab4e9c2724122e5096f6165bd01d9cda0e/awscli-1.42.39-py3-none-any.whl",
+   "size": 4663621,
+   "sha": "2047f3fa423535106ecbec796a5767c3019063507688affb70a7c6043382933a",
+   "time": "2025-09-25T19:19:54.536992Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.42.40",
+   "file": "awscli-1.42.40-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/75/35/27510c2ce686d5827b403e4d3d656082d795be9a9af83ae675429964e068/awscli-1.42.40-py3-none-any.whl",
+   "size": 4663622,
+   "sha": "c27ca5c937cc6386ecc2e25cda6fc0fb545a15b13db1bdcbef5d003de6f92f99",
+   "time": "2025-09-26T19:23:41.703504Z"
+  },
+  "trace": [
+   {
+    "l": 4662665,
+    "r": 4663622,
+    "status": 206,
+    "range": "bytes 4662665-4663621/4663622",
+    "date": "Sun, 13 Dec 2026 16:38:03 GMT",
+    "etag": "\"a45c5726a4d843f4072173d310603592\"",
+    "sha": "8d13447ecffeb040ffe700d7794f4b2e8b511e3c1f1f83f6f306830c99814b11",
+    "sec": 0.891
+   },
+   {
+    "l": 4071621,
+    "r": 4076304,
+    "status": 206,
+    "range": "bytes 4071621-4076303/4663622",
+    "date": "Sun, 13 Dec 2026 16:38:03 GMT",
+    "etag": "\"a45c5726a4d843f4072173d310603592\"",
+    "sha": "e3276a933de4baddde55d6f4cf2c724c8469fdc9ee1b05a2398be2a92270230c",
+    "sec": 0.328
+   },
+   {
+    "l": 4370737,
+    "r": 4370741,
+    "status": 206,
+    "range": "bytes 4370737-4370740/4663622",
+    "date": "Sun, 13 Dec 2026 16:38:03 GMT",
+    "etag": "\"a45c5726a4d843f4072173d310603592\"",
+    "sha": "68400253943ebee867ca803604c1e0f3c88091c654b93e086ecc82dc8c6a8b5a",
+    "sec": 0.343
+   },
+   {
+    "l": 4223778,
+    "r": 4223782,
+    "status": 206,
+    "range": "bytes 4223778-4223781/4663622",
+    "date": "Sun, 13 Dec 2026 16:38:04 GMT",
+    "etag": "\"a45c5726a4d843f4072173d310603592\"",
+    "sha": "e3e823eb12a7497a5bd5799c89149152c9a23e5cdadc992191cf7dcdfb6b05fa",
+    "sec": 0.313
+   },
+   {
+    "l": 4297777,
+    "r": 4297781,
+    "status": 206,
+    "range": "bytes 4297777-4297780/4663622",
+    "date": "Sun, 13 Dec 2026 16:38:04 GMT",
+    "etag": "\"a45c5726a4d843f4072173d310603592\"",
+    "sha": "e3e823eb12a7497a5bd5799c89149152c9a23e5cdadc992191cf7dcdfb6b05fa",
+    "sec": 0.296
+   },
+   {
+    "l": 4334114,
+    "r": 4334118,
+    "status": 206,
+    "range": "bytes 4334114-4334117/4663622",
+    "date": "Sun, 13 Dec 2026 16:38:04 GMT",
+    "etag": "\"a45c5726a4d843f4072173d310603592\"",
+    "sha": "68400253943ebee867ca803604c1e0f3c88091c654b93e086ecc82dc8c6a8b5a",
+    "sec": 0.313
+   },
+   {
+    "l": 4315353,
+    "r": 4315357,
+    "status": 206,
+    "range": "bytes 4315353-4315356/4663622",
+    "date": "Sun, 13 Dec 2026 16:38:05 GMT",
+    "etag": "\"a45c5726a4d843f4072173d310603592\"",
+    "sha": "68400253943ebee867ca803604c1e0f3c88091c654b93e086ecc82dc8c6a8b5a",
+    "sec": 0.312
+   },
+   {
+    "l": 4076304,
+    "r": 4662665,
+    "status": 206,
+    "range": "bytes 4076304-4662664/4663622",
+    "date": "Sun, 13 Dec 2026 16:38:05 GMT",
+    "etag": "\"a45c5726a4d843f4072173d310603592\"",
+    "sha": "056a097f8ad3a944d12e12ce70ec7868eb71d582a4f97d923ca1ce68f0db1205",
+    "sec": 2.656
+   }
+  ],
+  "start": "2026-12-13T16:38:03.965746+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 6117,
+   "trials": 11,
+   "index_repair": true,
+   "route": "index",
+   "bytes": 592021,
+   "req": 8,
+   "log": [
+    [
+     4662665,
+     4663622,
+     "尾部",
+     "8d13447ecffeb040ffe700d7794f4b2e8b511e3c1f1f83f6f306830c99814b11"
+    ],
+    [
+     4071621,
+     4076304,
+     "目录首窗",
+     "e3276a933de4baddde55d6f4cf2c724c8469fdc9ee1b05a2398be2a92270230c"
+    ],
+    [
+     4370737,
+     4370741,
+     "时标探针",
+     "68400253943ebee867ca803604c1e0f3c88091c654b93e086ecc82dc8c6a8b5a"
+    ],
+    [
+     4223778,
+     4223782,
+     "时标探针",
+     "e3e823eb12a7497a5bd5799c89149152c9a23e5cdadc992191cf7dcdfb6b05fa"
+    ],
+    [
+     4297777,
+     4297781,
+     "时标探针",
+     "e3e823eb12a7497a5bd5799c89149152c9a23e5cdadc992191cf7dcdfb6b05fa"
+    ],
+    [
+     4334114,
+     4334118,
+     "时标探针",
+     "68400253943ebee867ca803604c1e0f3c88091c654b93e086ecc82dc8c6a8b5a"
+    ],
+    [
+     4315353,
+     4315357,
+     "时标探针",
+     "68400253943ebee867ca803604c1e0f3c88091c654b93e086ecc82dc8c6a8b5a"
+    ],
+    [
+     4076304,
+     4662665,
+     "非单转换，读取目录余部",
+     "056a097f8ad3a944d12e12ce70ec7868eb71d582a4f97d923ca1ce68f0db1205"
+    ]
+   ]
+  },
+  "elapsed": 6.125,
+  "check": "c27ca5c937cc6386ecc2e25cda6fc0fb545a15b13db1bdcbef5d003de6f92f99",
+  "CEN": 596734
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.42.40",
+   "file": "awscli-1.42.40-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/75/35/27510c2ce686d5827b403e4d3d656082d795be9a9af83ae675429964e068/awscli-1.42.40-py3-none-any.whl",
+   "size": 4663622,
+   "sha": "c27ca5c937cc6386ecc2e25cda6fc0fb545a15b13db1bdcbef5d003de6f92f99",
+   "time": "2025-09-26T19:23:41.703504Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.42.41",
+   "file": "awscli-1.42.41-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/be/ad/63c245efb6f10040dbb82158a617d43dc833f6bdbd6f94d7b99ea68842bc/awscli-1.42.41-py3-none-any.whl",
+   "size": 4663620,
+   "sha": "54da8dae98297c9bd4bd44cd09ee9ad05b2fdbce1c7e9bb41ce3fc97e1c72760",
+   "time": "2025-09-29T19:21:07.364351Z"
+  },
+  "trace": [
+   {
+    "l": 4662663,
+    "r": 4663620,
+    "status": 206,
+    "range": "bytes 4662663-4663619/4663620",
+    "date": "Sun, 13 Dec 2026 16:38:09 GMT",
+    "etag": "\"e48a4d18c95e24ceddca5f66e16f2f7f\"",
+    "sha": "96c841c4ed5dd78faae67192bccb217ddadc63619044d1bdc7e56627d6cd2809",
+    "sec": 1.578
+   }
+  ],
+  "start": "2026-12-13T16:38:10.158804+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 3781,
+   "trials": 1,
+   "delta": 6,
+   "route": "tail",
+   "bytes": 957,
+   "req": 1,
+   "log": [
+    [
+     4662663,
+     4663620,
+     "尾部",
+     "96c841c4ed5dd78faae67192bccb217ddadc63619044d1bdc7e56627d6cd2809"
+    ]
+   ]
+  },
+  "elapsed": 1.797,
+  "check": "54da8dae98297c9bd4bd44cd09ee9ad05b2fdbce1c7e9bb41ce3fc97e1c72760",
+  "CEN": 596734
+ },
+ {
+  "old": {
+   "project": "awscli",
+   "version": "1.42.41",
+   "file": "awscli-1.42.41-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/be/ad/63c245efb6f10040dbb82158a617d43dc833f6bdbd6f94d7b99ea68842bc/awscli-1.42.41-py3-none-any.whl",
+   "size": 4663620,
+   "sha": "54da8dae98297c9bd4bd44cd09ee9ad05b2fdbce1c7e9bb41ce3fc97e1c72760",
+   "time": "2025-09-29T19:21:07.364351Z"
+  },
+  "target": {
+   "project": "awscli",
+   "version": "1.42.42",
+   "file": "awscli-1.42.42-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/cc/a5/a99180d83879582ad1be9992cc856cf24e9de93f7bc214bc68ca08872e1e/awscli-1.42.42-py3-none-any.whl",
+   "size": 4663691,
+   "sha": "d33eaa041eeb0e91c3b350b6d642de7c60c7ec252895a89bf1077a4b0bc92c0c",
+   "time": "2025-09-30T19:28:09.095442Z"
+  },
+  "trace": [
+   {
+    "l": 4662734,
+    "r": 4663691,
+    "status": 206,
+    "range": "bytes 4662734-4663690/4663691",
+    "date": "Sun, 13 Dec 2026 16:38:11 GMT",
+    "etag": "\"42a2ac41d61688b2cbd026720f3a57b7\"",
+    "sha": "436ce6f26b9c8057b4b4ab0f852f70d7ee89d43222150d9d77b060636fc637d3",
+    "sec": 1.047
+   },
+   {
+    "l": 3792889,
+    "r": 4071800,
+    "status": 206,
+    "range": "bytes 3792889-4071799/4663691",
+    "date": "Sun, 13 Dec 2026 16:38:11 GMT",
+    "etag": "\"42a2ac41d61688b2cbd026720f3a57b7\"",
+    "sha": "3365b68d0c0afff4174383e05164105e76338afc406acb84c48d3b52bc2e29dc",
+    "sec": 1.297
+   },
+   {
+    "l": 0,
+    "r": 938,
+    "status": 206,
+    "range": "bytes 0-937/4663691",
+    "date": "Sun, 13 Dec 2026 16:38:13 GMT",
+    "etag": "\"42a2ac41d61688b2cbd026720f3a57b7\"",
+    "sha": "8ab3d8de6142eb62ee23883d8845cee35703dca51ddac9c2dd0f2f059db741fc",
+    "sec": 0.312
+   },
+   {
+    "l": 298066,
+    "r": 302030,
+    "status": 206,
+    "range": "bytes 298066-302029/4663691",
+    "date": "Sun, 13 Dec 2026 16:38:13 GMT",
+    "etag": "\"42a2ac41d61688b2cbd026720f3a57b7\"",
+    "sha": "fe8e5e42535fd576649d475c97404fb8a852bcef5455a44a8c56eb15966df07b",
+    "sec": 0.328
+   },
+   {
+    "l": 3788666,
+    "r": 3792660,
+    "status": 206,
+    "range": "bytes 3788666-3792659/4663691",
+    "date": "Sun, 13 Dec 2026 16:38:13 GMT",
+    "etag": "\"42a2ac41d61688b2cbd026720f3a57b7\"",
+    "sha": "c98b8dbe57d0d95f2fba7eb6f60ee4f4729f7eebae922e64be48ca0423baa01d",
+    "sec": 0.328
+   }
+  ],
+  "start": "2026-12-13T16:38:12.023100+00:00",
+  "q8": "5fa39b0faefae1937509e5357613fa3adcd0cfe6881cfd0005392b2c098df200",
+  "stats": {
+   "bulk_count": 6117,
+   "why": "清单残差非零",
+   "total": 6128,
+   "miss": 3,
+   "cen": 592001,
+   "record": 278801,
+   "replicas": 0,
+   "cloned": [],
+   "replica_body": 0,
+   "exact": 1,
+   "decisions": [
+    [
+     0,
+     0,
+     "predict",
+     3,
+     3,
+     0,
+     938
+    ],
+    [
+     141,
+     141,
+     "residual",
+     2,
+     2,
+     298066,
+     302030
+    ],
+    [
+     6124,
+     6124,
+     "known",
+     1,
+     1,
+     3788666,
+     3792660
+    ]
+   ],
+   "route": "manifest",
+   "bytes": 288764,
+   "req": 5,
+   "log": [
+    [
+     4662734,
+     4663691,
+     "尾部",
+     "436ce6f26b9c8057b4b4ab0f852f70d7ee89d43222150d9d77b060636fc637d3"
+    ],
+    [
+     3792889,
+     4071800,
+     "成员清单与目录首样本",
+     "3365b68d0c0afff4174383e05164105e76338afc406acb84c48d3b52bc2e29dc"
+    ],
+    [
+     0,
+     938,
+     "代表段·predict",
+     "8ab3d8de6142eb62ee23883d8845cee35703dca51ddac9c2dd0f2f059db741fc"
+    ],
+    [
+     298066,
+     302030,
+     "代表段·residual",
+     "fe8e5e42535fd576649d475c97404fb8a852bcef5455a44a8c56eb15966df07b"
+    ],
+    [
+     3788666,
+     3792660,
+     "代表段·known",
+     "c98b8dbe57d0d95f2fba7eb6f60ee4f4729f7eebae922e64be48ca0423baa01d"
+    ]
+   ]
+  },
+  "elapsed": 3.547,
+  "check": "d33eaa041eeb0e91c3b350b6d642de7c60c7ec252895a89bf1077a4b0bc92c0c",
+  "CEN": 600621
+ }
+]

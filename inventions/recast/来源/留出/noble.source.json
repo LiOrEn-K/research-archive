@@ -1,0 +1,23 @@
+{
+ "image": "noble.ext4",
+ "volume_sha256": "5a706e32a32ff3896479a4fc0e2b2abc408941f02c9ca5a1bb31c78d56464b61",
+ "volume_bytes": 2683289088,
+ "raw_start": 1074790400,
+ "raw_end": 3758079488,
+ "raw_sha256": "efcae25cf0bcbe51ec9b842c097d641139a48825fd43191067ba6d3f9efcf2a9",
+ "raw_bytes": 3758096384,
+ "metadata_csum": true,
+ "inodes": 327680,
+ "block_size": 4096,
+ "features": [
+  "0x3c",
+  "0x2c2",
+  "0x46b"
+ ],
+ "blocks": 655099,
+ "uuid": "59134bd0a76f4ea08e4a770b2e1eafc2",
+ "archive": "https://cloud-images.ubuntu.com/releases/noble/release-20261017/ubuntu-24.04-server-cloudimg-amd64.img",
+ "archive_bytes": 621284352,
+ "manifest": "https://cloud-images.ubuntu.com/releases/noble/release-20261017/SHA256SUMS",
+ "publisher_digest": "04e8f2461a16a44e78a370284471f29616cdd9baf1893df25807b71f985b6c94"
+}
